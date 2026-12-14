@@ -4,8 +4,15 @@ project:
 
 lang: pt-BR
 
+serie:
+  colecao: "Biblioteca de Computação"
+  categoria: "Ciência da Computação"
+  saga: "Histórias da Computação"
+  volume: 2
+
 book:
-  title: "livro_ciencia-da-computacao_saga-historias-computacao_historia-do-dotnet_quarto_markdown_kindle-kdp"
+  title: "A História do .NET: da Origem ao Presente"
+  subtitle: "Origens, versões, decisões de design, ecossistema e pessoas"
   author: "danieldantasdev"
   chapters:
     - index.qmd

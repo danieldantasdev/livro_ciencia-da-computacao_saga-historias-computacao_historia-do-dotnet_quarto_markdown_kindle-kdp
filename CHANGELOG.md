@@ -9,3 +9,4 @@ Cada versão corresponde a uma milestone `vX.Y.Z · Tema` e a uma release no Git
 ### Adicionado
 
 - Estrutura inicial do repositório: README, CLAUDE.md, licença, guias de contribuição, conduta, segurança, suporte e governança, modelos de issue e de PR, e proteção local da `main`.
+- Título do livro e posição na série (Biblioteca de Computação › Ciência da Computação › Histórias da Computação, volume 2) nos metadados do Quarto e no README.

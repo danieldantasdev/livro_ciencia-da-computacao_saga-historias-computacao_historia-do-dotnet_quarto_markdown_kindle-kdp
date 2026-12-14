@@ -1,6 +1,18 @@
-# livro_ciencia-da-computacao_saga-historias-computacao_historia-do-dotnet_quarto_markdown_kindle-kdp
+# A História do .NET: da Origem ao Presente
 
-Biblioteca de Computação › Ciência da Computação › Saga Histórias da Computação, vol. 2: A História do .NET: da Origem ao Presente (Quarto, Kindle KDP, pt-BR)
+Livro 2 da saga Histórias da Computação: a história completa e detalhada da plataforma .NET, da origem às versões atuais, com as decisões de design, o ecossistema, as pessoas e o contexto de mercado.
+
+## Lugar na série
+
+| Nível | Nome |
+| --- | --- |
+| Coleção | Biblioteca de Computação |
+| Categoria | Ciência da Computação |
+| Saga | Histórias da Computação |
+| Volume | 2 |
+
+Livro em português do Brasil, escrito em Quarto (Markdown) e publicado como e-book Kindle (Amazon KDP). A série tem identidade própria e não reproduz a marca nem a identidade visual de nenhuma editora.
+
 
 ## Fluxo de trabalho
 
