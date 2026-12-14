@@ -1,0 +1,9 @@
+# Apêndice B. Recursos e marcos por versão {.unnumbered #apx-recursos-por-versao}
+
+## Objetivos
+
+Reunir, em tabelas simples e legíveis em tela pequena, os recursos e marcos de cada versão do runtime e do SDK, com data e fonte (a verificar).
+
+## Conteúdo
+
+(rascunho a escrever)
