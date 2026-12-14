@@ -8,6 +8,9 @@ Cada versão corresponde a uma milestone `vX.Y.Z · Tema` e a uma release no Git
 
 ### Adicionado
 
+- Capítulo 3 escrito (Do projeto interno à Microsoft .NET: nascimento, nomes de código e lançamento de 2002): anúncio da plataforma ".NET" em 22/06/2000 e o nome de trabalho NGWS, cronologia pública de 2000 a 2002 (C#, PDC 2000, Beta 1, ECMA, lançamento), os sentidos do nome, os betas, as promessas do lançamento, a primeira recepção documentada, exemplos, resumo, exercícios e gabarito.
+- Oito fontes conferidas no `referencias.bib` para o capítulo 3 (comunicados de imprensa da Microsoft de 2000 e 2001, editorial da MSDN Magazine, reportagem da imprensa especializada e blog do .NET).
+- Termos novos no glossário: NGWS, ECMA e PDC.
 - Capítulo 2 escrito (O mundo pré-.NET: COM, Visual Basic, MFC, Java e a disputa com a Sun): panorama de desenvolvimento para Windows antes do .NET, conflitos de DLL, cronologia da licença do Java e do processo da Sun, objetivos declarados do .NET Framework, exemplos, resumo, exercícios e gabarito.
 - Exemplo de código do capítulo 2 em `codigos-fontes/codigo/cap02-identidade-do-assembly/`, testado com o SDK 10.0.202.
 - Onze fontes conferidas no `referencias.bib` para o capítulo 2 (documentação do Microsoft Learn, blogs oficiais da Microsoft e comunicados de imprensa de 1998 e 2001).
