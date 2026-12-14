@@ -8,6 +8,10 @@ Cada versão corresponde a uma milestone `vX.Y.Z · Tema` e a uma release no Git
 
 ### Adicionado
 
+- Capítulo 2 escrito (O mundo pré-.NET: COM, Visual Basic, MFC, Java e a disputa com a Sun): panorama de desenvolvimento para Windows antes do .NET, conflitos de DLL, cronologia da licença do Java e do processo da Sun, objetivos declarados do .NET Framework, exemplos, resumo, exercícios e gabarito.
+- Exemplo de código do capítulo 2 em `codigos-fontes/codigo/cap02-identidade-do-assembly/`, testado com o SDK 10.0.202.
+- Onze fontes conferidas no `referencias.bib` para o capítulo 2 (documentação do Microsoft Learn, blogs oficiais da Microsoft e comunicados de imprensa de 1998 e 2001).
+- Termos novos no glossário: COM, DLL, MFC, ASP clássico e assembly.
 - Capítulo 1 escrito (Introdução: o que é o .NET e como ler este livro): sentidos da palavra ".NET", contexto do lançamento de 2002, quadro de versões, divisão com o volume 1 (C#), mapa do livro, convenções, exemplos, resumo, exercícios e gabarito.
 - Exemplo de código do capítulo 1 em `codigos-fontes/codigo/cap01-versao-da-plataforma/`, testado com o SDK 10.0.202.
 - Sete fontes conferidas no `referencias.bib` (documentação do Microsoft Learn, política de suporte do .NET, ciclo de vida do .NET Framework e comunicado de imprensa do lançamento de 2002).
