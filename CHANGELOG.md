@@ -6,6 +6,8 @@ Cada versão corresponde a uma milestone `vX.Y.Z · Tema` e a uma release no Git
 
 ## [Não lançado]
 
+## [0.2.0] · Parte I - 2026-12-14
+
 ### Adicionado
 
 - Capítulo 3 escrito (Do projeto interno à Microsoft .NET: nascimento, nomes de código e lançamento de 2002): anúncio da plataforma ".NET" em 22/06/2000 e o nome de trabalho NGWS, cronologia pública de 2000 a 2002 (C#, PDC 2000, Beta 1, ECMA, lançamento), os sentidos do nome, os betas, as promessas do lançamento, a primeira recepção documentada, exemplos, resumo, exercícios e gabarito.
