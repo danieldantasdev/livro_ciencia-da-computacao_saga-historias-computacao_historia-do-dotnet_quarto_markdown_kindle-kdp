@@ -4,11 +4,10 @@ O planejamento vivo fica no GitHub Project do repositório (visualizações Tabe
 
 ## Agora
 
-- v0.1.0 · Estrutura inicial: configuração do repositório, sumário aprovado, glossário inicial, lista de fontes a pesquisar e tarefas por capítulo.
+- v0.2.0 · Parte I (janeiro de 2027): capítulos 1 a 3, antes do .NET.
 
 ## Próximo
 
-- v0.2.0 · Parte I (janeiro de 2027): capítulos 1 a 3, antes do .NET.
 - v0.3.0 · Parte II (fevereiro de 2027): capítulos 4 a 7, o .NET Framework.
 - v0.4.0 · Parte III (março de 2027): capítulos 8 a 10, alternativas e a virada aberta.
 

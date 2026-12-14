@@ -6,6 +6,8 @@ Cada versão corresponde a uma milestone `vX.Y.Z · Tema` e a uma release no Git
 
 ## [Não lançado]
 
+## [0.1.0] · Estrutura inicial - 2026-12-14
+
 ### Adicionado
 
 - Estrutura inicial do repositório: README, CLAUDE.md, licença, guias de contribuição, conduta, segurança, suporte e governança, modelos de issue e de PR, e proteção local da `main`.
@@ -16,3 +18,4 @@ Cada versão corresponde a uma milestone `vX.Y.Z · Tema` e a uma release no Git
 - Lista de fontes a pesquisar em `documentacoes/fontes-a-pesquisar.md`.
 - Comandos de compilação, pré-visualização e validação do EPUB no CLAUDE.md.
 - ROADMAP preenchido com as milestones até a v1.0.0.
+
