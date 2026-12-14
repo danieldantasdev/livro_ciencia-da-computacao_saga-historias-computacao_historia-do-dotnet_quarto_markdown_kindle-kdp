@@ -10,4 +10,16 @@ As regras de código ou de texto ficam no [PADROES.md](PADROES.md) e os termos d
 
 ## Comandos
 
-(preencher: como compilar, testar e rodar)
+Todos os comandos rodam dentro de `codigos-fontes/`. Exigem o Quarto e, para o PDF, uma instalação de LaTeX (por exemplo `quarto install tinytex`).
+
+```sh
+cd codigos-fontes
+quarto render --to epub    # gera o EPUB em _book/
+quarto render --to pdf     # gera o PDF em _book/
+quarto render              # gera todos os formatos
+quarto preview             # pré-visualiza com recarga automática
+```
+
+Antes de qualquer envio ao KDP, abrir o EPUB gerado em `codigos-fontes/_book/` no Kindle Previewer e corrigir os avisos. O workflow `.github/workflows/livro.yml` constrói o livro em cada PR e publica a release nas tags `v*`.
+
+O sumário aprovado está em [documentacoes/sumario.md](documentacoes/sumario.md) e as fontes a conferir em [documentacoes/fontes-a-pesquisar.md](documentacoes/fontes-a-pesquisar.md). Nada vai para o `referencias.bib` sem ter sido conferido.
