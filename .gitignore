@@ -58,3 +58,7 @@ __pycache__/
 .venv/
 .ipynb_checkpoints/
 node_modules/
+
+# .NET (saídas de compilação dos exemplos)
+bin/
+obj/
