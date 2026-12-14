@@ -1,0 +1,9 @@
+# Apêndice B. Glossário {.unnumbered #apx-glossario}
+
+## Objetivos
+
+Consolidar os termos do livro a partir de `documentacoes/glossario.md`, com a grafia adotada.
+
+## Conteúdo
+
+(rascunho a escrever)

@@ -1,0 +1,9 @@
+# Apêndice C. Fontes {.unnumbered #apx-fontes}
+
+## Objetivos
+
+Consolidar as fontes consultadas, a partir de `documentacoes/fontes-a-pesquisar.md` e do `referencias.bib`, só com o que foi lido e conferido.
+
+## Conteúdo
+
+(rascunho a escrever)

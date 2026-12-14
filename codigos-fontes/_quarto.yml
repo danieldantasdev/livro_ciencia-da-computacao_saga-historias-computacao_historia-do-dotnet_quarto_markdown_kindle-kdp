@@ -45,6 +45,10 @@ book:
         - capitulos/17-perspectiva.qmd
         - capitulos/18-presente-e-futuro.qmd
     - referencias.qmd
+  appendices:
+    - apendices/a-linha-do-tempo.qmd
+    - apendices/b-glossario.qmd
+    - apendices/c-fontes.qmd
 
 bibliography: referencias.bib
 
