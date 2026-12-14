@@ -1,0 +1,13 @@
+{
+  "extraKnownMarketplaces": {
+    "danieldantasdev": {
+      "source": {
+        "source": "github",
+        "repo": "danieldantasdev/claude-code-vertical_marketplace-skills-agents-hooks_personal-toolkit_github-actions_posix-sh-2024"
+      }
+    }
+  },
+  "enabledPlugins": {
+    "base@danieldantasdev": true
+  }
+}
