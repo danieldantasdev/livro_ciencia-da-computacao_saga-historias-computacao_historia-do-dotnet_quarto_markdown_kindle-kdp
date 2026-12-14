@@ -27,3 +27,6 @@ Uma palavra para cada ideia. O agente usa estes termos em código, textos, taref
 | MFC | *Microsoft Foundation Classes* (classes de fundação da Microsoft): a biblioteca C++ orientada a objetos sobre a API do Windows. Grafia: MFC. | — |
 | ASP clássico | O *Active Server Pages* anterior ao ASP.NET, com *scripts* de servidor em VBScript ou JavaScript. Grafia: ASP clássico, para distinguir de ASP.NET. | "ASP" sozinho quando houver risco de confusão com ASP.NET |
 | Assembly | A unidade de implantação e versão do .NET, que traz manifesto, metadados e código em CIL. Grafia: assembly, em itálico na primeira ocorrência, sem tradução ("montagem" não é usado). | "montagem" |
+| NGWS | *Next Generation Windows Services* (serviços de Windows de próxima geração): o nome de trabalho da plataforma antes de ela ser apresentada como ".NET" em 22 de junho de 2000. Grafia: NGWS. | "NGWS" sem a expansão na primeira ocorrência |
+| ECMA | A organização internacional de padrões (*Ecma International*) que ratificou os padrões de C# (ECMA-334) e da CLI (ECMA-335). Grafia: ECMA, nos textos de época; Ecma ao citar a documentação atual. | — |
+| PDC | *Professional Developers Conference* (conferência de desenvolvedores profissionais): o evento da Microsoft onde o .NET Framework chegou aos desenvolvedores em 11 de julho de 2000. Grafia: PDC. | — |
