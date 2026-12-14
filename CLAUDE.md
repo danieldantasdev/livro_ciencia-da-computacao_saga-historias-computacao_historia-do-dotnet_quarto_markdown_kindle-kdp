@@ -20,6 +20,6 @@ quarto render              # gera todos os formatos
 quarto preview             # pré-visualiza com recarga automática
 ```
 
-Antes de qualquer envio ao KDP, abrir o EPUB gerado em `codigos-fontes/_book/` no Kindle Previewer e corrigir os avisos. O workflow `.github/workflows/livro.yml` constrói o livro em cada PR e publica a release nas tags `v*`.
+Antes de qualquer envio ao KDP, abrir o EPUB gerado em `codigos-fontes/_book/` no Kindle Previewer e corrigir os avisos. O workflow `.github/workflows/livro.yml` constrói o livro em cada PR. O `.github/workflows/publicar.yml` roda depois do merge na `main`: quando o CHANGELOG tem uma versão fechada sem tag, cria a tag e o release e anexa o EPUB e o PDF.
 
 O sumário aprovado está em [documentacoes/sumario.md](documentacoes/sumario.md) e as fontes a conferir em [documentacoes/fontes-a-pesquisar.md](documentacoes/fontes-a-pesquisar.md). Nada vai para o `referencias.bib` sem ter sido conferido.
