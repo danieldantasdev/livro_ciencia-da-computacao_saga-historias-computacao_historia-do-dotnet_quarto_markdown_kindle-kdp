@@ -4,14 +4,16 @@ project:
 
 lang: pt-BR
 
+serie:
+  colecao: "Biblioteca de Computação"
+  categoria: "Ciência da Computação"
+  saga: "Histórias da Computação"
+  volume: 2
+
 book:
   title: "A História do .NET: da Origem ao Presente"
   subtitle: "Origens, versões, decisões de design, ecossistema e pessoas"
   author: "danieldantasdev"
-  collection: "Biblioteca de Computação"
-  category: "Ciência da Computação"
-  saga: "Histórias da Computação"
-  volume: 2
   chapters:
     - index.qmd
     - capitulos/01-introducao.qmd
