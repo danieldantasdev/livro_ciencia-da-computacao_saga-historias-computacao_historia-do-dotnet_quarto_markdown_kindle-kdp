@@ -8,6 +8,11 @@ Cada versão corresponde a uma milestone `vX.Y.Z · Tema` e a uma release no Git
 
 ### Adicionado
 
+- Capítulo 1 escrito (Introdução: o que é o .NET e como ler este livro): sentidos da palavra ".NET", contexto do lançamento de 2002, quadro de versões, divisão com o volume 1 (C#), mapa do livro, convenções, exemplos, resumo, exercícios e gabarito.
+- Exemplo de código do capítulo 1 em `codigos-fontes/codigo/cap01-versao-da-plataforma/`, testado com o SDK 10.0.202.
+- Sete fontes conferidas no `referencias.bib` (documentação do Microsoft Learn, política de suporte do .NET, ciclo de vida do .NET Framework e comunicado de imprensa do lançamento de 2002).
+- Termos novos no glossário: runtime, STS, CLI, .NET Framework, .NET Core e .NET.
+- Resíduos de saída de compilação (`bin/` e `obj/`) no `.gitignore`.
 - Apêndices A a D (linha do tempo, recursos por versão, glossário e fontes) no sumário, com os arquivos em `codigos-fontes/apendices/` registrados no `_quarto.yml`.
 
 ### Alterado
