@@ -6,6 +6,10 @@ Cada versão corresponde a uma milestone `vX.Y.Z · Tema` e a uma release no Git
 
 ## [Não lançado]
 
+### Adicionado
+
+- Apêndices A a C (linha do tempo, glossário e fontes) no sumário, com os arquivos em `codigos-fontes/apendices/` registrados no `_quarto.yml`.
+
 ### Alterado
 
 - Workflows do livro na versão 2 do repositório central: o `livro` gera o EPUB e o PDF em cada PR, o `publicar` cria a tag e o release com os dois arquivos depois do merge na `main`, e o `changelog` chama o modelo compartilhado.
