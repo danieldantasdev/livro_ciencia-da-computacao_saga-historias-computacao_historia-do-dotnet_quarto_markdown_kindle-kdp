@@ -14,7 +14,7 @@ O planejamento vivo fica no GitHub Project do repositório (visualizações Tabe
 ## Depois
 
 - v0.5.0 · Parte IV (abril e maio de 2027): capítulos 11 a 15, o .NET moderno.
-- v0.6.0 · Parte V e revisão geral (junho de 2027): capítulos 16 a 18, apêndices A a C (linha do tempo, glossário e fontes) e revisão técnica, didática e de português.
+- v0.6.0 · Parte V e revisão geral (junho de 2027): capítulos 16 a 18, apêndices A a D (linha do tempo, recursos por versão, glossário e fontes) e revisão técnica, didática e de português.
 - v1.0.0 · Envio ao KDP (julho de 2027): capa, metadados, validação do EPUB no Kindle Previewer e publicação.
 
 ## Fora do escopo

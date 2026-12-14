@@ -337,10 +337,11 @@ Arquivo: `codigos-fontes/capitulos/18-presente-e-futuro.qmd`. Escrita de 2027-06
 - Lições de uma história de mais de duas décadas (a verificar o intervalo)
 - Para continuar: leituras e fontes
 
-## Apêndices (~20 páginas)
+## Apêndices (~25 páginas)
 
 Arquivos em `codigos-fontes/apendices/`. Escrita planejada de 2027-06-26 a 2027-06-30 (tarefa #29, milestone v0.6.0).
 
 - Apêndice A. Linha do tempo: os marcos da plataforma, com datas conferidas em fonte (a verificar)
-- Apêndice B. Glossário: os termos do livro e a grafia adotada, a partir de `documentacoes/glossario.md`
-- Apêndice C. Fontes: as fontes lidas e conferidas, a partir de `documentacoes/fontes-a-pesquisar.md` e do `referencias.bib`
+- Apêndice B. Recursos e marcos por versão do runtime e do SDK, em tabelas simples, com data e fonte (a verificar)
+- Apêndice C. Glossário: os termos do livro e a grafia adotada, a partir de `documentacoes/glossario.md`
+- Apêndice D. Fontes: as fontes lidas e conferidas, a partir de `documentacoes/fontes-a-pesquisar.md` e do `referencias.bib`

@@ -47,8 +47,9 @@ book:
     - referencias.qmd
   appendices:
     - apendices/a-linha-do-tempo.qmd
-    - apendices/b-glossario.qmd
-    - apendices/c-fontes.qmd
+    - apendices/b-recursos-por-versao.qmd
+    - apendices/c-glossario.qmd
+    - apendices/d-fontes.qmd
 
 bibliography: referencias.bib
 

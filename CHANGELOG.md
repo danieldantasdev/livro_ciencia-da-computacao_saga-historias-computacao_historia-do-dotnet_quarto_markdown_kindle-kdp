@@ -8,7 +8,7 @@ Cada versão corresponde a uma milestone `vX.Y.Z · Tema` e a uma release no Git
 
 ### Adicionado
 
-- Apêndices A a C (linha do tempo, glossário e fontes) no sumário, com os arquivos em `codigos-fontes/apendices/` registrados no `_quarto.yml`.
+- Apêndices A a D (linha do tempo, recursos por versão, glossário e fontes) no sumário, com os arquivos em `codigos-fontes/apendices/` registrados no `_quarto.yml`.
 
 ### Alterado
 
