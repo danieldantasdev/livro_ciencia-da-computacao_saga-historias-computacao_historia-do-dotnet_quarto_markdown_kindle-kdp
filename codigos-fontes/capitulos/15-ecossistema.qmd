@@ -1,0 +1,19 @@
+# Ecossistema: Entity Framework, Blazor, MAUI, Aspire, nuvem e contêineres {#sec-ecossistema}
+
+## Objetivos
+
+Ao terminar este capítulo, você será capaz de:
+
+- Situar cada componente do ecossistema moderno no problema que resolve
+- Descrever a trajetória do Entity Framework, do Blazor e do MAUI com datas conferidas
+- Relacionar o .NET com nuvem e contêineres sem recorrer a afirmações não verificadas
+
+## Conteúdo
+
+(rascunho a escrever)
+
+## Exemplos
+
+## Resumo
+
+## Exercícios

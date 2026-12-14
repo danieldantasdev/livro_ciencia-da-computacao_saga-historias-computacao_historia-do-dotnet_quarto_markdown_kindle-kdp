@@ -1,0 +1,19 @@
+# A virada: .NET Foundation, código aberto, Roslyn e o .NET Core {#sec-virada-aberta}
+
+## Objetivos
+
+Ao terminar este capítulo, você será capaz de:
+
+- Reconstituir a cronologia da abertura do .NET e do surgimento do .NET Core (a verificar)
+- Explicar o papel da .NET Foundation e do licenciamento aberto
+- Situar o Roslyn como marco da abertura (sem detalhar o compilador, que é tema do volume 1)
+
+## Conteúdo
+
+(rascunho a escrever)
+
+## Exemplos
+
+## Resumo
+
+## Exercícios

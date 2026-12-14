@@ -1,0 +1,19 @@
+# Do projeto interno à Microsoft .NET: nascimento, nomes de código e lançamento de 2002 {#sec-nascimento-do-dotnet}
+
+## Objetivos
+
+Ao terminar este capítulo, você será capaz de:
+
+- Reconstituir, com fontes, a cronologia do projeto interno até o lançamento público (a verificar)
+- Identificar os nomes de código e de marketing usados e como mudaram (a verificar)
+- Avaliar a recepção inicial da plataforma e as promessas feitas no lançamento
+
+## Conteúdo
+
+(rascunho a escrever)
+
+## Exemplos
+
+## Resumo
+
+## Exercícios

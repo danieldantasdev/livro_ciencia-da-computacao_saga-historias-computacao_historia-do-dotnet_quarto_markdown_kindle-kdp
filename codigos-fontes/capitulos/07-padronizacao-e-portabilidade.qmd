@@ -1,0 +1,19 @@
+# Padronização (ECMA/ISO) e a promessa de portabilidade {#sec-padronizacao-e-portabilidade}
+
+## Objetivos
+
+Ao terminar este capítulo, você será capaz de:
+
+- Explicar o que foi padronizado (CLI e C#) e por que isso importava
+- Distinguir padrão de implementação e o que a promessa de portabilidade cumpriu ou não
+- Descrever o papel dos padrões ECMA-334 e ECMA-335 sem reproduzir seu texto
+
+## Conteúdo
+
+(rascunho a escrever)
+
+## Exemplos
+
+## Resumo
+
+## Exercícios

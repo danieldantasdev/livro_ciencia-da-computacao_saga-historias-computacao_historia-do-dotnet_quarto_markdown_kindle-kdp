@@ -16,7 +16,34 @@ book:
   author: "danieldantasdev"
   chapters:
     - index.qmd
-    - capitulos/01-introducao.qmd
+    - part: "Parte I · Antes do .NET"
+      chapters:
+        - capitulos/01-introducao.qmd
+        - capitulos/02-mundo-pre-dotnet.qmd
+        - capitulos/03-nascimento-do-dotnet.qmd
+    - part: "Parte II · .NET Framework"
+      chapters:
+        - capitulos/04-clr-cil-jit.qmd
+        - capitulos/05-bcl-e-camadas-de-aplicacao.qmd
+        - capitulos/06-versoes-1-a-4-8.qmd
+        - capitulos/07-padronizacao-e-portabilidade.qmd
+    - part: "Parte III · Alternativas e a virada aberta"
+      chapters:
+        - capitulos/08-mono-xamarin-unity.qmd
+        - capitulos/09-silverlight-windows-phone-uwp.qmd
+        - capitulos/10-virada-aberta.qmd
+    - part: "Parte IV · .NET moderno"
+      chapters:
+        - capitulos/11-dotnet-core.qmd
+        - capitulos/12-dotnet-standard-e-dotnet-5.qmd
+        - capitulos/13-dotnet-6-ao-10.qmd
+        - capitulos/14-runtime-e-ferramentas-modernas.qmd
+        - capitulos/15-ecossistema.qmd
+    - part: "Parte V · Pessoas, impacto e futuro"
+      chapters:
+        - capitulos/16-pessoas-e-cultura.qmd
+        - capitulos/17-perspectiva.qmd
+        - capitulos/18-presente-e-futuro.qmd
     - referencias.qmd
 
 bibliography: referencias.bib

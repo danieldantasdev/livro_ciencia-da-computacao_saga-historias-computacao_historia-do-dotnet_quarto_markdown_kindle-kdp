@@ -1,0 +1,19 @@
+# Silverlight, Windows Phone e UWP: becos sem saída e lições {#sec-silverlight-windows-phone-uwp}
+
+## Objetivos
+
+Ao terminar este capítulo, você será capaz de:
+
+- Descrever o propósito e o fim do Silverlight, do Windows Phone e da UWP com datas conferidas
+- Analisar os motivos desses becos sem saída, separando fato documentado de interpretação
+- Extrair lições de estratégia de plataforma para quem constrói ou escolhe tecnologia
+
+## Conteúdo
+
+(rascunho a escrever)
+
+## Exemplos
+
+## Resumo
+
+## Exercícios

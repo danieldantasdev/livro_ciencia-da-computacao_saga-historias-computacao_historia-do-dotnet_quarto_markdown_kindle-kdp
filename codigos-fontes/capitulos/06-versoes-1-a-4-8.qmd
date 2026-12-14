@@ -1,0 +1,19 @@
+# As versões 1.0 a 4.8: marcos e decisões de design {#sec-versoes-1-a-4-8}
+
+## Objetivos
+
+Ao terminar este capítulo, você será capaz de:
+
+- Montar um quadro de versões do .NET Framework 1.0 a 4.8 com datas conferidas
+- Explicar as decisões de design mais relevantes de cada versão e seus motivos documentados
+- Reconhecer o modelo de instalação lado a lado e a implantação atrelada ao Windows (a verificar)
+
+## Conteúdo
+
+(rascunho a escrever)
+
+## Exemplos
+
+## Resumo
+
+## Exercícios

@@ -1,0 +1,19 @@
+# .NET Core 1.0 a 3.1 e a reescrita do ASP.NET {#sec-dotnet-core}
+
+## Objetivos
+
+Ao terminar este capítulo, você será capaz de:
+
+- Descrever as versões do .NET Core 1.0 a 3.1 com datas e marcos conferidos
+- Explicar por que o ASP.NET foi reescrito e o que mudou na arquitetura (a verificar)
+- Comparar o .NET Core com o .NET Framework quanto a escopo e compatibilidade
+
+## Conteúdo
+
+(rascunho a escrever)
+
+## Exemplos
+
+## Resumo
+
+## Exercícios

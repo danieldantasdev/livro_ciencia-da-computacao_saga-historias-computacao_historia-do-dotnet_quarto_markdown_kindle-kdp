@@ -1,0 +1,19 @@
+# O mundo pré-.NET: COM, Visual Basic, MFC, Java e a disputa com a Sun {#sec-mundo-pre-dotnet}
+
+## Objetivos
+
+Ao terminar este capítulo, você será capaz de:
+
+- Descrever o panorama de desenvolvimento para Windows antes do .NET: COM, Visual Basic, MFC e ASP clássico (a verificar)
+- Explicar por que a Microsoft precisou de uma nova plataforma, com base em fontes primárias
+- Resumir a disputa com a Sun em torno do Java sem atribuir intenções não documentadas
+
+## Conteúdo
+
+(rascunho a escrever)
+
+## Exemplos
+
+## Resumo
+
+## Exercícios

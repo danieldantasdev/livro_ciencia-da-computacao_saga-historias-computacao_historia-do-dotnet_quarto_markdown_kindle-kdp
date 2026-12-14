@@ -1,0 +1,19 @@
+# A BCL e as camadas de aplicação: WinForms, ASP.NET, ADO.NET, WCF, WPF {#sec-bcl-e-camadas-de-aplicacao}
+
+## Objetivos
+
+Ao terminar este capítulo, você será capaz de:
+
+- Descrever o papel da BCL e dos principais conjuntos de bibliotecas do .NET Framework
+- Comparar os modelos de aplicação WinForms, ASP.NET, WPF e WCF quanto ao problema que cada um resolvia
+- Explicar o papel do ADO.NET no acesso a dados e como ele se relaciona com o que veio depois
+
+## Conteúdo
+
+(rascunho a escrever)
+
+## Exemplos
+
+## Resumo
+
+## Exercícios

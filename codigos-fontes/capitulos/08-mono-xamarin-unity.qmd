@@ -1,0 +1,19 @@
+# Mono, Xamarin e a plataforma fora do Windows (incluindo Unity) {#sec-mono-xamarin-unity}
+
+## Objetivos
+
+Ao terminar este capítulo, você será capaz de:
+
+- Contar a história do Mono e das pessoas que o criaram, com base em fontes públicas
+- Explicar como o Xamarin levou o .NET a dispositivos móveis e como foi incorporado pela Microsoft (a verificar)
+- Descrever o papel do Mono na engine Unity e suas consequências para o ecossistema de jogos
+
+## Conteúdo
+
+(rascunho a escrever)
+
+## Exemplos
+
+## Resumo
+
+## Exercícios
