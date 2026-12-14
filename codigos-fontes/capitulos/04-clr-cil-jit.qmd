@@ -1,0 +1,19 @@
+# CLR, CIL e JIT: a arquitetura da plataforma {#sec-clr-cil-jit}
+
+## Objetivos
+
+Ao terminar este capítulo, você será capaz de:
+
+- Explicar o papel do CLR, da CIL e do JIT e como eles se encaixam
+- Descrever o ciclo do código-fonte até a execução, de forma correta e testada em exemplo
+- Relacionar o CTS e o CLS com a interoperabilidade entre linguagens
+
+## Conteúdo
+
+(rascunho a escrever)
+
+## Exemplos
+
+## Resumo
+
+## Exercícios

@@ -1,0 +1,19 @@
+# Runtime e ferramentas modernas: GC, tiered JIT, AOT, SDK, NuGet e dotnet CLI {#sec-runtime-e-ferramentas-modernas}
+
+## Objetivos
+
+Ao terminar este capítulo, você será capaz de:
+
+- Explicar o funcionamento geral do GC, da compilação em camadas e do AOT, sem entrar em detalhe não verificado
+- Descrever o papel do SDK, do NuGet e da dotnet CLI no fluxo de trabalho atual
+- Executar um exemplo simples de publicação com AOT e comparar com a publicação comum (a verificar a versão)
+
+## Conteúdo
+
+(rascunho a escrever)
+
+## Exemplos
+
+## Resumo
+
+## Exercícios

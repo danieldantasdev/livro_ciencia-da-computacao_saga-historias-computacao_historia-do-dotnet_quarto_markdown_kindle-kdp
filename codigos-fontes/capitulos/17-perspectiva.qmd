@@ -1,0 +1,19 @@
+# O .NET em perspectiva: comparação com JVM, Node, Go e Rust {#sec-perspectiva}
+
+## Objetivos
+
+Ao terminar este capítulo, você será capaz de:
+
+- Comparar o .NET com a JVM, o Node, o Go e o Rust por critérios explícitos e justos
+- Distinguir diferenças de design de diferenças de ecossistema e de mercado
+- Usar dados de pesquisas de mercado citados com fonte e data, quando houver
+
+## Conteúdo
+
+(rascunho a escrever)
+
+## Exemplos
+
+## Resumo
+
+## Exercícios

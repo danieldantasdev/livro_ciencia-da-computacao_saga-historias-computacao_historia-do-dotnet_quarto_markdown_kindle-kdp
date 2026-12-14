@@ -1,0 +1,19 @@
+# O .NET Standard e a unificação com o .NET 5 {#sec-dotnet-standard-e-dotnet-5}
+
+## Objetivos
+
+Ao terminar este capítulo, você será capaz de:
+
+- Explicar o problema que o .NET Standard resolveu e por que foi depois abandonado como estratégia (a verificar)
+- Descrever a decisão de unificação e o marco do .NET 5
+- Orientar a escolha de alvo de compilação em bibliotecas no cenário atual
+
+## Conteúdo
+
+(rascunho a escrever)
+
+## Exemplos
+
+## Resumo
+
+## Exercícios

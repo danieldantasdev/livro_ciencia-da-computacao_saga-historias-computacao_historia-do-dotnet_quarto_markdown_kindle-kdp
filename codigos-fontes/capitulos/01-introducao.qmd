@@ -1,8 +1,16 @@
-# Introdução {#sec-introducao}
+# Introdução: o que é o .NET e como ler este livro {#sec-introducao}
 
 ## Objetivos
 
+Ao terminar este capítulo, você será capaz de:
+
+- Distinguir os sentidos da palavra "NET" (plataforma, runtime, bibliotecas e ferramentas) ao longo da história (a verificar)
+- Situar o .NET na saga Histórias da Computação e entender a divisão de assuntos com o volume 1 (C#)
+- Saber ler as linhas do tempo e os quadros de versões usados no livro
+
 ## Conteúdo
+
+(rascunho a escrever)
 
 ## Exemplos
 

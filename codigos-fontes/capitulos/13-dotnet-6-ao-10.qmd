@@ -1,0 +1,19 @@
+# Do .NET 6 ao .NET 10: ciclo anual, LTS e desempenho {#sec-dotnet-6-ao-10}
+
+## Objetivos
+
+Ao terminar este capítulo, você será capaz de:
+
+- Montar o quadro de versões do .NET 6 ao .NET 10 com datas e suporte conferidos
+- Explicar o ciclo anual de lançamentos e a diferença entre versões LTS e as demais (a verificar)
+- Resumir os principais ganhos de desempenho por versão com base nas postagens oficiais
+
+## Conteúdo
+
+(rascunho a escrever)
+
+## Exemplos
+
+## Resumo
+
+## Exercícios

@@ -1,0 +1,19 @@
+# Pessoas e cultura: da Microsoft fechada à comunidade {#sec-pessoas-e-cultura}
+
+## Objetivos
+
+Ao terminar este capítulo, você será capaz de:
+
+- Apresentar as pessoas e comunidades que marcaram a história do .NET, com base em fontes públicas
+- Descrever a mudança de cultura de uma plataforma fechada para um projeto aberto
+- Evitar atribuições e opiniões pessoais sem fonte
+
+## Conteúdo
+
+(rascunho a escrever)
+
+## Exemplos
+
+## Resumo
+
+## Exercícios
