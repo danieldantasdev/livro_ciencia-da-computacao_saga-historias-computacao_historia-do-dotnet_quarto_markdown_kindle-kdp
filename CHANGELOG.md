@@ -8,6 +8,10 @@ Cada versão corresponde a uma milestone `vX.Y.Z · Tema` e a uma release no Git
 
 ### Adicionado
 
+- Capítulo 10 escrito (A virada: .NET Foundation, código aberto, Roslyn e o .NET Core): o que existia antes da abertura (Rotor e a falta de uma licença aprovada), a cronologia de abril de 2014 a junho de 2016, o anúncio de 12/11/2014, as razões dadas pela equipe do .NET, o que é o .NET Core e a fragmentação que ele resolvia, a .NET Foundation e a governança, a licença MIT e a promessa de patentes (com a crítica do ifrOSS), o Roslyn como marco, a reação da comunidade, exemplos, resumo, exercícios e gabarito.
+- Exemplo de código do capítulo 10 em `codigos-fontes/codigo/cap10-roslyn-como-biblioteca/`, testado com o SDK 10.0.202 e o pacote Microsoft.CodeAnalysis.CSharp 5.13.0.
+- Nove fontes conferidas no `referencias.bib` para o capítulo 10 (postagens do Blog do .NET de 2014 e 2016, texto de Miguel de Icaza, anúncio da .NET Foundation, página da fundação e análise do ifrOSS).
+- Termos novos no glossário: .NET Foundation, CoreCLR e CLA.
 - Capítulo 9 escrito (Silverlight, Windows Phone e UWP: becos sem saída e lições): o Silverlight (versões, a mudança de estratégia de 2010 e o fim do suporte em 12/10/2021), o Windows Phone 7 e 8 (do .NET Compact Framework ao CoreCLR), o fim do suporte ao Windows Phone 8.1 e ao Windows 10 Mobile, o WinRT, os aplicativos universais e a UWP (hoje suportada, sem desenvolvimento ativo), a separação entre fato documentado e interpretação, lições de estratégia de plataforma, exemplos, resumo, exercícios e gabarito.
 - Exemplo de código do capítulo 9 em `codigos-fontes/codigo/cap09-monikers-de-plataformas-extintas/`, testado com o SDK 10.0.202 e o pacote NuGet.Frameworks 8.0.1.
 - Quinze fontes conferidas no `referencias.bib` para o capítulo 9 (documentação e páginas de ciclo de vida da Microsoft, blogs arquivados e reportagens da imprensa especializada).
