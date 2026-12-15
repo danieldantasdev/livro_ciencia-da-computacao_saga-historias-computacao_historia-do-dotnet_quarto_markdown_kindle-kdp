@@ -6,6 +6,8 @@ Cada versão corresponde a uma milestone `vX.Y.Z · Tema` e a uma release no Git
 
 ## [Não lançado]
 
+## [0.4.0] · Parte III - 2026-12-15
+
 ### Adicionado
 
 - Capítulo 10 escrito (A virada: .NET Foundation, código aberto, Roslyn e o .NET Core): o que existia antes da abertura (Rotor e a falta de uma licença aprovada), a cronologia de abril de 2014 a junho de 2016, o anúncio de 12/11/2014, as razões dadas pela equipe do .NET, o que é o .NET Core e a fragmentação que ele resolvia, a .NET Foundation e a governança, a licença MIT e a promessa de patentes (com a crítica do ifrOSS), o Roslyn como marco, a reação da comunidade, exemplos, resumo, exercícios e gabarito.
