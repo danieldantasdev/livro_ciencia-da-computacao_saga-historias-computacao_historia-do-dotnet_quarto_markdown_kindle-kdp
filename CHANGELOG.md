@@ -6,6 +6,13 @@ Cada versão corresponde a uma milestone `vX.Y.Z · Tema` e a uma release no Git
 
 ## [Não lançado]
 
+### Adicionado
+
+- Capítulo 4 escrito (CLR, CIL e JIT: a arquitetura da plataforma): o ciclo do código-fonte à execução, o CLR, a CIL e os metadados, a compilação JIT e o Ngen.exe, o CTS e o CLS, a coleta de lixo em visão geral, exemplos, resumo, exercícios e gabarito.
+- Exemplo de código do capítulo 4 em `codigos-fontes/codigo/cap04-da-fonte-a-execucao/`, testado com o SDK 10.0.202.
+- Quatro fontes conferidas no `referencias.bib` para o capítulo 4 (documentação do Microsoft Learn sobre execução gerenciada, CTS, CLS e coleta de lixo).
+- Termos novos no glossário: código gerenciado, metadados e Ngen.
+
 ## [0.2.0] · Parte I - 2026-12-14
 
 ### Adicionado
