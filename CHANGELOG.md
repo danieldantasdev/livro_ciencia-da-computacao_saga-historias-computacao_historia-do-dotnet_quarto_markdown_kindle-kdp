@@ -8,6 +8,10 @@ Cada versão corresponde a uma milestone `vX.Y.Z · Tema` e a uma release no Git
 
 ### Adicionado
 
+- Capítulo 7 escrito (Padronização (ECMA/ISO) e a promessa de portabilidade): os padrões ECMA-334 e ECMA-335 e suas contrapartes ISO/IEC, as seis partições da CLI, o histórico de edições, o que os padrões cobrem e o que ficou de fora, padrão e implementação, patentes e a Promessa da Comunidade, a realidade da portabilidade e o Mono, exemplos, resumo, exercícios e gabarito.
+- Exemplo de código do capítulo 7 em `codigos-fontes/codigo/cap07-cabecalho-da-cli/`, testado com o SDK 10.0.202.
+- Seis fontes conferidas no `referencias.bib` para o capítulo 7 (páginas da Ecma, promessas de patentes da Microsoft e páginas oficiais do Mono).
+- Termos novos no glossário: VES e Promessa da Comunidade.
 - Capítulo 6 escrito (As versões 1.0 a 4.8: marcos e decisões de design): quadro de versões do .NET Framework com datas da política de ciclo de vida, numeração do CLR, destaques e decisões de design por versão, execução lado a lado, GAC, camadas e atualizações no lugar, implantação atrelada ao Windows, fim do suporte, exemplos, resumo, exercícios e gabarito.
 - Exemplo de código do capítulo 6 em `codigos-fontes/codigo/cap06-alvo-da-plataforma/`, testado com o SDK 10.0.202.
 - Cinco fontes conferidas no `referencias.bib` para o capítulo 6 (documentação do Microsoft Learn sobre versões, novidades, compatibilidade, execução lado a lado e GAC).
