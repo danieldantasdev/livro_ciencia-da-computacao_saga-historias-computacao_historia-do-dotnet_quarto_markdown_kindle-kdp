@@ -6,6 +6,8 @@ Cada versão corresponde a uma milestone `vX.Y.Z · Tema` e a uma release no Git
 
 ## [Não lançado]
 
+## [0.3.0] · Parte II - 2026-12-15
+
 ### Adicionado
 
 - Capítulo 7 escrito (Padronização (ECMA/ISO) e a promessa de portabilidade): os padrões ECMA-334 e ECMA-335 e suas contrapartes ISO/IEC, as seis partições da CLI, o histórico de edições, o que os padrões cobrem e o que ficou de fora, padrão e implementação, patentes e a Promessa da Comunidade, a realidade da portabilidade e o Mono, exemplos, resumo, exercícios e gabarito.
