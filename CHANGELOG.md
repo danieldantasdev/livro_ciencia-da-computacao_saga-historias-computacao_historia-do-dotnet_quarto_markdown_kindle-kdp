@@ -6,6 +6,13 @@ Cada versão corresponde a uma milestone `vX.Y.Z · Tema` e a uma release no Git
 
 ## [Não lançado]
 
+### Adicionado
+
+- Capítulo 8 escrito (Mono, Xamarin e a plataforma fora do Windows, incluindo Unity): o nascimento do Mono (2000 a 2004) e os marcos do projeto, o relato de Miguel de Icaza sobre a origem, o ecossistema do Mono, a criação da Xamarin em 2011, as arquiteturas do Xamarin.Android (JIT) e do Xamarin.iOS (AOT), a aquisição pela Microsoft e os anúncios do Build 2016 (Mono sob a licença MIT e na .NET Foundation), o Mono e o IL2CPP na Unity, o fim do ciclo do Mono (WineHQ e o CoreCLR no .NET MAUI), exemplos, resumo, exercícios e gabarito.
+- Exemplo de código do capítulo 8 em `codigos-fontes/codigo/cap08-compilacao-em-execucao/`, testado com o SDK 10.0.202 (execução comum e publicação NativeAOT).
+- Dezessete fontes conferidas no `referencias.bib` para o capítulo 8 (páginas do projeto Mono, blog de Miguel de Icaza, reportagem de 2011, documentação e blogs da Microsoft e documentação e blog da Unity).
+- Termos novos no glossário: Mono, Xamarin e IL2CPP.
+
 ## [0.3.0] · Parte II - 2026-12-15
 
 ### Adicionado

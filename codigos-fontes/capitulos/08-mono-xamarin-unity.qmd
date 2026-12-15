@@ -5,15 +5,179 @@
 Ao terminar este capítulo, você será capaz de:
 
 - Contar a história do Mono e das pessoas que o criaram, com base em fontes públicas
-- Explicar como o Xamarin levou o .NET a dispositivos móveis e como foi incorporado pela Microsoft (a verificar)
+- Explicar como o Xamarin levou o .NET a dispositivos móveis e como foi incorporado pela Microsoft
 - Descrever o papel do Mono na engine Unity e suas consequências para o ecossistema de jogos
 
 ## Conteúdo
 
-(rascunho a escrever)
+### De onde vem a pergunta
+
+O capítulo 7 terminou com uma constatação incômoda: o padrão da CLI existia, mas a implementação que quase todo mundo usava só rodava no Windows. Quem quisesse executar C# em outro sistema precisava de uma segunda implementação, escrita por outras pessoas, a partir de documentos públicos. Esse é o assunto deste capítulo, o primeiro da Parte III. Ele acompanha um único projeto, o Mono, por três caminhos: o do software livre no Linux, o dos celulares e o dos jogos.
+
+Uma advertência de método. O Mono é um projeto cuja história foi contada muitas vezes, em geral por quem participou dela, e boa parte desses relatos é memória pessoal. Neste capítulo, o que tem fonte datada aparece com a fonte; o que é lembrança de alguém aparece como lembrança; e o que o livro ainda não conseguiu conferir recebe a marca [VERIFICAR].
+
+### O nascimento do Mono (2000 a 2004)
+
+A página de história do próprio projeto registra que o Mono foi anunciado em 30 de junho de 2001 [@mono-historia]. A origem, porém, é anterior, e a melhor fonte para ela é um relato do próprio Miguel de Icaza, enviado a uma lista de discussão em outubro de 2003, em resposta a uma pergunta sobre qual projeto tinha começado primeiro [@mono-primeira-historia]. É uma memória escrita dois anos depois dos fatos, e deve ser lida como tal.
+
+Segundo esse relato, Icaza se interessou pela tecnologia quando os documentos do .NET foram publicados, em dezembro de 2000; começou pelo interpretador de código de bytes e esbarrou na falta de uma especificação do formato de metadados; passou então a escrever um compilador de C# em C#, como exercício; e relata que, por volta de abril de 2001, a Ecma já tinha publicado o formato de arquivo [@mono-primeira-historia]. Ele atribui a Sam Ruby a pressão sobre o comitê para publicar esse formato, o que não estava na pauta original [@mono-primeira-historia]. A cena conecta este capítulo ao anterior: a decisão de tornar a CLI um padrão público foi, na narrativa de Icaza, a condição para que um projeto independente fosse viável. [VERIFICAR: confirmar em fonte independente (atas ou comunicados da Ecma) a cronologia da publicação do formato de arquivo e o papel atribuído a Sam Ruby]
+
+O relato também explica de onde saiu a equipe. A empresa Ximian, que Icaza e Nat Friedman haviam começado em 1999 para melhorar a experiência de uso do Linux [@icaza-blog-2011], tinha equipes trabalhando em tecnologias para o ambiente gráfico GNOME. Segundo Icaza, depois que o grupo concluiu um estudo de viabilidade, a maior parte dos desenvolvedores desses laboratórios foi reunida no que viria a ser a equipe do Mono, com Dietmar Maurer, Paolo Molaro, Dick Porter e ele mesmo entre os primeiros [@mono-primeira-historia]. A motivação declarada era a produtividade: construir ferramentas para criar aplicações com menos esforço, com a ideia de escrever uma interface uma vez e usá-la em qualquer linguagem [@mono-primeira-historia].
+
+A página de história do Mono permite montar uma linha do tempo dos primeiros anos, com datas dadas pelo projeto [@mono-historia]:
+
+| Data | Marco |
+| --- | --- |
+| 30/06/2001 | Anúncio do projeto |
+| 28/08/2001 | O runtime executa o "Olá, mundo" pela primeira vez |
+| 05/09/2001 | O compilador de C# do Mono, escrito em C#, compila seu primeiro programa sob o runtime da Microsoft |
+| 14/11/2001 | O compilador roda no Linux e compila o "Olá, mundo" |
+| 28/01/2002 | As bibliotecas de classes passam da licença LGPL para a MIT X11 |
+| 30/06/2002 | O compilador consegue compilar a `mscorlib`, último passo para o runtime se hospedar sozinho |
+| 30/06/2004 | Lançamento do Mono 1.0 |
+| 2016 | O Mono passa a fazer parte da .NET Foundation |
+
+: Primeiros marcos do Mono, segundo o projeto {#tbl-mono-marcos}
+
+Dois pontos merecem comentário. O primeiro é o licenciamento: as bibliotecas de classes foram relicenciadas para a licença MIT já em janeiro de 2002 [@mono-historia]; o runtime, porém, continuou sob licença dupla (LGPL, com uma versão comercial) por mais catorze anos, como se vê adiante [@mono-licenca-mit-2016]. O segundo é a rapidez: em pouco mais de um ano o projeto passou de anúncio a compilador que compilava a si mesmo [@mono-historia]. A página do projeto descreve o que o Mono é: uma implementação do .NET baseada nos padrões da Ecma, com compilador de C#, runtime com JIT e AOT, e uma biblioteca de classes compatível com a do .NET Framework [@mono-sobre]. A promessa de portabilidade do capítulo 7, que o padrão sozinho não cumpria, ganhava assim a forma de um projeto concreto.
+
+Uma observação sobre apoio empresarial. A página oficial diz que o Mono foi apoiado antes pela Novell, depois pela Xamarin e, por fim, pela Microsoft e pela .NET Foundation [@mono-sobre]. [VERIFICAR: quando e em que termos a Ximian passou a fazer parte da Novell, em fonte primária]
+
+### Um ecossistema dentro do ecossistema
+
+Ao longo dos anos 2000, o Mono ganhou vida própria. A página do projeto descreve o suporte a Linux, macOS, BSD e Windows, em arquiteturas como x86, x86-64, ARM, PowerPC e s390 [@mono-sobre]. Cita, ainda, como lugares onde o Mono rodava, o Nintendo Wii, o PlayStation 3, o iPhone e o Android [@mono-sobre]. Os componentes eram o compilador de C#, o runtime (com JIT, AOT, carregador de bibliotecas, coletor de lixo e *threads*), a biblioteca compatível com o .NET Framework e uma coleção própria de classes, como as ligações para Gtk+, Zip, LDAP e OpenGL [@mono-sobre].
+
+A palavra "compatível" tem peso. A mesma página afirma que aplicações ASP.NET, ADO.NET, Silverlight e Windows Forms poderiam rodar sem recompilação [@mono-sobre]. O que a página não diz, e o livro não pode afirmar, é com que grau de fidelidade isso acontecia; cada projeto real dependia de quais classes da BCL e quais camadas do capítulo 5 usava. [VERIFICAR: relatos de projetos que migraram aplicações do .NET Framework para o Mono e as incompatibilidades encontradas, em fontes primárias]
+
+### A virada de 2011: do Mono da Novell à Xamarin
+
+O que levou o Mono aos celulares foi uma crise de patrocínio. Em 16 de maio de 2011, Icaza anunciou a Xamarin, uma empresa voltada a produtos baseados no Mono, com a intenção de construir ofertas comerciais de .NET para iOS e para Android [@icaza-blog-2011]. O jornal *The Register* contou a história dessa semana: a empresa havia sido criada catorze dias depois de a nova dona da Novell, a Attachmate, dispensar as equipes do Mono no Canadá e nos Estados Unidos, em 2 de maio, e nos dias seguintes na Europa, no Brasil e no Japão [@register-xamarin-2011]. Segundo a reportagem, as demissões atingiram os engenheiros do MonoTouch (para iPhone) e do MonoDroid (para Android), além de outros desenvolvedores do Mono [@register-xamarin-2011]. As novas versões comerciais seriam compatíveis, no código-fonte, com os produtos da Novell [@register-xamarin-2011].
+
+Em 25 de maio, Nat Friedman entrou na empresa como cofundador e diretor executivo [@icaza-blog-2011]. [VERIFICAR: o acordo que deu à Xamarin os direitos sobre o Mono, o MonoTouch e o Mono para Android (a data e os termos), em fonte primária]
+
+O ponto de interesse histórico está no tipo de produto. Nos anos seguintes a Xamarin consolidou o modelo que a documentação da Microsoft descreve: aplicações escritas em C# que compilam para pacotes nativos de cada sistema, com ligações fortemente tipadas para as APIs de plataforma, compartilhando, segundo a documentação, uma parte grande do código entre iOS, Android e Windows [@msl-o-que-e-xamarin]. A documentação cita 90% como o máximo de compartilhamento e 80% como o caso comum, e esses números são afirmações da própria documentação, não medições independentes [@msl-o-que-e-xamarin].
+
+A arquitetura difere conforme o sistema, e a diferença é uma lição sobre a plataforma:
+
+- **Xamarin.Android**: o C# é compilado para CIL, que é compilada sob demanda (JIT) no momento em que a aplicação inicia; o ambiente de execução do Mono roda ao lado da máquina virtual do Android, com ligações em ambos os sentidos [@msl-o-que-e-xamarin].
+- **Xamarin.iOS**: o C# é compilado antecipadamente (AOT) para código de máquina ARM, e a comunicação com o Objective-C se dá por ligações [@msl-o-que-e-xamarin].
+
+Por que a diferença? A documentação do Xamarin não explica o motivo de a versão para iOS ser AOT. A documentação da Unity trata o JIT como algo disponível apenas em parte das plataformas e coloca o AOT como requisito no iOS e na maioria dos consoles [@unity-backends]. O livro não afirma o motivo específico do iOS sem fonte. [VERIFICAR: a razão pela qual o Xamarin.iOS usa compilação AOT completa (restrição de execução de código gerado em tempo de execução nos sistemas da Apple), em documentação do Xamarin ou da Apple]
+
+A Xamarin também ofereceu o Xamarin.Forms, descrito pela documentação como uma estrutura de interface de código aberto que permite criar aplicações para iOS, Android e Windows a partir de uma só base de código, com interfaces em XAML e lógica em C# [@msl-o-que-e-xamarin]. O XAML já apareceu no capítulo 5, no contexto do WPF. O Xamarin.Forms é a ponte entre aquele mundo e este. [VERIFICAR: a data de lançamento do Xamarin.Forms e a primeira versão estável, em fonte oficial]
+
+### A aquisição pela Microsoft (2016)
+
+Em fevereiro de 2016, a Microsoft anunciou que havia assinado um acordo para comprar a Xamarin. Uma publicação em blog da própria Microsoft, de março do mesmo ano, descreve a combinação como o Xamarin com o Visual Studio, para permitir criar aplicações móveis em C# com experiências totalmente nativas para os principais dispositivos [@msl-xamarin-adquirir]. A data do anúncio (24 de fevereiro) aparece no endereço do comunicado da empresa e em reportagens da época. [VERIFICAR: ler o comunicado original da Microsoft de 24/02/2016, a data do fechamento da compra e se os termos financeiros foram divulgados]
+
+A segunda parte da história veio um mês depois, na conferência Build, em 31 de março de 2016. O blog do .NET resumiu os anúncios sobre o Xamarin e o Mono [@dotnet-build-2016]:
+
+| Anúncio | O que dizia |
+| --- | --- |
+| Xamarin no Visual Studio | Xamarin passa a fazer parte do Visual Studio, inclusive da edição gratuita Community |
+| Xamarin Studio Community | Gratuito, como o Visual Studio Community |
+| SDK do Xamarin | Runtime, bibliotecas e ferramentas de linha de comando seriam abertos "nos próximos meses" |
+| Mono | Relicenciado como MIT e incorporado à .NET Foundation |
+| Technical Steering Group | A .NET Foundation cria um grupo técnico; Red Hat, Unity e JetBrains entram nele |
+
+: Anúncios do Build 2016 sobre Xamarin e Mono {#tbl-build-2016}
+
+O texto do próprio Icaza, do mesmo dia, detalha a mudança de licença: as bibliotecas de classes sempre estiveram sob a MIT, mas o runtime tinha licença dupla, com a LGPL e uma versão comercial para os casos em que a LGPL não servia [@mono-licenca-mit-2016]. Passar o runtime para a MIT removia barreiras ao uso do C# em muitos cenários, entre eles o de embutir o Mono como motor de *scripts* em engines de jogos [@mono-licenca-mit-2016]. A Xamarin também abriu extensões proprietárias que havia desenvolvido em cinco anos, entre elas a porta do runtime para ARM64 e o compartilhamento genérico de tipos de valor [@mono-licenca-mit-2016].
+
+Um detalhe do blog do .NET vale registrar: a mesma postagem afirma que o Xamarin passou a vir incluído no Visual Studio, sem custo extra, e que o Mono sustenta o Xamarin e foi usado em sistemas de jogos e em aplicações de área de trabalho e de servidor [@dotnet-build-2016]. A leitura do livro é que, em 2016, a Microsoft deixava de tratar a plataforma fora do Windows como assunto de terceiros. A distância entre o discurso do capítulo 3 (promessa de portabilidade) e a ação de 2016 é de quinze anos. O capítulo 10 retoma o contexto desse movimento.
+
+### O Mono na Unity
+
+O terceiro caminho do Mono atravessa os jogos. A Unity é uma engine de jogos cujo código de aplicação do usuário é escrito em C#. A postagem de 2022 do blog da Unity conta a origem: a história começa, segundo o autor, 17 anos antes (ou seja, por volta de 2005), quando o diretor de tecnologia da empresa passou a usar o runtime Mono com C#, escolhido pela simplicidade da linguagem e por um compilador JIT que gera código nativo razoavelmente eficiente, enquanto a maior parte da engine continuou em C++ [@unity-dotnet-2022]. [VERIFICAR: o ano em que a Unity passou a usar o Mono (a postagem de 2022 sugere cerca de 2005) e quem tomou a decisão, em fonte primária]
+
+A mesma postagem registra a trajetória do runtime. Por muitos anos, a Unity usou uma ramificação do Mono presa à linguagem C# 2.0; nesse tempo, desenvolveu seu próprio compilador e runtime, o IL2CPP, para atender ao iOS e a alguns consoles; e, com a evolução da licença e do suporte do .NET fora do Windows, atualizou o runtime Mono em 2018, passando a acompanhar versões modernas do C# (7.0 em diante) [@unity-dotnet-2022]. O livro retoma o ponto ligando-o ao capítulo 7: o relicenciamento do runtime para a MIT, em março de 2016, é uma das condições listadas pelo próprio Icaza para o uso do Mono embutido em engines [@mono-licenca-mit-2016]. A relação de causa entre a mudança de licença e a atualização da Unity em 2018 não está nas fontes; é uma hipótese do livro, e deve ser lida como tal. [VERIFICAR: se a Unity cita a mudança de licença de 2016 como motivo da atualização do Mono em 2018]
+
+O IL2CPP merece explicação. Em maio de 2015, a Unity descreveu a tecnologia em duas partes: um compilador antecipado (AOT) que traduz a CIL para código-fonte C++, e uma biblioteca de execução que fornece o coletor de lixo, o acesso independente de plataforma a *threads* e arquivos e as chamadas internas [@unity-il2cpp-2015]. Na ocasião, o primeiro sistema que usava o IL2CPP, o iOS de 64 bits, tinha sido lançado em janeiro de 2015, e o Unity 5 trouxe o WebGL [@unity-il2cpp-2015]. O compilador `il2cpp.exe` é ele mesmo um programa gerenciado, escrito em C#, e recebe assemblies produzidos pelo compilador Mono que acompanha a Unity [@unity-il2cpp-2015].
+
+A documentação atual da Unity, para a versão 6000.7, descreve os *scripting back ends* ("motores de execução de scripts", em tradução livre) disponíveis [@unity-backends]:
+
+| Característica | Mono | IL2CPP |
+| --- | --- | --- |
+| Modelo de execução | JIT | AOT: C# para CIL, depois C++ e então código nativo |
+| Plataformas | Área de trabalho e Android | Todas; obrigatório no iOS e na maioria dos consoles |
+| Tempo de compilação | Iteração mais rápida | Mais lento (geração e compilação de C++) |
+| Tempo de inicialização | Em geral maior (custo do JIT) | Em geral menor |
+
+: Mono e IL2CPP na documentação da Unity (versão 6000.7) {#tbl-unity-backends}
+
+A documentação acrescenta que, onde há mais de uma opção, o Mono é o padrão [@unity-backends]. Diz também que o Mono da Unity é uma ramificação do projeto de código aberto, que usa o coletor de lixo de Boehm-Demers-Weiser, tem desempenho de execução menor que o do IL2CPP e não acompanha os recursos mais novos do .NET [@unity-mono]. A versão atual do compilador é o Roslyn, com a linguagem C# 9.0, e alguns recursos da versão 9 não são aceitos, entre eles tipos de retorno covariantes, inicializadores de módulo e *init-only setters* [@unity-csharp]. Para o uso do C# em si, a remissão é ao volume 1 desta saga.
+
+A conclusão do livro, a partir das fontes: quem escreve jogos em Unity usa, na prática, um dialeto do .NET que fica uma ou duas gerações atrás da plataforma da Microsoft, e isso explica perguntas recorrentes de quem migra entre os dois mundos (por que determinada API ou determinado recurso de linguagem não existe na Unity?). A Unity reconhece o descompasso: o texto de 2022 diz que o objetivo é migrar do runtime Mono para o CoreCLR e que a tarefa levaria vários anos [@unity-dotnet-2022]. A migração seria feita em fases, a primeira com suporte ao CoreCLR em jogos independentes de área de trabalho [@unity-dotnet-2022]. Na documentação atual, o CoreCLR continua experimental, e o Mono continua padrão no Editor [@unity-backends; @unity-mono]. [VERIFICAR: o estado do CoreCLR na Unity no momento da publicação do livro (versões 6.7 e 6.8 e anúncios mais recentes da Unity)]
+
+### O fim do ciclo do Mono
+
+O que aconteceu com o Mono depois da aquisição? A página de notícias do projeto resume. Diz que a Microsoft assumiu a custódia do projeto com a compra da Xamarin, em 2016; que a última versão importante foi lançada em julho de 2019 e a última correção em fevereiro de 2024; que a organização WineHQ assumiu a custódia do Mono original; e que a Microsoft mantém uma ramificação moderna do runtime Mono no repositório `dotnet/runtime`, para a qual os trabalhos foram transferidos [@mono-novidades]. A página da lista de versões confirma o último número estável (6.12.0.206) e a série 6.x, com a versão 6.0.0 em 17 de julho de 2019 [@mono-versoes]. [VERIFICAR: a data exata da transferência do Mono para o WineHQ (agosto de 2024, segundo reportagens) e se a página de versões foi atualizada depois]
+
+O texto do projeto reconhece o legado: o Mono foi a primeira implementação do .NET em Android, iOS, Linux e outros sistemas, e que ajudou a tornar real o .NET multiplataforma [@mono-novidades]. A ramificação moderna ainda tem uso. Em julho de 2026, a equipe do .NET MAUI anunciou que, a partir do .NET 11 Preview 6, o CoreCLR é o único runtime para aplicações móveis do .NET MAUI, sem caminho separado para o Mono em Android, iOS e Mac Catalyst; a mesma postagem informa que o Blazor WebAssembly não é afetado e continua usando o Mono [@maui-coreclr-2026]. O livro registra o fato como o de um anúncio de uma versão em teste, e não como situação final. [VERIFICAR: confirmar, com as notas da versão final do .NET 11, que o CoreCLR foi mesmo o único runtime em Android, iOS e Mac Catalyst na liberação geral, e o estado do Mono no WebAssembly]
+
+### O que fica deste capítulo
+
+O Mono mostra o que um padrão público sozinho podia fazer. Quem o criou precisava da especificação da Ecma (segundo seu próprio relato), contou com apoio empresarial instável (Ximian, Novell, Xamarin) e acabou sendo, ao fim, absorvido pela empresa cuja plataforma imitava. Em contrapartida, o Mono deixou três legados verificáveis: o primeiro .NET em outros sistemas e em celulares, a prática de escrever C# para iOS e Android, e a presença do runtime dentro de uma das engines de jogos mais usadas. O capítulo 9 mostra o outro lado do esforço de a Microsoft ir além do Windows: as plataformas que ela mesma criou e abandonou.
 
 ## Exemplos
 
+### Exemplo 1: o mesmo código, com e sem JIT
+
+O exemplo `codigos-fontes/codigo/cap08-compilacao-em-execucao/` pergunta ao runtime se ele pode gerar código durante a execução e, se puder, cria um método novo. É a diferença que separa o Xamarin.Android (JIT) do Xamarin.iOS (AOT) e o Mono do IL2CPP na Unity. Com o SDK do .NET 10 instalado:
+
+```sh
+cd codigos-fontes/codigo/cap08-compilacao-em-execucao
+dotnet run
+```
+
+A saída esperada tem o runtime, o sistema, `True` para "gera código em tempo de execução" e para "compilado (JIT)", `False` para o tipo `Mono.Runtime` e a linha `Dobro(21) = 42`. Agora publique o mesmo código com compilação AOT (num Mac com processador ARM, por exemplo):
+
+```sh
+dotnet publish -c Release -r osx-arm64 -p:PublishAot=true -o saida-aot
+./saida-aot/CompilacaoEmExecucao
+```
+
+A saída muda: as duas primeiras propriedades passam a `False`, e o programa informa que o ambiente não permite gerar código em execução. O que o NativeAOT faz com o .NET moderno é o que o Xamarin.iOS e o IL2CPP faziam por necessidade. Testado com o SDK 10.0.202 num Mac (macOS, Arm64), em ambos os modos. Para ter o AOT no seu sistema, o SDK exige uma cadeia de compilação nativa (em macOS, as ferramentas de linha de comando do Xcode). O exemplo não foi executado no Mono nem na Unity; a presença de `Mono.Runtime` nessas implementações não foi verificada neste livro. [VERIFICAR: executar o mesmo programa num runtime Mono e confirmar os valores]
+
+### Exemplo 2: ler a linha do tempo
+
+Quantos anos separam o anúncio do Mono (30/06/2001) do lançamento do Mono 1.0 (30/06/2004)? Três anos [@mono-historia]. E o anúncio da Xamarin (16/05/2011) do fim do suporte da Microsoft ao Xamarin (01/05/2024)? Cerca de treze anos [@icaza-blog-2011; @msl-suporte-xamarin].
+
+### Exemplo 3: escolher o motor de execução
+
+Um estúdio quer publicar o mesmo jogo na Unity para o iOS e para o Windows. Que *scripting back end* pode usar em cada plataforma, segundo a documentação? Resposta: no iOS, apenas o IL2CPP, que é obrigatório; no Windows, Mono ou IL2CPP, sendo o Mono o padrão [@unity-backends].
+
 ## Resumo
 
+- O Mono foi anunciado em 30 de junho de 2001 pela equipe da Ximian e teve a versão 1.0 em 30 de junho de 2004; a especificação pública da CLI foi condição para o projeto, segundo o relato de Miguel de Icaza.
+- As bibliotecas de classes do Mono foram relicenciadas para a MIT em 2002; o runtime só passou para a MIT em 31 de março de 2016.
+- Em maio de 2011, depois da demissão das equipes pela Attachmate, Icaza e Nat Friedman criaram a Xamarin, que levou o C# ao iOS (com AOT) e ao Android (com JIT).
+- A Microsoft anunciou a compra da Xamarin em fevereiro de 2016 e, no Build de 31 de março, incluiu o Xamarin no Visual Studio, relicenciou o Mono e o incorporou à .NET Foundation.
+- A Unity usa o Mono desde meados dos anos 2000 (segundo sua própria postagem), criou o IL2CPP para plataformas que exigem AOT e hoje trabalha para migrar ao CoreCLR.
+- O Mono original passou a ser mantido pelo WineHQ; o runtime Mono continua, em ramificação moderna, no `dotnet/runtime`, e o suporte ao Xamarin terminou em 1º de maio de 2024.
+
 ## Exercícios
+
+1. Em que data o projeto Mono foi anunciado, e que marco ocorreu em 30 de junho de 2004?
+2. Por que o relato de Miguel de Icaza sobre a origem do Mono deve ser lido com cautela?
+3. Qual era a licença do runtime do Mono até março de 2016 e qual passou a ser?
+4. O que levou à criação da Xamarin em 2011?
+5. Descreva a diferença de arquitetura entre o Xamarin.Android e o Xamarin.iOS.
+6. Que anúncios sobre o Xamarin e o Mono foram feitos no Build de 2016?
+7. O que é o IL2CPP e por que a Unity o desenvolveu?
+8. Segundo a documentação atual, em que plataformas da Unity o IL2CPP é obrigatório?
+9. O que o exemplo do capítulo mostra ao ser publicado com AOT, e por que isso se relaciona com o iOS?
+10. Cite dois pontos deste capítulo que dependem de verificação e o tipo de fonte necessário.
+
+## Gabarito dos exercícios {.unnumbered}
+
+1. 30 de junho de 2001; o lançamento do Mono 1.0 [@mono-historia].
+2. Porque é uma lembrança escrita em 2003, dois anos depois dos fatos, por uma das pessoas envolvidas [@mono-primeira-historia].
+3. Licença dupla (LGPL, com versão comercial); passou a ser a MIT em 31 de março de 2016 [@mono-licenca-mit-2016].
+4. A dispensa das equipes do Mono pela Attachmate, nova dona da Novell, em maio de 2011, e o desejo de continuar o trabalho com produtos para iOS e Android [@register-xamarin-2011; @icaza-blog-2011].
+5. O Xamarin.Android compila para CIL, que é compilada sob demanda, e roda ao lado da máquina virtual do Android; o Xamarin.iOS é compilado antecipadamente para código de máquina ARM [@msl-o-que-e-xamarin].
+6. Xamarin incluído no Visual Studio (inclusive o Community), Xamarin Studio Community gratuito, abertura futura do SDK, Mono relicenciado como MIT e incorporado à .NET Foundation, e criação do grupo técnico da fundação [@dotnet-build-2016].
+7. Um compilador antecipado que traduz a CIL para C++ e uma biblioteca de execução; foi criado para plataformas que não aceitam a abordagem com JIT, como o iOS [@unity-il2cpp-2015; @unity-backends; @unity-dotnet-2022].
+8. No iOS e na maioria dos consoles [@unity-backends].
+9. As propriedades de geração de código em execução passam a `False` e o método dinâmico não é criado; a relação com o iOS está em que o Xamarin.iOS e o IL2CPP adotaram o AOT [@msl-o-que-e-xamarin; @unity-backends]. A razão exata da restrição do iOS fica marcada como [VERIFICAR] no texto.
+10. Por exemplo: a data e os termos do acordo que deu à Xamarin os direitos sobre o Mono (fonte primária) e o estado do CoreCLR na Unity (anúncios oficiais da Unity).
