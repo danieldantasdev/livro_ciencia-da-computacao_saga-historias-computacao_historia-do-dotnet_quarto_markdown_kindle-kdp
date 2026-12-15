@@ -33,3 +33,14 @@ Uma palavra para cada ideia. O agente usa estes termos em código, textos, taref
 | GAC | *Global Assembly Cache* (cache global de assemblies): o cache de código de toda a máquina que guarda assemblies de nome forte compartilhados por várias aplicações, específico do .NET Framework. Grafia: GAC, com a expansão em itálico na primeira ocorrência. | "cache de assemblies globais" |
 | Nome forte | *Strong name*: a identidade de um assembly que inclui o número de versão e permite guardar várias versões dele no GAC. Grafia: nome forte, com *strong name* em itálico na primeira ocorrência. | "nome seguro" |
 | Execução lado a lado | *Side-by-side execution*: a capacidade de guardar e executar várias versões de uma aplicação, de um componente ou do runtime no mesmo computador. Grafia: execução lado a lado. | "execução paralela" |
+| ADO.NET | A camada de acesso a dados do .NET Framework, com provedores de dados e o `DataSet` desconectado. Grafia: ADO.NET. | "ADO" sozinho, que é a tecnologia COM anterior |
+| Windows Forms | A estrutura de interface de área de trabalho do .NET Framework, baseada em formulários, controles e eventos. Grafia: Windows Forms; WinForms, em forma abreviada, depois da primeira ocorrência. | "Winforms" |
+| WPF | *Windows Presentation Foundation*: a estrutura de interface de área de trabalho com XAML, vinculação de dados e gráficos vetoriais. Grafia: WPF, com a expansão em itálico na primeira ocorrência. | — |
+| XAML | *Extensible Application Markup Language*: a linguagem de marcação baseada em XML que descreve a interface do WPF. Grafia: XAML. | — |
+| Web Forms | O modelo de páginas do ASP.NET, com controles de servidor, eventos e `ViewState`. Grafia: ASP.NET Web Forms, ou Web Forms. | "WebForms" |
+| ASP.NET MVC | O modelo web do ASP.NET baseado em modelo, visão e controlador. Grafia: ASP.NET MVC, para distinguir do ASP.NET Core MVC. | "MVC" sozinho, quando houver risco de confusão com o ASP.NET Core MVC |
+| WCF | *Windows Communication Foundation*: a estrutura de serviços e mensagens do .NET Framework. Grafia: WCF, com a expansão em itálico na primeira ocorrência. | — |
+| ASMX | Os serviços web do ASP.NET, em arquivos `.asmx`, anteriores ao WCF. Grafia: ASMX. | — |
+| Código gerenciado | *Managed code*: o código escrito com um compilador que tem o CLR como alvo e que recebe os serviços do ambiente de execução (coleta de lixo, verificação, integração entre linguagens). Grafia: código gerenciado. | "código controlado" |
+| Metadados | A descrição dos tipos, dos membros e das referências, gravada no assembly junto da CIL, que o CLR usa em tempo de execução. Grafia: metadados. | "meta-dados" |
+| Ngen | O Ngen.exe (*Native Image Generator*), ferramenta do .NET Framework que compila a CIL de um assembly antes da execução e guarda o resultado em disco. Grafia: Ngen.exe, ao citar a ferramenta. | "NGEN" em caixa alta |
