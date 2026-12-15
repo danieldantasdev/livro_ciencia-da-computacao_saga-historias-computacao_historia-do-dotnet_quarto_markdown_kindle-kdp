@@ -10,10 +10,142 @@ Ao terminar este capítulo, você será capaz de:
 
 ## Conteúdo
 
-(rascunho a escrever)
+### Por que um capítulo sobre o que não vingou
+
+O capítulo 8 mostrou o .NET indo além do Windows pelas mãos de terceiros. Este capítulo trata do caminho oposto: as vezes em que a própria Microsoft criou uma plataforma para levar o .NET a outro lugar (o navegador, o telefone, "todos os dispositivos com Windows") e depois deixou de investir nela. São três casos, o Silverlight, o Windows Phone e a Plataforma Universal do Windows (UWP, de *Universal Windows Platform*). O sumário do livro os chama de "becos sem saída". A expressão é uma interpretação, e não um termo das fontes; o livro a mantém no título porque descreve bem a experiência de quem investiu tempo neles, mas, no texto, prefere dizer "descontinuação" ou "fim do suporte" quando fala dos fatos.
+
+A regra do capítulo é separar três camadas, em cada caso: o que a Microsoft **anunciou** (datas e comunicados oficiais), o que **aconteceu** (versões, números de suporte) e o que se **interpreta** (motivos, culpas, lições). A primeira e a segunda camadas têm fonte; a terceira aparece como leitura do livro e dos autores citados, e é marcada como tal.
+
+### Silverlight: a promessa
+
+O Silverlight nasceu como a versão para navegadores da tecnologia de interface do WPF (o capítulo 5 explicou o WPF e o XAML). Uma postagem de blog da Microsoft, de novembro de 2007, resume a ideia: o WPF seria a plataforma de interface mais completa para o Windows, e o Silverlight levaria a mesma estrutura de interface à web, de modo que os desenvolvedores de aplicações ricas para a internet (*rich internet applications*, RIA) pudessem usar o mesmo modelo [@msl-silverlight-2-renomeado]. A mesma postagem anuncia a mudança de nome da versão 1.1 para 2.0, justificada pelo tamanho do que a versão trazia: o CLR, a biblioteca de classes base, o *Dynamic Language Runtime*, a estrutura de interface, o DRM e outros componentes [@msl-silverlight-2-renomeado]. Em outras palavras, o Silverlight 2 colocava um CLR dentro de um *plug-in* de navegador e permitia escrever em C# e Visual Basic o código que roda no cliente.
+
+Um quadro de versões com as datas de lançamento publicadas por um engenheiro da Microsoft permite situar os primeiros anos [@silverlight-versoes]:
+
+| Versão | Data de lançamento |
+| --- | --- |
+| Silverlight 1.0 | 4 de setembro de 2007 |
+| Silverlight 2.0 | 14 de outubro de 2008 |
+| Silverlight 3 e 4 | [VERIFICAR: datas em fonte primária; o histórico oficial de versões da Microsoft não estava acessível] |
+| Silverlight 5 | fim de 2011 [VERIFICAR: data exata do lançamento final] |
+
+: Versões do Silverlight {#tbl-silverlight-versoes}
+
+Uma postagem de blog da Microsoft sobre o roteiro de suporte diz que a empresa daria suporte ao Silverlight 5 até 12 de outubro de 2021 e que continuava a lançar atualizações de segurança e de compatibilidade para ele [@msl-silverlight-roteiro]. É a única versão que a postagem menciona; o livro a trata como a última versão principal. [VERIFICAR: confirmar em fonte primária que o Silverlight 5 foi, de fato, a última versão principal]
+
+Houve adoção real. Uma reportagem de 2010 cita, entre os primeiros a adotar a tecnologia, a transmissão dos Jogos Olímpicos de verão e de inverno pela NBC e o reprodutor de vídeo da Netflix, ambos feitos em Silverlight [@register-silverlight-2010]. O que a mesma reportagem registra, e importa para este capítulo, é o que os desenvolvedores valorizavam: *Deep Zoom*, transmissão adaptativa de vídeo e a possibilidade de programadores de C# e de Visual Basic construírem conteúdo de mídia com as ferramentas que já usavam [@register-silverlight-2010].
+
+### Silverlight: a virada de 2010 e o fim
+
+O ponto de inflexão está num fato datado. Em outubro de 2010, na conferência PDC, o presidente da divisão de servidores e ferramentas da Microsoft, Bob Muglia, disse em entrevista que a estratégia do Silverlight havia mudado. Segundo *The Register*, ele afirmou que o Silverlight continuaria a ser uma solução multiplataforma, mas que o HTML seria a única solução verdadeiramente multiplataforma para tudo, inclusive o iOS da Apple; e que o Silverlight seria usado no Windows Phone e em interfaces de cliente, o que, nas palavras do jornal, o levava de volta ao WPF, de onde viera [@register-silverlight-2010]. Em 1º de novembro, Muglia publicou uma nota em que pediu desculpas pela "controvérsia e confusão", manteve a frase original, e disse que ela não era uma afirmação negativa, e sim um comentário sobre como o setor mudou e sobre como a Microsoft se adaptava [@register-silverlight-2010]. O livro registra aqui o ponto principal: a mudança de rumo foi dita em 2010 pela própria empresa e explicada pelo avanço do HTML. O que desenvolvedores sentiram, segundo a reportagem, foi a perda de investimento: comentaristas diziam ter apostado a carreira no Silverlight [@register-silverlight-2010]. [VERIFICAR: o texto original da entrevista de Mary Jo Foley com Bob Muglia (29/10/2010), que a reportagem cita]
+
+O fim formal veio onze anos depois. A página de ciclo de vida da Microsoft, publicada em 2019, informa que o Silverlight chegaria ao fim do suporte em 12 de outubro de 2021, que só era suportado no Internet Explorer 10 e 11 (com o suporte ao IE 10 terminando em 31 de janeiro de 2020) e que já não havia suporte para Chrome, Firefox nem para qualquer navegador no macOS [@msl-silverlight-fim]. A compatibilidade com aplicações Silverlight que o Mono anunciava (capítulo 8) e o Moonlight, implementação aberta do Silverlight cujo desenvolvimento a Xamarin dizia em 2011 que continuaria, dependiam de uma plataforma que a Microsoft acabou por descontinuar [@mono-sobre; @register-xamarin-2011]. [VERIFICAR: o destino do Moonlight (data e motivo do encerramento), em fonte do projeto Mono]
+
+O Silverlight deixou, porém, um legado técnico verificável. Um blog arquivado de um engenheiro da Microsoft afirma que o CoreCLR, a variante leve do CLR adotada no Windows Phone 8, é a evolução do runtime leve que impulsionava o Silverlight [@msl-wp-evolucao-runtime]. O nome CoreCLR volta no capítulo 10, quando o .NET Core aparecer. [VERIFICAR: a ligação entre o CoreCLR do Silverlight e o CoreCLR do .NET Core, em documentação do repositório dotnet/runtime ou em declaração de quem fez o projeto]
+
+Outro legado é a ideia de bibliotecas portáteis. A Microsoft indicava, em seu roteiro de suporte, que um desenvolvedor podia construir bibliotecas de classes portáteis (*portable class libraries*) que miravam, ao mesmo tempo, vários runtimes do .NET: Silverlight, Windows Phone, Windows 8 e Xbox [@msl-silverlight-roteiro]. É o problema que o .NET Standard tentou resolver, tema do capítulo 12.
+
+### Windows Phone: o telefone com .NET
+
+O segundo caso é um sistema operacional inteiro. O Windows Phone 7 ligava a plataforma de aplicações ao .NET de um modo particular. Segundo a descrição de um engenheiro da Microsoft, as aplicações do Windows Phone 7 eram gerenciadas (escritas, por exemplo, em C# ou Visual Basic), só podiam usar os serviços expostos pela plataforma e pelo .NET Compact Framework, não podiam chamar código nativo nem a API do sistema, e rodavam num isolamento de segurança [@msl-wp-evolucao-runtime]. O Register adiciona o encaixe com o assunto anterior: o Silverlight seria a plataforma de desenvolvimento do Windows Phone [@register-silverlight-2010]. [VERIFICAR: a data de lançamento do Windows Phone 7 (outubro de 2010 segundo a imprensa) e o conjunto de tecnologias oficiais para aplicações (Silverlight e XNA), em comunicado ou documentação da Microsoft]
+
+O Windows Phone 8 foi, nas palavras do mesmo engenheiro, uma mudança enorme em relação ao 7.x. O sistema deixou o núcleo do Windows CE e passou a compartilhar o núcleo com o Windows 8 (núcleo, rede, estrutura de drivers); o runtime saiu do .NET Compact Framework para o CoreCLR; e a Microsoft manteve a compatibilidade: as aplicações da loja feitas para o 7 deveriam funcionar sem alteração no 8 [@msl-wp-evolucao-runtime]. A documentação do Windows Phone 8 descreve o lançamento como um passo significativo rumo à convergência com o Windows 8, com API nativa comum, API comum do Windows Runtime e mecanismo .NET compartilhado [@msl-wp8-win8-comparacao]. Note a leitura do livro: a convergência era técnica, mas a loja, o público e a cadência de lançamento continuavam sendo de uma plataforma de telefone.
+
+O negócio de aparelhos também mudou de mãos. Em setembro de 2013, a Microsoft e a Nokia anunciaram um acordo para a Microsoft comprar a divisão de dispositivos e serviços da Nokia, e a compra foi concluída em 25 de abril de 2014. [VERIFICAR: ler os comunicados oficiais da Microsoft (03/09/2013 e 25/04/2014) e registrar os valores e as condições; as páginas da Microsoft bloqueavam o acesso automatizado na data da pesquisa]
+
+O fim se deu em etapas documentadas. O Windows Phone 8.1 teve o fim do suporte em 11 de julho de 2017, quando deixou de receber atualizações de segurança, correções e suporte assistido gratuito [@msl-wp81-fim]. Em 8 de outubro de 2017, Joe Belfiore, vice-presidente do Windows e ex-gerente de programa do Windows Phone, escreveu numa rede social que a Microsoft continuaria a dar suporte (correções e atualizações de segurança), mas que criar novos recursos e novos aparelhos já não era o foco [@engadget-belfiore-2017]. Segundo o *Engadget*, ele explicou a razão como a dificuldade de convencer desenvolvedores a escrever aplicações: a Microsoft tentou pagar a empresas por aplicações e até escreveu algumas ela mesma, mas a base de usuários era baixa demais para a maioria das empresas investir; ele próprio passou a usar Android [@engadget-belfiore-2017]. O mesmo texto acrescenta fatores que são do próprio jornalista, e não de Belfiore: a lentidão para responder à Apple e ao Google e uma estratégia de aparelhos inconsistente [@engadget-belfiore-2017]. O livro registra as duas camadas, a do executivo e a do jornalista, e não adota nenhuma como "a causa".
+
+O ato formal foi um aviso publicado em dezembro de 2018: o Windows 10 Mobile, versão 1709 (outubro de 2017), seria a última versão do sistema, e o suporte terminaria em 10 de dezembro de 2019 [@msl-win10-mobile-fim]. O @tbl-windows-phone resume os marcos documentados.
+
+| Marco | Data | Fonte |
+| --- | --- | --- |
+| Compra da divisão de aparelhos da Nokia concluída | 25/04/2014 | [VERIFICAR: comunicado da Microsoft] |
+| Fim do suporte ao Windows Phone 8.1 | 11/07/2017 | [@msl-wp81-fim] |
+| Mensagem de Belfiore: novos recursos e aparelhos deixam de ser o foco | 08/10/2017 | [@engadget-belfiore-2017] |
+| Última versão do Windows 10 Mobile (1709) | outubro de 2017 | [@msl-win10-mobile-fim] |
+| Fim do suporte ao Windows 10 Mobile | 10/12/2019 | [@msl-win10-mobile-fim] |
+
+: Marcos do Windows Phone e do Windows 10 Mobile {#tbl-windows-phone}
+
+### UWP: a visão do aplicativo universal
+
+O terceiro caso é o mais longo e o que mais tem a ver com o futuro do .NET. A história começa com o Windows 8. O *Windows Runtime* (WinRT) foi apresentado, num artigo da revista MSDN de 2012, como a nova superfície de API do Windows para criar aplicações da Windows Store no Windows 8, pensada para dar suporte igual a várias linguagens (C# e Visual Basic, JavaScript e C++) [@msl-winrt-2012]. Leitura do livro: para quem vinha do .NET, a mudança era um novo modelo de aplicação, com uma nova API, em que o C# continuava como uma das linguagens aceitas.
+
+Na conferência Build de 2014, a Microsoft anunciou as plataformas convergentes Windows Phone 8.1 e Windows 8.1, e com elas o conceito de **aplicativo universal** (*universal app*): uma solução com um projeto para o Windows, um para o Windows Phone e um projeto compartilhado, que continha o código e os recursos comuns, com código específico de cada plataforma permitido por diretivas de compilação [@vs-apps-universais-2014]. Era a mesma ideia do Silverlight para a web e do Xamarin para o celular (um só código, vários destinos), agora dentro do próprio Windows.
+
+O passo seguinte foi o Windows 10, cujo ciclo de vida começou em 29 de julho de 2015, segundo a página da Microsoft [@msl-win10-ciclo]. A documentação da UWP diz que o Windows 10 introduziu a Plataforma Universal do Windows, uma plataforma de aplicações comum a todo dispositivo que roda Windows, com um conjunto de APIs de núcleo igual em todos eles [@msl-uwp-guia]. Entre as características listadas estão a segurança por declaração de capacidades no manifesto, a distribuição pela Microsoft Store, a instalação e a remoção sem risco para a máquina e o engajamento por blocos dinâmicos e notificações [@msl-uwp-guia]. A UWP aceitava C#, C++, Visual Basic e JavaScript, com interface em XAML, HTML ou DirectX [@msl-uwp-guia].
+
+O *status* atual da UWP está na própria documentação: para quem começa a desenvolver aplicações Windows, a recomendação é considerar o Windows App SDK e o WinUI, não a UWP; ela continua suportada, mas não está em desenvolvimento ativo [@msl-uwp-guia]. A UWP, portanto, não foi desligada nem tem data de fim anunciada (nas fontes conferidas); foi posta em manutenção. Isso a diferencia dos dois casos anteriores, e mostra por que o livro usa "descontinuação" com cuidado. [VERIFICAR: se existe, em documentação oficial, uma data de fim de suporte da UWP e a data em que o desenvolvimento de recursos novos foi encerrado]
+
+O elo com o suporte do sistema também importa. O Windows 10 chegou ao fim do suporte em 14 de outubro de 2025, segundo a Microsoft; a versão 22H2 foi a última [@msl-win10-ciclo]. A UWP continua a existir no Windows 11, de acordo com a documentação [@msl-uwp-guia]. A relação entre a UWP e o .NET moderno (como o .NET 5 e posteriores tratam aplicações UWP) fica para o capítulo 12. [VERIFICAR: a relação entre o .NET Native, a UWP e o .NET moderno, em documentação oficial]
+
+### Um exemplo curto: os nomes que sobreviveram
+
+Um traço concreto da história aparece nas próprias ferramentas. A documentação do .NET lista, entre os *monikers* de plataforma (os nomes curtos de *framework* de destino, em inglês *target framework moniker*, ou TFM), os do Silverlight (`sl4`, `sl5`), os do Windows Phone (`wp7`, `wp75`, `wp8`, `wp81`, `wpa81`), os do Windows Store (`netcore45`, `netcore451`) e o da UWP (`uap10.0`) [@msl-frameworks-tfm]. O exemplo do capítulo pergunta ao pacote NuGet.Frameworks a que família cada um deles pertence. A saída revela uma armadilha de nomes: `netcore451` é a família ".NETCore", que é a do Windows 8.1, e não a ".NETCoreApp", que é a do .NET Core e do .NET atual (como `net10.0`). O capítulo 11 trata do .NET Core propriamente dito; aqui basta registrar que o nome foi reutilizado.
+
+### Lições
+
+A pergunta final do capítulo é o que um desenvolvedor, um arquiteto ou uma editora de livros técnicos pode tirar desses casos. Os fatos acima sustentam as afirmações abaixo; as lições em si são leituras do livro.
+
+1. **A data de fim de suporte é parte da tecnologia.** Nos três casos, a Microsoft publicou datas: 12/10/2021 (Silverlight), 11/07/2017 e 10/12/2019 (Windows Phone 8.1 e Windows 10 Mobile) [@msl-silverlight-fim; @msl-wp81-fim; @msl-win10-mobile-fim]. Ler essas datas antes de adotar uma plataforma não evita a descontinuação, mas deixa o prazo de migração claro.
+2. **Anúncio de mudança de rumo vem antes do fim.** No caso do Silverlight, a estratégia mudou em 2010 e o fim do suporte só veio em 2021 [@register-silverlight-2010; @msl-silverlight-fim]. Quem espera pela data final deixa passar anos de preparação possível.
+3. **A plataforma de destino pode depender de um ecossistema que a empresa não controla.** Segundo o relato de Belfiore, a falta de aplicações e de base de usuários foi central no caso do telefone [@engadget-belfiore-2017]; no do Silverlight, a plataforma dependia de *plug-ins* em navegadores, e em 2019 só era suportada no Internet Explorer, enquanto a Microsoft dizia, em 2010, que o HTML era a solução multiplataforma [@register-silverlight-2010; @msl-silverlight-fim].
+4. **O que se aprende fora da plataforma costuma sobreviver a ela.** O C# e o XAML continuaram em outras plataformas, como o WPF e o Xamarin.Forms, e o CoreCLR descende do runtime do Silverlight, segundo um engenheiro da Microsoft [@msl-wp-evolucao-runtime; @msl-o-que-e-xamarin]. O que se perde é o investimento em bibliotecas e ferramentas específicas.
+5. **Reduza o acoplamento.** A documentação do Xamarin descreve o modelo de lógica em C# compartilhada com interface nativa por plataforma [@msl-o-que-e-xamarin], e a Microsoft recomendava bibliotecas portáteis para o que fosse comum a vários runtimes [@msl-silverlight-roteiro]. A leitura do livro é que o código isolado da interface é o que mais facilmente atravessa o fim de uma plataforma.
+6. **Código aberto e padrão reduzem, sem eliminar, o risco.** A reportagem do *Register* observa que defensores do código aberto poderiam argumentar, em 2010, que, se o Silverlight fosse um projeto aberto, os programadores não teriam ficado sem rumo quando o patrocinador mudou o plano [@register-silverlight-2010]. É uma opinião, não um fato; o capítulo 10 trata da abertura do .NET e do que ela mudou.
 
 ## Exemplos
 
+### Exemplo 1: rodar o programa do capítulo
+
+O código completo está em `codigos-fontes/codigo/cap09-monikers-de-plataformas-extintas/`. Com o SDK do .NET 10 instalado e acesso ao NuGet:
+
+```sh
+cd codigos-fontes/codigo/cap09-monikers-de-plataformas-extintas
+dotnet run
+```
+
+A saída esperada é uma tabela com cada moniker, a família e a versão. Por exemplo, `sl5` aparece como `Silverlight 5.0`, `wp81` como `WindowsPhone 8.1`, `wpa81` como `WindowsPhoneApp 8.1`, `uap10.0` como `UAP 10.0` e `net10.0` como `.NETCoreApp 10.0`. Testado com o SDK 10.0.202 e o pacote NuGet.Frameworks 8.0.1.
+
+### Exemplo 2: calcular a vida de uma plataforma
+
+Quantos anos separam o lançamento do Silverlight 1.0 (4/09/2007) do fim do suporte (12/10/2021)? Cerca de catorze anos [@silverlight-versoes; @msl-silverlight-fim]. E o aviso de Muglia (29/10/2010, via imprensa) do fim do suporte? Cerca de onze anos [@register-silverlight-2010; @msl-silverlight-fim].
+
+### Exemplo 3: fato ou interpretação?
+
+Classifique cada frase como fato documentado ou interpretação: (a) "O Windows 10 Mobile teve o suporte encerrado em 10 de dezembro de 2019"; (b) "O Windows Phone fracassou por falta de aplicações"; (c) "A UWP não está em desenvolvimento ativo"; (d) "A Microsoft abandonou o Silverlight por causa do HTML5". Resposta: (a) fato [@msl-win10-mobile-fim]; (b) interpretação (atribuída a Belfiore, mas com outros fatores apontados por jornalistas) [@engadget-belfiore-2017]; (c) fato, segundo a documentação [@msl-uwp-guia]; (d) interpretação baseada em uma declaração de 2010 que a Microsoft qualificou [@register-silverlight-2010].
+
 ## Resumo
 
+- O Silverlight levou o CLR ao navegador: a versão 1.0 saiu em 4/09/2007 e a 2.0, com .NET, em 14/10/2008; em 2010 a Microsoft disse que o HTML era a solução multiplataforma, e o suporte terminou em 12/10/2021.
+- O Windows Phone 7 rodava aplicações gerenciadas sobre o .NET Compact Framework; o Windows 8, o WinRT e o Windows Phone 8 convergiram o núcleo e o CoreCLR; o suporte ao 8.1 terminou em 11/07/2017 e o do Windows 10 Mobile em 10/12/2019.
+- A UWP, introduzida com o Windows 10 (29/07/2015), é suportada, mas não está em desenvolvimento ativo; a Microsoft recomenda o Windows App SDK e o WinUI.
+- Os nomes dessas plataformas sobrevivem nas ferramentas, como monikers de destino; `netcore451` não é o .NET Core.
+- Os motivos dos fins, como a falta de aplicações no telefone e o avanço do HTML5 na web, são explicações citadas, não fatos verificados em conjunto; o livro as apresenta como tal.
+- As lições práticas: ler as datas de suporte, tratar o anúncio de mudança de rumo como alerta e isolar a lógica de negócio da interface.
+
 ## Exercícios
+
+1. O que era o Silverlight 2.0 e por que a Microsoft renomeou a versão 1.1?
+2. Qual foi a afirmação de Bob Muglia em 2010 sobre o HTML, e o que ele disse depois?
+3. Em que data terminou o suporte ao Silverlight e quais navegadores ainda o suportavam?
+4. Descreva duas mudanças técnicas do Windows Phone 7 para o Windows Phone 8.
+5. Que datas marcam o fim do Windows Phone 8.1 e do Windows 10 Mobile?
+6. O que é um aplicativo universal na versão de 2014 e como a UWP generalizou a ideia?
+7. Qual é a situação atual da UWP segundo a documentação da Microsoft?
+8. Por que `netcore451` e `net10.0` pertencem a famílias diferentes no exemplo do capítulo?
+9. Explique, com um exemplo, a diferença entre fato documentado e interpretação.
+10. Cite duas lições de estratégia de plataforma deste capítulo e uma limitação do que as fontes comprovam.
+
+## Gabarito dos exercícios {.unnumbered}
+
+1. A versão que trazia o CLR, a biblioteca de classes base, o DLR, a estrutura de interface e o DRM ao navegador; a Microsoft a renomeou de 1.1 para 2.0 por ser uma versão grande demais para ser tratada como menor [@msl-silverlight-2-renomeado].
+2. Que a estratégia do Silverlight havia mudado e que o HTML era a única solução verdadeiramente multiplataforma; depois, pediu desculpas pela confusão e disse que a frase não era negativa, e sim um comentário sobre a mudança do setor [@register-silverlight-2010].
+3. 12 de outubro de 2021; o Internet Explorer 10 (até 31/01/2020) e o 11 [@msl-silverlight-fim].
+4. O núcleo do sistema passou do Windows CE ao núcleo compartilhado com o Windows 8, e o runtime passou do .NET Compact Framework ao CoreCLR [@msl-wp-evolucao-runtime].
+5. 11 de julho de 2017 e 10 de dezembro de 2019 [@msl-wp81-fim; @msl-win10-mobile-fim].
+6. Uma solução com projetos para Windows e Windows Phone mais um projeto compartilhado, para Windows 8.1 e Windows Phone 8.1; a UWP, no Windows 10, definiu um conjunto de APIs de núcleo comum a todos os dispositivos [@vs-apps-universais-2014; @msl-uwp-guia].
+7. Ainda suportada, mas não em desenvolvimento ativo; a recomendação é o Windows App SDK e o WinUI [@msl-uwp-guia].
+8. Porque `netcore451` é a família ".NETCore" (Windows 8.1) e `net10.0` é a ".NETCoreApp" (.NET Core e o .NET atual) [@msl-frameworks-tfm].
+9. Fato: "o Windows 10 Mobile teve o suporte encerrado em 10/12/2019" [@msl-win10-mobile-fim]. Interpretação: "o telefone fracassou por falta de aplicações", que atribui causa a um conjunto de fatos [@engadget-belfiore-2017].
+10. Por exemplo: ler as datas de suporte e isolar lógica e interface; a limitação é que os motivos dos fins vêm de declarações e de reportagens, não de documentos internos da Microsoft.

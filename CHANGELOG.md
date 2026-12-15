@@ -8,6 +8,10 @@ Cada versão corresponde a uma milestone `vX.Y.Z · Tema` e a uma release no Git
 
 ### Adicionado
 
+- Capítulo 9 escrito (Silverlight, Windows Phone e UWP: becos sem saída e lições): o Silverlight (versões, a mudança de estratégia de 2010 e o fim do suporte em 12/10/2021), o Windows Phone 7 e 8 (do .NET Compact Framework ao CoreCLR), o fim do suporte ao Windows Phone 8.1 e ao Windows 10 Mobile, o WinRT, os aplicativos universais e a UWP (hoje suportada, sem desenvolvimento ativo), a separação entre fato documentado e interpretação, lições de estratégia de plataforma, exemplos, resumo, exercícios e gabarito.
+- Exemplo de código do capítulo 9 em `codigos-fontes/codigo/cap09-monikers-de-plataformas-extintas/`, testado com o SDK 10.0.202 e o pacote NuGet.Frameworks 8.0.1.
+- Quinze fontes conferidas no `referencias.bib` para o capítulo 9 (documentação e páginas de ciclo de vida da Microsoft, blogs arquivados e reportagens da imprensa especializada).
+- Termos novos no glossário: UWP, Silverlight e moniker.
 - Capítulo 8 escrito (Mono, Xamarin e a plataforma fora do Windows, incluindo Unity): o nascimento do Mono (2000 a 2004) e os marcos do projeto, o relato de Miguel de Icaza sobre a origem, o ecossistema do Mono, a criação da Xamarin em 2011, as arquiteturas do Xamarin.Android (JIT) e do Xamarin.iOS (AOT), a aquisição pela Microsoft e os anúncios do Build 2016 (Mono sob a licença MIT e na .NET Foundation), o Mono e o IL2CPP na Unity, o fim do ciclo do Mono (WineHQ e o CoreCLR no .NET MAUI), exemplos, resumo, exercícios e gabarito.
 - Exemplo de código do capítulo 8 em `codigos-fontes/codigo/cap08-compilacao-em-execucao/`, testado com o SDK 10.0.202 (execução comum e publicação NativeAOT).
 - Dezessete fontes conferidas no `referencias.bib` para o capítulo 8 (páginas do projeto Mono, blog de Miguel de Icaza, reportagem de 2011, documentação e blogs da Microsoft e documentação e blog da Unity).
