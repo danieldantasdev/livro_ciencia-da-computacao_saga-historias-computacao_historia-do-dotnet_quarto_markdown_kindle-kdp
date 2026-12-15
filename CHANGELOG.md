@@ -8,6 +8,10 @@ Cada versão corresponde a uma milestone `vX.Y.Z · Tema` e a uma release no Git
 
 ### Adicionado
 
+- Capítulo 5 escrito (A BCL e as camadas de aplicação: WinForms, ASP.NET, ADO.NET, WCF, WPF): a BCL e a evolução das coleções, o ADO.NET e o `DataSet`, o Windows Forms, o WPF e o XAML, o ASP.NET Web Forms e o MVC, os serviços ASMX e o WCF, exemplos, resumo, exercícios e gabarito.
+- Exemplo de código do capítulo 5 em `codigos-fontes/codigo/cap05-colecoes-e-dados/`, testado com o SDK 10.0.202.
+- Dezessete fontes conferidas no `referencias.bib` para o capítulo 5 (documentação do Microsoft Learn).
+- Termos novos no glossário: ADO.NET, Windows Forms, WPF, XAML, Web Forms, ASP.NET MVC, WCF e ASMX.
 - Capítulo 4 escrito (CLR, CIL e JIT: a arquitetura da plataforma): o ciclo do código-fonte à execução, o CLR, a CIL e os metadados, a compilação JIT e o Ngen.exe, o CTS e o CLS, a coleta de lixo em visão geral, exemplos, resumo, exercícios e gabarito.
 - Exemplo de código do capítulo 4 em `codigos-fontes/codigo/cap04-da-fonte-a-execucao/`, testado com o SDK 10.0.202.
 - Quatro fontes conferidas no `referencias.bib` para o capítulo 4 (documentação do Microsoft Learn sobre execução gerenciada, CTS, CLS e coleta de lixo).
