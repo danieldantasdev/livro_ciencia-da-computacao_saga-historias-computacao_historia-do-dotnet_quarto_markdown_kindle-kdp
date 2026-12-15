@@ -6,6 +6,13 @@ Cada versão corresponde a uma milestone `vX.Y.Z · Tema` e a uma release no Git
 
 ## [Não lançado]
 
+### Adicionado
+
+- Capítulo 7 escrito (Padronização (ECMA/ISO) e a promessa de portabilidade): os padrões ECMA-334 e ECMA-335 e suas contrapartes ISO/IEC, as seis partições da CLI, o histórico de edições, o que os padrões cobrem e o que ficou de fora, padrão e implementação, patentes e a Promessa da Comunidade, a realidade da portabilidade e o Mono, exemplos, resumo, exercícios e gabarito.
+- Exemplo de código do capítulo 7 em `codigos-fontes/codigo/cap07-cabecalho-da-cli/`, testado com o SDK 10.0.202.
+- Seis fontes conferidas no `referencias.bib` para o capítulo 7 (páginas da Ecma, promessas de patentes da Microsoft e páginas oficiais do Mono).
+- Termos novos no glossário: VES e Promessa da Comunidade.
+
 ## [0.2.0] · Parte I - 2026-12-14
 
 ### Adicionado
