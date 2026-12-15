@@ -4,15 +4,14 @@ O planejamento vivo fica no GitHub Project do repositório (visualizações Tabe
 
 ## Agora
 
-- v0.3.0 · Parte II (fevereiro de 2027): capítulos 4 a 7, o .NET Framework.
+- v0.4.0 · Parte III (março de 2027): capítulos 8 a 10, alternativas e a virada aberta.
 
 ## Próximo
 
-- v0.4.0 · Parte III (março de 2027): capítulos 8 a 10, alternativas e a virada aberta.
+- v0.5.0 · Parte IV (abril e maio de 2027): capítulos 11 a 15, o .NET moderno.
 
 ## Depois
 
-- v0.5.0 · Parte IV (abril e maio de 2027): capítulos 11 a 15, o .NET moderno.
 - v0.6.0 · Parte V e revisão geral (junho de 2027): capítulos 16 a 18, apêndices A a D (linha do tempo, recursos por versão, glossário e fontes) e revisão técnica, didática e de português.
 - v1.0.0 · Envio ao KDP (julho de 2027): capa, metadados, validação do EPUB no Kindle Previewer e publicação.
 
