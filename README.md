@@ -14,6 +14,18 @@ Livro 2 da saga Histórias da Computação: a história completa e detalhada da 
 Livro em português do Brasil, escrito em Quarto (Markdown) e publicado como e-book Kindle (Amazon KDP). A série tem identidade própria e não reproduz a marca nem a identidade visual de nenhuma editora.
 
 
+## Status
+
+| Parte | Capítulos | Versão | Situação |
+| --- | --- | --- | --- |
+| I. Antes do .NET | 1 a 3 | v0.2.0 | escrita |
+| II. .NET Framework | 4 a 7 | v0.3.0 | escrita |
+| III. Alternativas e a virada aberta | 8 a 10 | v0.4.0 | escrita |
+| IV. .NET moderno | 11 a 15 | v0.5.0 | a escrever |
+| V. Fechamento e apêndices | 16 a 18 e apêndices | v0.6.0 | a escrever |
+
+Os pontos marcados com `[VERIFICAR]` no texto ainda dependem de conferência em fonte primária antes do envio ao KDP. O plano completo está no [ROADMAP](ROADMAP.md).
+
 ## Fluxo de trabalho
 
 1. Toda mudança começa por uma tarefa (issue) no GitHub Project deste repositório.
