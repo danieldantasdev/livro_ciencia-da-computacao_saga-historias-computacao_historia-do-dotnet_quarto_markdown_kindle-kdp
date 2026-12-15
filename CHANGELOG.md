@@ -6,6 +6,13 @@ Cada versão corresponde a uma milestone `vX.Y.Z · Tema` e a uma release no Git
 
 ## [Não lançado]
 
+### Adicionado
+
+- Capítulo 6 escrito (As versões 1.0 a 4.8: marcos e decisões de design): quadro de versões do .NET Framework com datas da política de ciclo de vida, numeração do CLR, destaques e decisões de design por versão, execução lado a lado, GAC, camadas e atualizações no lugar, implantação atrelada ao Windows, fim do suporte, exemplos, resumo, exercícios e gabarito.
+- Exemplo de código do capítulo 6 em `codigos-fontes/codigo/cap06-alvo-da-plataforma/`, testado com o SDK 10.0.202.
+- Cinco fontes conferidas no `referencias.bib` para o capítulo 6 (documentação do Microsoft Learn sobre versões, novidades, compatibilidade, execução lado a lado e GAC).
+- Termos novos no glossário: GAC, nome forte e execução lado a lado.
+
 ## [0.2.0] · Parte I - 2026-12-14
 
 ### Adicionado
