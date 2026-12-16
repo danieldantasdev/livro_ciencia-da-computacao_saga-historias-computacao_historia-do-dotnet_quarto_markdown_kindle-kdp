@@ -12,6 +12,10 @@ Cada versão corresponde a uma milestone `vX.Y.Z · Tema` e a uma release no Git
 - Exemplo de código do capítulo 16 em `codigos-fontes/codigo/cap16-hot-reload-em-dias/`, testado com o SDK 10.0.202.
 - Vinte e nove fontes conferidas no `referencias.bib` para o capítulo 16 (Blog do .NET, páginas da .NET Foundation, arquivos e issues do GitHub e postagens de mantenedores).
 - Termos novos no glossário: Hot Reload e revisão de API.
+- Capítulo 17 escrito (O .NET em perspectiva: comparação com JVM, Node, Go e Rust): os cuidados da comparação, cinco critérios (compilação, memória e concorrência, ciclo de versões e compatibilidade, governança e mercado), quadro de cadência e suporte de cada plataforma, dados do Stack Overflow Developer Survey 2026, do TIOBE de dezembro de 2026 e do Octoverse 2026 com os limites de cada um, a separação entre diferença de design e de ecossistema, exemplos, resumo, exercícios e gabarito.
+- Exemplo de código do capítulo 17 em `codigos-fontes/codigo/cap17-janelas-de-suporte-comparadas/`, testado com o SDK 10.0.202.
+- Vinte e seis fontes conferidas no `referencias.bib` para o capítulo 17 (documentação oficial do Node, do Go, do Rust, do GraalVM e da Microsoft Build of OpenJDK, e as pesquisas citadas), das quais três repetem as do capítulo 16 para manter os PRs independentes.
+- Termos novos no glossário: hipótese de mundo fechado e *edition* (Rust).
 
 ## [0.5.0] · Parte IV - 2026-12-15
 
