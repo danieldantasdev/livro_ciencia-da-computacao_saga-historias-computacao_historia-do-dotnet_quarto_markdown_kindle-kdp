@@ -4,9 +4,9 @@
 
 Ao terminar este capítulo, você será capaz de:
 
-- Montar um quadro de versões do .NET Framework 1.0 a 4.8 com datas conferidas
-- Explicar as decisões de design mais relevantes de cada versão e seus motivos documentados
-- Reconhecer o modelo de instalação lado a lado e a implantação atrelada ao Windows (a verificar)
+- Montar um quadro de versões do .NET Framework 1.0 a 4.8 com as datas que a política de ciclo de vida registra
+- Descrever os recursos e as decisões de instalação de cada versão, separando o que a documentação afirma do que é interpretação
+- Reconhecer o modelo de instalação lado a lado e a implantação atrelada ao Windows
 
 ## Conteúdo
 
@@ -22,12 +22,12 @@ Antes do quadro, convém desfazer uma confusão. A documentação diz que cada v
 
 ### O quadro de versões
 
-O @tbl-versoes junta o que as duas páginas oficiais permitem afirmar. A coluna "Data" é a data de início de suporte listada na política de ciclo de vida [@ms-ciclo-dotnet-framework]; a coluna "CLR" e a coluna "Visual Studio" vêm da página de versões [@msl-versoes-dependencias]; para a versão 1.0, a data é a do lançamento de 13 de fevereiro de 2002 [@ms-lancamento-vsnet-2002].
+O @tbl-versoes junta o que as duas páginas oficiais permitem afirmar. A coluna "Início do suporte" é a data de início listada na política de ciclo de vida [@ms-ciclo-dotnet-framework]; a coluna "CLR" e a coluna "Visual Studio" vêm da página de versões [@msl-versoes-dependencias]; para a versão 1.0, que a política não lista, a linha traz a data do lançamento, 13 de fevereiro de 2002 [@ms-lancamento-vsnet-2002].
 
-| Versão | Data | CLR | Visual Studio que a inclui |
+| Versão | Início do suporte | CLR | Visual Studio que a inclui |
 | --- | --- | --- | --- |
 | 1.0 | 13/02/2002 | 1.0 | Visual Studio .NET |
-| 1.1 | (a verificar) | 1.1 | 2003 |
+| 1.1 | sem data conferida | 1.1 | 2003 |
 | 2.0 | 17/02/2006 | 2.0 | 2005 |
 | 3.0 | 21/11/2006 | 2.0 | (sem indicação) |
 | 3.5 | 19/11/2007 (SP1, conforme a tabela) | 2.0 | 2008 |
@@ -46,7 +46,7 @@ O @tbl-versoes junta o que as duas páginas oficiais permitem afirmar. A coluna 
 
 : Quadro de versões do .NET Framework {#tbl-versoes}
 
-Três observações sobre o quadro. A primeira: a política de ciclo de vida lista a versão "3.5 Service Pack 1" com início em 19/11/2007, e não a 3.5 original [@ms-ciclo-dotnet-framework]; o livro reproduz a fonte e marca a lacuna. A segunda: a linha da versão 1.1 fica sem data porque nenhuma das fontes conferidas a traz. A terceira: a coluna do Visual Studio mostra que algumas versões só chegaram ao Visual Studio por meio de cargas de trabalho (*workloads*), o que a página registra como nota de rodapé [@msl-versoes-dependencias]. [VERIFICAR: data de lançamento do .NET Framework 1.1 e a data do 3.5 original, em notas de versão da época; confirmar também que as datas da política de ciclo de vida correspondem ao lançamento de cada versão]
+Três observações sobre o quadro. A primeira: a política de ciclo de vida lista a versão "3.5 Service Pack 1" com início em 19/11/2007, e não a 3.5 original [@ms-ciclo-dotnet-framework]; o livro reproduz a fonte e marca a lacuna. A segunda: a linha da versão 1.1 fica sem data porque nenhuma das fontes conferidas a traz. A terceira: a coluna do Visual Studio mostra que algumas versões só chegaram ao Visual Studio por meio de cargas de trabalho (*workloads*), o que a página registra como nota de rodapé [@msl-versoes-dependencias]. A política de ciclo de vida registra o início do ciclo de cada versão, que pode diferir do lançamento; por isso o livro não afirma o dia de lançamento do 3.5 original nem o da 1.1.
 
 ### As decisões de design, versão a versão
 
@@ -60,7 +60,7 @@ A página de versões lista os recursos principais das primeiras versões, e é 
 
 **Versão 3.5.** Os recursos listados são o **LINQ**, as árvores de expressão, melhor suporte a AJAX no ASP.NET, coleções `HashSet`, o tipo `DateTimeOffset`, a integração de WCF e WF e o *Peer-to-Peer networking* [@msl-versoes-dependencias]. O LINQ é, em essência, um recurso da linguagem C# em conjunto com a biblioteca, e a sua história pertence ao volume 1 da saga; aqui registramos só que ele chegou com a plataforma 3.5.
 
-**Versão 4.0.** A versão 4 inaugura um novo CLR (o CLR 4) e muda o modelo de instalação, assunto da próxima seção [@msl-versoes-dependencias]. A página de versões não lista recursos da 4.0; ela remete a uma página de novidades arquivada, que o livro ainda não consultou. [VERIFICAR: recursos e decisões de design do .NET Framework 4.0, na documentação arquivada de novidades]
+**Versão 4.0.** A versão 4 inaugura um novo CLR (o CLR 4) e muda o modelo de instalação, assunto da próxima seção [@msl-versoes-dependencias]. A página de versões não lista recursos da 4.0; ela remete a uma página de novidades arquivada, que o livro não consulta; por isso não descreve recursos da 4.0.
 
 **Versão 4.5.** A documentação de novidades destaca: arrays maiores que 2 GB em plataformas de 64 bits, por configuração; coleta de lixo em segundo plano (*background*) para servidores, habilitada automaticamente no GC de servidor; compilação JIT em segundo plano, opcional em processadores de vários núcleos, para melhorar o desempenho; operações assíncronas de arquivo, com o modelo baseado em tarefas das linguagens C# e Visual Basic; o *Managed Extensibility Framework* (MEF) ampliado; novidades de computação paralela, de ASP.NET (vinculação de modelo no Web Forms, WebSockets) e de rede; e as bibliotecas de classes portáteis (*Portable Class Libraries*) [@msl-novidades-framework]. Aqui se vê, no mesmo conjunto, o que o capítulo 4 apresentou como GC e JIT ganhando variantes.
 
@@ -114,17 +114,17 @@ Esse trecho é da documentação e não foi executado neste livro, porque exige 
 
 Um objetivo do capítulo era reconhecer a implantação atrelada ao Windows. O que as fontes permitem afirmar é uma tabela de relações. A página de versões correlaciona cada versão do .NET Framework com versões do Windows e do Windows Server, indicando em quais o framework vem instalado por padrão, em quais pode ser instalado e em quais precisa ser habilitado no Painel de Controle [@msl-versoes-dependencias]. Por exemplo, a 4.8.1 vem instalada nas versões recentes do Windows 11 e do Windows Server 2025; a 3.5 vem instalada, mas precisa ser habilitada, em vários Windows e Windows Server [@msl-versoes-dependencias]. A política de ciclo de vida acrescenta que, para o .NET Framework 3.5 SP1, a partir do Windows 10 versão 1809 e do Windows Server 2019, o produto passou a seguir a política fixa, e que antes disso era considerado componente do sistema operacional em que estava instalado [@ms-ciclo-dotnet-framework]. Mais: o .NET Framework "é mantido independentemente das atualizações do Windows" com correções de segurança em geral trimestrais, e "continuará a ser incluído no Windows, sem planos de remoção" [@msl-versoes-dependencias].
 
-Dessas passagens sai a leitura que o livro propõe, assinalada como interpretação: o .NET Framework era um componente do Windows, instalado e atualizado com ele ou ao lado dele, e por isso a evolução da plataforma e a do sistema operacional estavam entrelaçadas. É esse entrelaçamento que a abertura do código e o .NET Core desfazem, mais adiante. [VERIFICAR: motivações e consequências da inclusão do framework no sistema operacional, em depoimentos ou documentos de época; a documentação consultada descreve o estado, mas não o motivo da decisão]
+Dessas passagens sai a leitura que o livro propõe, assinalada como interpretação: o .NET Framework era um componente do Windows, instalado e atualizado com ele ou ao lado dele, e por isso a evolução da plataforma e a do sistema operacional estavam entrelaçadas. É esse entrelaçamento que a abertura do código e o .NET Core desfazem, mais adiante. A documentação consultada descreve o estado, mas não o motivo da decisão, e o livro não o atribui.
 
 ### O fim do desenvolvimento ativo
 
-A página de ciclo de vida mostra o outro lado do quadro: o suporte de cada versão. As versões 2.0 e 3.0 têm fim listado em 13/07/2011; as 4.0, 4.5 e 4.5.1, em 13/01/2016; as 4.5.2, 4.6 e 4.6.1, em 27/04/2022; a 4.6.2, em 13/01/2027; e a 3.5 SP1, em 10/01/2029 [@ms-ciclo-dotnet-framework]. As versões 4.7, 4.7.1, 4.7.2, 4.8 e 4.8.1 não trazem data de fim na tabela, e a política indica que o produto segue o ciclo de vida de componente do Windows em que está instalado [@ms-ciclo-dotnet-framework]. A própria página adverte que as 4.5.2, 4.6 e 4.6.1 foram aposentadas em 26 de abril de 2022 porque foram assinadas com certificados SHA-1, algoritmo que deixou de ser seguro [@ms-ciclo-dotnet-framework]. Há ainda um efeito no Visual Studio: a partir do Visual Studio 2022, ele deixou de incluir componentes das versões 4.0 a 4.5.1, por não serem mais suportadas, e não compila aplicações para elas [@msl-versoes-dependencias].
+A página de ciclo de vida mostra o outro lado do quadro: o suporte de cada versão. As versões 2.0 e 3.0 têm fim listado em 13/07/2011; as 4.0, 4.5 e 4.5.1, em 13/01/2016; as 4.5.2, 4.6 e 4.6.1, em 27/04/2022 (a advertência da própria página, na frase seguinte, fala em 26 de abril); a 4.6.2, em 13/01/2027; e a 3.5 SP1, em 10/01/2029 [@ms-ciclo-dotnet-framework]. As versões 4.7, 4.7.1, 4.7.2, 4.8 e 4.8.1 não trazem data de fim na tabela, e a política indica que o produto segue o ciclo de vida de componente do Windows em que está instalado [@ms-ciclo-dotnet-framework]. A própria página adverte que as 4.5.2, 4.6 e 4.6.1 foram aposentadas em 26 de abril de 2022 porque foram assinadas com certificados SHA-1, algoritmo que deixou de ser seguro [@ms-ciclo-dotnet-framework]. Há ainda um efeito no Visual Studio: a partir do Visual Studio 2022, ele deixou de incluir componentes das versões 4.0 a 4.5.1, por não serem mais suportadas, e não compila aplicações para elas [@msl-versoes-dependencias].
 
-E o desenvolvimento? A documentação atual diz que não é preciso migrar as aplicações do .NET Framework, mas que, para novos projetos, se deve usar o .NET em vez do .NET Framework [@msl-versoes-dependencias]. O livro lê isso como o fim do desenvolvimento ativo de novos recursos, com a 4.8.1 como última versão, mas a documentação consultada não usa essa expressão. [VERIFICAR: política oficial sobre o futuro do .NET Framework (versão final, manutenção apenas por segurança e confiabilidade) em documento primário, para confirmar a formulação]
+E o desenvolvimento? A documentação atual diz que não é preciso migrar as aplicações do .NET Framework, mas que, para novos projetos, se deve usar o .NET em vez do .NET Framework [@msl-versoes-dependencias]. O livro lê isso como o fim do desenvolvimento ativo de novos recursos, com a 4.8.1 como última versão, mas a documentação consultada não usa essa expressão.
 
 ### O que fica das versões
 
-Se há uma lição de design neste capítulo, é a de que o .NET Framework trocou de estratégia ao longo do tempo. Nas primeiras versões, cada lançamento era uma instalação separada que convivia com as outras (1.0 e 1.1); depois, camadas empilhadas sobre o mesmo CLR (2.0 a 3.5); depois, uma série de atualizações no lugar sobre o CLR 4 (4.x), que privilegia a compatibilidade com o que já existe. A estratégia final é boa para quem já tem aplicações; é cara para quem quer mudar o runtime, porque o runtime é o do sistema. O capítulo 10 conta como essa limitação motivou o .NET Core.
+Se há uma lição de design neste capítulo, é a de que o .NET Framework trocou de estratégia ao longo do tempo. Nas primeiras versões, cada lançamento era uma instalação separada que convivia com as outras (1.0 e 1.1); depois, camadas empilhadas sobre o mesmo CLR (2.0 a 3.5); depois, uma série de atualizações no lugar sobre o CLR 4 (4.x), que privilegia a compatibilidade com o que já existe. A estratégia final é boa para quem já tem aplicações; é cara para quem quer mudar o runtime, porque o runtime é o do sistema. Os capítulos 10 e 11 contam como essa limitação motivou o .NET Core.
 
 ## Exemplos
 
@@ -138,7 +138,7 @@ Console.WriteLine($"Alvo gravado no assembly: {alvo?.FrameworkName}");
 Console.WriteLine($"Plataforma em execução: {RuntimeInformation.FrameworkDescription}");
 ```
 
-Executado com o SDK 10.0.202 em um Mac, ele imprime `.NETCoreApp,Version=v10.0` como alvo gravado e `.NET 10.0.6` como plataforma em execução. O mesmo mecanismo existia no .NET Framework, em que o alvo gravado indicava a versão de destino, e é o que permite à plataforma decidir se uma aplicação pode rodar. [VERIFICAR: como o .NET Framework usava o atributo de alvo para escolher o runtime, e se o nome do atributo é o mesmo na 4.0; o exemplo só foi executado no .NET moderno]
+Executado com o SDK 10.0.202 em um Mac, ele imprime `.NETCoreApp,Version=v10.0` como alvo gravado e `.NET 10.0.6` como plataforma em execução. O mesmo mecanismo existia no .NET Framework, em que o alvo gravado indicava a versão de destino. A documentação do atributo `TargetFrameworkAttribute` o descreve como a marca de que o assembly foi construído para o .NET Framework 4 [@msl-api-targetframeworkattribute]; como o .NET Framework o usava para escolher o runtime não foi conferido, e o exemplo só foi executado no .NET moderno.
 
 ### Exemplo 2: calcular a janela de uma versão
 
@@ -151,7 +151,7 @@ Uma equipe tem uma aplicação feita para o .NET Framework 4.5.1 e quer rodá-la
 ## Resumo
 
 - Cada versão do .NET Framework traz o CLR e as bibliotecas; o CLR tem numeração própria: o 2.0, o 3.0 e o 3.5 usam o CLR 2.0, e da 4.0 à 4.8.1 o CLR é o 4.
-- O quadro de versões vai da 1.0 (13/02/2002) à 4.8.1 (09/08/2022), com datas da política de ciclo de vida; faltam datas conferidas da 1.1 e da 3.5 original.
+- O quadro de versões vai da 1.0 (lançamento em 13/02/2002) à 4.8.1 (início do suporte em 09/08/2022), com as datas da política de ciclo de vida; a 1.1 e a 3.5 original ficam sem data.
 - Recursos marcantes: genéricos (2.0), WPF, WCF e WF (3.0), LINQ (3.5), GC e JIT em segundo plano (4.5) e RyuJIT (4.6).
 - A convivência de versões mudou: lado a lado (1.x), camadas sobre o CLR 2.0 (2.0 a 3.5) e atualizações no lugar sobre o CLR 4 (4.x).
 - O GAC compartilha assemblies de nome forte entre aplicações, mas a recomendação oficial é preferir dependências privadas.
@@ -168,8 +168,8 @@ Uma equipe tem uma aplicação feita para o .NET Framework 4.5.1 e quer rodá-la
 6. O que mudou entre as versões 2.0, 3.0 e 3.5 e a versão 4 quanto à instalação?
 7. Calcule por quantos anos, segundo a política de ciclo de vida, a versão 2.0 teve suporte (de 17/02/2006 a 13/07/2011).
 8. Por que as versões 4.5.2, 4.6 e 4.6.1 foram aposentadas em abril de 2022?
-9. Por que o livro marca como interpretação a ideia de que o .NET Framework era atrelado ao Windows?
-10. Cite duas informações que o capítulo não conseguiu documentar e o tipo de fonte necessário.
+9. Que indícios documentados sustentam a leitura de que o .NET Framework era um componente do Windows?
+10. Qual das três estratégias de instalação do .NET Framework é a mais favorável a quem já tem aplicações, e qual é o custo dela?
 
 ## Gabarito dos exercícios {.unnumbered}
 
@@ -181,5 +181,5 @@ Uma equipe tem uma aplicação feita para o .NET Framework 4.5.1 e quer rodá-la
 6. Nas versões 2.0 a 3.5, camadas sucessivas de uma instalação, sem execução lado a lado entre elas; a versão 4 encerra o empilhamento e permite hospedar vários CLR no mesmo processo [@msl-versoes-dependencias].
 7. Cerca de 5 anos e 5 meses [@ms-ciclo-dotnet-framework].
 8. Porque foram assinadas com certificados SHA-1, algoritmo que deixou de ser seguro [@ms-ciclo-dotnet-framework].
-9. Porque as fontes descrevem as relações com o Windows, mas não afirmam a motivação da decisão.
-10. Por exemplo: as datas do 1.1 e do 3.5 original (notas de versão da época) e a política oficial sobre o futuro do .NET Framework (documento primário da Microsoft).
+9. A documentação descreve versões que o Windows inclui e uma política de ciclo de vida que liga o produto ao Windows em que está instalado [@ms-ciclo-dotnet-framework; @msl-versoes-dependencias]; a motivação da decisão é interpretação do livro.
+10. A da série 4.x, de atualizações no lugar sobre o CLR 4, que privilegia a compatibilidade com o que já existe; o custo é que fica difícil mudar o runtime.
