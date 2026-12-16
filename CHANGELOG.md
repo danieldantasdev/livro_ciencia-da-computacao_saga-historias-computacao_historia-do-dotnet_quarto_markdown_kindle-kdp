@@ -16,6 +16,10 @@ Cada versão corresponde a uma milestone `vX.Y.Z · Tema` e a uma release no Git
 - Exemplo de código do capítulo 12 em `codigos-fontes/codigo/cap12-biblioteca-multialvo/`, testado com o SDK 10.0.202 e os runtimes 8.0.15 e 10.0.6.
 - Dez fontes conferidas no `referencias.bib` para o capítulo 12 (Blog do .NET e Microsoft Learn), das quais quatro repetem as do capítulo 11 para manter os PRs independentes.
 - Termos novos no glossário: .NET Standard, PCL e multitargeting.
+- Capítulo 13 escrito (Do .NET 6 ao .NET 10: ciclo anual, LTS e desempenho): quadro de versões do .NET 6 ao .NET 11 com datas de lançamento e de fim de suporte, o ciclo anual e a diferença entre LTS e STS, a mudança do suporte padrão de 18 para 24 meses (setembro de 2025), os marcos de cada versão, o papel das postagens anuais de desempenho, exemplos, resumo, exercícios e gabarito.
+- Exemplo de código do capítulo 13 em `codigos-fontes/codigo/cap13-janelas-de-suporte/`, testado com o SDK 10.0.202.
+- Dezoito fontes conferidas no `referencias.bib` para o capítulo 13 (Blog do .NET, Microsoft Learn e o índice de versões do `dotnet/core`), das quais três repetem as dos capítulos 11 e 12 para manter os PRs independentes.
+- Termo novo no glossário: PGO dinâmico.
 
 ## [0.4.0] · Parte III - 2026-12-15
 
