@@ -51,7 +51,7 @@ Tipo base de string vem de: System.Private.CoreLib
 
 Os valores mudam de máquina para máquina. O que importa é o que o programa mostra sem que você tenha escrito nada disso: existe uma camada, o *runtime* (ambiente de execução), que conhece a versão da plataforma, o sistema operacional e a arquitetura do processador, e existe uma biblioteca (`System.Private.CoreLib`) que fornece tipos tão básicos quanto `string`. Esse código-fonte também está no repositório do livro, em `codigos-fontes/codigo/cap01-versao-da-plataforma/`.
 
-Repare também em três nomes que aparecem logo no primeiro exemplo: o *SDK* (*software development kit*, kit de desenvolvimento de software), que traz o comando `dotnet`; o *TargetFramework*, que diz para qual versão da plataforma o programa é construído; e a linguagem C#, na qual o código está escrito. São peças diferentes, e a palavra ".NET" já foi usada para se referir a cada uma delas. Este capítulo organiza essa confusão.
+Repare também em três nomes que aparecem logo no primeiro exemplo: o *SDK* (*software development kit*, kit de desenvolvimento de software), que traz o comando `dotnet`; o `TargetFramework`, que diz para qual versão da plataforma o programa é construído; e a linguagem C#, na qual o código está escrito. São peças diferentes, e a palavra ".NET" já foi usada para se referir a cada uma delas. Este capítulo organiza essa confusão.
 
 ### O que se entende por .NET hoje
 
@@ -75,7 +75,7 @@ Quando falamos do ambiente de execução, usaremos a sigla CLR, de *Common Langu
 
 Em 13 de fevereiro de 2002, em San Francisco, a Microsoft lançou o Visual Studio .NET e o .NET Framework, em um evento do qual Bill Gates fez a palestra de abertura [@ms-lancamento-vsnet-2002]. O comunicado de imprensa da época é útil porque mostra o vocabulário de então. Ele se refere a uma "era .NET" da empresa, chama o Visual Studio .NET e o .NET Framework de "alicerces" (*cornerstones*) do .NET e descreve o *framework* como o modelo de programação da "plataforma .NET" [@ms-lancamento-vsnet-2002]. O foco do anúncio, por sua vez, estava nos serviços web em XML (*XML Web services*), que o texto apresenta como o que a plataforma viria a possibilitar [@ms-lancamento-vsnet-2002].
 
-Dois detalhes do mesmo comunicado ajudam a medir o tamanho do projeto. O primeiro é que o texto fala de produtos disponíveis desde janeiro para os assinantes do programa de desenvolvedores da empresa (o MSDN), antes do lançamento oficial de fevereiro [@ms-lancamento-vsnet-2002]. Por isso, a literatura às vezes dá janeiro e às vezes fevereiro de 2002 como data do .NET Framework 1.0; neste livro, "lançamento" significa o evento de 13 de fevereiro, e "disponibilidade inicial" significa janeiro. O capítulo 3 detalha a cronologia; a data provável é 15 de janeiro, mas ela depende de confirmação em fonte primária. [VERIFICAR: dia exato da primeira disponibilidade para assinantes do MSDN em janeiro de 2002, em fonte primária (ver capítulo 3)]
+Dois detalhes do mesmo comunicado ajudam a medir o tamanho do projeto. O primeiro é que o texto fala de produtos disponíveis desde janeiro para os assinantes do programa de desenvolvedores da empresa (o MSDN), antes do lançamento oficial de fevereiro [@ms-lancamento-vsnet-2002]. Por isso, a literatura às vezes dá janeiro e às vezes fevereiro de 2002 como data do .NET Framework 1.0; neste livro, "lançamento" significa o evento de 13 de fevereiro, e "disponibilidade inicial" significa janeiro. O capítulo 3 detalha a cronologia: a reportagem de 16 de janeiro de 2002 diz que as versões finais foram publicadas no MSDN na noite de terça-feira, o que aponta para 15 de janeiro. É uma dedução do livro a partir do dia da semana, porque nenhuma fonte primária da Microsoft consultada traz o dia exato.
 
 O segundo detalhe é a menção a mais de 20 linguagens de programação com suporte [@ms-lancamento-vsnet-2002], que mostra a ideia central: o .NET não era uma linguagem, e sim um ambiente comum no qual várias linguagens conviviam. A documentação atual do .NET Framework reforça o objetivo de oferecer um ambiente de execução que minimiza conflitos de implantação e de versões e que trata com segurança código de terceiros [@msl-visao-framework].
 
@@ -102,15 +102,15 @@ Isso nos dá um quadro simples dos principais sentidos de ".NET" que você encon
 
 A primeira linha da tabela é uma síntese nossa. Ela se apoia no comunicado de junho de 2000, que chama o ".NET" de "plataforma", mas a descreve como uma visão e uma família de produtos [@ms-visao-net-2000]; a distinção entre "visão" e "plataforma" é uma leitura do livro, e não uma definição oficial da empresa.
 
-A frase da documentação sobre o ".NET (Core)" esconde uma mudança de nome que merece um aviso. As versões do .NET Core vão de 1.0 a 3.1; depois vêm as versões chamadas simplesmente ".NET 5", ".NET 6" e assim por diante, como mostra a tabela de ciclo de vida da Microsoft [@ms-politica-dotnet]. A documentação do CLR afirma que as versões do .NET Core e do .NET 5 em diante têm um único número de versão do produto, sem um número separado para o CLR, o que também difere do .NET Framework, cujo número de versão não corresponde necessariamente ao do CLR que o acompanha [@msl-clr]. Por que o ".Core" saiu do nome, e o que a unificação significou, é assunto do capítulo 12. [VERIFICAR: a justificativa oficial para a mudança de nome, em anúncio de época]
+A frase da documentação sobre o ".NET (Core)" esconde uma mudança de nome que merece um aviso. As versões do .NET Core vão de 1.0 a 3.1; depois vêm as versões chamadas simplesmente ".NET 5", ".NET 6" e assim por diante, como mostra a tabela de ciclo de vida da Microsoft [@ms-politica-dotnet]. A documentação do CLR afirma que as versões do .NET Core e do .NET 5 em diante têm um único número de versão do produto, sem um número separado para o CLR, o que também difere do .NET Framework, cujo número de versão não corresponde necessariamente ao do CLR que o acompanha [@msl-clr]. O anúncio do .NET 5, de 2019, dá a justificativa oficial: pular a versão 4 para não confundir quem conhece a série 4.x do .NET Framework e, havendo um só .NET dali em diante, dispensar o termo "Core" [@dotnet-5-intro-2019]. O que a unificação significou é assunto do capítulo 12.
 
 ### Um quadro de versões
 
-O @tbl-versoes reúne, em uma só tabela, as datas que usamos como referência neste capítulo. Ela não pretende ser completa; os capítulos 6, 11 e 13 detalham cada linha do tempo. Todas as datas vêm das páginas de ciclo de vida da Microsoft, exceto a da versão 1.0 do .NET Framework, que é a do evento de lançamento descrito no comunicado de imprensa [@ms-lancamento-vsnet-2002]; as páginas de ciclo de vida consultadas não listam as versões 1.0 e 1.1.
+O @tbl-versoes reúne, em uma só tabela, as datas que usamos como referência neste capítulo. Ela não pretende ser completa; os capítulos 6, 11 e 13 detalham cada linha do tempo. Todas as datas vêm das páginas de ciclo de vida da Microsoft, exceto a da versão 1.0 do .NET Framework, que é a do evento de lançamento descrito no comunicado de imprensa [@ms-lancamento-vsnet-2002]; as páginas de ciclo de vida consultadas não listam as versões 1.0 e 1.1. Atenção ao que a coluna mede: nessas páginas, a data é o *início do ciclo de vida* da versão, que pode diferir do dia em que ela foi lançada ao público.
 
-| Linha | Versão | Data de lançamento |
+| Linha | Versão | Data de referência |
 | --- | --- | --- |
-| .NET Framework | 1.0 | 13/02/2002 (lançamento oficial) |
+| .NET Framework | 1.0 | 13/02/2002 (lançamento oficial, não ciclo de vida) |
 | .NET Framework | 2.0 | 17/02/2006 |
 | .NET Framework | 3.0 | 21/11/2006 |
 | .NET Framework | 3.5 SP1 | 19/11/2007 |
@@ -129,19 +129,19 @@ O @tbl-versoes reúne, em uma só tabela, as datas que usamos como referência n
 
 Três observações ajudam a ler a tabela.
 
-A primeira: no .NET Framework, os números não avançam de modo regular. Há saltos como o do 2.0 para o 3.0 e uma versão "3.5 SP1" (de *Service Pack 1*, pacote de atualização). A explicação do que mudou em cada uma, e do que ficou igual no CLR, fica para o capítulo 6. [VERIFICAR: quais dessas versões trocaram de fato o CLR e quais só acrescentaram bibliotecas]
+A primeira: no .NET Framework, os números não avançam de modo regular. Há saltos como o do 2.0 para o 3.0 e uma versão "3.5 SP1" (de *Service Pack 1*, pacote de atualização). A documentação explica que o número do CLR é próprio e que nem sempre avança junto: o .NET Framework 2.0, o 3.0 e o 3.5 incluem o CLR 2.0 (não houve CLR 3), enquanto o 4, o 4.5 e as versões seguintes incluem o CLR 4 [@msl-versoes-dependencias]. O capítulo 6 detalha o que mudou em cada versão.
 
-A segunda: a partir do .NET 5, uma nova versão principal sai todo ano, em novembro, e a política atual da Microsoft distingue dois tipos. As versões de numeração par são LTS (*long-term support*, suporte de longo prazo) e têm três anos de suporte; as de numeração ímpar são STS (*standard-term support*, suporte de prazo padrão) e têm dois anos [@ms-politica-dotnet]. Por essa política, o .NET 10 (LTS) e o .NET 11 (STS) estão ativos na data de redação deste capítulo, ambos com fim de suporte previsto para 14 de novembro de 2028 [@ms-politica-dotnet]. O capítulo 13 trata do assunto com calma. [VERIFICAR: reconferir os prazos de suporte na data da revisão final do livro, pois a página da Microsoft muda com o tempo]
+A segunda: a partir do .NET 5, uma nova versão principal sai todo ano, em novembro, e a política atual da Microsoft distingue dois tipos. As versões de numeração par são LTS (*long-term support*, suporte de longo prazo) e têm três anos de suporte; as de numeração ímpar são STS (*standard-term support*, suporte de prazo padrão) e têm dois anos [@ms-politica-dotnet]. Por essa política, o .NET 10 (LTS) e o .NET 11 (STS) estão ativos em dezembro de 2026, ambos com fim de suporte previsto para 14 de novembro de 2028 [@ms-politica-dotnet]. A página da Microsoft muda com o tempo; os prazos foram conferidos em 16/12/2026. O capítulo 13 trata do assunto com calma.
 
 A terceira: o .NET Framework continua existindo. A página de ciclo de vida lista a versão 4.8.1 sem data de fim, e a documentação diz que ele continuará a ser incluído no Windows, sem planos de remoção, embora recomende o .NET para novos desenvolvimentos [@ms-ciclo-dotnet-framework; @msl-visao-framework]. A história que vamos contar, portanto, não é a de uma tecnologia que acabou, e sim a de uma plataforma que se dividiu, se abriu e se reuniu.
 
 ### O .NET e o C#: a divisão com o volume 1
 
-Quem ler o volume 1 da saga Histórias da Computação encontrará a história da linguagem C#: o compilador, o processo de design aberto, as versões e as pessoas da linguagem. Este volume trata do restante: a plataforma, o ambiente de execução, as bibliotecas, as ferramentas e o ecossistema. [VERIFICAR: conferir esta descrição com o sumário final do volume 1]
+Quem ler o volume 1 da saga Histórias da Computação encontrará a história da linguagem C#: o compilador, o processo de design aberto, as versões e as pessoas da linguagem. Este volume trata do restante: a plataforma, o ambiente de execução, as bibliotecas, as ferramentas e o ecossistema.
 
 A fronteira é nítida na teoria e porosa na prática. A documentação oficial lembra que o C# é a linguagem principal do .NET, que boa parte do .NET é escrita em C# e que a linguagem e o runtime se encaixam [@msl-introducao-dotnet]. Por exemplo, o comando `foreach` da linguagem funciona sobre coleções fornecidas pelas bibliotecas, e o comando `using` apoia-se em um recurso do runtime e das bibliotecas. Por isso, em alguns momentos, este volume resume o que o volume 1 conta em detalhe e indica a remissão. A regra que seguimos é: se a pergunta é "o que a linguagem permite escrever?", ela pertence ao volume 1; se é "onde e como o programa roda, e quem o mantém?", ela pertence a este.
 
-Há um ponto de contato histórico que vale registrar desde já. O C# e a Common Language Infrastructure (CLI, infraestrutura comum de linguagens) foram padronizados pela Ecma International, e as primeiras edições dos dois padrões foram publicadas em dezembro de 2001 [@msl-padroes-ecma]. Isso é anterior ao lançamento comercial de 2002 e será retomado no capítulo 7.
+Há um ponto de contato histórico que vale registrar desde já. O C# e a *Common Language Infrastructure* (CLI, infraestrutura comum de linguagens) foram padronizados pela Ecma International, e as primeiras edições dos dois padrões foram publicadas em dezembro de 2001 [@msl-padroes-ecma]. Isso é anterior ao lançamento comercial de 2002 e será retomado no capítulo 7.
 
 ### O mapa do livro
 
@@ -161,7 +161,7 @@ A ordem é, em geral, cronológica, com uma exceção deliberada: a Parte II, so
 
 ### Convenções do livro
 
-**Termos em inglês.** Na primeira vez que um termo técnico em inglês aparece, ele vem em *itálico*, seguido da tradução ou de uma explicação entre parênteses. Depois disso, usamos a tradução quando ela é de uso corrente, ou a sigla quando ela é o nome consagrado (CLR, CIL, JIT, BCL, SDK). Os termos e a grafia adotada estão no glossário.
+**Termos em inglês.** Na primeira vez que um termo técnico em inglês aparece, ele vem em *itálico*, seguido da tradução ou de uma explicação entre parênteses. Depois disso, usamos a tradução quando ela é de uso corrente, ou a sigla quando ela é o nome consagrado (CLR, CIL, JIT, SDK). Os termos e a grafia adotada estão no glossário.
 
 **Linhas do tempo.** Cada parte traz marcos com datas. Toda data do livro vem de uma fonte, citada no texto. Quando duas fontes divergem, dizemos qual escolhemos e por quê, como fizemos acima com o lançamento do .NET Framework 1.0. O apêndice A reúne os marcos em uma só linha do tempo.
 
@@ -179,7 +179,7 @@ A ordem é, em geral, cronológica, com uma exceção deliberada: a Parte II, so
 
 Pergunta: qual era a versão mais recente do .NET Framework no fim de abril de 2019?
 
-Resposta: a linha ".NET Framework 4.8, 18/04/2019" mostra que a 4.8 foi lançada nessa data; como a 4.8.1 só saiu em 09/08/2022, a 4.8 era a mais recente no fim de abril de 2019 [@ms-ciclo-dotnet-framework].
+Resposta: a linha ".NET Framework 4.8, 18/04/2019" mostra que o ciclo de vida da 4.8 começou em 18/04/2019; como o da 4.8.1 só começou em 09/08/2022, a 4.8 era a mais recente no fim de abril de 2019 [@ms-ciclo-dotnet-framework].
 
 ### Exemplo 2: classificar o sentido de ".NET"
 
@@ -187,11 +187,11 @@ Considere a frase "Migramos nossa aplicação do .NET Framework 4.8 para o .NET 
 
 ### Exemplo 3: variar o programa da abertura
 
-Altere a linha de `TargetFramework` para `net8.0` e execute de novo. Com o SDK 10.0.202 e o runtime 8.0.15 instalados, o programa foi construído para o .NET 8 e a primeira linha da saída passou a ser `Plataforma: .NET 8.0.15`. A lição é que o SDK e o runtime são peças independentes: o mesmo SDK constrói programas para várias versões da plataforma, desde que o runtime correspondente esteja instalado para executá-los. Sem o runtime 8, esperamos que o comando falhe com uma mensagem pedindo o runtime. [VERIFICAR: testar esse caso em uma máquina sem o runtime 8]
+Altere a linha de `TargetFramework` para `net8.0` e execute de novo. Com o SDK 10.0.202 e o runtime 8.0.15 instalados, o programa foi construído para o .NET 8 e a primeira linha da saída passou a ser `Plataforma: .NET 8.0.15`. A lição é que o SDK e o runtime são peças independentes: o mesmo SDK constrói programas para várias versões da plataforma, desde que o runtime correspondente esteja instalado para executá-los. Sem o runtime 8, o comando falha. Testamos com uma instalação isolada que tinha só o runtime 10.0.6: o programa não executou, e a mensagem pedia para instalar ou atualizar o .NET, apontando o framework `Microsoft.NETCore.App` na versão 8.0.0 como o ausente.
 
 ## Resumo
 
-- A palavra ".NET" tem vários sentidos: a visão ou marca da Microsoft a partir de 2002, a plataforma, as implementações (.NET Framework, Mono, .NET) e as versões.
+- A palavra ".NET" tem vários sentidos: a visão ou marca da Microsoft a partir de 2000, a plataforma, as implementações (.NET Framework, Mono, .NET) e as versões.
 - Segundo a documentação oficial, o .NET moderno se compõe de ambiente de execução, bibliotecas, compilador, SDK e ferramentas e pilhas de aplicação; os três primeiros são os pilares.
 - O .NET Framework e o Visual Studio .NET foram lançados em 13 de fevereiro de 2002, depois de uma disponibilidade antecipada em janeiro para assinantes do MSDN.
 - As linhas de versão são três: .NET Framework (1.0 a 4.8.1), .NET Core (1.0 a 3.1) e .NET (5 em diante), com um ciclo anual de novembro e suporte LTS ou STS a partir do .NET 5.
@@ -203,7 +203,7 @@ Altere a linha de `TargetFramework` para `net8.0` e execute de novo. Com o SDK 1
 1. Execute o programa da abertura na sua máquina. Que versão de plataforma ele mostrou? Ela é a mesma do exemplo do texto?
 2. Em uma frase, explique a diferença entre o .NET Framework e o .NET (Core), segundo a documentação oficial.
 3. O comunicado de imprensa de 13 de fevereiro de 2002 fala em "serviços web em XML". Por que essa expressão ajuda a entender o que a Microsoft queria destacar em 2002? Responda em até cinco linhas e separe o que o texto diz do que é interpretação sua.
-4. Usando o @tbl-versoes, calcule quantos anos separam o lançamento do .NET Framework 2.0 do lançamento do .NET Framework 4.0, em anos completos.
+4. Usando o @tbl-versoes, calcule quantos anos completos separam as datas de referência do .NET Framework 2.0 e do .NET Framework 4.0.
 5. Classifique cada uso de ".NET" como marca, plataforma, implementação ou versão: (a) "O Mono é uma implementação do .NET Framework"; (b) "A estratégia .NET da Microsoft"; (c) "Estamos no .NET 11"; (d) "Esta biblioteca roda em qualquer lugar onde o .NET rode".
 6. Segundo a política de suporte atual, uma versão de numeração par e uma de numeração ímpar do .NET têm prazos de suporte diferentes. Quais são esses prazos, e como isso se relaciona com o ciclo anual de novembro?
 7. O texto diz que o .NET Framework "não acabou". Que duas informações das fontes citadas sustentam essa afirmação?
@@ -214,8 +214,8 @@ Altere a linha de `TargetFramework` para `net8.0` e execute de novo. Com o SDK 1
 1. A resposta depende da sua máquina. Com o SDK 10, a saída deve começar com `.NET 10.` seguido do número da versão corrente do runtime. No exemplo do texto, o resultado foi `.NET 10.0.6`.
 2. O .NET Framework é o ".NET original", que dá acesso às capacidades do Windows e está em manutenção; o .NET (Core) é o .NET moderno, multiplataforma e de código aberto, repensado para a nuvem [@msl-introducao-dotnet].
 3. O texto da Microsoft apresenta os serviços web em XML como o fenômeno que as ferramentas viabilizariam [@ms-lancamento-vsnet-2002]. É fato que o comunicado dá esse destaque; que isso refletisse uma aposta estratégica mais ampla é interpretação, e este capítulo não a documenta.
-4. De 17/02/2006 a 12/04/2010 passam-se 4 anos e pouco mais de 1 mês; em anos completos, são 4.
+4. De 17/02/2006 a 12/04/2010 passam-se pouco mais de 4 anos e 1 mês; em anos completos, são 4.
 5. (a) implementação; (b) marca ou visão; (c) versão; (d) plataforma.
-6. Versões pares (LTS) têm três anos de suporte; versões ímpares (STS) têm dois anos. Como uma nova versão principal sai a cada novembro, uma STS convive com a versão seguinte por um ano antes de acabar [@ms-politica-dotnet].
+6. Versões pares (LTS) têm três anos de suporte; versões ímpares (STS) têm dois anos. Como uma nova versão principal sai a cada novembro, uma STS tem dois anos de suporte, tempo em que saem duas versões principais novas: o fim do suporte do .NET 9 (STS) foi em 10/11/2026, e nessa data já existiam o .NET 10 e o .NET 11 [@ms-politica-dotnet; @dotnet-releases-index].
 7. A página de ciclo de vida lista a versão 4.8.1 sem data de fim, e a documentação diz que o .NET Framework continuará incluído no Windows, sem planos de remoção [@ms-ciclo-dotnet-framework; @msl-visao-framework].
 8. Se a pergunta é "o que a linguagem permite escrever?", o assunto é do volume 1; se é "onde e como o programa roda, e quem mantém a plataforma?", é deste volume.

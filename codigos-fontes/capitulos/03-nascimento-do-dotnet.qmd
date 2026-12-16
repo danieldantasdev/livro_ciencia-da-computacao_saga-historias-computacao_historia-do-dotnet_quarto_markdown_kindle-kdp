@@ -6,7 +6,7 @@ Ao terminar este capítulo, você será capaz de:
 
 - Reconstituir, com fontes, a cronologia do projeto até o lançamento público, de 2000 a 2002
 - Identificar os nomes de código e de marketing usados e como mudaram
-- Avaliar a recepção inicial da plataforma e as promessas feitas no lançamento
+- Distinguir o que a Microsoft prometeu no lançamento do que as fontes conferidas registram sobre a recepção inicial
 
 ## Conteúdo
 
@@ -14,19 +14,19 @@ Ao terminar este capítulo, você será capaz de:
 
 Em 22 de junho de 2000, a Microsoft publicou um comunicado de imprensa intitulado "Microsoft Unveils Vision for Next Generation Internet" (algo como "Microsoft apresenta a visão da próxima geração da internet"). Ele anunciava a "plataforma Microsoft .NET", pronunciada, diz o próprio texto, "dot-net" [@ms-visao-net-2000]. E, logo no segundo parágrafo, dava a pista mais importante para este capítulo: a nova família de produtos e tecnologias ".NET" **substituía o título provisório de trabalho "Next Generation Windows Services" (NGWS)**, ou seja, "serviços de Windows de próxima geração" [@ms-visao-net-2000].
 
-Duas coisas chamam atenção nesse comunicado, e ambas mudam o que o leitor de hoje imagina. A primeira é o que o ".NET" significava ali. Não era um conjunto de bibliotecas nem um ambiente de execução: era uma visão de negócio e de arquitetura para a internet, baseada em padrões abertos como o XML, com quatro princípios declarados, entre eles a experiência do usuário, a simplicidade, os padrões da internet e a integração entre empresas [@ms-visao-net-2000]. A segunda é o que ainda não aparecia: o texto não fala em .NET Framework, nem de *runtime* ou de bibliotecas de classes, e a ferramenta de desenvolvimento surge ora como "Visual Studio 7.0", ora como "Visual Studio.NET" [@ms-visao-net-2000]. O .NET Framework, no sentido de hoje, só aparece nos comunicados de julho de 2000.
+Duas coisas chamam atenção nesse comunicado, e ambas mudam o que o leitor de hoje imagina. A primeira é o que o ".NET" significava ali. Não era um conjunto de bibliotecas nem um ambiente de execução: era uma visão de negócio e de arquitetura para a internet, baseada em padrões abertos como o XML, com quatro princípios declarados, entre eles a experiência do usuário, a simplicidade, os padrões da internet e a integração entre empresas [@ms-visao-net-2000]. A segunda é o que ainda não aparecia: o texto não fala em .NET Framework, nem de *runtime* ou de bibliotecas de classes, e a ferramenta de desenvolvimento surge ora como "Visual Studio 7.0", ora como "Visual Studio .NET" [@ms-visao-net-2000]. O .NET Framework, no sentido de hoje, só aparece nos comunicados de julho de 2000.
 
 Este capítulo conta a trajetória desse nome e do que ele passou a designar, do anúncio de 2000 ao lançamento de 13 de fevereiro de 2002 que o capítulo 1 já descreveu. Ele também retoma perguntas deixadas em aberto no capítulo 2: o que a Microsoft disse, na época, sobre o que queria da nova plataforma.
 
 ### O que se sabe sobre a origem interna
 
-O sumário do livro promete reconstituir "o projeto interno". Convém ser franco sobre o que as fontes conferidas permitem. A fonte mais antiga e mais explícita é de 2002: no lançamento, Anders Hejlsberg, engenheiro distinto da Microsoft, descreveu o Visual Studio .NET e o .NET Framework como o resultado de um projeto de "mais de quatro anos" para criar uma plataforma de desenvolvimento inteiramente nova [@ms-lancamento-vsnet-2002]. Subtraindo-se de fevereiro de 2002, isso aponta para o fim de 1997 ou o começo de 1998. A conta é nossa; o comunicado não diz a data de início.
+As fontes públicas conferidas não permitem datar o início do projeto interno, só estimá-lo. A fonte mais antiga e mais explícita é de 2002: no lançamento, Anders Hejlsberg, engenheiro distinto da Microsoft, descreveu o Visual Studio .NET e o .NET Framework como o resultado de um projeto de "mais de quatro anos" para criar uma plataforma de desenvolvimento inteiramente nova [@ms-lancamento-vsnet-2002]. Subtraindo quatro anos de fevereiro de 2002, isso aponta para um início anterior a fevereiro de 1998. A conta é nossa; o comunicado não diz a data de início.
 
-Sobre os nomes internos, o único comprovado nas fontes primárias que consultamos é NGWS, que o próprio comunicado de 2000 chama de "título provisório de trabalho" [@ms-visao-net-2000]. Relatos secundários mencionam outros codinomes anteriores do ambiente de execução, como "COM+ 2.0" e "Lightning"; nenhum deles foi conferido em fonte primária, e por isso este texto não os afirma. [VERIFICAR: codinomes internos do runtime (COM+ 2.0, Lightning e outros), quem os escolheu e quando, em depoimentos primários de engenheiros do projeto; o capítulo não os atribui a ninguém] [VERIFICAR: data de início do projeto interno e as pessoas envolvidas, em entrevistas ou textos de memória dos engenheiros; Hejlsberg, Scott Guthrie e outros nomes da lista de fontes do repositório ainda não foram consultados]
+Sobre os nomes internos, o único comprovado nas fontes primárias que consultamos é NGWS, que o próprio comunicado de 2000 chama de "título provisório de trabalho" [@ms-visao-net-2000]. Relatos secundários mencionam outros codinomes anteriores do ambiente de execução, como "COM+ 2.0" e "Lightning"; nenhum deles foi conferido em fonte primária, e por isso este texto não os afirma. As fontes conferidas não dizem quem escolheu os codinomes, nem quando, nem quem trabalhou no projeto nos primeiros anos; o livro não atribui nada disso a ninguém.
 
 Há ainda um elo com o capítulo anterior que podemos afirmar com base em documento da época. O comunicado de 11 de julho de 2000 diz que o .NET Framework "incorpora avanços de duas tecnologias-chave da Microsoft": o COM, descrito como o modelo de software reutilizável mais popular do mundo, e o ASP, usado por quase um milhão de desenvolvedores web [@ms-pdc-2000]. Isto é, a própria Microsoft apresentou a plataforma como evolução de COM e ASP, e não como ruptura sem passado. É uma leitura que combina bem com o quadro do capítulo 2.
 
-A relação com o processo da Sun, por sua vez, só pode ser descrita como cronologia. O processo foi aberto em outubro de 1997 [@ms-acordo-sun-2001]; o projeto, por conta de Hejlsberg, tinha mais de quatro anos em fevereiro de 2002 [@ms-lancamento-vsnet-2002]; o acordo veio em janeiro de 2001, quando o .NET já era público [@ms-acordo-sun-2001]. As datas se sobrepõem, mas nenhuma fonte conferida afirma que um fato causou o outro, e o livro não faz essa afirmação.
+A relação com o processo da Sun, por sua vez, só pode ser descrita como cronologia. O processo foi aberto em outubro de 1997 [@ms-acordo-sun-2001]; o projeto, segundo Hejlsberg, tinha mais de quatro anos em fevereiro de 2002 [@ms-lancamento-vsnet-2002]; o acordo veio em janeiro de 2001, quando o .NET já era público [@ms-acordo-sun-2001]. As datas se sobrepõem, mas nenhuma fonte conferida afirma que um fato causou o outro, e o livro não faz essa afirmação.
 
 ### Cronologia pública, de 2000 a 2002
 
@@ -34,23 +34,23 @@ O @tbl-cronologia reúne os marcos públicos documentados. Todos os dados vêm d
 
 | Data | Marco |
 | --- | --- |
-| 22/06/2000 | A Microsoft apresenta a plataforma ".NET", que substitui o nome de trabalho NGWS (Forum 2000) [@ms-visao-net-2000] |
+| 22/06/2000 | A Microsoft apresenta a plataforma ".NET", que substitui o nome de trabalho NGWS, no evento Forum 2000 [@ms-visao-net-2000; @ms-pdc-2000] |
 | 26/06/2000 | Anúncio da linguagem C#, com a proposta de padronização na ECMA [@ms-csharp-2000] |
-| 11/07/2000 | PDC 2000, em Orlando: disponibilidade inicial do .NET Framework e do Visual Studio.NET para os participantes [@ms-pdc-2000] |
-| 13/11/2000 | Beta 1 do Visual Studio.NET e do .NET Framework; anúncio da submissão de C# e da CLI à ECMA [@ms-beta1-ecma-2000] |
+| 11/07/2000 | PDC 2000, em Orlando: disponibilidade inicial do .NET Framework e do Visual Studio .NET para os participantes [@ms-pdc-2000] |
+| 13/11/2000 | Beta 1 do Visual Studio .NET e do .NET Framework; anúncio da submissão de C# e da CLI à ECMA [@ms-beta1-ecma-2000] |
 | 13/12/2001 | A ECMA ratifica os padrões de C# e da CLI [@ms-ecma-ratifica-2001] |
 | janeiro de 2002 | Versões finais disponíveis para assinantes do MSDN [@ms-lancamento-vsnet-2002] |
 | 13/02/2002 | Lançamento oficial do Visual Studio .NET e do .NET Framework [@ms-lancamento-vsnet-2002] |
 
 : Cronologia pública da plataforma, de 2000 a 2002 {#tbl-cronologia}
 
-Há uma divergência a registrar. O comunicado de 13 de novembro de 2000 apresenta a "submissão formal" de C# e da CLI à ECMA como anúncio daquele dia, co-patrocinada pela Intel e pela Hewlett-Packard [@ms-beta1-ecma-2000]. Já o comunicado da ratificação, de 2001, afirma que a Microsoft submeteu as especificações à ECMA em outubro de 2000 [@ms-ecma-ratifica-2001]. E o de 26 de junho de 2000 já dizia que a empresa havia submetido a especificação da linguagem à ECMA [@ms-csharp-2000]. As três afirmações podem se referir a etapas diferentes (a proposta, a submissão do rascunho completo e o anúncio). [VERIFICAR: a data e o conteúdo exatos de cada etapa da submissão à ECMA, em documentos da própria ECMA]
+Há uma divergência a registrar. O comunicado de 13 de novembro de 2000 apresenta a "submissão formal" de C# e da CLI à ECMA como anúncio daquele dia, copatrocinada pela Intel e pela Hewlett-Packard [@ms-beta1-ecma-2000]. Já o comunicado da ratificação, de 2001, afirma que a Microsoft submeteu as especificações à ECMA em outubro de 2000 [@ms-ecma-ratifica-2001]. E o de 26 de junho de 2000 já dizia que a empresa havia submetido a especificação da linguagem à ECMA [@ms-csharp-2000]. As três afirmações podem se referir a etapas diferentes (a proposta, a submissão do rascunho completo e o anúncio). As fontes conferidas não permitem dizer a data e o conteúdo exatos de cada etapa; faltam documentos da própria Ecma.
 
 ### Do nome de trabalho ao nome comercial
 
-A palavra ".NET" de 2000 funcionava como uma marca-guarda-chuva. O comunicado de junho organizou a plataforma ".NET" em quatro blocos de tecnologia (experiência do usuário, infraestrutura e ferramentas, serviços-bloco de construção e software para dispositivos) e, em separado, listou produtos e serviços voltados a públicos específicos [@ms-visao-net-2000]. Entre os produtos citados estavam o Windows.NET (a próxima geração do Windows, com a primeira versão com elementos .NET prevista para 2001), o MSN.NET, o Office.NET e o bCentral para .NET [@ms-visao-net-2000]. O Visual Studio.NET aparece como o modelo de programação e a ferramenta de desenvolvimento rápido [@ms-visao-net-2000].
+A palavra ".NET" de 2000 funcionava como uma marca-guarda-chuva. O comunicado de junho organizou a plataforma ".NET" em quatro blocos de tecnologia (experiência do usuário, infraestrutura e ferramentas, serviços-bloco de construção e software para dispositivos) e, em separado, listou produtos e serviços voltados a públicos específicos [@ms-visao-net-2000]. Entre os produtos citados estavam o Windows.NET (a próxima geração do Windows, com a primeira versão com elementos .NET prevista para 2001), o MSN.NET, o Office.NET e o bCentral para .NET [@ms-visao-net-2000]. O Visual Studio .NET aparece como o modelo de programação e a ferramenta de desenvolvimento rápido [@ms-visao-net-2000].
 
-Em 2022, uma gerente do próprio time do .NET lembrou o fenômeno com bom humor: nos primeiros tempos, a empresa passou a "etiquetar" muitos nomes de produto com ".NET", e ela cita o "Windows .NET Enterprise Server" [@ms-blog-20-anos-dotnet]. É um depoimento de memória, mas se encaixa no que o comunicado de 2000 mostra. [VERIFICAR: o destino dos produtos com ".NET" no nome (Windows.NET, MSN.NET, Office.NET) e quando a marca passou a designar só a plataforma de desenvolvimento, em fonte primária]
+Em 2022, uma integrante da equipe do .NET, que fora diretora de marketing e gerente de comunidade da plataforma, lembrou o fenômeno com bom humor: nos primeiros tempos, a empresa passou a "etiquetar" muitos nomes de produto com ".NET", e ela cita o "Windows .NET Enterprise Server" [@ms-blog-20-anos-dotnet]. É um depoimento de memória, mas se encaixa no que o comunicado de 2000 mostra. O destino dos produtos com ".NET" no nome e o momento em que a marca passou a designar só a plataforma de desenvolvimento não foram conferidos em fonte primária.
 
 Mais tarde, o nome se estreitou. O comunicado de lançamento de 2002 já fala em ".NET Platform" como a plataforma para aplicações e serviços web em XML, e descreve o Visual Studio .NET e o .NET Framework como seus "alicerces" [@ms-lancamento-vsnet-2002]. Em 2001, o comunicado da ECMA resume a estrutura do .NET Framework em duas partes: o *common language runtime* e um conjunto hierárquico de bibliotecas, entre elas o ASP.NET, o ADO.NET e o Windows Forms [@ms-ecma-ratifica-2001]. Aqui aparecem os nomes das pilhas de aplicação que o capítulo 5 detalha.
 
@@ -64,11 +64,11 @@ A *CLI* (*Common Language Infrastructure*, infraestrutura comum de linguagens) e
 
 ### A PDC de 2000: o .NET Framework chega aos desenvolvedores
 
-A oitava Conferência de Desenvolvedores Profissionais da Microsoft (PDC 2000), em Orlando, foi o momento em que o .NET Framework e o Visual Studio.NET chegaram às mãos de desenvolvedores. Em 11 de julho de 2000, Paul Maritz, vice-presidente do grupo de plataformas, anunciou a disponibilidade inicial das duas ferramentas aos participantes [@ms-pdc-2000].
+A *Professional Developers Conference* de 2000 (PDC 2000, Conferência de Desenvolvedores Profissionais da Microsoft), em Orlando, foi o momento em que o .NET Framework e o Visual Studio .NET chegaram às mãos de desenvolvedores. Em 11 de julho de 2000, Paul Maritz, vice-presidente do grupo de plataformas, anunciou a disponibilidade inicial das duas ferramentas aos participantes [@ms-pdc-2000].
 
 O comunicado descreve o .NET Framework como "o coração" da plataforma .NET: um ambiente de desenvolvimento e execução, multilíngue e de alta produtividade, para construir e executar serviços web, com recursos como herança entre linguagens e depuração entre linguagens [@ms-pdc-2000]. Diz ainda que ele é o primeiro ambiente de desenvolvimento do setor a dar suporte nativo ao protocolo SOAP e que a Microsoft anunciava a participação de 17 linguagens de terceiros, entre elas Perl e Python da ActiveState [@ms-pdc-2000]. Em separado, anunciava o .NET Compact Framework, uma implementação reduzida e independente de processador para dispositivos [@ms-pdc-2000]. São três promessas que reaparecem nos capítulos seguintes: ambiente multilíngue, serviços web com SOAP e dispositivos.
 
-No comunicado de 13 de novembro de 2000, sobre a palestra de abertura do COMDEX, Bill Gates anunciou a disponibilidade pública da primeira versão beta, o Beta 1: o .NET Framework podia ser baixado gratuitamente no centro de desenvolvedores da MSDN, e o Visual Studio.NET ficava disponível a assinantes [@ms-beta1-ecma-2000]. O mesmo texto cita mais de 20 empresas exibindo serviços web em produção e o TerraService, um serviço web da própria Microsoft construído sobre o TerraServer [@ms-beta1-ecma-2000].
+No comunicado de 13 de novembro de 2000, sobre a palestra de abertura da feira de tecnologia COMDEX, Bill Gates anunciou a disponibilidade pública da primeira versão beta, o Beta 1: o .NET Framework podia ser baixado gratuitamente no centro de desenvolvedores da MSDN, e o Visual Studio .NET ficava disponível a assinantes [@ms-beta1-ecma-2000]. O mesmo texto cita mais de 20 empresas exibindo serviços web em produção e o TerraService, um serviço web da própria Microsoft construído sobre o TerraServer [@ms-beta1-ecma-2000].
 
 ### Dos betas à versão final
 
@@ -76,7 +76,7 @@ A ponte entre os betas e o produto final foi mais acidentada do que os comunicad
 
 O editorial é útil por dois outros motivos. Primeiro, ele lista as "quase duas dúzias" de linguagens em desenvolvimento para o Visual Studio .NET, de Visual Basic, C# e C++ a COBOL, Eiffel, Fortran, Perl, Python, Smalltalk e até "a linguagem Java" [@msdn-mag-2002-nota-editor]. Segundo, ele dá um conselho de adoção de tom bem prático: não é preciso reescrever os projetos existentes só para aproveitar o .NET, embora o editor, depois de reconhecer que as MFC (assunto do capítulo anterior) tiveram uma ótima trajetória, diga que é hora de conhecer o *framework* [@msdn-mag-2002-nota-editor].
 
-O fim da pré-história tem data: segundo a imprensa especializada da época, as versões finais ("gold") do Visual Studio .NET e do .NET Framework foram postadas no MSDN na noite de uma terça-feira, e a reportagem é de 16 de janeiro de 2002 [@rcp-2002-lancamento-gold]. Como 15 de janeiro de 2002 foi uma terça-feira, a data provável é essa. [VERIFICAR: confirmar 15/01/2002 como data da primeira disponibilidade para assinantes do MSDN, em fonte primária da Microsoft; a reportagem citada foi lida por intermediário e deve ser aberta e conferida pessoalmente antes da versão final]
+O fim da pré-história tem data: segundo a imprensa especializada da época, as versões finais ("gold") do Visual Studio .NET e do .NET Framework foram publicadas no MSDN na noite de uma terça-feira, e a reportagem é de 16 de janeiro de 2002 [@rcp-2002-lancamento-gold]. Como 15 de janeiro de 2002 foi uma terça-feira, a data provável é essa. Nenhuma fonte primária da Microsoft consultada confirma o dia; o livro trata 15 de janeiro como dedução.
 
 ### O lançamento de 13 de fevereiro de 2002
 
@@ -97,21 +97,22 @@ A partir dos comunicados de 2000 a 2002, podemos listar o que a plataforma prome
 | Padrões públicos (C# e CLI na ECMA) | [@ms-csharp-2000; @ms-ecma-ratifica-2001] | 7 |
 | Uso fora do Windows, por outros fornecedores | [@ms-beta1-ecma-2000] | 7 e 8 |
 | Plataforma para dispositivos (.NET Compact Framework) | [@ms-pdc-2000] | 8 e 9 |
-| Migração suave a partir de COM, ASP e MFC | [@ms-pdc-2000; @msdn-mag-2002-nota-editor] | 5 e 6 |
 
 : Promessas da plataforma entre 2000 e 2002 {#tbl-promessas}
 
+A continuidade com o COM e o ASP, sem reescrita obrigatória, é uma leitura do livro a partir do comunicado da PDC e da nota do editor da *MSDN Magazine*, e não uma promessa nesses termos; por isso não está na tabela [@ms-pdc-2000; @msdn-mag-2002-nota-editor].
+
 ### Primeira recepção
 
-Aqui a pesquisa encontrou menos do que o assunto merece. As fontes conferidas permitem apenas três fatias da recepção, todas parciais.
+As fontes conferidas permitem apenas três fatias da recepção, todas parciais.
 
-A **imprensa especializada**. A reportagem de 16 de janeiro de 2002 relata o lançamento das versões finais, a ausência notável do Java entre as cerca de 20 linguagens do CLR e o "cisma importante" entre a estratégia de serviços web do .NET e a abordagem J2EE, defendida pela Sun e outros fabricantes [@rcp-2002-lancamento-gold]. A mesma reportagem registra a afirmação de que a Microsoft teria apostado o futuro da empresa no .NET, e que a Microsoft reconhecia ter perdido a atenção dos desenvolvedores, que passaram a escrever para a web em vez de para a API Win32 [@rcp-2002-lancamento-gold]. [VERIFICAR: a reportagem foi lida por intermediário; conferir pessoalmente as afirmações e a atribuição de cada uma antes de a versão final citá-las]
+A **imprensa especializada**. A reportagem de 16 de janeiro de 2002 relata o lançamento das versões finais, a ausência notável do Java entre as cerca de 20 linguagens do CLR e o "cisma importante" entre a estratégia de serviços web do .NET e a abordagem J2EE, defendida pela Sun e outros fabricantes [@rcp-2002-lancamento-gold]. A mesma reportagem atribui a Steve Ballmer, então presidente-executivo da Microsoft, a afirmação de que a empresa apostou o futuro no .NET e observa, em voz própria, que a Microsoft vinha perdendo a atenção dos desenvolvedores, que passaram a escrever para a web em vez de para a API Win32 [@rcp-2002-lancamento-gold].
 
 Os **desenvolvedores**. A única voz de desenvolvedores nas fontes conferidas é indireta: a nota do editor da *MSDN Magazine*, que fala de leitores confusos com as mudanças entre betas e de uma adoção que não exigia reescrita [@msdn-mag-2002-nota-editor]. O comunicado do lançamento cita três clientes corporativos satisfeitos [@ms-lancamento-vsnet-2002], o que, repetimos, é voz do anunciante.
 
-A **concorrência**. O acordo de 2001 com a Sun menciona a plataforma .NET como a melhor maneira de construir serviços web [@ms-acordo-sun-2001], e a reportagem de 2002 descreve o cisma com o J2EE [@rcp-2002-lancamento-gold]. Não temos, até aqui, uma resposta direta da Sun ou de outros fornecedores à época do lançamento. [VERIFICAR: reações de época de Sun, IBM, Oracle e comunidade Java ao lançamento, em fontes primárias ou imprensa independente; avaliações críticas independentes de desenvolvedores em 2002 (fóruns, artigos, resenhas)]
+A **concorrência**. O acordo de 2001 com a Sun menciona a plataforma .NET como a melhor maneira de construir serviços web [@ms-acordo-sun-2001], e a reportagem de 2002 descreve o cisma com o J2EE [@rcp-2002-lancamento-gold]. Não temos, até aqui, uma resposta direta da Sun ou de outros fornecedores à época do lançamento. Reações de época de Sun, IBM, Oracle e da comunidade Java ao lançamento, e avaliações críticas independentes de 2002, não foram localizadas nas fontes consultadas.
 
-Uma avaliação honesta, portanto, é esta: sabemos o que a Microsoft prometeu e como a imprensa especializada descreveu o lançamento, mas não temos ainda um quadro confiável de como os desenvolvedores o receberam. O capítulo deixa o espaço sinalizado para a revisão.
+Uma avaliação honesta, portanto, é esta: sabemos o que a Microsoft prometeu e como a imprensa especializada descreveu o lançamento, mas as fontes conferidas não dão um quadro confiável de como os desenvolvedores o receberam.
 
 ### O que a Parte I deixa para o resto do livro
 
@@ -137,8 +138,9 @@ Em 2000, ".NET" é uma visão e uma família de produtos para a internet [@ms-vi
 - O C# foi anunciado em 26 de junho de 2000 e o .NET Framework chegou aos desenvolvedores na PDC, em 11 de julho de 2000, com o Beta 1 público em novembro do mesmo ano.
 - C# e CLI foram submetidos à ECMA em 2000 e ratificados em dezembro de 2001, com divergência de datas entre os comunicados.
 - As versões finais ficaram disponíveis para assinantes em janeiro de 2002; o lançamento oficial foi em 13 de fevereiro de 2002, com números de marketing da própria Microsoft.
-- Os betas mudaram bastante antes da versão final, segundo a revista da própria empresa; a recepção dos desenvolvedores ainda não está documentada de forma independente neste livro.
-- A origem interna do projeto (codinomes, data de início, pessoas) depende de depoimentos primários ainda não consultados.
+- Os betas mudaram bastante antes da versão final, segundo a revista da própria empresa; as fontes conferidas não documentam de forma independente a recepção dos desenvolvedores.
+- A reportagem de janeiro de 2002 atribui a Ballmer a afirmação de que a Microsoft apostou o futuro no .NET; a observação de que a empresa perdia a atenção dos desenvolvedores é da própria reportagem.
+- A origem interna do projeto (codinomes, data de início, pessoas) não está documentada nas fontes públicas conferidas.
 
 ## Exercícios
 
