@@ -2400,7 +2400,7 @@
   organization = {NuGet Gallery},
   url          = {https://www.nuget.org/packages/Xamarin.Forms},
   urldate      = {2026-12-16},
-  note         = {Lido em 16/12/2026: 87.105.665 downloads acumulados; consulta: https://azuresearch-usnc.nuget.org/query?q=packageid:Xamarin.Forms\&take=1; a contagem inclui restaurações automáticas}
+  note         = {Lido em 16/12/2026: 87.105.665 downloads acumulados; consulta: https://azuresearch-usnc.nuget.org/query?q=packageid:Xamarin.Forms\&take=1; a contagem inclui restaurações automáticas; a primeira versão listada com data no índice do NuGet é a 1.0.6188, publicada em 28/05/2014 (a 1.0.6186 aparece com data de espaço reservado, 1900-01-01), lida em 16/12/2026 em https://api.nuget.org/v3/registration5-gz-semver2/xamarin.forms/index.json}
 }
 
 @online{msl-native-aot,
@@ -2483,4 +2483,76 @@
   url          = {https://learn.microsoft.com/dotnet/api/system.reflection.emit.opcodes},
   urldate      = {2026-12-16},
   note         = {Lida em 16/12/2026: páginas dos campos Ldarg_0 (02, ldarg.0), Ldarg_1 (03, ldarg.1), Add (58, add) e Ret (2A, ret)}
+}
+
+@online{msl-xamarin-ios-limitacoes,
+  author       = {{Microsoft}},
+  title        = {Limitations (Xamarin.iOS)},
+  organization = {Microsoft Learn},
+  url          = {https://learn.microsoft.com/en-us/previous-versions/xamarin/ios/internals/limitations},
+  urldate      = {2026-12-16},
+  note         = {Diz que o \emph{kernel} do iOS impede que uma aplicação gere código dinamicamente e que, por isso, o Xamarin.iOS não aceita nenhuma forma de geração dinâmica de código; a compilação é antecipada (AOT), sem JIT}
+}
+
+@online{ms-blog-xamarin-2016,
+  author       = {{Microsoft}},
+  title        = {Microsoft to acquire Xamarin and empower more developers to build apps on any device},
+  organization = {The Official Microsoft Blog},
+  url          = {https://blogs.microsoft.com/blog/2016/02/24/microsoft-to-acquire-xamarin-and-empower-more-developers-to-build-apps-on-any-device/},
+  urldate      = {2026-12-16},
+  note         = {Anuncia que a Microsoft assinou um acordo para comprar a Xamarin e diz que o fechamento dependia de aprovação regulatória; a página não traz valores nem a data de fechamento. A data de 24/02/2016 está no endereço}
+}
+
+@online{dotnet-11-notas,
+  author       = {{Microsoft}},
+  title        = {.NET 11 (release notes)},
+  organization = {GitHub, dotnet/core},
+  url          = {https://github.com/dotnet/core/blob/main/release-notes/11.0/README.md},
+  urldate      = {2026-12-16},
+  note         = {Descreve o .NET 11 como versão de suporte padrão (STS), com suporte de 10/11/2026 a 14/11/2028}
+}
+
+@online{msl-maui-dotnet11,
+  author       = {{Microsoft}},
+  title        = {What's new in .NET MAUI for .NET 11},
+  organization = {Microsoft Learn},
+  url          = {https://learn.microsoft.com/en-us/dotnet/maui/whats-new/dotnet-11},
+  urldate      = {2026-12-16},
+  note         = {Diz que, no .NET 11, o CoreCLR é o runtime dos aplicativos .NET MAUI em Android, iOS e Mac Catalyst, que o Mono deixa de ser usado e que um projeto que defina UseMonoRuntime como verdadeiro falha na compilação}
+}
+
+@online{ms-nokia-2013,
+  author       = {{Microsoft}},
+  title        = {Microsoft to acquire Nokia's devices \& services business, license Nokia's patents and mapping services},
+  organization = {Microsoft News Center},
+  url          = {https://news.microsoft.com/2013/09/03/microsoft-to-acquire-nokias-devices-services-business-license-nokias-patents-and-mapping-services/},
+  urldate      = {2026-12-16},
+  note         = {Comunicado de 03/09/2013 (data no endereço): 3,79 bilhões de euros pela divisão de dispositivos e serviços e 1,65 bilhão de euros pela licença das patentes, 5,44 bilhões de euros no total, em dinheiro; fechamento esperado para o primeiro trimestre de 2014. O comunicado de conclusão não foi lido}
+}
+
+@online{msl-net-native,
+  author       = {{Microsoft}},
+  title        = {Compile apps with .NET Native},
+  organization = {Microsoft Learn},
+  url          = {https://learn.microsoft.com/en-us/dotnet/framework/net-native/},
+  urldate      = {2026-12-16},
+  note         = {Descreve o .NET Native como tecnologia de pré-compilação de aplicativos UWP, incluída no Visual Studio 2015 e posteriores; diz que continua a receber correções de segurança e de confiabilidade, mas não recursos novos, e recomenda, para aplicativos UWP novos ou a modernizar, o suporte da UWP ao .NET atual com Native AOT, hoje o tipo de projeto padrão para UWP em C# no Visual Studio 2026}
+}
+
+@online{roslyn-licenca-2014,
+  author       = {{Microsoft}},
+  title        = {License.txt (dotnet/roslyn, arquivo mais antigo do histórico, de 19/03/2014)},
+  organization = {GitHub},
+  url          = {https://github.com/dotnet/roslyn/blob/5bb8472093436ffe4e1a57e83bc9ae143b3e9e26/License.txt},
+  urldate      = {2026-12-16},
+  note         = {Primeiro arquivo de licença do histórico do repositório (commit de 19/03/2014): cita a licença Apache 2.0, em nome da Microsoft Open Technologies. O arquivo atual (https://github.com/dotnet/roslyn/blob/main/License.txt) é a licença MIT. A data da troca não foi lida}
+}
+
+@online{dotnet-patents,
+  author       = {{Microsoft}},
+  title        = {PATENTS.TXT: Microsoft Patent Promise for .NET Libraries and Runtime Components},
+  organization = {GitHub, dotnet/runtime},
+  url          = {https://github.com/dotnet/runtime/blob/main/PATENTS.TXT},
+  urldate      = {2026-12-16},
+  note         = {Texto atual: a Microsoft promete não afirmar patentes .NET contra quem faça, use, venda, ofereça, importe ou distribua o código coberto como parte de um runtime .NET ou de uma aplicação feita para rodar nele; a promessa termina se a pessoa mover ação por infração de patente envolvendo o código coberto; e não garante que as patentes sejam válidas nem que o código não infrinja direitos de terceiros}
 }
