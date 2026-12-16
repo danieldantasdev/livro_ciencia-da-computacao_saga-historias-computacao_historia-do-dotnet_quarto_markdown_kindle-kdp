@@ -10,6 +10,8 @@ Cada versão corresponde a uma milestone `vX.Y.Z · Tema` e a uma release no Git
 
 - Capítulo 16: resolvidos os nove pontos marcados para verificação. Entram os cargos de Guthrie, Hejlsberg, Fowler, Edwards, Lander e Landwerth, a primeira edição do .NET Conf, o início do programa MVP e a INETA, a cobertura de imprensa do Hot Reload, o *Technical Steering Group* de 2016, a diretoria e as atas de 2026 da .NET Foundation, os casos do SponsorLink, do MassTransit e do IdentityServer e os limites do Octoverse 2026. Onde nenhuma fonte pública acessível existe, o texto declara a lacuna.
 - Vinte e oito entradas novas no `referencias.bib` para o capítulo 16.
+- Capítulo 17: resolvidos os nove pontos marcados para verificação. Entram o V8 e o JIT no Node, as *threads* virtuais e o coletor padrão do Java SE 21, o modelo de tarefas do .NET, a relação do Go com o Google, a separação entre a Rust Foundation e o projeto Rust, o RedMonk de 2026, as contagens de pacotes do NuGet e do crates.io e o aviso do *Benchmarks Game*. Onde nenhuma fonte pública acessível existe (JEP e governança do OpenJDK, data de fundação da Rust Foundation, números por linguagem da JetBrains, Maven Central e npm), o texto declara a lacuna.
+- Dezenove entradas novas no `referencias.bib` para o capítulo 17.
 
 ## [0.6.0] · Parte V e revisão geral - 2026-12-15
 
