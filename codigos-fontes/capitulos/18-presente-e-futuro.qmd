@@ -10,10 +10,134 @@ Ao terminar este capítulo, você será capaz de:
 
 ## Conteúdo
 
-(rascunho a escrever)
+### Uma regra para falar do futuro
+
+Este é o único capítulo do livro que termina em aberto. Por isso, ele usa uma regra de escrita simples, aplicada a cada frase:
+
+- **Fato:** algo que uma fonte oficial datada afirma que já aconteceu ou que está em vigor. Vem com a fonte e a data de leitura (15/12/2026).
+- **Plano declarado:** algo que a fonte oficial diz que pretende fazer. O livro registra como "a fonte diz que pretende", e não como certeza.
+- **Interpretação:** o que o livro conclui. Vem identificada como tal.
+
+Previsão sem fonte fica de fora. Quem escreve sobre tecnologia erra mais ao prever do que ao contar: o livro mostrou, nos capítulos 9 e 12, planos oficiais (o Silverlight e o .NET Standard) que a própria Microsoft encerrou. A lição vale para este capítulo também.
+
+### O estado atual: o que as fontes dizem em dezembro de 2026
+
+**Versões e suporte.** O .NET 11 foi lançado em 10 de novembro de 2026, como versão de suporte padrão (STS), com dois anos de suporte, até 14/11/2028; o anúncio diz que o STS e o LTS têm a mesma qualidade e a mesma política de serviço, e que a diferença é a duração [@dotnet-11-2026]. O .NET 10, lançado em 11/11/2025, é LTS e também vai até 14/11/2028; o .NET 8 e o .NET 9 saíram de suporte em 10/11/2026 [@ms-politica-dotnet; @dotnet-11-2026]. Na leitura da política (atualizada em 08/12/2026), as duas versões com suporte tinham as correções 10.0.16 e 11.0.1, ambas de 08/12/2026 [@ms-politica-dotnet]. A política, a página de versões do repositório `dotnet/core` e o índice em JSON concordam entre si [@ms-politica-dotnet; @dotnet-core-indice-versoes]. O exemplo do capítulo lê esse índice, para que a resposta seja sempre a de hoje.
+
+**O que o .NET 11 traz.** Segundo o anúncio, os destaques são [@dotnet-11-2026]:
+
+- C# 15, com tipos de união (*union types*) e hierarquias fechadas, versão padrão da linguagem para `net11.0`; a segurança de memória do C# 15 segue em prévia (a linguagem é tema do volume 1);
+- no SDK, o executor da CLI em Native AOT, ligado por padrão, e um servidor do MSBuild "quente";
+- o *runtime async*, ainda em prévia;
+- no ASP.NET Core, validação assíncrona e OpenAPI 3.2 por padrão; componentes de IA para o Blazor, ainda experimentais;
+- no .NET MAUI, o CoreCLR como runtime padrão em todas as plataformas (o capítulo 8 mostrou o Mono como runtime do Xamarin);
+- no EF Core 11, que exige o .NET 11, a busca vetorial no SQL Server, marcada como experimental;
+- nas bibliotecas, compressão Zstandard, ampliação da API de processos e `FullJoin` no LINQ.
+
+Na documentação do runtime, atualizada em 10/12/2026, há uma mudança que afeta quem implanta: o requisito mínimo de CPU sobe para x86-64-v2, e no Windows Arm64 passa a exigir a extensão LSE [@msl-novidades-dotnet-11-runtime]. É o tipo de detalhe que não aparece nos títulos de lançamento e que decide se uma atualização é segura.
+
+**O ciclo.** A regra continua a do capítulo 13: lançamento anual em novembro, LTS por três anos, STS por dois [@ms-politica-dotnet]. Há uma consequência prática que o calendário de dezembro de 2026 mostra: duas versões com suporte ao mesmo tempo, e a LTS e a STS terminam no mesmo dia, 14/11/2028 [@ms-politica-dotnet]. [VERIFICAR: o .NET 12 não aparece no índice de versões, no `releases.md` nem na listagem do blog lida em 15/12/2026; o padrão anual sugere novembro de 2027, mas nenhuma fonte o confirma]
+
+### O roteiro oficial
+
+O que é o "roteiro oficial" do .NET? O arquivo `roadmap.md` do `dotnet/core` não é uma lista de datas: é um índice com links para os roteiros de cada repositório (Aspire, contêineres, MAUI, ASP.NET Core, C# e Roslyn, EF Core, F#, ML.NET, NuGet, Visual Basic, Windows Forms e WPF), e diz que cada repositório mantém a lista do que prioriza para a próxima versão [@dotnet-roadmap]. Essa estrutura é o dado: o plano do .NET é descentralizado, vive em cada repositório e não promete versão-alvo no arquivo central. [VERIFICAR: o conteúdo dos roteiros dos repositórios individuais, que não foram lidos]
+
+### Inteligência artificial e o .NET
+
+O tema de maior movimento na documentação de 2026 é a IA, e é onde a regra "fato, plano ou interpretação" mais pesa, porque a situação muda por mês.
+
+- **Microsoft.Extensions.AI:** a documentação (atualizada em 15/09/2026) descreve pacotes de abstrações e implementações, com interfaces como `IChatClient` e `IEmbeddingGenerator`; `IImageGenerator` aparece como experimental [@msl-extensions-ai]. [VERIFICAR: o estado de disponibilidade geral do conjunto; a página lida não traz um rótulo explícito]
+- **Microsoft Agent Framework:** a documentação (atualizada em 28/10/2026) o descreve como sucessor direto do Semantic Kernel e do AutoGen; o exemplo em C# usa um pacote de prévia (`--prerelease`) [@msl-agent-framework]. [VERIFICAR: o estado de disponibilidade geral do Agent Framework e do Semantic Kernel, e o do ML.NET]
+- **Blazor:** os componentes de IA são experimentais durante todo o .NET 11 [@dotnet-11-2026].
+
+Interpretação do livro: o .NET segue o padrão que os capítulos 11 a 15 mostraram para outros temas (primeiro uma abstração comum, depois pacotes de prévia, depois a estabilização). O que **não** se pode dizer, com as fontes lidas, é qual desses pacotes será o padrão de longo prazo.
+
+### Questões em aberto
+
+As cinco questões abaixo saem das fontes deste volume. Para cada uma, o livro diz o que se sabe e o que não se sabe.
+
+**1. A sustentabilidade do ecossistema.** O capítulo 16 mostrou mantenedores de bibliotecas muito usadas adotando licenças comerciais ou duplas entre 2025 e 2026, e a declaração da .NET Foundation de 19/08/2026, que não toma partido a favor nem contra taxas de manutenção e diz que um modelo que cobra só por binários, serviços ou suporte é em geral compatível com os critérios da Fundação, enquanto um muro de pagamento sobre o código coloca a elegibilidade em questão [@foundation-taxas-2026]. O que se sabe é a posição do conselho; o que não se sabe é como a comunidade de empresas e de mantenedores vai se acomodar.
+
+**2. Native AOT, WebAssembly e dispositivos.** O Native AOT avançou (o executor da CLI passa a usá-lo no .NET 11), mas o anúncio diz que no .NET MAUI ele é uma alternativa opcional e que o suporte ao Android é experimental, e que um recurso novo (uniões de F# no `System.Text.Json`) não funciona com o Native AOT nem com a geração de código por fonte [@dotnet-11-2026]. O capítulo 14 já mostrara a restrição de fundo: a compilação antecipada pede o mundo fechado. A página do runtime lista melhorias para WebAssembly, mas nenhuma lista oficial de limitações foi lida [@msl-novidades-dotnet-11-runtime]. [VERIFICAR: limitações oficiais atuais do Blazor WebAssembly e do Native AOT]
+
+**3. A qualidade e o papel do .NET MAUI.** O capítulo 15 mostrou o MAUI como sucessor do Xamarin.Forms, e em 2026 ele troca de runtime em todas as plataformas [@dotnet-11-2026]. O que as fontes lidas não trazem é uma avaliação da adoção do MAUI. [VERIFICAR: dados de adoção do .NET MAUI em fonte pública]
+
+**4. O que fazer com o .NET Framework.** A 4.8 e a 4.8.1 seguem a política do Windows em que estão instaladas, a documentação diz que o .NET Framework continuará a ser incluído no Windows e recomenda o .NET para projetos novos (capítulo 6) [@msl-versoes-dependencias; @ms-ciclo-dotnet-framework]. Nenhuma fonte lida dá uma data de fim para a 4.8.x. [VERIFICAR: a política oficial atual do .NET Framework 4.8.1 e a regra de ciclo de vida do Visual Studio 2026]
+
+**5. O lugar do .NET entre as plataformas.** O capítulo 17 mostrou números de 2026 que não permitem concluir nem crescimento nem declínio: o C# estável no Stack Overflow, em queda no TIOBE e sem posição confirmada no Octoverse. O que se sabe são os números datados; o que não se sabe é a tendência.
+
+### Lições de uma história de mais de duas décadas
+
+O livro conta o .NET de 2000 (o anúncio da visão, capítulo 3) a 2026 (o .NET 11): mais de duas décadas, cerca de 26 anos contados do anúncio da visão em 2000 [@ms-visao-net-2000]. O que o texto permite resumir, como interpretação e sem pretensão de lei:
+
+1. **Compatibilidade é uma promessa que se paga caro e que se repete.** O .NET Framework prometeu execução lado a lado e compatibilidade retroativa (capítulo 6); o .NET Core nasceu para largar parte dela e ganhar velocidade de evolução (capítulo 11); o Go e o Rust, no capítulo 17, mostram outras formas de prometê-la.
+2. **Padrão aberto não basta; implementação aberta decide.** O padrão ECMA existia desde 2001 (capítulo 7), mas a portabilidade só chegou com o Mono e, depois, com o código aberto da própria Microsoft (capítulos 8 e 10).
+3. **Cada plataforma reduzida teve vida curta.** O Compact Framework, o Silverlight, o Windows Phone e a UWP acabaram, enquanto a plataforma central se abriu (capítulo 9); a unificação do .NET 5 (capítulo 12) foi a resposta.
+4. **Cultura aberta se mede nos conflitos.** O caso do Hot Reload, em 2021, mostrou uma decisão anunciada antes da discussão e revertida em três dias pelo processo público (capítulo 16).
+5. **A plataforma é feita de ferramentas e de pessoas, e a segunda é a que mais falta nas fontes.** O livro só pôde afirmar o que está escrito; a história das equipes que não assinam postagens segue quase toda por contar.
+
+### Para continuar: leituras e fontes
+
+Este livro tentou não repetir o que está nas fontes, e sim organizá-las. Para continuar, os caminhos que ele usou são também os melhores:
+
+- **Estado atual:** a política de suporte (`dotnet.microsoft.com`), o índice de versões e o roteiro no repositório `dotnet/core` [@ms-politica-dotnet; @dotnet-core-indice-versoes; @dotnet-roadmap], e as postagens de lançamento do Blog do .NET [@dotnet-11-2026].
+- **Documentação:** o Microsoft Learn, com as páginas de novidades de cada versão [@msl-novidades-dotnet-11-runtime].
+- **Governança e comunidade:** as páginas da .NET Foundation e o repositório `dotnet/runtime`, com o guia de contribuição (capítulo 16).
+- **A linguagem:** o volume 1 desta saga trata do C#, do compilador e do processo de design da linguagem, que ficaram fora deste livro.
+- **Consulta rápida:** os apêndices deste livro (linha do tempo, recursos por versão, glossário e fontes).
 
 ## Exemplos
 
+### Exemplo 1: conferir o suporte na data de hoje
+
+O código completo está em `codigos-fontes/codigo/cap18-suporte-pelo-indice-oficial/`. O programa baixa o índice oficial de versões do repositório `dotnet/core`, compara a data de fim de suporte de cada versão com a data de hoje e imprime se ela tem suporte. Com o SDK do .NET 10 e acesso à internet:
+
+```sh
+cd codigos-fontes/codigo/cap18-suporte-pelo-indice-oficial
+dotnet run
+```
+
+A saída lista as versões de 11.0 a 1.0, com tipo, fase, fim de suporte e "sim" ou "não". Em 16/12/2026, o resultado foi "sim" para o 11.0 e o 10.0 e "não" para as demais. Como lê o índice ao vivo, a saída muda com o tempo, e esse é o objetivo: sem rede, o programa avisa e sai com código 1. Testado com o SDK 10.0.202 (C# 14) e o índice de 16/12/2026 [@dotnet-core-indice-versoes].
+
+### Exemplo 2: fato, plano ou interpretação?
+
+Classifique: "O .NET 11 foi lançado em 10/11/2026"; "o .NET 12 sairá em novembro de 2027"; "o .NET segue o padrão de abstração e depois prévia nos pacotes de IA". Resposta: a primeira é fato, com fonte [@dotnet-11-2026]; a segunda não tem fonte e, portanto, não é nem plano declarado; a terceira é interpretação do livro.
+
+### Exemplo 3: ler uma data de suporte
+
+Um sistema roda no .NET 9 em 15/12/2026. Ele tem suporte? Resposta: não; o .NET 9 saiu de suporte em 10/11/2026, e as versões com suporte são o .NET 10 e o .NET 11 [@ms-politica-dotnet].
+
 ## Resumo
 
+- Em 15/12/2026, o .NET 11 (STS, lançado em 10/11/2026) e o .NET 10 (LTS, lançado em 11/11/2025) têm suporte, ambos até 14/11/2028; o .NET 8 e o .NET 9 saíram de suporte em 10/11/2026.
+- O .NET 11 traz C# 15, o executor da CLI em Native AOT, o CoreCLR como runtime padrão do MAUI e requisitos de CPU mais altos; vários recursos seguem em prévia.
+- O roteiro oficial é descentralizado: um índice de roteiros por repositório, sem datas no arquivo central.
+- Em IA, o ecossistema tem abstrações, um framework de agentes e componentes em prévia ou experimentais; o estado de disponibilidade geral não pôde ser confirmado.
+- As questões em aberto são a sustentabilidade do ecossistema, o Native AOT e o WebAssembly, o futuro do MAUI, o .NET Framework e o lugar do .NET entre as plataformas.
+- As lições do livro, como interpretação: compatibilidade tem custo, padrão aberto não basta, plataformas reduzidas tiveram vida curta, a cultura aberta se mede nos conflitos e falta a história das pessoas.
+
 ## Exercícios
+
+1. Quais versões do .NET têm suporte em 15/12/2026 e até quando?
+2. Que diferença o anúncio do .NET 11 faz entre STS e LTS?
+3. Cite três destaques do .NET 11 e diga quais seguem em prévia ou experimentais.
+4. O que é o `roadmap.md` do `dotnet/core` e o que ele revela sobre o planejamento do .NET?
+5. Que mudança de requisito de CPU o .NET 11 traz?
+6. Qual a relação entre o Microsoft Agent Framework e o Semantic Kernel, segundo a documentação?
+7. O que a declaração da .NET Foundation de 19/08/2026 diz sobre um modelo que cobra só pelos binários?
+8. Por que o livro não afirma a data do .NET 12?
+9. Classifique como fato, plano declarado ou interpretação: "o MAUI usa o CoreCLR como runtime padrão no .NET 11".
+10. Cite duas lições do livro e o capítulo que as sustenta.
+
+## Gabarito dos exercícios {.unnumbered}
+
+1. .NET 10 (LTS) e .NET 11 (STS), ambos até 14/11/2028 [@ms-politica-dotnet].
+2. Que têm a mesma qualidade e a mesma política de serviço; a diferença é a duração [@dotnet-11-2026].
+3. Por exemplo, os tipos de união do C# 15 e o executor da CLI em Native AOT (padrão no SDK) e o *runtime async*, que segue em prévia; também os componentes de IA do Blazor (experimentais) e a busca vetorial do EF Core 11 (experimental) [@dotnet-11-2026].
+4. Um índice de links para os roteiros de cada repositório; mostra um planejamento descentralizado, sem versão-alvo no arquivo central [@dotnet-roadmap].
+5. O mínimo passa a ser x86-64-v2 e, no Windows Arm64, a extensão LSE [@msl-novidades-dotnet-11-runtime].
+6. É descrito como sucessor direto do Semantic Kernel e do AutoGen [@msl-agent-framework].
+7. Que, com o código e a compilação livres, é em geral compatível com os critérios de elegibilidade [@foundation-taxas-2026].
+8. Porque nenhuma fonte lida o confirma; o padrão anual é só uma inferência.
+9. Fato, segundo o anúncio [@dotnet-11-2026].
+10. Por exemplo: padrão aberto não basta, implementação aberta decide (capítulos 7, 8 e 10); a cultura aberta se mede nos conflitos (capítulo 16).

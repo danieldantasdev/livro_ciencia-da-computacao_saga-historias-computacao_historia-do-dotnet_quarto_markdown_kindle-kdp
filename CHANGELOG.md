@@ -16,6 +16,9 @@ Cada versão corresponde a uma milestone `vX.Y.Z · Tema` e a uma release no Git
 - Exemplo de código do capítulo 17 em `codigos-fontes/codigo/cap17-janelas-de-suporte-comparadas/`, testado com o SDK 10.0.202.
 - Vinte e seis fontes conferidas no `referencias.bib` para o capítulo 17 (documentação oficial do Node, do Go, do Rust, do GraalVM e da Microsoft Build of OpenJDK, e as pesquisas citadas), das quais três repetem as do capítulo 16 para manter os PRs independentes.
 - Termos novos no glossário: hipótese de mundo fechado e *edition* (Rust).
+- Capítulo 18 escrito (O presente e o futuro: conclusão e questões em aberto): a regra de separar fato, plano declarado e interpretação, o estado do .NET em dezembro de 2026 (.NET 11 STS e .NET 10 LTS, ambos até 14/11/2028, destaques e requisitos de CPU do .NET 11), o roteiro oficial descentralizado, a IA no .NET (Microsoft.Extensions.AI e Microsoft Agent Framework, sem disponibilidade geral confirmada), cinco questões em aberto, as lições da história, leituras e fontes para continuar, exemplos, resumo, exercícios e gabarito.
+- Exemplo de código do capítulo 18 em `codigos-fontes/codigo/cap18-suporte-pelo-indice-oficial/`, testado com o SDK 10.0.202 (lê o índice oficial de versões do `dotnet/core`).
+- Cinco fontes conferidas no `referencias.bib` para o capítulo 18 (documentação do Microsoft Learn, roteiro do `dotnet/core` e declaração da .NET Foundation), das quais uma repete a do capítulo 16 para manter os PRs independentes.
 
 ## [0.5.0] · Parte IV - 2026-12-15
 
