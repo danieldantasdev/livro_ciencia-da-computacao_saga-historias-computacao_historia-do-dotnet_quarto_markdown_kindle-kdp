@@ -177,5 +177,5 @@ Quantos anos separam a 1ª edição do ECMA-334 (dezembro de 2001) da 7ª (dezem
 6. Um compromisso da Microsoft sobre patentes para quem implementa as partes obrigatórias das porções obrigatórias de uma especificação coberta; a restrição é que o escopo se limita a essas partes [@msl-promessas-patentes].
 7. Porque as bibliotecas de aplicação provavelmente estavam fora do padrão e a implementação principal era para Windows; a portabilidade ampla veio com uma implementação multiplataforma [@msl-visao-framework; @msl-introducao-dotnet].
 8. Que a implementação .NET do Mono se baseia nos padrões da Ecma para C# e para a CLI [@mono-sobre].
-9. A documentação do .NET e a página do ECMA-334 citam o TC49; a página do ECMA-335 cita o TC39. O livro não afirma qual é o correto e marca a verificação [@msl-padroes-ecma; @ecma-334-pagina; @ecma-335-pagina].
+9. A documentação do .NET e a página do ECMA-334 citam o TC49; a página do ECMA-335 cita o TC39. O livro não afirma qual é o correto e deixa a questão em aberto [@msl-padroes-ecma; @ecma-334-pagina; @ecma-335-pagina].
 10. Duas no ECMA-334, da Hewlett-Packard e da Microsoft, e uma no ECMA-335, da Microsoft, para a 4ª edição [@ecma-334-pagina; @ecma-335-pagina].
