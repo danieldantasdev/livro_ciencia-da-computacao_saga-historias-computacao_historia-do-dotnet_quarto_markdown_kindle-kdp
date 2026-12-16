@@ -133,7 +133,7 @@ O @tbl-asmx-wcf compara os dois, a partir da documentação de comparação entr
 | Cliente | Gerado com `WSDL.exe` | Gerado com `Svcutil.exe` |
 | Descrição do serviço | WSDL gerado pelo ASP.NET | WSDL e também WS-MetadataExchange |
 
-: Comparação resumida entre ASMX e WCF {#tbl-asmx-wcf}
+: Comparação resumida entre ASMX e WCF {#tbl-asmx-wcf tbl-colwidths="[20,35,45]"}
 
 Hoje, a página oficial do WCF traz uma recomendação: o gRPC, estrutura moderna de chamada de procedimento remoto sobre HTTP/2, é alternativa popular ao WCF, com vantagens citadas de desempenho, escalabilidade, segurança e neutralidade de plataforma [@msl-que-e-wcf]. O capítulo 11 e os seguintes tratam do que o .NET moderno ofereceu no lugar. Dois projetos levam partes do WCF ao .NET moderno: o CoreWCF, que o repositório do projeto descreve como uma adaptação do lado de serviço do WCF ao .NET Core, para levar serviços WCF existentes [@corewcf-readme]; e as bibliotecas de cliente do WCF, que o repositório `dotnet/wcf` descreve como a versão para .NET Core das bibliotecas de cliente, um subconjunto do WCF do .NET Framework [@dotnet-wcf-readme].
 

@@ -61,3 +61,14 @@ format:
     documentclass: scrbook
     papersize: a5
     toc: true
+    columns: 30
+    include-in-header:
+      - text: |
+          \usepackage{scrlayer-scrpage}
+          \clearpairofpagestyles
+          \cfoot{\pagemark}
+          \pagestyle{scrheadings}
+          \usepackage{fvextra}
+          \AtBeginDocument{\RecustomVerbatimEnvironment{Highlighting}{Verbatim}{breaklines,breakanywhere,commandchars=\\\{\},fontsize=\footnotesize}}
+          \setlength{\emergencystretch}{3em}
+          \sloppy

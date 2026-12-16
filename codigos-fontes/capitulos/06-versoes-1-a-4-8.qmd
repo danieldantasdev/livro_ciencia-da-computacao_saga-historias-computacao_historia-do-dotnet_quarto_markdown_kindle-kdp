@@ -44,7 +44,7 @@ O @tbl-versoes junta o que as duas páginas oficiais permitem afirmar. A coluna 
 | 4.8 | 18/04/2019 | 4 | (sem indicação) |
 | 4.8.1 | 09/08/2022 | 4 | (sem indicação) |
 
-: Quadro de versões do .NET Framework {#tbl-versoes}
+: Quadro de versões do .NET Framework {#tbl-versoes tbl-colwidths="[12,38,10,40]"}
 
 Três observações sobre o quadro. A primeira: a política de ciclo de vida lista a versão "3.5 Service Pack 1" com início em 19/11/2007, e não a 3.5 original [@ms-ciclo-dotnet-framework]; o livro reproduz a fonte e marca a lacuna. A segunda: a linha da versão 1.1 fica sem data porque nenhuma das fontes conferidas a traz. A terceira: a coluna do Visual Studio mostra que algumas versões só chegaram ao Visual Studio por meio de cargas de trabalho (*workloads*), o que a página registra como nota de rodapé [@msl-versoes-dependencias]. A política de ciclo de vida registra o início do ciclo de cada versão, que pode diferir do lançamento; por isso o livro não afirma o dia de lançamento do 3.5 original nem o da 1.1.
 
@@ -81,7 +81,7 @@ O @tbl-recursos resume esse percurso.
 | 4.6 | RyuJIT de 64 bits, SIMD |
 | 4.8 / 4.8.1 | Estabilidade, acessibilidade, Arm64 (4.8.1) |
 
-: Destaques por versão, segundo a documentação oficial {#tbl-recursos}
+: Destaques por versão, segundo a documentação oficial {#tbl-recursos tbl-colwidths="[15,85]"}
 
 ### Instalação, camadas e o fim do empilhamento
 
