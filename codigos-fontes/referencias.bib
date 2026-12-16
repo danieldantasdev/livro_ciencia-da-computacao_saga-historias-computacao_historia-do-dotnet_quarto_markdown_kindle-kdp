@@ -36,7 +36,8 @@
   author       = {{Microsoft}},
   organization = {Microsoft Learn},
   url          = {https://learn.microsoft.com/en-us/lifecycle/products/microsoft-net-framework},
-  urldate      = {2026-12-14}
+  urldate      = {2026-12-14},
+  note         = {Component Lifecycle Policy; na tabela de releases, 4.8 (início 18/04/2019) e 4.8.1 (início 09/08/2022) aparecem sem data de fim; reconferida em 16/12/2026}
 }
 
 @online{ms-politica-dotnet,
@@ -1781,7 +1782,7 @@
   organization = {Microsoft Learn},
   url          = {https://learn.microsoft.com/agent-framework/overview/agent-framework-overview},
   urldate      = {2026-12-15},
-  note         = {Atualizada em 28/10/2026}
+  note         = {Atualizada em 28/10/2026; o exemplo de instalação do pacote Microsoft.Agents.AI.Foundry usa --prerelease}
 }
 
 @online{hejlsberg-learn-documentario,
@@ -2325,4 +2326,110 @@
   url          = {https://resources.jetbrains.com/storage/products/research/DevEco2026/RawData.zip},
   urldate      = {2026-12-16},
   note         = {Arquivo de 177 MB com 28.941 linhas; pergunta proglang (linguagens usadas nos últimos 12 meses); percentuais calculados sem ponderação}
+}
+
+@online{dotnet-releases-index,
+  title        = {releases-index.json (dotnet/core)},
+  organization = {GitHub},
+  url          = {https://github.com/dotnet/core/blob/main/release-notes/releases-index.json},
+  urldate      = {2026-12-16},
+  note         = {Índice oficial de versões; lista a 11.0 e a 10.0 como ativas e não traz o .NET 12}
+}
+
+@online{dotnet-ml-roadmap,
+  title        = {The ML.NET Roadmap},
+  organization = {GitHub},
+  url          = {https://github.com/dotnet/machinelearning/blob/main/ROADMAP.md},
+  urldate      = {2026-12-16},
+  note         = {Sem data de publicação; o texto fala em metas até novembro de 2023}
+}
+
+@online{dotnet-maui-roadmap,
+  title        = {.NET MAUI Roadmap},
+  organization = {GitHub},
+  url          = {https://github.com/dotnet/maui/wiki/Roadmap},
+  urldate      = {2026-12-16},
+  note         = {Wiki do repositório dotnet/maui; sem data de publicação}
+}
+
+@online{nuget-extensions-ai,
+  title        = {Microsoft.Extensions.AI},
+  organization = {NuGet Gallery},
+  url          = {https://www.nuget.org/packages/Microsoft.Extensions.AI},
+  urldate      = {2026-12-16},
+  note         = {Lido em 16/12/2026: versão 11.1.0, 54.203.631 downloads acumulados; consulta: https://azuresearch-usnc.nuget.org/query?q=packageid:Microsoft.Extensions.AI\&take=1}
+}
+
+@online{nuget-agents-ai,
+  title        = {Microsoft.Agents.AI},
+  organization = {NuGet Gallery},
+  url          = {https://www.nuget.org/packages/Microsoft.Agents.AI},
+  urldate      = {2026-12-16},
+  note         = {Lido em 16/12/2026: última versão 1.29.0; primeira versão sem sufixo de prévia, 1.0.0; consulta: https://api.nuget.org/v3-flatcontainer/microsoft.agents.ai/index.json}
+}
+
+@online{nuget-semantickernel,
+  title        = {Microsoft.SemanticKernel},
+  organization = {NuGet Gallery},
+  url          = {https://www.nuget.org/packages/Microsoft.SemanticKernel},
+  urldate      = {2026-12-16},
+  note         = {Lido em 16/12/2026: última versão 1.83.0; consulta: https://api.nuget.org/v3-flatcontainer/microsoft.semantickernel/index.json}
+}
+
+@online{nuget-ml,
+  title        = {Microsoft.ML},
+  organization = {NuGet Gallery},
+  url          = {https://www.nuget.org/packages/Microsoft.ML},
+  urldate      = {2026-12-16},
+  note         = {Lido em 16/12/2026: última versão 6.0.0, precedida pelas prévias 6.0.0-preview.26160.2, 26457.2 e 26513.4; consulta: https://api.nuget.org/v3-flatcontainer/microsoft.ml/index.json}
+}
+
+@online{nuget-maui-controls,
+  title        = {Microsoft.Maui.Controls},
+  organization = {NuGet Gallery},
+  url          = {https://www.nuget.org/packages/Microsoft.Maui.Controls},
+  urldate      = {2026-12-16},
+  note         = {Lido em 16/12/2026: versão 11.0.20, 32.256.081 downloads acumulados; consulta: https://azuresearch-usnc.nuget.org/query?q=packageid:Microsoft.Maui.Controls\&take=1}
+}
+
+@online{nuget-xamarin-forms,
+  title        = {Xamarin.Forms},
+  organization = {NuGet Gallery},
+  url          = {https://www.nuget.org/packages/Xamarin.Forms},
+  urldate      = {2026-12-16},
+  note         = {Lido em 16/12/2026: 87.105.665 downloads acumulados; consulta: https://azuresearch-usnc.nuget.org/query?q=packageid:Xamarin.Forms\&take=1; a contagem inclui restaurações automáticas}
+}
+
+@online{msl-native-aot,
+  title        = {Native AOT deployment},
+  organization = {Microsoft Learn},
+  url          = {https://learn.microsoft.com/dotnet/core/deploying/native-aot/},
+  urldate      = {2026-12-16},
+  note         = {Atualizada em 03/12/2026; seção Limitations of Native AOT deployment: sem carregamento dinâmico, sem Reflection.Emit, sem C++/CLI, sem COM nativo no Windows, exige trimming e arquivo único, árvores de expressão interpretadas, instanciação antecipada de genéricos sobre tipos por valor, suporte parcial ao ASP.NET Core; iOS e tvOS com suporte experimental}
+}
+
+@online{msl-blazor-hospedagem,
+  title        = {ASP.NET Core Blazor hosting models},
+  organization = {Microsoft Learn},
+  url          = {https://learn.microsoft.com/aspnet/core/blazor/hosting-models},
+  urldate      = {2026-12-16},
+  note         = {Lida em 16/12/2026; limitações do Blazor WebAssembly: restrito às capacidades do navegador, exige suporte a WebAssembly, download maior e carga mais lenta, código exposto ao cliente; desempenho próximo ao nativo só com AOT, ao custo de tamanho}
+}
+
+@online{ms-maui-politica,
+  title        = {.NET MAUI Support Policy},
+  author       = {{Microsoft}},
+  organization = {.NET},
+  url          = {https://dotnet.microsoft.com/platform/support/policy/maui},
+  urldate      = {2026-12-16},
+  note         = {Atualizada em 7 de dezembro de 2026; MAUI 11: lançado em 10/11/2026, última correção 11.0.20 (07/12/2026), fim de suporte em 09/05/2028; MAUI 10: lançado em 11/11/2025, fim de suporte em 11/05/2027}
+}
+
+
+@online{msl-lifecycle-vs2026,
+  title        = {Visual Studio 2026 - Microsoft Lifecycle},
+  organization = {Microsoft Learn},
+  url          = {https://learn.microsoft.com/lifecycle/products/visual-studio-2026},
+  urldate      = {2026-12-16},
+  note         = {Modern Lifecycle Policy; linha do produto: início em 11/11/2025 e retirada em 10/11/2027 (data em formato americano na página)}
 }
