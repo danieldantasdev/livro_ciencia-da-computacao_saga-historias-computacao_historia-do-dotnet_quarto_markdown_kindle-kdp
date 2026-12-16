@@ -24,6 +24,10 @@ Cada versão corresponde a uma milestone `vX.Y.Z · Tema` e a uma release no Git
 - Exemplo de código do capítulo 14 em `codigos-fontes/codigo/cap14-gc-e-publicacao-aot/`, testado com o SDK 10.0.202 (execução comum e publicação com `PublishAot`).
 - Vinte e uma fontes conferidas no `referencias.bib` para o capítulo 14 (documentação do Microsoft Learn e anúncios do Blog do .NET), das quais nove repetem as dos capítulos 11 e 13 para manter os PRs independentes.
 - Termos novos no glossário: compilação em camadas, Native AOT e ReadyToRun.
+- Capítulo 15 escrito (Ecossistema: Entity Framework, Blazor, MAUI, Aspire, nuvem e contêineres): a trajetória do Entity Framework (de 2008 ao EF Core 1.0, em 27/06/2016), o Blazor e as formas de hospedagem (da prévia de 2018 aos modos de renderização do .NET 8), o .NET MAUI e a sucessão do Xamarin.Forms (fim do suporte em 01/05/2024), o Aspire (prévia de 2023 e disponibilidade geral em 2024), contêineres e publicação de imagens pelo SDK, exemplos, resumo, exercícios e gabarito.
+- Exemplo de código do capítulo 15 em `codigos-fontes/codigo/cap15-ef-core-sqlite/`, testado com o SDK 10.0.202 e o pacote Microsoft.EntityFrameworkCore.Sqlite 10.0.16.
+- Vinte e duas fontes conferidas no `referencias.bib` para o capítulo 15 (Blog do .NET e documentação do Microsoft Learn), das quais três repetem as dos capítulos 11 e 13 para manter os PRs independentes.
+- Termos novos no glossário: EF Core, Blazor, .NET MAUI e Aspire.
 
 ## [0.4.0] · Parte III - 2026-12-15
 
