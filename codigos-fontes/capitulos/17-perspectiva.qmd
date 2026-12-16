@@ -10,10 +10,158 @@ Ao terminar este capítulo, você será capaz de:
 
 ## Conteúdo
 
-(rascunho a escrever)
+### Por que comparar, e como não errar
+
+Dezesseis capítulos contaram o .NET por dentro. Para saber o que é próprio dele, falta olhar de fora. Comparar plataformas é fácil de fazer mal: escolhe-se um critério em que a favorita vence, ou se compara a plataforma de hoje com a concorrente de dez anos atrás. Este capítulo usa quatro cuidados.
+
+1. **Critérios declarados antes das notas.** Cada seção abaixo trata de um critério, e o texto diz o que cada plataforma documenta, sem somar pontos.
+2. **Só afirmações de fonte oficial ou de pesquisa citada**, com a data de leitura (15/12/2026). Onde a fonte oficial não pôde ser lida, o texto diz.
+3. **Design não é ecossistema.** O desenho do runtime (como o código é compilado, como a memória é gerida) é uma coisa; a quantidade de bibliotecas, de vagas e de empresas é outra. As duas são tratadas em seções separadas.
+4. **Sem veredito.** O capítulo não diz qual é "melhor". Diz em que as plataformas diferem, e a escolha depende do problema.
+
+As plataformas escolhidas são as do sumário: a JVM (com a linguagem Java como referência), o Node.js, o Go e o Rust. Cada uma é o contraponto de um aspecto do .NET: a JVM é a plataforma mais parecida (um runtime gerenciado com JIT e um grande ecossistema corporativo, já tratado no capítulo 2); o Node é o runtime de uma linguagem dinâmica; o Go e o Rust compilam para código nativo, com respostas diferentes à gestão da memória. Os dados de desempenho (*benchmarks*) ficam de fora de propósito, porque dependem de carga, de versão e de configuração, e nenhuma fonte lida os trouxe de forma comparável. [VERIFICAR: comparações de desempenho em fonte independente e reprodutível, com versões e cargas declaradas]
+
+### Critério 1: como o código chega à máquina
+
+O .NET compila C# para CIL e deixa o CLR gerar o código nativo na execução, com JIT, com compilação em camadas desde o .NET Core 3.0 e, a partir do .NET 7, com a opção de publicar sem JIT, o Native AOT (capítulos 4 e 14) [@msl-clr; @msl-native-aot]. Cada plataforma do capítulo faz uma escolha diferente.
+
+- **JVM.** O Java também compila para um código intermediário, o *bytecode*, executado pela máquina virtual. A alternativa sem JIT é o GraalVM Native Image, que compila o programa antecipadamente para um executável nativo, com partida em milissegundos e sem aquecimento (*warmup*) [@graalvm-native-image]. O preço, descrito na documentação, é a "hipótese de mundo fechado" (*closed world assumption*): todo o código chamável em execução precisa ser conhecido na compilação, e reflexão, *proxies* dinâmicos e JNI exigem metadados fornecidos pelo desenvolvedor [@graalvm-native-image]. É a mesma classe de limite que o capítulo 14 descreveu para o Native AOT do .NET.
+- **Node.js.** O Node é "um runtime JavaScript assíncrono orientado a eventos" [@node-sobre]. Por ser JavaScript, o código-fonte é o programa; desde o Node 23.6 (e o 22.18), o Node executa arquivos TypeScript que contenham só sintaxe apagável, removendo os tipos antes de rodar, e a documentação diz que ele ignora o `tsconfig.json` e não aceita `enum` nem *namespaces* com código em execução [@node-typescript]. [VERIFICAR: o motor V8 e o papel do JIT no Node; a página oficial lida não o menciona]
+- **Go.** A FAQ diz que o Go é compilado antecipadamente para código nativo e não usa máquina virtual; o coletor de lixo e a concorrência fazem parte do runtime embutido no binário [@go-faq].
+- **Rust.** Também compilado antecipadamente, sem coletor de lixo (critério seguinte) [@rust-livro-propriedade].
+
+A diferença de design mais importante deste critério é a **escolha de quando decidir**. O .NET e a JVM adiam decisões para a execução (o JIT conhece o hardware e o comportamento real), ao custo da partida e do aquecimento, e oferecem a compilação antecipada como opção com restrições. O Go e o Rust decidem tudo na compilação e entregam um binário pronto, ao custo de menos dinamismo.
+
+### Critério 2: memória e concorrência
+
+O capítulo 14 apresentou o coletor de lixo do .NET, geracional, com modos de estação de trabalho e de servidor [@msl-gc-fundamentos]. As demais plataformas respondem de modo próprio.
+
+- **Rust: propriedade em vez de coletor.** O livro oficial descreve uma "terceira via", entre o coletor de lixo e a liberação manual: cada valor tem um dono, só pode haver um dono por vez e o valor é descartado quando o dono sai do escopo. As regras são verificadas na compilação, sem custo em execução por causa delas [@rust-livro-propriedade]. O custo é de aprendizado e de estilo: o compilador recusa programas que violem as regras.
+- **Go: coletor de lixo e goroutines.** A FAQ diz que o runtime implementa a coleta de lixo e a concorrência [@go-faq]. O blog do Go, de 10/11/2026, diz que o coletor chamado Green Tea passou a ser o padrão no Go 1.26, com redução de 10% a 40% do custo de coleta em cargas reais, segundo o próprio texto [@go-17-anos]. O texto é da equipe do Go, e o número é dela.
+- **Node: um laço de eventos.** A documentação diz que o Node foi projetado sem *threads* e que o processo nunca bloqueia, exceto quando se usam métodos de E/S síncronos; para usar vários núcleos, recorre-se a processos filhos e ao módulo `cluster` [@node-sobre].
+- **JVM: threads virtuais.** A documentação do Java SE 21 define as *threads* virtuais como leves: uma delas não fica presa a uma *thread* do sistema operacional, e quando há uma operação de E/S bloqueante o runtime a suspende e libera a *thread* do sistema. A página diz que o ganho é de escalabilidade, não de menor latência [@java-threads-virtuais]. [VERIFICAR: a versão em que as *threads* virtuais foram lançadas (o texto lido não a cita; a JEP 444 é a referência) e o coletor padrão do Java atual (G1, ZGC); as páginas do OpenJDK e da Oracle recusaram o acesso automatizado]
+- **.NET: `async` e `await`.** O modelo de concorrência do .NET, com tarefas e as palavras-chave `async` e `await`, é tema da linguagem C# e do volume 1. Cabe só registrar que ele é cooperativo e pensado para E/S, como o do Node, mas roda sobre um conjunto de *threads* do sistema, como o das demais plataformas com várias *threads*. [VERIFICAR: documentação oficial do modelo de tarefas do .NET para fundamentar essa frase]
+
+### Critério 3: ciclo de versões e compatibilidade
+
+Aqui há dados comparáveis. O @tbl-ciclo reúne o que as páginas oficiais dizem sobre a cadência e o tempo de suporte.
+
+| Plataforma | Cadência | Suporte | Fonte |
+| --- | --- | --- | --- |
+| .NET | Uma versão por ano, em novembro; LTS e STS se alternam (8 e 10 são LTS; 9 e 11, STS) | LTS: 3 anos; STS: 2 anos | [@ms-politica-dotnet] |
+| Java | Uma versão a cada seis meses; uma LTS a cada dois anos desde 2021 | Metas da Microsoft Build of OpenJDK: 21 LTS até 09/2028 e 25 LTS até 09/2030; a Adoptium diz "ao menos quatro anos" | [@java-ms-openjdk-suporte; @java-adoptium-suporte] |
+| Node.js | Versões pares viram LTS, as ímpares ficam seis meses em "Current"; do Node 27 em diante o ciclo é anual | LTS: correções críticas por 30 meses no total | [@node-versoes] |
+| Go | Duas versões por ano (1.26.0 em 10/02/2026 e 1.27.0 em 19/08/2026) | Cada versão é suportada até haver duas mais novas | [@go-releases] |
+| Rust | Uma versão a cada seis semanas (1.100.0 em 12/11/2026) | Só a stable mais recente | [@rust-livro-apendice; @rust-blog] |
+
+: Cadência e suporte de cada plataforma (leitura de 15/12/2026) {#tbl-ciclo}
+
+A leitura que a tabela permite: o .NET tem a cadência mais lenta entre as comparadas (uma versão por ano) e uma janela de suporte intermediária; o Rust tem a cadência mais rápida e a janela mais curta, mas compensa com uma promessa de compatibilidade por *editions*, em que cada projeto escolhe a edição (2015, 2018, 2021 e 2024) e os projetos de edições diferentes funcionam juntos [@rust-edicoes]. O Go promete, para a especificação Go 1, que programas escritos para ela continuam compilando e rodando, mas a promessa vale para o código-fonte, e não para o binário [@go-compat]. O exemplo 1 do capítulo calcula quantas versões de cada linha estão com suporte ao mesmo tempo, a partir dos valores da tabela.
+
+Um aviso sobre as datas: as políticas mudam. O próprio Node anuncia que muda o ciclo no Node 27 [@node-versoes], e o .NET mudou o suporte das versões STS de 18 para 24 meses em 2025 (capítulo 13) [@dotnet-sts-24-meses-2025]. As linhas do @tbl-ciclo valem para a data de leitura.
+
+### Critério 4: governança
+
+Quem decide o que entra na plataforma? As fontes descrevem processos diferentes.
+
+- **.NET:** o código está sob a .NET Foundation, mas, como o capítulo 16 mostrou, a Microsoft indica um diretor e tem poderes especiais nos estatutos; as propostas de API passam por uma revisão formal [@foundation-estatutos; @runtime-api-review].
+- **Node.js:** a governança é do *Technical Steering Committee* (TSC), que tem "a palavra final" sobre o projeto; as decisões buscam consenso, com votação em caso de impasse; o projeto é do OpenJS Foundation, e mudanças na carta do TSC dependem do conselho interprojetos da fundação [@node-governanca].
+- **Go:** o processo de propostas, público, tem estados (Incoming, Active, Accepted, Declined e outros) e uma revisão semanal pela equipe do Go; sem consenso, a decisão passa a três arquitetos e, depois, a um árbitro [@go-propostas]. O blog de 2026 diz que a equipe quer reduzir a distância entre os mantenedores no Google e a comunidade e reestruturar o processo [@go-17-anos]. [VERIFICAR: a relação formal do Go com o Google (a documentação lida fala em "equipe do Go" e não em propriedade da empresa)]
+- **Rust:** o processo de RFC exige um *pull request* revisado pelo grupo responsável, com um período final de comentários de dez dias; a Rust Foundation, sem fins lucrativos, tem Google, AWS e Microsoft como membros "platinum" fundadores, segundo a página dela [@rust-rfcs; @rust-foundation]. [VERIFICAR: a data de fundação da Rust Foundation (2021, não confirmada na página lida) e a separação entre a fundação e o projeto]
+- **Java:** a especificação nasce de um processo comunitário, o Java Community Process, descrito como o mecanismo de desenvolvimento das especificações técnicas do Java [@jcp-home]. [VERIFICAR: o processo de JEP e a governança do OpenJDK, em fonte primária; as páginas recusaram o acesso]
+
+A comparação deve ser lida com cuidado. Quase todas têm um grupo central pequeno com poder final, uma fundação sem fins lucrativos e um processo público de propostas. O que muda é **quem** tem o poder final e quanto ele está escrito.
+
+### Critério 5: o mercado, em números e com limites
+
+O sumário pediu dados de pesquisas de mercado, citados com fonte e data. Os números abaixo medem coisas diferentes e **não devem ser somados nem tratados como "participação de mercado"**.
+
+**Stack Overflow Developer Survey 2026.** A 16ª edição reuniu respostas de 169 países entre 23/06/2026 e 05/08/2026, com 30.903 respostas válidas; a pergunta sobre linguagens teve 14.099 respondentes [@so-2026-metodologia; @so-2026-linguagens]. O @tbl-so mostra o uso declarado.
+
+| Linguagem ou tecnologia | Uso em 2026 | Uso em 2025 |
+| --- | --- | --- |
+| JavaScript | 62,0% | 66,0% |
+| Java | 27,6% | 29,4% |
+| C# | 27,1% | 27,8% |
+| Rust | 18,0% | 14,9% |
+| Go | 16,5% | 16,4% |
+| Node.js (tecnologia web) | 46,4% | 48,7% |
+| ASP.NET Core (tecnologia web) | 19,9% | 19,7% |
+
+: Uso declarado na pesquisa do Stack Overflow {#tbl-so}
+
+Na mesma pesquisa, a parcela de usuários de Rust que dizem querer continuar a usá-lo é de 67,4%, a maior das comparadas, contra 50,0% para C#, 49,5% para Go e 38,5% para Java [@so-2026-linguagens]. A metodologia diz que a divulgação foi feita pelo Stack Overflow e por listas de e-mail de pessoas que aceitaram receber convites de pesquisa, o que é uma amostra de voluntários, e não aleatória [@so-2026-metodologia]; a página mostra também forte concentração demográfica (86% de homens, entre 21.149 respostas à pergunta correspondente). Os números dizem o que **essas pessoas** declaram.
+
+**TIOBE, dezembro de 2026.** O índice, atualizado uma vez por mês, coloca C# na 5ª posição, com 2,99% (queda de 4,27 pontos percentuais em um ano e, segundo o texto do índice, a primeira vez abaixo de 3% desde fevereiro de 2019); Java em 3º (9,39%); JavaScript em 6º; Rust em 9º (1,69%, a melhor posição de sua história) e Go em 13º (1,40%) [@tiobe-2026]. O índice se baseia em número de engenheiros qualificados, cursos e fornecedores e em buscas em motores, e a própria página diz que não é sobre qual linguagem é a melhor [@tiobe-2026].
+
+**GitHub Octoverse 2026.** O relatório, de 28/10/2026, diz que a ordem se manteve, com TypeScript em 1º lugar, Python em 2º e JavaScript em 3º, e que Rust dobrou o número de contribuidores, o maior crescimento percentual entre as principais; ele mede contribuidores e atribui a linguagem pela linguagem principal do repositório, e não mede uso em produção [@octoverse-2026]. O texto lido não dá a posição do C#. [VERIFICAR: a posição do C# e dos .NET no Octoverse 2026, e os números por linguagem da pesquisa de 2026 da JetBrains (a edição de 2025 foi lida, mas sem números legíveis por linguagem)]
+
+O quadro que sai das três fontes é cauteloso: o C# aparece estável na pesquisa do Stack Overflow (27,1%, quase empatado com o Java), em queda no TIOBE e sem posição confirmada no Octoverse; o Rust cresce nas três. São sinais de tendência, e não medidas de adoção.
+
+### O que é diferença de design e o que é diferença de ecossistema
+
+Para fechar a comparação com a regra do início, convém separar.
+
+**Diferenças de design** (documentadas nas seções anteriores): quando o código vira código nativo (JIT, antecipado ou os dois); como a memória é gerida (coletor geracional, coletor do Go, propriedade do Rust, ou o laço de eventos do Node, que evita o problema pela concorrência cooperativa); e como a compatibilidade é prometida (Go 1, *editions*, LTS).
+
+**Diferenças de ecossistema e de mercado:** o número de pacotes, de vagas, de empresas e de livros, que os dados acima só tocam de leve. A Microsoft, a Oracle, a Google, a OpenJS Foundation e a Rust Foundation têm lugares diferentes em cada história, e isso moldou o que cada plataforma priorizou. O capítulo 15 mostrou o ecossistema do .NET; o das demais plataformas não é detalhado aqui. [VERIFICAR: tamanho e crescimento dos gerenciadores de pacotes (NuGet, Maven Central, npm, crates.io e o módulo do Go) em fonte oficial; a página do npm recusou o acesso]
+
+### O que fica deste capítulo
+
+O .NET é, entre as plataformas comparadas, a que mais se parece com a JVM em design (a compilação antecipada, no .NET, é uma opção e não o padrão, ao contrário do Go e do Rust). Seu ciclo de versões é lento e previsível; sua governança é aberta com um papel especial para a Microsoft; e os números de mercado o mostram firme, mas sem crescer, num cenário em que o Rust ganha atenção. Quem escolhe uma plataforma deve fazer a pergunta pelo problema: tempo de partida, memória, equipe e bibliotecas pesam mais do que qualquer ranking.
 
 ## Exemplos
 
+### Exemplo 1: a janela de suporte em números
+
+O código completo está em `codigos-fontes/codigo/cap17-janelas-de-suporte-comparadas/`. O programa guarda a cadência e a janela de suporte de cada plataforma, lidas nas páginas oficiais do @tbl-ciclo, e calcula quantas versões da mesma linha ficam com suporte ao mesmo tempo. Com o SDK do .NET 10:
+
+```sh
+cd codigos-fontes/codigo/cap17-janelas-de-suporte-comparadas
+dotnet run
+```
+
+A saída tem seis linhas, de ".NET (LTS)" a "Rust", e termina com a frase "Maior janela: Java (LTS) (60 meses); menor: Rust (1,5 meses)." Para o .NET LTS, o resultado é 1,5 versão simultânea; para o Java LTS e o Node.js LTS, 2,5. Testado com o SDK 10.0.202 (C# 14). A comparação usa as metas da Microsoft para o Java; a de outro fornecedor daria outro número [@java-ms-openjdk-suporte; @java-adoptium-suporte].
+
+### Exemplo 2: qual critério pesa mais?
+
+Uma equipe precisa de um serviço de linha de comando que parta em milissegundos e seja distribuído como um único arquivo. Que critério do capítulo é decisivo e que opções ele coloca na mesa? Resposta: o critério 1 (como o código chega à máquina). Go e Rust entregam um binário nativo por padrão; o .NET (Native AOT) e a JVM (GraalVM Native Image) o fazem como opção, com as restrições de reflexão e de código dinâmico [@go-faq; @msl-native-aot; @graalvm-native-image].
+
+### Exemplo 3: ler um ranking
+
+O TIOBE diz que o C# caiu 4,27 pontos percentuais em um ano e a pesquisa do Stack Overflow mostra queda de 0,7 ponto no uso declarado (27,8% para 27,1%). Posso concluir que o .NET está em declínio? Resposta: não. As fontes medem coisas distintas (buscas e fornecedores, no TIOBE; respostas de voluntários, no Stack Overflow), e as duas tratam de linguagens, e não da plataforma [@tiobe-2026; @so-2026-linguagens].
+
 ## Resumo
 
+- A comparação usa critérios declarados (compilação, memória e concorrência, ciclo de versões, governança e mercado) e separa diferença de design de diferença de ecossistema; não declara vencedor.
+- Quanto à compilação, .NET e JVM adiam decisões para a execução e oferecem a compilação antecipada com restrições; Go e Rust compilam antecipadamente por padrão.
+- Quanto à memória, o .NET usa coletor geracional, o Go usa coletor de lixo (com o Green Tea como padrão desde o Go 1.26), o Rust usa propriedade verificada na compilação e o Node usa laço de eventos sem *threads*.
+- O ciclo do .NET (uma versão por ano, LTS de 3 anos e STS de 2) é mais lento que o do Java, do Go e do Rust; as políticas mudam, como a do Node a partir da versão 27.
+- Nas pesquisas de 2026, o C# tem 27,1% de uso no Stack Overflow, está em 5º no TIOBE (2,99%) e o Rust sobe nas três fontes; os números medem coisas diferentes e não se somam.
+- Parte dos dados da JVM e do Node não pôde ser lida em fonte oficial e está marcada.
+
 ## Exercícios
+
+1. Cite os cinco critérios de comparação do capítulo.
+2. Qual é a "hipótese de mundo fechado" do GraalVM Native Image e que limite equivalente o capítulo 14 apontou no .NET?
+3. Como o Rust gere a memória sem coletor de lixo?
+4. Que mudança de ciclo o Node anunciou para a versão 27?
+5. Quantos anos de suporte têm uma versão LTS e uma STS do .NET, segundo a política?
+6. Por que o capítulo não apresenta comparações de desempenho?
+7. Quem tem a palavra final sobre o projeto Node.js?
+8. O que mede o Octoverse e por que isso o torna diferente da pesquisa do Stack Overflow?
+9. Por que não se deve somar os percentuais do Stack Overflow e do TIOBE?
+10. Dê um exemplo de diferença de design e um de diferença de ecossistema.
+
+## Gabarito dos exercícios {.unnumbered}
+
+1. Como o código chega à máquina; memória e concorrência; ciclo de versões e compatibilidade; governança; mercado.
+2. Todo o código chamável em execução precisa ser conhecido na compilação, e reflexão e proxies exigem metadados [@graalvm-native-image]; no .NET, o Native AOT tem restrições semelhantes, descritas no capítulo 14 [@msl-native-aot].
+3. Cada valor tem um dono, só um por vez, e é descartado quando o dono sai do escopo; as regras são verificadas na compilação [@rust-livro-propriedade].
+4. O ciclo passa a ser anual a partir do Node 27 [@node-versoes].
+5. LTS: 3 anos; STS: 2 anos [@ms-politica-dotnet].
+6. Porque dependem de carga, versão e configuração, e nenhuma fonte lida os trouxe de forma comparável (ver a marcação de verificação no início do capítulo).
+7. O *Technical Steering Committee*, com mudanças da carta dependentes do conselho interprojetos da OpenJS Foundation [@node-governanca].
+8. Mede contribuidores e atribui a linguagem pela linguagem principal do repositório; o Stack Overflow mede o uso declarado por voluntários [@octoverse-2026; @so-2026-metodologia].
+9. Porque medem coisas diferentes: buscas e fornecedores no TIOBE, respostas de voluntários no Stack Overflow e contribuidores no Octoverse [@tiobe-2026; @so-2026-metodologia; @octoverse-2026].
+10. Design: compilação antecipada (Go) contra JIT (.NET e JVM); ecossistema: o número de pacotes e de vagas de cada plataforma.
