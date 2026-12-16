@@ -5,28 +5,27 @@
 Ao terminar este capítulo, você será capaz de:
 
 - Explicar o papel do CLR, da CIL e do JIT e como eles se encaixam
-- Descrever o ciclo do código-fonte até a execução, de forma correta e testada em exemplo
+- Descrever o caminho do código-fonte até a execução e observá-lo no programa do exemplo
 - Relacionar o CTS e o CLS com a interoperabilidade entre linguagens
 
 ## Conteúdo
 
 ### Por que começar pelo coração da plataforma
 
-A Parte I mostrou o que a palavra ".NET" quis dizer e de que mundo a plataforma saiu. A Parte II abre o capítulo mais técnico do livro, porque quase tudo o que vem depois (as versões, as bibliotecas, a abertura do código, o .NET moderno) pressupõe que se entenda o que acontece entre escrever um programa e vê-lo rodar. O comunicado da PDC de 2000, que o capítulo 3 citou, chamava o .NET Framework de "o coração" da plataforma, um ambiente de desenvolvimento e execução multilíngue [@ms-pdc-2000]. É esse coração que este capítulo abre.
+A Parte I mostrou o que a palavra ".NET" quis dizer e de que mundo a plataforma saiu. A Parte II abre com o capítulo mais técnico do livro, porque quase tudo o que vem depois (as versões, as bibliotecas, a abertura do código, o .NET moderno) pressupõe que se entenda o que acontece entre escrever um programa e vê-lo rodar. O comunicado da PDC de 2000, que o capítulo 3 citou, chamava o .NET Framework de "o coração" da plataforma, um ambiente de desenvolvimento e execução multilíngue [@ms-pdc-2000]. É esse coração que este capítulo abre.
 
 Uma observação de método. A descrição abaixo vem da documentação atual da Microsoft, que fala do .NET de hoje. Ela é boa fonte para a *ideia* da arquitetura, que foi mantida desde 2002, e má fonte para detalhes de implementação de cada época, que mudaram. Onde um detalhe é específico do .NET Framework ou do .NET moderno, o texto avisa.
 
 ### O ciclo completo, em quatro passos
 
-A documentação do processo de execução gerenciada resume o caminho em quatro passos: escolher um compilador que tenha como alvo o *runtime*; compilar o código-fonte para a *CIL* (*Common Intermediate Language*, linguagem intermediária comum) e gerar os metadados; compilar a CIL para código nativo em tempo de execução, por meio de um compilador JIT; e executar o código [@msl-execucao-gerenciada]. O @tbl-ciclo mostra a sequência.
+A documentação do processo de execução gerenciada resume o caminho em quatro passos: escolher um compilador que tenha como alvo o *runtime*; compilar o código-fonte para a *CIL* (*Common Intermediate Language*, linguagem intermediária comum) e gerar os metadados; compilar a CIL para código nativo em tempo de execução, por meio de um compilador JIT; e executar o código [@msl-execucao-gerenciada]. O @tbl-ciclo detalha a sequência em quatro passos, agora do ponto de vista do que o CLR recebe.
 
 | Passo | O que acontece | Produto |
 | --- | --- | --- |
-| 1 | O compilador de linguagem (C#, Visual Basic, F# e outros) traduz o código-fonte | CIL e metadados |
-| 2 | O compilador grava tudo num arquivo executável portável | Assembly |
-| 3 | O CLR carrega o assembly | Tipos conhecidos pelo *runtime* |
-| 4 | O compilador JIT traduz cada método, na primeira chamada | Código de máquina |
-| 5 | O código de máquina executa, com os serviços do CLR | Programa em execução |
+| 1 | O compilador de linguagem (C#, Visual Basic, F# e outros) traduz o código-fonte para CIL, gera os metadados e grava tudo num arquivo executável portável | CIL, metadados e assembly |
+| 2 | O CLR carrega o assembly | Tipos conhecidos pelo *runtime* |
+| 3 | O compilador JIT traduz cada método, na primeira chamada | Código de máquina |
+| 4 | O código de máquina executa, com os serviços do CLR | Programa em execução |
 
 : Do código-fonte à execução no .NET {#tbl-ciclo}
 
@@ -36,7 +35,7 @@ Cada etapa merece uma seção, mas vale fixar de antemão a ideia central: **o c
 
 O *CLR* (*Common Language Runtime*, ambiente comum de execução de linguagens) é, nas palavras da documentação, o ambiente que executa o código e oferece serviços que facilitam o desenvolvimento [@msl-clr]. O código escrito para ele é chamado de **código gerenciado** (*managed code*). Entre os benefícios que a documentação lista estão a integração entre linguagens, o tratamento de exceções entre linguagens, o suporte a versões e implantação, a depuração e a criação de perfil (*profiling*), além da coleta de lixo e das *threads* [@msl-clr].
 
-Um ponto da documentação merece destaque para este livro: a nota de que compiladores e ferramentas conseguem produzir saída que o CLR consome porque o sistema de tipos, o formato dos metadados e o ambiente de execução (o "sistema virtual de execução") são definidos por um padrão público, a especificação da CLI da ECMA [@msl-clr]. Esse é o elo com o capítulo 3, que registrou a ratificação da CLI em dezembro de 2001 [@ms-ecma-ratifica-2001], e com o capítulo 7, que trata do padrão. Para o leitor, a consequência é prática: o CLR é uma *implementação*; a CLI é a *especificação* em que ele se apoia.
+Um ponto da documentação merece destaque para este livro: a nota de que compiladores e ferramentas conseguem produzir saída que o CLR consome porque o sistema de tipos, o formato dos metadados e o ambiente de execução (o "sistema virtual de execução") são definidos por um padrão público, a especificação da *CLI* (*Common Language Infrastructure*, infraestrutura comum de linguagens), da Ecma [@msl-clr]. Esse é o elo com o capítulo 3, que registrou a ratificação da CLI em dezembro de 2001 [@ms-ecma-ratifica-2001], e com o capítulo 7, que trata do padrão. Para o leitor, a consequência é prática: o CLR é uma *implementação*; a CLI é a *especificação* em que ele se apoia.
 
 Outra nota sobre nomes, para não confundir com os capítulos seguintes. A documentação atual diz que o .NET Core e o .NET 5 em diante têm uma única versão de produto, sem uma versão separada do CLR; já no .NET Framework, o número da versão do produto não correspondia necessariamente ao do CLR que ele trazia [@msl-clr]. O capítulo 6 retoma essa correspondência no quadro de versões.
 
@@ -46,9 +45,9 @@ Quando o código gerenciado é compilado, o compilador o traduz para a CIL, desc
 
 O compilador gera também os **metadados**, que descrevem os tipos do código: a definição de cada tipo, as assinaturas dos membros, os membros que o código referencia e outros dados usados em tempo de execução [@msl-execucao-gerenciada]. A CIL e os metadados ficam num arquivo executável portável (*PE*, *portable executable*), baseado no formato PE/COFF já usado no Windows e estendido para isso [@msl-execucao-gerenciada]. Esse arquivo é o *assembly* que o capítulo 2 apresentou.
 
-A consequência mais importante é a que a documentação resume numa frase: a presença dos metadados junto da CIL permite que o código descreva a si mesmo, sem necessidade de bibliotecas de tipos nem de IDL [@msl-execucao-gerenciada]. Compare com o capítulo 2: no mundo COM, a descrição dos componentes ficava fora do binário, no registro e em arquivos separados, e era uma fonte conhecida de conflitos. No .NET, a descrição viaja dentro do arquivo.
+A consequência mais importante é a que a documentação resume numa frase: a presença dos metadados junto da CIL permite que o código descreva a si mesmo, sem necessidade de bibliotecas de tipos nem de IDL (*Interface Definition Language*, linguagem de definição de interfaces) [@msl-execucao-gerenciada]. Compare com o capítulo 2: no mundo COM, a descrição dos componentes ficava fora do binário, no registro e em arquivos separados, e era uma fonte conhecida de conflitos. No .NET, a descrição viaja dentro do arquivo.
 
-Uma nota de grafia. Textos de época e ferramentas antigas chamam essa linguagem de MSIL ou apenas IL; o livro usa CIL, a grafia da especificação e do glossário, e mantém MSIL só ao citar fontes antigas. [VERIFICAR: quando e por que o nome MSIL (*Microsoft Intermediate Language*) deu lugar a CIL na documentação, em fonte primária]
+Uma nota de grafia. Textos de época e ferramentas antigas chamam essa linguagem de MSIL ou apenas IL; o livro usa CIL, a grafia da especificação e do glossário, e mantém MSIL só ao citar fontes antigas. As fontes conferidas não dizem quando nem por que o nome MSIL deu lugar a CIL na documentação.
 
 ### Exemplo: ver os metadados e a CIL de verdade
 
@@ -65,7 +64,7 @@ public static class Calculadora
 }
 ```
 
-Com o SDK 10.0.202 e a compilação em modo *Release* (`dotnet run -c Release`), a saída do trecho é `CIL de Somar: 0203582A`. São quatro instruções de um byte cada: `02` carrega o argumento 0 (`ldarg.0`), `03` carrega o argumento 1 (`ldarg.1`), `58` soma (`add`) e `2A` retorna (`ret`). Em modo *Debug* o compilador acrescenta instruções para facilitar a depuração e os bytes mudam; por isso o projeto fixa a otimização ligada. [VERIFICAR: conferir os códigos de operação `02`, `03`, `58` e `2A` na tabela de instruções da ECMA-335, que o livro só consulta e não reproduz]
+Com o SDK 10.0.202 e a compilação em modo *Release* (`dotnet run -c Release`), a saída do trecho é `CIL de Somar: 0203582A`. São quatro instruções de um byte cada: `02` carrega o argumento 0 (`ldarg.0`), `03` carrega o argumento 1 (`ldarg.1`), `58` soma (`add`) e `2A` retorna (`ret`). Testamos o mesmo método em *Debug* e em *Release*, com e sem otimização, e a saída foi a mesma; o projeto fixa a otimização ligada por precaução. Os quatro códigos conferem com as páginas de referência dos campos `Ldarg_0`, `Ldarg_1`, `Add` e `Ret` da classe `OpCodes`, que listam `02`, `03`, `58` e `2A` com os formatos `ldarg.0`, `ldarg.1`, `add` e `ret` [@msl-api-opcodes].
 
 Perceba o que isso mostra. O mesmo arquivo que traz esses quatro bytes traz também o nome do tipo, o do método, o tipo de retorno e os dos parâmetros, e o programa os lê em tempo de execução sem nenhum arquivo auxiliar.
 
@@ -86,9 +85,9 @@ O @tbl-jit mostra a diferença entre a primeira chamada e as seguintes.
 
 : Primeira chamada e chamadas seguintes de um método {#tbl-jit}
 
-A alternativa da época era o **Ngen.exe**, que a documentação descreve como compilação antecipada: converte a CIL em código nativo antes da execução, assembly inteiro de cada vez, e guarda o resultado num cache de imagens nativas em disco [@msl-execucao-gerenciada]. A justificativa dada é que o código gerado pelo JIT fica preso ao processo que provocou a compilação e não pode ser compartilhado entre processos, enquanto o modo antecipado permite compartilhar o código gerado [@msl-execucao-gerenciada]. Essa tensão entre compilar na hora e compilar antes reaparece com força no capítulo 14, quando falarmos de compilação AOT e de JIT em camadas no .NET moderno. [VERIFICAR: a partir de qual versão do .NET Framework o Ngen.exe existe, em fonte primária; a documentação consultada o descreve, mas não data o seu surgimento]
+A alternativa da época era o **Ngen.exe**, que a documentação descreve como compilação antecipada: converte a CIL em código nativo antes da execução, assembly inteiro de cada vez, e guarda o resultado num cache de imagens nativas em disco [@msl-execucao-gerenciada]. A justificativa dada é que o código gerado pelo JIT fica preso ao processo que provocou a compilação e não pode ser compartilhado entre processos, enquanto o modo antecipado permite compartilhar o código gerado [@msl-execucao-gerenciada]. Essa tensão entre compilar na hora e compilar antes reaparece com força no capítulo 14, quando falarmos de compilação AOT e de JIT em camadas no .NET moderno. A documentação consultada não data o surgimento do Ngen.exe, e o livro não o data.
 
-Há um passo a mais, antes do código de máquina: a **verificação**. A documentação diz que, durante a compilação para código nativo, a CIL deve passar por um processo que examina a CIL e os metadados para determinar se o código é seguro quanto a tipos (*type safe*), isto é, se acessa só as posições de memória que pode acessar [@msl-execucao-gerenciada]. A segurança de tipos ajuda a isolar objetos uns dos outros e a proteger contra corrupção acidental ou maliciosa [@msl-execucao-gerenciada]. O texto ressalva que a política de segurança pode dispensar a verificação e que algumas linguagens, por projeto, não produzem código verificável [@msl-execucao-gerenciada]. Essa descrição vale para o modelo documentado do .NET Framework; o livro não afirma que a verificação funcione do mesmo modo no .NET moderno. [VERIFICAR: como a verificação de CIL e a segurança de acesso ao código mudaram do .NET Framework para o .NET moderno, na documentação atual]
+Há um passo a mais, antes do código de máquina: a **verificação**. A documentação diz que, durante a compilação para código nativo, a CIL deve passar por um processo que examina a CIL e os metadados para determinar se o código é seguro quanto a tipos (*type safe*), isto é, se acessa só as posições de memória que pode acessar [@msl-execucao-gerenciada]. A segurança de tipos ajuda a isolar objetos uns dos outros e a proteger contra corrupção acidental ou maliciosa [@msl-execucao-gerenciada]. O texto ressalva que a política de segurança pode dispensar a verificação e que algumas linguagens, por projeto, não produzem código verificável [@msl-execucao-gerenciada]. Essa descrição vale para o modelo documentado do .NET Framework; o livro não afirma que a verificação funcione do mesmo modo no .NET moderno. O livro não trata de como a verificação e a segurança de acesso ao código mudaram no .NET moderno.
 
 ### CTS e CLS: tipos e regras comuns
 
@@ -132,7 +131,7 @@ Os pontos principais, ainda segundo a documentação [@msl-gc-fundamentos]:
 
 O mesmo programa do exemplo mostra as gerações em ação: um objeto recém-criado informa `GC.GetGeneration(objeto)` igual a 0 e, depois de uma chamada a `GC.Collect()`, igual a 1. Na saída que obtivemos, com o SDK 10.0.202, foram "Geração antes da coleta: 0" e "Geração depois da coleta: 1". A documentação avisa que, em quase todos os casos, não é preciso chamar `GC.Collect`; o uso no exemplo é só para observar a promoção, e o livro não o recomenda em código de produção [@msl-gc-fundamentos].
 
-Detalhes do GC (modos de estação de trabalho e servidor, GC em segundo plano, ajustes de configuração) variam muito entre o .NET Framework e o .NET moderno. O capítulo 14 trata do GC atual; aqui interessa só a ideia de que a plataforma tomou para si uma tarefa que antes era do programador. [VERIFICAR: o que mudou no GC entre o .NET Framework 1.0 e o 4.8 (por exemplo, GC concorrente e em segundo plano), em notas de versão oficiais]
+Detalhes do GC (modos de estação de trabalho e servidor, GC em segundo plano, ajustes de configuração) variam muito entre o .NET Framework e o .NET moderno. O capítulo 14 trata do GC atual; aqui interessa só a ideia de que a plataforma tomou para si uma tarefa que antes era do programador. A documentação registra uma mudança: a coleta de lixo em segundo plano (*background garbage collection*) substitui a coleta concorrente a partir do .NET Framework 4 e, desde o 4.5, vale tanto para a estação de trabalho quanto para o servidor [@msl-gc-segundo-plano].
 
 ### Juntando as peças
 
@@ -170,7 +169,7 @@ A saída esperada tem a descrição do método (`Somar`, retorno `Int32`, parâm
 
 ### Exemplo 2: classificar tipos pelo CTS
 
-Classifique, como tipo de valor ou de referência: `int`, `string`, uma enumeração, uma classe qualquer. Resposta: `int` é estrutura (`Int32`), portanto tipo de valor; a enumeração é tipo de valor; a classe e o `string` são tipos de referência [@msl-cts]. [VERIFICAR: confirmar na documentação do .NET que `System.String` é uma classe, isto é, tipo de referência]
+Classifique, como tipo de valor ou de referência: `int`, `string`, uma enumeração, uma classe qualquer. Resposta: `int` é estrutura (`Int32`), portanto tipo de valor; a enumeração é tipo de valor; a classe e o `string` são tipos de referência [@msl-cts]. A página de referência da API declara `System.String` como `public sealed class`, isto é, uma classe e, portanto, um tipo de referência [@msl-api-string].
 
 ### Exemplo 3: o que o CLS exige
 
@@ -192,7 +191,7 @@ Por que a primeira chamada de um método costuma ser mais lenta que as seguintes
 
 ## Exercícios
 
-1. Cite os quatro passos do processo de execução gerenciada e diga em qual deles surgem os metadados.
+1. Cite os quatro passos do @tbl-ciclo e diga em qual deles surgem os metadados.
 2. O que significa dizer que um assembly é "autodescritivo", e que problema do capítulo 2 isso ajuda a resolver?
 3. Explique a diferença entre o CLR e a CLI.
 4. Descreva o que acontece na primeira e na segunda chamada de um método, segundo o modelo do JIT.
@@ -201,11 +200,11 @@ Por que a primeira chamada de um método costuma ser mais lenta que as seguintes
 7. Por que as regras do CLS não valem para a implementação privada de um componente?
 8. No exemplo do capítulo, o que mostra `GC.GetGeneration` antes e depois de `GC.Collect()`, e por que não se deve chamar `GC.Collect` em código comum?
 9. Altere o programa do exemplo para somar três números e compare os bytes de CIL gerados. O que mudou?
-10. Cite duas afirmações deste capítulo que dependem de verificação adicional e o tipo de fonte necessário.
+10. A saída de `Somar` muda entre os modos *Debug* e *Release* neste exemplo? Explique.
 
 ## Gabarito dos exercícios {.unnumbered}
 
-1. Escolher o compilador; compilar para CIL e gerar metadados (é aqui que surgem); compilar a CIL para código nativo; executar [@msl-execucao-gerenciada].
+1. O compilador traduz para CIL, gera os metadados (é aqui que surgem) e grava o assembly; o CLR carrega o assembly; o JIT compila cada método na primeira chamada; o código de máquina executa [@msl-execucao-gerenciada].
 2. O assembly traz os metadados junto da CIL e descreve a si mesmo, sem tipo de biblioteca nem IDL [@msl-execucao-gerenciada]. Ajuda com o problema de componentes cuja descrição ficava fora do binário (capítulo 2).
 3. O CLR é a implementação do ambiente de execução; a CLI é a especificação padronizada em que ele se apoia [@msl-clr].
 4. Na primeira, o *stub* passa o controle ao JIT, que gera o código nativo e faz o *stub* apontar para ele; na segunda, o código nativo é executado direto [@msl-execucao-gerenciada].
@@ -213,5 +212,5 @@ Por que a primeira chamada de um método costuma ser mais lenta que as seguintes
 6. CTS: regras de tipos compartilhadas entre as linguagens [@msl-cts]. CLS: subconjunto para interoperar [@msl-independencia-linguagem]. Exemplo: inteiros sem sinal, exceto `Byte`.
 7. Porque o CLS só trata do que é visível aos consumidores do componente, isto é, da interface pública [@msl-independencia-linguagem].
 8. Mostra a promoção de um objeto da geração 0 para a 1 depois de uma coleta. Em código comum o GC já decide o melhor momento da coleta, e a documentação diz que chamar `GC.Collect` raramente é necessário [@msl-gc-fundamentos].
-9. Resposta experimental: o corpo do método passa a ter mais uma carga de argumento e mais uma soma. Compare os bytes com a saída do programa.
-10. Por exemplo: a origem do nome MSIL e da troca para CIL (documentação histórica da Microsoft) e o que mudou no GC entre as versões do .NET Framework (notas de versão oficiais).
+9. Resposta experimental: com um terceiro parâmetro, o corpo ganha mais uma carga de argumento (`ldarg.2`) e mais uma soma (`add`). Compare os bytes com a saída do programa.
+10. Não: no teste com o SDK 10.0.202, as duas configurações, com e sem otimização, geraram os mesmos bytes, `0203582A`. O método tem uma só expressão e não declara variáveis locais.
