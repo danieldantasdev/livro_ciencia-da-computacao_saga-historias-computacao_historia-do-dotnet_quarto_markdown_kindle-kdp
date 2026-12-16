@@ -4,8 +4,9 @@ pre, code { font-family: monospace; font-size: 0.9em; }
 pre { white-space: pre-wrap; }
 figure img { max-width: 100%; height: auto; }
 table { border-collapse: collapse; }
-th, td { border: 1px solid #999; padding: 0.2em 0.4em; }
 table { width: 100%; }
-th, td { overflow-wrap: break-word; word-break: normal; vertical-align: top; }
-th { text-align: left; }
+th, td { border: 1px solid #B9A9E0; padding: 0.2em 0.4em; overflow-wrap: break-word; word-break: normal; vertical-align: top; }
+th { text-align: left; border-bottom: 2px solid #5B3BB0; }
 img { max-width: 100%; height: auto; }
+h1, h2, h3, h4 { color: #5B3BB0; font-family: serif; }
+a { color: #5B3BB0; }

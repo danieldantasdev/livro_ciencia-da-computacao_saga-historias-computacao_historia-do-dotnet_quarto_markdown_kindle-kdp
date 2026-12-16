@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 2560" width="1600" height="2560">
+<defs>
+<style>
+@font-face{font-family:"Source Serif 4";src:url(data:font/ttf;base64,@@FONTE_SERIF@@);font-weight:200 900}
+@font-face{font-family:"Inter";src:url(data:font/ttf;base64,@@FONTE_SANS@@);font-weight:100 900}
+.serif{font-family:"Source Serif 4",serif;font-weight:700;fill:#F4EFFF}
+.sans{font-family:"Inter",sans-serif;fill:#F4EFFF}
+</style>
+<linearGradient id="fundo" x1="0" y1="0" x2="0.35" y2="1"><stop offset="0" stop-color="#2B1660"/><stop offset="0.55" stop-color="#1A0F3D"/><stop offset="1" stop-color="#0F0826"/></linearGradient>
+<linearGradient id="acc" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="@@DESTAQUE_1@@"/><stop offset="1" stop-color="@@DESTAQUE_2@@"/></linearGradient>
+</defs>
+<title>@@TITULO_1@@ @@TITULO_2@@</title>
+<rect width="1600" height="2560" fill="url(#fundo)"/>
+<text x="800" y="150" text-anchor="middle" class="sans" style="font-size:36px;font-weight:500;letter-spacing:6px;fill:#B9A9E0">@@LINHA_TOPO@@</text>
+@@FORMA@@
+<line x1="150" y1="1500" x2="1450" y2="1500" stroke="@@DESTAQUE_1@@" stroke-width="3" opacity="0.7"/>
+<text x="150" y="1572" class="sans" style="font-size:44px;font-weight:600;letter-spacing:8px;fill:@@DESTAQUE_1@@">@@SAGA@@</text>
+<text x="1450" y="1572" text-anchor="end" class="sans" style="font-size:44px;font-weight:600;letter-spacing:8px;fill:@@DESTAQUE_1@@">@@VOLUME@@</text>
+<text x="150" y="1800" class="serif" style="font-size:230px">@@TITULO_1@@</text>
+<text x="150" y="2010" class="serif" style="font-size:230px">@@TITULO_2@@</text>
+<text x="150" y="2130" class="sans" style="font-size:78px;font-weight:400">@@APOIO@@</text>
+<text x="150" y="2400" class="sans" style="font-size:70px;font-weight:600;letter-spacing:6px">@@AUTOR@@</text>
+</svg>
