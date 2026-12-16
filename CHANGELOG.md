@@ -12,6 +12,7 @@ Cada versão corresponde a uma milestone `vX.Y.Z · Tema` e a uma release no Git
 
 ### Alterado
 
+- Glossário: ganham verbete ASP.NET Core, Current, Entity Framework, LINQ, Unity, .NET Compact Framework e WinRT, e a grafia da organização fica "Ecma" no texto do livro, com "ECMA" só nos textos de época e nos números dos padrões.
 - Texto: os capítulos 11, 13 e 14 passam a chamar a ferramenta de linha de comando de "`dotnet` CLI", e os capítulos 15, 17 e 18 e o apêndice B ganham o termo por extenso na primeira vez que usam LTS ou STS.
 - O autor do livro passa a ser Daniel Dantas nos metadados. O miolo ganha o roxo da saga nos títulos e nos links, no EPUB e no PDF, e nas linhas das tabelas, no EPUB.
 - EPUB e PDF: as tabelas de versões dos capítulos 11 e 13 passam a ter quatro colunas, com o tipo de suporte junto da versão; o EPUB usa tabelas de largura total com quebra de palavra; no PDF o código passa a quebrar linha em fonte menor, o cabeçalho de página fica só com o número e as tabelas quebram o texto das células, sem passar da margem.

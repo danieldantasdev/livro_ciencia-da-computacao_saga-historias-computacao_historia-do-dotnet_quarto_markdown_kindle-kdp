@@ -182,7 +182,7 @@ Por que a primeira chamada de um método costuma ser mais lenta que as seguintes
 ## Resumo
 
 - O caminho do código à execução tem quatro passos: compilar para CIL com metadados, carregar no CLR, compilar por JIT e executar.
-- O CLR é uma implementação; a CLI, padronizada pela ECMA, é a especificação em que ele se apoia.
+- O CLR é uma implementação; a CLI, padronizada pela Ecma, é a especificação em que ele se apoia.
 - O assembly traz a CIL e os metadados, e por isso descreve a si mesmo, sem bibliotecas de tipos separadas.
 - O JIT compila a CIL por método, na primeira chamada, e o Ngen.exe oferecia a compilação antecipada no .NET Framework.
 - O CTS define os tipos comuns (valor e referência, em cinco categorias); o CLS define o subconjunto público que qualquer linguagem consegue consumir.

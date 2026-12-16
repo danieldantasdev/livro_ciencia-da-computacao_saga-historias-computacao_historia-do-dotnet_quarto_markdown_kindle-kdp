@@ -125,7 +125,7 @@ Arquivo: `codigos-fontes/capitulos/06-versoes-1-a-4-8.qmd`. Escrita de 2027-02-1
 - Compatibilidade, instalação lado a lado e GAC (a verificar)
 - Fim do desenvolvimento ativo do .NET Framework
 
-### Capítulo 7: Padronização (ECMA/ISO) e a promessa de portabilidade (~14 páginas)
+### Capítulo 7: Padronização (Ecma/ISO) e a promessa de portabilidade (~14 páginas)
 
 Arquivo: `codigos-fontes/capitulos/07-padronizacao-e-portabilidade.qmd`. Escrita de 2027-02-22 a 2027-02-28.
 
