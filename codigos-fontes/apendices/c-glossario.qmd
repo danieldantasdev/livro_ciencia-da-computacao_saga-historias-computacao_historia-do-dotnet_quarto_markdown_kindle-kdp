@@ -2,7 +2,7 @@
 
 ## Objetivos
 
-Consolidar os termos do livro a partir de `documentacoes/glossario.md`, com a grafia adotada. Os termos estão em ordem alfabética; o texto de cada verbete diz o que o termo é e qual grafia o livro usa.
+Reunir os termos do livro, com a grafia adotada. Os termos estão em ordem alfabética; o texto de cada verbete diz o que o termo é e qual grafia o livro usa.
 
 ## Conteúdo
 
@@ -172,7 +172,7 @@ Consolidar os termos do livro a partir de `documentacoes/glossario.md`, com a gr
 :   O formato de compilação antecipada que guarda, no assembly, código nativo junto com o código intermediário, para reduzir o trabalho do JIT na partida; ainda depende do runtime. Grafia: ReadyToRun, ou R2R depois da primeira ocorrência.
 
 **Revisão de API**
-:   O processo do `dotnet/runtime` em que uma proposta de API passa pelo rótulo `api-suggestion` e pela revisão do grupo de design antes de qualquer PR. Grafia: revisão de API, com os rótulos em código.
+:   O processo do `dotnet/runtime` em que uma proposta de API passa pelo rótulo `api-suggestion` e pela revisão do grupo de design antes de qualquer solicitação de mudança. Grafia: revisão de API, com os rótulos em código.
 
 **Roslyn**
 :   A plataforma de compiladores de código aberto para C# e Visual Basic, que expõe o compilador por meio de APIs. Neste volume aparece como marco da abertura do .NET; o compilador é tema do volume 1. Grafia: Roslyn.
@@ -216,4 +216,4 @@ Consolidar os termos do livro a partir de `documentacoes/glossario.md`, com a gr
 ## Resumo
 
 - São 69 termos, na grafia que o livro adotou.
-- Um termo novo entra no glossário do repositório quando é fixado; este apêndice é a cópia consolidada dele para a leitura.
+- O livro usa cada termo com a grafia indicada no verbete.

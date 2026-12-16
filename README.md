@@ -24,7 +24,7 @@ Livro em português do Brasil, escrito em Quarto (Markdown) e publicado como e-b
 | IV. .NET moderno | 11 a 15 | v0.5.0 | escrita |
 | V. Pessoas, impacto e futuro | 16 a 18 e apêndices | v0.6.0 | escrita |
 
-Os pontos marcados com `[VERIFICAR]` no texto ainda dependem de conferência em fonte primária antes do envio ao KDP. O plano completo está no [ROADMAP](ROADMAP.md).
+Nenhum ponto `[VERIFICAR]` resta no texto: cada fato foi conferido em fonte lida, e o que não pôde ser confirmado aparece como lacuna declarada ao leitor. O plano completo está no [ROADMAP](ROADMAP.md).
 
 ## Fluxo de trabalho
 

@@ -2,18 +2,18 @@
 
 ## Objetivos
 
-Reunir, em tabelas simples e legíveis em tela pequena, os recursos e marcos de cada versão do runtime e do SDK, com data e fonte. As tabelas resumem os capítulos 6, 11, 12 e 13; o detalhe e as ressalvas de cada linha estão neles.
+Reunir, em tabelas simples e legíveis em tela pequena, os recursos e marcos de cada versão da plataforma, com data e fonte. As tabelas resumem os capítulos 6, 11, 12 e 13; o detalhe e as ressalvas de cada linha estão neles.
 
 ## Conteúdo
 
 ### .NET Framework (capítulo 6)
 
-A coluna CLR mostra a versão do ambiente de execução. A 1.1 fica sem data aqui porque o capítulo 6 a deixou como a verificar.
+A coluna CLR mostra a versão do ambiente de execução. A 1.1 fica sem data aqui porque nenhuma das fontes conferidas traz a data (capítulo 6).
 
-| Versão | Lançamento | CLR | Destaques |
+| Versão | Início do suporte | CLR | Destaques |
 | --- | --- | --- | --- |
 | 1.0 | 13/02/2002 | 1.0 | Primeira versão, com o Visual Studio .NET |
-| 1.1 | (a verificar) | 1.1 | Execução lado a lado, controles móveis do ASP.NET, IPv6 |
+| 1.1 | sem data conferida | 1.1 | Execução lado a lado, controles móveis do ASP.NET, IPv6 |
 | 2.0 | 17/02/2006 | 2.0 | Genéricos, edição durante a depuração, ClickOnce, 64 bits |
 | 3.0 | 21/11/2006 | 2.0 | WPF, WCF, WF e CardSpace |
 | 3.5 | 19/11/2007 | 2.0 | LINQ, árvores de expressão, AJAX no ASP.NET |
@@ -25,23 +25,25 @@ A coluna CLR mostra a versão do ambiente de execução. A 1.1 fica sem data aqu
 
 : Versões do .NET Framework {#tbl-apx-b1}
 
-Fontes: [@ms-ciclo-dotnet-framework; @msl-versoes-dependencias; @msl-novidades-framework]. A data da 3.5 é a que a tabela de ciclo de vida traz para o SP1 (capítulo 6). As versões intermediárias (4.5.1, 4.5.2, 4.6.1, 4.6.2, 4.7, 4.7.1 e 4.7.2) estão na tabela completa do capítulo 6.
+Fontes: [@ms-ciclo-dotnet-framework; @msl-versoes-dependencias; @msl-novidades-framework]. A data da 3.5 é a que a tabela de ciclo de vida traz para o SP1, e a coluna "Início do suporte" segue essa tabela (capítulo 6). As versões intermediárias (4.5.1, 4.5.2, 4.6.1, 4.6.2, 4.7, 4.7.1 e 4.7.2) estão na tabela completa do capítulo 6.
 
 ### .NET Core (capítulo 11)
 
-| Versão | Lançamento | Fim do suporte | Tipo | Destaques |
-| --- | --- | --- | --- | --- |
-| 1.0 | 27/06/2016 | 27/06/2019 | LTS | Runtime, bibliotecas, ASP.NET Core 1.0 e EF Core 1.0 |
-| 1.1 | 16/11/2016 | 27/06/2019 | Current | Mais distribuições Linux e melhorias no Kestrel |
-| 2.0 | 14/08/2017 | 01/10/2018 | Current | .NET Standard 2.0 |
-| 2.1 | 30/05/2018 | 21/08/2021 | LTS | `Span<T>`, ferramentas globais, ARM32 e Alpine |
-| 2.2 | 04/12/2018 | 23/12/2019 | Current | Eventos do runtime |
-| 3.0 | 23/09/2019 | 03/03/2020 | Current | Windows Forms e WPF, JSON novo |
-| 3.1 | 03/12/2019 | 13/12/2022 | LTS | Refinamentos do 3.0 |
+| Versão | Lançamento | Fim do suporte | Destaques |
+| --- | --- | --- | --- |
+| 1.0 (LTS) | 27/06/2016 | 27/06/2019 | Runtime, bibliotecas, ASP.NET Core 1.0 e EF Core 1.0 |
+| 1.1 (*Current*) | 16/11/2016 | 27/06/2019 | Mais distribuições Linux e melhorias no Kestrel |
+| 2.0 (*Current*) | 14/08/2017 | 01/10/2018 | .NET Standard 2.0 |
+| 2.1 (LTS) | 30/05/2018 | 21/08/2021 | `Span<T>`, ferramentas globais, ARM32 e Alpine |
+| 2.2 (*Current*) | 04/12/2018 | 23/12/2019 | Eventos do runtime |
+| 3.0 (*Current*) | 23/09/2019 | 03/03/2020 | Windows Forms e WPF, JSON novo |
+| 3.1 (LTS) | 03/12/2019 | 13/12/2022 | Refinamentos do 3.0 |
 
 : Versões do .NET Core {#tbl-apx-b2}
 
-Fontes: [@dotnet-core-indice-versoes; @dotnet-core-1-1-2016; @dotnet-core-2-0-2017; @dotnet-core-2-1-2018; @dotnet-core-2-2-2018; @dotnet-core-3-0-2019; @dotnet-core-3-1-2019].
+*Current* é o nome que a política da época dava ao que hoje se chama STS; a 1.1 aparece assim segundo o anúncio (capítulo 11).
+
+Fontes: [@dotnet-core-indice-versoes; @msl-fim-suporte-2022; @dotnet-core-1-1-2016; @dotnet-core-2-0-2017; @dotnet-core-2-1-2018; @dotnet-core-2-2-2018; @dotnet-core-3-0-2019; @dotnet-core-3-1-2019].
 
 ### .NET Standard (capítulo 12)
 
@@ -59,19 +61,19 @@ Fontes: [@msl-net-standard; @dotnet-standard-2-0-2017; @dotnet-standard-futuro-2
 
 ### .NET 5 em diante (capítulos 12 e 13)
 
-| Versão | Lançamento | Tipo | Fim do suporte | Destaques |
-| --- | --- | --- | --- | --- |
-| .NET 5 | 10/11/2020 | STS | 10/05/2022 | Unificação do .NET Core e do Mono; C# 9 |
-| .NET 6 | 08/11/2021 | LTS | 12/11/2024 | Plataforma unificada; C# 10; Hot Reload; APIs mínimas |
-| .NET 7 | 08/11/2022 | STS | 14/05/2024 | C# 11; .NET MAUI incluído |
-| .NET 8 | 14/11/2023 | LTS | 10/11/2026 | PGO dinâmico por padrão; Native AOT; Aspire; Blazor de pilha completa |
-| .NET 9 | 12/11/2024 | STS | 10/11/2026 | GC de servidor adaptativo; exceções mais rápidas |
-| .NET 10 | 11/11/2025 | LTS | nov. de 2028 | C# 14; JIT com melhor inlining e devirtualização |
-| .NET 11 | 10/11/2026 | STS | 14/11/2028 | C# 15 (tipos de união); MAUI com CoreCLR por padrão |
+| Versão | Lançamento | Fim do suporte | Destaques |
+| --- | --- | --- | --- |
+| .NET 5 (STS) | 10/11/2020 | 10/05/2022 | Primeira etapa da unificação (repositório único, com parte do Mono); C# 9 |
+| .NET 6 (LTS) | 08/11/2021 | 12/11/2024 | Plataforma unificada; C# 10; Hot Reload; APIs mínimas |
+| .NET 7 (STS) | 08/11/2022 | 14/05/2024 | C# 11; .NET MAUI incluído |
+| .NET 8 (LTS) | 14/11/2023 | 10/11/2026 | PGO dinâmico por padrão; Native AOT; Aspire; Blazor de pilha completa |
+| .NET 9 (STS) | 12/11/2024 | 10/11/2026 | GC de servidor adaptativo; exceções mais rápidas |
+| .NET 10 (LTS) | 11/11/2025 | 14/11/2028 | C# 14; JIT com melhor *inlining* e devirtualização |
+| .NET 11 (STS) | 10/11/2026 | 14/11/2028 | C# 15 (tipos de união); MAUI com CoreCLR por padrão |
 
 : Versões do .NET 5 ao .NET 11 {#tbl-apx-b4}
 
-Fontes: [@dotnet-5-0-2020; @dotnet-6-2021; @dotnet-7-2022; @dotnet-8-2023; @dotnet-9-2024; @dotnet-10-2025; @dotnet-11-2026; @dotnet-core-indice-versoes; @ms-politica-dotnet]. A duração do suporte das versões STS mudou de 18 para 24 meses em 2025 (capítulo 13) [@dotnet-sts-24-meses-2025]. Para a situação de hoje, consulte a política de suporte oficial, e não esta tabela.
+Fontes: [@dotnet-5-0-2020; @msl-fim-suporte-2022; @dotnet-6-2021; @dotnet-7-2022; @dotnet-8-2023; @dotnet-9-2024; @dotnet-10-2025; @dotnet-11-2026; @dotnet-core-indice-versoes; @ms-politica-dotnet]. A duração do suporte das versões STS mudou de 18 para 24 meses em 2025 (capítulo 13) [@dotnet-sts-24-meses-2025]. Para a situação de hoje, consulte a política de suporte oficial, e não esta tabela.
 
 ### Marcos do runtime e do SDK por assunto
 
@@ -82,7 +84,7 @@ Fontes: [@dotnet-5-0-2020; @dotnet-6-2021; @dotnet-7-2022; @dotnet-8-2023; @dotn
 | Native AOT | Aparece no .NET 7, com foco em aplicativos de console; amplia plataformas e reduz tamanhos no .NET 8 | 14 |
 | Blazor | Prévia em 2018; modos de renderização por componente no .NET 8 | 15 |
 | Aspire | Prévia em 14/11/2023; disponibilidade geral em 21/05/2024 | 15 |
-| SDK e `dotnet` CLI | A `dotnet` CLI chega com o .NET Core (RC2, 2016); o SDK, o NuGet e a CLI são descritos no capítulo 14 | 11 e 14 |
+| `dotnet` CLI | Chega com o .NET Core (RC2, maio de 2016) | 11 e 14 |
 
 : Marcos por assunto {#tbl-apx-b5}
 

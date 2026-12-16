@@ -8,7 +8,7 @@ Reunir, em uma só linha do tempo, os marcos da plataforma contados nos capítul
 
 ### Como ler
 
-As tabelas seguem a ordem do tempo, divididas por período. A coluna "Cap." indica o capítulo. Datas aproximadas aparecem como o capítulo as escreveu (mês ou ano). Onde o capítulo marcou uma data como a verificar, o apêndice não a repete.
+As tabelas são divididas por período. Os blocos se sobrepõem; dentro de cada um, as linhas seguem a ordem do tempo. A coluna "Cap." indica o capítulo. Datas aproximadas aparecem como o capítulo as escreveu (mês ou ano). Quando o capítulo diz que uma data não foi conferida, o apêndice não a repete.
 
 ### Antes do .NET (1991 a 2001)
 
@@ -18,7 +18,7 @@ As tabelas seguem a ordem do tempo, divididas por período. A coluna "Cap." indi
 | 26/02/1992 | Apresentação do C/C++ 7.0, com as MFC 1.0 | 2 | [@ms-blog-mfc-25-anos] |
 | 22/06/2000 | A Microsoft apresenta a plataforma ".NET" | 3 | [@ms-visao-net-2000] |
 | 26/06/2000 | Anúncio da linguagem C# | 3 | [@ms-csharp-2000] |
-| 13/11/2000 | Beta 1 do Visual Studio.NET; C# e CLI submetidos à ECMA | 3 | [@ms-beta1-ecma-2000] |
+| 13/11/2000 | Beta 1 do Visual Studio .NET; anúncio da submissão de C# e da CLI à ECMA | 3 | [@ms-beta1-ecma-2000] |
 | 23/01/2001 | Acordo que encerra o processo da Sun contra a Microsoft | 2 | [@ms-acordo-sun-2001] |
 | 30/06/2001 | Anúncio do projeto Mono | 8 | [@mono-historia] |
 | 13/12/2001 | A ECMA ratifica os padrões de C# e da CLI | 3 e 7 | [@ms-ecma-ratifica-2001] |
@@ -60,13 +60,13 @@ As tabelas seguem a ordem do tempo, divididas por período. A coluna "Cap." indi
 | --- | --- | --- | --- |
 | 11/07/2017 | Fim do suporte ao Windows Phone 8.1 | 9 | [@msl-wp81-fim] |
 | 14/08/2017 | .NET Core 2.0 e .NET Standard 2.0 | 11 e 12 | [@dotnet-core-2-0-2017; @dotnet-standard-2-0-2017] |
-| 06/05/2019 | Anúncio de que o próximo .NET será o .NET 5 | 12 | [@dotnet-core-futuro-2019] |
+| 06/05/2019 | Anúncio de que o próximo .NET será o .NET 5 | 12 | [@dotnet-5-intro-2019; @dotnet-core-futuro-2019] |
 | 23/09/2019 | .NET Core 3.0, com Windows Forms e WPF | 11 | [@dotnet-core-3-0-2019] |
 | 10/12/2019 | Fim do suporte ao Windows 10 Mobile | 9 | [@msl-win10-mobile-fim] |
 | 16/09/2020 | Decisão de não lançar nova versão do .NET Standard | 12 | [@dotnet-standard-futuro-2020] |
 | 10/11/2020 | .NET 5.0 | 12 | [@dotnet-5-0-2020] |
 | 12/10/2021 | Fim do suporte ao Silverlight | 9 | [@msl-silverlight-fim] |
-| 20/10/2021 | A Microsoft anuncia que o Hot Reload do `dotnet watch` ficará só no Visual Studio; a decisão é revertida em 23/10/2021 | 16 | [@lyalin-hot-reload-2021; @hunter-hot-reload-cli-2021] |
+| 20/10/2021 | *Hot Reload* só no Visual Studio (anúncio); decisão revertida em 23/10/2021 | 16 | [@lyalin-hot-reload-2021; @hunter-hot-reload-cli-2021] |
 | 08/11/2021 | .NET 6 | 13 | [@dotnet-6-2021] |
 | 23/05/2022 | .NET MAUI | 15 | [@maui-2022] |
 | 14/11/2023 | .NET 8 | 13 | [@dotnet-8-2023] |
@@ -82,4 +82,4 @@ As tabelas seguem a ordem do tempo, divididas por período. A coluna "Cap." indi
 
 - A linha do tempo cobre de 1991 (Visual Basic) a 2026 (.NET 11), em quatro blocos.
 - Toda data tem capítulo e fonte; o contexto fica no capítulo.
-- Datas marcadas como a verificar nos capítulos ficaram de fora.
+- Datas que os capítulos declaram sem conferência ficaram de fora.

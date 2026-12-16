@@ -24,12 +24,12 @@ O @tbl-versoes-dotnet reúne as versões do .NET 6 ao .NET 10, com o .NET 11 por
 | .NET 7 | 08/11/2022 | STS | 14/05/2024 | C# 11; .NET MAUI incluído; desempenho em ARM64 |
 | .NET 8 | 14/11/2023 | LTS | 10/11/2026 | PGO dinâmico por padrão; Native AOT; Aspire; Blazor de pilha completa; C# 12 |
 | .NET 9 | 12/11/2024 | STS | 10/11/2026 | GC de servidor adaptativo; exceções mais rápidas; Aspire 9 |
-| .NET 10 | 11/11/2025 | LTS | nov. de 2028 | C# 14; JIT com melhor inlining e devirtualização; AVX10.2 |
-| .NET 11 | 10/11/2026 | STS | nov. de 2028 | C# 15 (tipos de união); MAUI com CoreCLR por padrão |
+| .NET 10 | 11/11/2025 | LTS | 14/11/2028 | C# 14; JIT com melhor inlining e devirtualização; AVX10.2 |
+| .NET 11 | 10/11/2026 | STS | 14/11/2028 | C# 15 (tipos de união); MAUI com CoreCLR por padrão |
 
 : Versões do .NET 6 ao .NET 11 {#tbl-versoes-dotnet}
 
-Fontes: [@dotnet-6-2021; @dotnet-7-2022; @dotnet-8-2023; @dotnet-9-2024; @dotnet-10-2025; @dotnet-11-2026; @dotnet-core-indice-versoes]. A sigla LTS, de suporte de longo prazo, e a STS, de suporte de prazo padrão, são explicadas a seguir. O índice de versões do `dotnet/core` registra o fim do suporte do .NET 10 em 14/11/2028, o anúncio de lançamento fala em 10/11/2028 e a página de política diz só novembro de 2028; por isso a tabela traz o mês. O índice lista a versão 9.0.0 em 03/12/2024, e o anúncio de lançamento no blog é de 12/11/2024; o livro usa a data do blog.
+Fontes: [@dotnet-6-2021; @dotnet-7-2022; @dotnet-8-2023; @dotnet-9-2024; @dotnet-10-2025; @dotnet-11-2026; @dotnet-core-indice-versoes]. A sigla LTS, de suporte de longo prazo, e a STS, de suporte de prazo padrão, são explicadas a seguir. O índice de versões do `dotnet/core` e a página de política registram o fim do suporte do .NET 10 e do .NET 11 em 14/11/2028, e o livro usa essa data; o anúncio de lançamento do .NET 10 fala em 10/11/2028. O índice lista a versão 9.0.0 em 03/12/2024, e o anúncio de lançamento no blog é de 12/11/2024; o livro usa a data do blog.
 
 ### O ciclo anual
 
@@ -106,7 +106,7 @@ Um serviço interno é atualizado todos os meses e a equipe não se incomoda de 
 
 - O .NET passou a lançar uma versão por novembro desde o .NET 6 (08/11/2021), cumprindo a promessa de 2019; o .NET 11 saiu em 10/11/2026.
 - As versões pares são LTS (mínimo de três anos de suporte); as ímpares são STS, com 18 meses até o .NET 8 e 24 meses desde o .NET 9, por decisão anunciada em 16/09/2025.
-- O .NET 8 (LTS) e o .NET 9 (STS) terminaram o suporte no mesmo dia, 10/11/2026; o .NET 10 (LTS) e o .NET 11 (STS) têm suporte até novembro de 2028.
+- O .NET 8 (LTS) e o .NET 9 (STS) terminaram o suporte no mesmo dia, 10/11/2026; o .NET 10 (LTS) e o .NET 11 (STS) têm suporte até 14/11/2028.
 - Marcos: plataforma unificada e *Hot Reload* (6); MAUI incluído (7); PGO dinâmico por padrão, Native AOT e Aspire (8); GC de servidor adaptativo (9); JIT e AVX10.2 (10).
 - As postagens anuais de desempenho de Stephen Toub documentam as melhorias por versão; os números são da própria Microsoft.
 - Quem atualiza com regularidade pode usar a versão mais recente; quem precisa de estabilidade deve preferir uma LTS; o SDK mais recente serve a todas.
