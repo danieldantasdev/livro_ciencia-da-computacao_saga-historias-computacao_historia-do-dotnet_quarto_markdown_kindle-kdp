@@ -1,4 +1,4 @@
-# Padronização (ECMA/ISO) e a promessa de portabilidade {#sec-padronizacao-e-portabilidade}
+# Padronização (Ecma/ISO) e a promessa de portabilidade {#sec-padronizacao-e-portabilidade}
 
 ## Objetivos
 

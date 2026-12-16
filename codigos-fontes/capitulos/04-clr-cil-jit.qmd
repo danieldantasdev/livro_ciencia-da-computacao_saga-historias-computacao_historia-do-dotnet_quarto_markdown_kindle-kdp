@@ -95,7 +95,7 @@ Se várias linguagens compilam para a mesma CIL, elas precisam concordar sobre o
 
 O CTS divide todos os tipos em dois grupos: **tipos de valor** (*value types*), em que a variável recebe uma cópia nova do valor a cada atribuição, e **tipos de referência** (*reference types*), em que a variável aponta para o objeto original e nenhuma cópia é feita [@msl-cts]. Em cima disso, ele reconhece cinco categorias: classes, estruturas, enumerações, interfaces e delegados [@msl-cts]. Dois detalhes que ajudam a entender C# e Visual Basic: os tipos primitivos como `Int32` e `Boolean` são definidos como estruturas, e uma classe herda de uma única classe base, embora possa implementar várias interfaces [@msl-cts].
 
-O **CLS** (*Common Language Specification*, especificação comum de linguagens) é um passo além. A documentação explica que, para interagir plenamente com objetos escritos em qualquer linguagem, um objeto deve expor aos chamadores apenas os recursos comuns a todas elas, e que esse conjunto comum é definido pelo CLS, um conjunto de regras que se aplica a assemblies gerados [@msl-independencia-linguagem]. O CLS está definido na Partição I, cláusulas 7 a 11, da ECMA-335 [@msl-independencia-linguagem]. Um detalhe prático decisivo: as regras do CLS valem só para a interface pública de um componente, não para a sua implementação privada [@msl-independencia-linguagem].
+O **CLS** (*Common Language Specification*, especificação comum de linguagens) é um passo além. A documentação explica que, para interagir plenamente com objetos escritos em qualquer linguagem, um objeto deve expor aos chamadores apenas os recursos comuns a todas elas, e que esse conjunto comum é definido pelo CLS, um conjunto de regras que se aplica a assemblies gerados [@msl-independencia-linguagem]. O CLS está definido na Partição I, cláusulas 7 a 11, do ECMA-335 [@msl-independencia-linguagem]. Um detalhe prático decisivo: as regras do CLS valem só para a interface pública de um componente, não para a sua implementação privada [@msl-independencia-linguagem].
 
 A relação entre os dois cabe numa frase: o **CTS** diz o que o *runtime* consegue representar; o **CLS** diz o que uma biblioteca deve usar na sua parte pública se quiser ser consumida por qualquer linguagem. Nem tudo que o CTS permite está no CLS. A própria documentação dá o exemplo: inteiros sem sinal, exceto `Byte`, não são compatíveis com o CLS [@msl-independencia-linguagem].
 
@@ -182,7 +182,7 @@ Por que a primeira chamada de um método costuma ser mais lenta que as seguintes
 ## Resumo
 
 - O caminho do código à execução tem quatro passos: compilar para CIL com metadados, carregar no CLR, compilar por JIT e executar.
-- O CLR é uma implementação; a CLI, padronizada pela ECMA, é a especificação em que ele se apoia.
+- O CLR é uma implementação; a CLI, padronizada pela Ecma, é a especificação em que ele se apoia.
 - O assembly traz a CIL e os metadados, e por isso descreve a si mesmo, sem bibliotecas de tipos separadas.
 - O JIT compila a CIL por método, na primeira chamada, e o Ngen.exe oferecia a compilação antecipada no .NET Framework.
 - O CTS define os tipos comuns (valor e referência, em cinco categorias); o CLS define o subconjunto público que qualquer linguagem consegue consumir.

@@ -52,7 +52,7 @@ Lista de fontes a conferir. Nenhuma entrada vai para o `codigos-fontes/referenci
 - Blog do .NET
 - Documentação de ciclo de vida de produto da Microsoft
 
-### Capítulo 7: Padronização (ECMA/ISO) e a promessa de portabilidade
+### Capítulo 7: Padronização (Ecma/ISO) e a promessa de portabilidade
 
 - ECMA-334 e ECMA-335 (apenas consulta e citação)
 - Documentação de promessas de patente da Microsoft (a localizar)
