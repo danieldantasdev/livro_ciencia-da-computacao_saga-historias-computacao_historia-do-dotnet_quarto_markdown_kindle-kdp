@@ -6,6 +6,11 @@ Cada versão corresponde a uma milestone `vX.Y.Z · Tema` e a uma release no Git
 
 ## [Não lançado]
 
+### Alterado
+
+- Capítulo 16: resolvidos os nove pontos marcados para verificação. Entram os cargos de Guthrie, Hejlsberg, Fowler, Edwards, Lander e Landwerth, a primeira edição do .NET Conf, o início do programa MVP e a INETA, a cobertura de imprensa do Hot Reload, o *Technical Steering Group* de 2016, a diretoria e as atas de 2026 da .NET Foundation, os casos do SponsorLink, do MassTransit e do IdentityServer e os limites do Octoverse 2026. Onde nenhuma fonte pública acessível existe, o texto declara a lacuna.
+- Vinte e oito entradas novas no `referencias.bib` para o capítulo 16.
+
 ## [0.6.0] · Parte V e revisão geral - 2026-12-15
 
 ### Adicionado
