@@ -6,6 +6,8 @@ Cada versão corresponde a uma milestone `vX.Y.Z · Tema` e a uma release no Git
 
 ## [Não lançado]
 
+## [0.6.0] · Parte V e revisão geral - 2026-12-15
+
 ### Adicionado
 
 - Capítulo 16 escrito (Pessoas e cultura: da Microsoft fechada à comunidade): a regra de só registrar o papel que a fonte dá a cada pessoa, o quadro de pessoas e papéis documentados, o .NET Conf, os grupos locais e os *Community Standups*, o caso do Hot Reload no `dotnet watch` (outubro de 2021), o fluxo de contribuição e a revisão de API no `dotnet/runtime`, a governança e os estatutos da .NET Foundation, a sustentabilidade de mantenedores (Fluent Assertions, AutoMapper, MediatR e Moq) e a declaração da Fundação de 19/08/2026, exemplos, resumo, exercícios e gabarito.
