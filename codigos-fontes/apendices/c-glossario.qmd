@@ -67,13 +67,13 @@ Reunir os termos do livro, com a grafia adotada. Os termos estão em ordem alfab
 :   *Managed code*: o código escrito com um compilador que tem o CLR como alvo e que recebe os serviços do ambiente de execução (coleta de lixo, verificação, integração entre linguagens). Grafia: código gerenciado.
 
 **Current**
-:   O nome que a política de ciclo de vida da época dava às versões do .NET Core de vida curta; hoje equivale ao suporte de prazo padrão (STS) (capítulos 11 e 13). Grafia: *Current*, em itálico, ao citar a política da época.
+:   O nome que a política de ciclo de vida da época dava às versões do .NET Core de vida curta; neste livro equivale ao suporte de prazo padrão (STS) (capítulos 11 e 13). Grafia: *Current*, em itálico, ao citar a política da época.
 
 **DLL**
 :   *Dynamic link library* (biblioteca de vínculo dinâmico): arquivo de código compartilhado entre programas no Windows. Grafia: DLL. Um assembly do .NET pode ter a extensão `.dll`, mas não é uma DLL do Win32 (o capítulo 2 explica a diferença).
 
-**ECMA**
-:   A organização internacional de padrões (*Ecma International*) que ratificou os padrões de C# (ECMA-334) e da CLI (ECMA-335). Grafia: ECMA nos textos de época (2000 e 2001); Ecma na documentação atual e no texto do livro; ECMA-334 e ECMA-335 são os números dos padrões e não mudam.
+**Ecma**
+:   A organização internacional de padrões (*Ecma International*) que ratificou os padrões de C# (ECMA-334) e da CLI (ECMA-335). Grafia: Ecma, em todo texto do livro; ECMA só nos números dos padrões (ECMA-334, ECMA-335) e no título de documento citado, e os números levam artigo masculino ("o ECMA-335").
 
 **Edition (Rust)**
 :   O mecanismo do Rust em que cada projeto escolhe uma edição (2015, 2018, 2021, 2024) e projetos de edições diferentes funcionam juntos. Grafia: *edition* em itálico na primeira ocorrência; depois, "edição" do Rust.
@@ -82,7 +82,7 @@ Reunir os termos do livro, com a grafia adotada. Os termos estão em ordem alfab
 :   *Entity Framework Core*: o mapeador objeto-relacional (ORM) do .NET, lançado em 27/06/2016 sobre uma base de código nova, em paralelo ao EF6. Grafia: EF Core, com "Entity Framework Core" na primeira ocorrência.
 
 **Entity Framework**
-:   O mapeador objeto-relacional do .NET Framework, apresentado na documentação como o *ADO.NET Entity Framework*, em que a aplicação trabalha contra um modelo conceitual em vez do modelo de armazenamento (capítulo 5); o EF Core é a versão posterior, sobre uma base de código nova (capítulo 15). Grafia: Entity Framework.
+:   O mapeador objeto-relacional (*object-relational mapper*, ORM) do .NET Framework: permite consultar e gravar um banco de dados com objetos e consultas LINQ, em vez de escrever o SQL à mão (capítulo 15). A documentação o apresenta como o *ADO.NET Entity Framework*, em que a aplicação trabalha contra um modelo conceitual (capítulo 5); o EF Core é a versão posterior, sobre uma base de código nova (capítulo 15). Grafia: Entity Framework.
 
 **Execução lado a lado**
 :   *Side-by-side execution*: a capacidade de guardar e executar várias versões de uma aplicação, de um componente ou do runtime no mesmo computador. Grafia: execução lado a lado.
@@ -109,7 +109,7 @@ Reunir os termos do livro, com a grafia adotada. Os termos estão em ordem alfab
 :   O servidor HTTP multiplataforma do ASP.NET Core, hospedado no próprio processo da aplicação. Grafia: Kestrel.
 
 **LINQ**
-:   Recurso do .NET Framework 3.5 que, em essência, é um recurso da linguagem C# em conjunto com a biblioteca (capítulo 6). Grafia: LINQ.
+:   Recurso de consulta do .NET Framework 3.5 que, em essência, une a linguagem C# e a biblioteca (capítulo 6); permite consultar um banco de dados com objetos em vez de escrever o SQL à mão, como no Entity Framework (capítulo 15). Grafia: LINQ.
 
 **LTS**
 :   *Long-term support* (suporte de longo prazo): categoria de versão que recebe suporte por mais tempo que as demais. Os prazos de cada versão são tratados no capítulo 13, com fonte. Grafia: LTS.
@@ -142,7 +142,7 @@ Reunir os termos do livro, com a grafia adotada. Os termos estão em ordem alfab
 :   A plataforma, a partir da versão 5; no texto, o número da versão distingue o sentido (".NET 10"). Sem número, o contexto ou o capítulo 1 dizem se é a marca, a plataforma ou a implementação. Grafia: .NET, com o ponto.
 
 **.NET Compact Framework**
-:   A implementação reduzida e independente de processador do .NET para dispositivos, anunciada na PDC de 2000 (capítulo 3); os aplicativos do Windows Phone usavam os serviços dela (capítulo 9). Grafia: .NET Compact Framework.
+:   A implementação reduzida e independente de processador do .NET para dispositivos, anunciada na PDC de 2000 (capítulo 3); os aplicativos do Windows Phone 7 só podiam usar os serviços expostos pela plataforma e por ela (capítulo 9). Grafia: .NET Compact Framework.
 
 **.NET Core**
 :   A implementação multiplataforma e de código aberto das versões 1.0 a 3.1, antes da unificação sob o nome ".NET". Grafia: .NET Core.
@@ -205,7 +205,7 @@ Reunir os termos do livro, com a grafia adotada. Os termos estão em ordem alfab
 :   *Standard-term support* (suporte de prazo padrão): categoria das versões de numeração ímpar do .NET, com dois anos de suporte na política atual; antes chamada de *Current*. Grafia: STS.
 
 **Unity**
-:   A engine de jogos cujos *scripting backends* tratam o JIT como disponível só em parte das plataformas e exigem a compilação AOT no iOS e na maioria dos consoles (capítulo 8); entrou em 2016 no grupo de direção da .NET Foundation, com a Red Hat e a JetBrains (capítulo 10). Grafia: Unity.
+:   A engine de jogos cuja documentação descreve os *scripting back ends* ("motores de execução de scripts"): o JIT está disponível só em parte das plataformas, e a compilação AOT é exigida no iOS e na maioria dos consoles (capítulo 8). Entrou em 2016 no grupo técnico (*Technical Steering Group*) da .NET Foundation, com a Red Hat e a JetBrains (capítulo 10). Grafia: Unity.
 
 **UWP**
 :   *Universal Windows Platform* (Plataforma Universal do Windows): a plataforma de aplicações introduzida com o Windows 10, com APIs de núcleo comuns a todos os dispositivos Windows; suportada, mas fora de desenvolvimento ativo. Grafia: UWP, com a expansão em itálico na primeira ocorrência.
@@ -223,7 +223,7 @@ Reunir os termos do livro, com a grafia adotada. Os termos estão em ordem alfab
 :   A estrutura de interface de área de trabalho do .NET Framework, baseada em formulários, controles e eventos. Grafia: Windows Forms; WinForms, em forma abreviada, depois da primeira ocorrência.
 
 **WinRT**
-:   *Windows Runtime*: a superfície de API do Windows apresentada em 2012 para criar aplicações da Windows Store no Windows 8, com suporte igual a várias linguagens (C# e Visual Basic, JavaScript e C++) (capítulo 9). Grafia: WinRT.
+:   *Windows Runtime*: a superfície de API do Windows apresentada em 2012 para criar aplicações da Windows Store no Windows 8, com suporte equivalente a várias linguagens (C# e Visual Basic, JavaScript e C++) (capítulo 9). Grafia: WinRT.
 
 **WPF**
 :   *Windows Presentation Foundation*: a estrutura de interface de área de trabalho com XAML, vinculação de dados e gráficos vetoriais. Grafia: WPF, com a expansão em itálico na primeira ocorrência.

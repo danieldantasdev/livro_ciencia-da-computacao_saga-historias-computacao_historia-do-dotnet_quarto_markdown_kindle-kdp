@@ -18,10 +18,10 @@ As tabelas são divididas por período. Os blocos se sobrepõem; dentro de cada 
 | 26/02/1992 | Apresentação do C/C++ 7.0, com as MFC 1.0 | 2 | [@ms-blog-mfc-25-anos] |
 | 22/06/2000 | A Microsoft apresenta a plataforma ".NET" | 3 | [@ms-visao-net-2000] |
 | 26/06/2000 | Anúncio da linguagem C# | 3 | [@ms-csharp-2000] |
-| 13/11/2000 | Beta 1 do Visual Studio .NET; anúncio da submissão de C# e da CLI à ECMA | 3 | [@ms-beta1-ecma-2000] |
+| 13/11/2000 | Beta 1 do Visual Studio .NET; anúncio da submissão de C# e da CLI à Ecma | 3 | [@ms-beta1-ecma-2000] |
 | 23/01/2001 | Acordo que encerra o processo da Sun contra a Microsoft | 2 | [@ms-acordo-sun-2001] |
 | 30/06/2001 | Anúncio do projeto Mono | 8 | [@mono-historia] |
-| 13/12/2001 | A ECMA ratifica os padrões de C# e da CLI | 3 e 7 | [@ms-ecma-ratifica-2001] |
+| 13/12/2001 | A Ecma ratifica os padrões de C# e da CLI | 3 e 7 | [@ms-ecma-ratifica-2001] |
 
 : Antes do .NET {#tbl-apx-a1}
 
