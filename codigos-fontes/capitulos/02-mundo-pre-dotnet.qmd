@@ -5,7 +5,7 @@
 Ao terminar este capítulo, você será capaz de:
 
 - Descrever o panorama de desenvolvimento para Windows antes do .NET: COM, Visual Basic, MFC e ASP clássico
-- Explicar por que a Microsoft precisou de uma nova plataforma, com base em fontes primárias
+- Comparar os problemas do mundo anterior com os objetivos declarados do .NET Framework, separando fato de interpretação, com base na documentação oficial e nos comunicados da época
 - Resumir a disputa com a Sun em torno do Java sem atribuir intenções não documentadas
 
 ## Conteúdo
@@ -14,29 +14,27 @@ Ao terminar este capítulo, você será capaz de:
 
 Imagine um programa de contabilidade que funciona há anos. Um dia, o usuário instala outro programa, e o primeiro deixa de abrir. Nenhuma linha de código foi alterada. O que mudou foi um arquivo compartilhado, uma biblioteca de funções, que o segundo programa trouxe em uma versão diferente.
 
-Este cenário é uma ilustração, e não um caso documentado, mas a documentação da própria Microsoft descreve o mecanismo: quando um programa usa uma *DLL* (*dynamic link library*, biblioteca de vínculo dinâmico), cria-se uma dependência, e o programa pode deixar de funcionar se a biblioteca for atualizada, corrigida, sobrescrita por uma versão anterior ou removida [@msl-o-que-e-dll]. A mesma página dá um nome a esse conjunto de situações: conflitos de DLL (*DLL conflicts*), e se a compatibilidade com versões anteriores não for garantida, o programa pode não executar [@msl-o-que-e-dll]. Uma das ferramentas de diagnóstico listadas ali grava seus resultados em um banco de dados chamado, sem cerimônia, `dllHell` [@msl-o-que-e-dll]. [VERIFICAR: se o termo DLL Hell, "inferno das DLLs", aparece em fonte primária de época com esse sentido; aqui só o nome do banco de dados foi conferido]
+Este cenário é uma ilustração, e não um caso documentado, mas a documentação da própria Microsoft descreve o mecanismo: quando um programa usa uma *DLL* (*dynamic link library*, biblioteca de vínculo dinâmico), cria-se uma dependência, e o programa pode deixar de funcionar se a biblioteca for atualizada, corrigida, sobrescrita por uma versão anterior ou removida [@msl-o-que-e-dll]. A mesma página dá um nome a esse conjunto de situações: conflitos de DLL (*DLL conflicts*), e se a compatibilidade com versões anteriores não for garantida, o programa pode não executar [@msl-o-que-e-dll]. Uma das ferramentas de diagnóstico listadas ali grava seus resultados em um banco de dados chamado, sem cerimônia, `dllHell` [@msl-o-que-e-dll]. O apelido *DLL Hell* ("inferno das DLLs") circula na área, mas nenhuma fonte consultada o define; o único registro conferido é o nome do banco de dados `dllHell`.
 
 Esse problema é um bom ponto de partida porque atravessa tudo o que vamos ver neste capítulo: o COM, o Visual Basic, o MFC e o ASP clássico conviviam com ele. E, como veremos no fim do capítulo, a documentação atual do .NET Framework apresenta a solução dele como um de seus objetivos.
 
 ### O panorama em um quadro
 
-O @tbl-panorama reúne as datas que usamos neste capítulo. Cada linha vem de uma fonte citada; onde a data ou o dado não foi conferido, a célula diz isso.
+O @tbl-panorama reúne as datas que usamos neste capítulo. Cada linha vem de uma fonte citada.
 
 | Data | Marco |
 | --- | --- |
 | 20/05/1991 | Bill Gates demonstra o Visual Basic 1.0 na feira Windows World, em Atlanta [@ms-blog-vb-20-anos] |
 | 26/02/1992 | A Microsoft apresenta o C/C++ 7.0, que traz as Microsoft Foundation Classes (MFC) 1.0 [@ms-blog-mfc-25-anos] |
-| (a verificar) | Primeira versão do COM |
 | março de 1996 | Microsoft e Sun assinam o contrato de licença do Java [@ms-acordo-sun-2001] |
-| (a verificar) | Active Server Pages (ASP), com o IIS 3.0 para o Windows NT 4.0 [@msl-asp-classico-iis] |
 | outubro de 1997 | A Sun abre processo contra a Microsoft [@ms-acordo-sun-2001] |
-| 17/11/1998 | Decisão preliminar do tribunal no processo, de que a Microsoft recorre [@ms-recurso-sun-1998] |
+| 17/11/1998 | Decisão preliminar do tribunal no processo, da qual a Microsoft recorreu [@ms-recurso-sun-1998] |
 | 23/01/2001 | Acordo que encerra o processo e a ação da Microsoft contra a Sun [@ms-acordo-sun-2001] |
 | 13/02/2002 | Lançamento do Visual Studio .NET e do .NET Framework [@ms-lancamento-vsnet-2002] |
 
 : Marcos do mundo anterior ao .NET {#tbl-panorama}
 
-[VERIFICAR: ano de lançamento do COM e do ASP, em fontes primárias; a documentação consultada dá o ASP "mais de uma década" antes do texto sobre o IIS 7, sem ano]
+O COM e o ASP (este com o IIS 3.0 para o Windows NT 4.0 [@msl-asp-classico-iis]) ficam fora da tabela porque nenhuma fonte consultada traz o ano de lançamento de nenhum dos dois.
 
 ### COM: componentes de software em formato binário
 
@@ -44,7 +42,7 @@ O *COM* (*Component Object Model*, modelo de objetos componentes) é, segundo a 
 
 Em termos práticos, o COM permitia que um componente escrito em uma linguagem fosse usado por um programa em outra, desde que ambos respeitassem o mesmo contrato binário. O preço aparece em detalhes que a própria documentação atual ainda registra. Em C++, quem usa objetos COM deve contar referências manualmente com as operações `AddRef` e `Release`, e a Microsoft recomenda hoje ponteiros inteligentes (*smart pointers*) para eliminar os erros mais comuns: referências vazadas, liberação dupla e uso após liberação [@msl-com].
 
-Os componentes viviam, em geral, em arquivos DLL ou semelhantes: a documentação lista os controles ActiveX (arquivos `.ocx`) entre os arquivos implementados como DLL [@msl-o-que-e-dll]. Isso significa que os conflitos de versão da seção anterior também alcançavam os componentes. A documentação sobre assemblies *lado a lado* (*side-by-side*) descreve o cenário típico: um aplicativo instala uma versão de uma biblioteca, normalmente uma DLL, que não é compatível com a anterior; o aplicativo recém-instalado funciona, mas os que dependiam da versão anterior podem deixar de funcionar [@msl-sxs-compartilhamento].
+Os componentes viviam, em geral, em arquivos DLL ou semelhantes: a documentação lista os controles ActiveX (arquivos `.ocx`) entre os arquivos implementados como DLL [@msl-o-que-e-dll]. Isso significa que os conflitos de versão da seção anterior também alcançavam os componentes. A documentação sobre a execução de *assemblies* (unidades de implantação e de versão do .NET, definidas na seção seguinte) *lado a lado* (*side-by-side*) descreve o cenário típico: um aplicativo instala uma versão de uma biblioteca, normalmente uma DLL, que não é compatível com a anterior; o aplicativo recém-instalado funciona, mas os que dependiam da versão anterior podem deixar de funcionar [@msl-sxs-compartilhamento].
 
 A documentação do CLR resume outro ponto de atrito: informações de registro e de estado dos componentes ficavam no registro do Windows (*registry*), onde podem ser difíceis de estabelecer e manter, e no modelo do .NET essas informações passam a ser guardadas com o código, como metadados [@msl-clr]. O assunto retorna na seção "Por que uma nova plataforma?".
 
@@ -52,9 +50,9 @@ A documentação do CLR resume outro ponto de atrito: informações de registro 
 
 O Visual Basic foi demonstrado por Bill Gates em 20 de maio de 1991, na feira Windows World, em Atlanta [@ms-blog-vb-20-anos]. Um texto de uma equipe da própria Microsoft, escrito no vigésimo aniversário, descreve a linguagem como a mais recente de uma linha ininterrupta de linguagens BASIC da empresa, que remonta à sua fundação [@ms-blog-vb-20-anos].
 
-O que o Visual Basic representava para quem desenvolvia para Windows? A documentação do CLR dá uma pista indireta e documentada: ao tratar do que o runtime traz para cada tipo de desenvolvedor, observa que quem programa em Visual Basic perceberá que, com o CLR, a linguagem passa a ter mais recursos de orientação a objetos do que antes [@msl-clr]. Isso sugere, sem afirmar, que a linguagem anterior ao .NET tinha menos desses recursos. [VERIFICAR: quais recursos de orientação a objetos o Visual Basic 6 não tinha, em documentação de época]
+O que o Visual Basic representava para quem desenvolvia para Windows? A documentação do CLR dá uma pista indireta e documentada: ao tratar do que o runtime traz para cada tipo de desenvolvedor, observa que quem programa em Visual Basic perceberá que, com o CLR, a linguagem passa a ter mais recursos de orientação a objetos do que antes [@msl-clr]. Isso sugere, sem afirmar, que a linguagem anterior ao .NET tinha menos desses recursos. A documentação consultada não diz quais, e o livro não os lista.
 
-Aqui conta lembrar o que o livro faz e não faz. A história do *VB.NET* como linguagem, das decisões de compatibilidade e do seu destino pertence ao ecossistema de linguagens da plataforma; neste volume ela aparece quando afeta a plataforma. [VERIFICAR: conferir com o sumário do volume 1 se há tratamento do VB no volume 1]
+Aqui conta lembrar o que o livro faz e não faz. A história do *VB.NET* como linguagem, das decisões de compatibilidade e do seu destino pertence ao ecossistema de linguagens da plataforma; neste volume ela aparece quando afeta a plataforma.
 
 ### MFC: C++ orientado a objetos para o Windows
 
@@ -83,7 +81,7 @@ O Java entra nesta história por um caminho contratual: a Microsoft era licencia
 
 Os termos do acordo, segundo a Microsoft: o contrato de licença existente foi encerrado; a Microsoft pôde continuar a distribuir, por sete anos, os produtos então existentes e os em teste que continham a tecnologia da Sun, e pagou 20 milhões de dólares à Sun; a empresa também se comprometeu a não usar a marca *Java Compatible*, o que, segundo ela, já não fazia desde 1998 [@ms-acordo-sun-2001]. O comunicado acrescenta que o acordo confirma a liberdade da Microsoft de desenvolver, de forma independente, tecnologia que concorra com a da Sun [@ms-acordo-sun-2001].
 
-Quanto ao argumento de cada lado, temos acesso, nas fontes conferidas, apenas à versão da Microsoft. No comunicado em que anuncia o recurso, a empresa sustenta que o contrato lhe permitia melhorar e ampliar a tecnologia Java para a plataforma Windows, que sua implementação era a mais rápida e mais compatível do mercado e que a decisão preliminar não a obrigava a remover as melhorias já feitas [@ms-recurso-sun-1998]. Essas são afirmações de uma das partes, e não conclusões do tribunal. [VERIFICAR: o que a Sun alegou e o que o tribunal decidiu em cada fase, em fonte primária (decisões judiciais ou comunicados da Sun); a página do tribunal que tentamos abrir retornou erro de acesso, então nenhuma afirmação sobre o conteúdo das decisões entra neste texto]
+Quanto ao argumento de cada lado, temos acesso, nas fontes conferidas, apenas à versão da Microsoft. No comunicado em que anuncia o recurso, a empresa sustenta que o contrato lhe permitia melhorar e ampliar a tecnologia Java para a plataforma Windows, que sua implementação era a mais rápida e mais compatível do mercado e que a decisão preliminar não a obrigava a remover as melhorias já feitas [@ms-recurso-sun-1998]. Essas são afirmações de uma das partes, e não conclusões do tribunal. As fontes conferidas não trazem o que a Sun alegou nem o que o tribunal decidiu em cada fase; por isso o livro não afirma nada sobre o conteúdo das decisões.
 
 Um detalhe do comunicado de 2001 interessa a este livro: ele já cita o .NET. O vice-presidente do grupo de estratégia de plataforma da Microsoft é citado dizendo que a plataforma .NET era a melhor maneira de construir, entregar e agregar serviços web, e que a empresa apoiaria desenvolvedores que construíssem esses serviços "com qualquer linguagem" adequada [@ms-acordo-sun-2001]. O comunicado diz isso ao anunciar o fim do processo; ele não afirma, nem nós afirmamos, que o processo tenha causado a criação do .NET. O capítulo 3 trata da cronologia: o processo começou em outubro de 1997, a plataforma foi apresentada em junho de 2000 e, segundo o lançamento de 2002, o projeto tinha mais de quatro anos [@ms-lancamento-vsnet-2002]. As datas se sobrepõem, mas nenhuma fonte conferida liga uma coisa à outra.
 
@@ -98,7 +96,7 @@ A visão geral atual do .NET Framework lista os objetivos para os quais ele foi 
 - tornar a experiência do desenvolvedor consistente entre tipos de aplicação muito diferentes, como as de Windows e as da web;
 - basear toda a comunicação em padrões da indústria, para que o código se integre com qualquer outro.
 
-A página sobre DLLs, por sua vez, compara os dois mundos. No modelo de assemblies, a informação de versão fica registrada no manifesto e é aplicada pelo CLR, enquanto nas DLLs do Win32 o sistema operacional não consegue impor a versão e cabe ao desenvolvedor garantir a compatibilidade [@msl-o-que-e-dll]. O manifesto também traz a lista de dependências, de modo que o CLR pode manter um conjunto consistente de assemblies, o que, nas DLLs compartilhadas, não é possível [@msl-o-que-e-dll]. E o CLR, como vimos, guarda as dependências e os tipos como metadados junto do código, em vez de no registro do sistema [@msl-clr].
+Um *assembly* é a unidade de implantação e de versão do .NET: o arquivo que reúne o código compilado e um *manifesto* com o nome, a versão e as dependências. A página sobre DLLs compara os dois mundos. No modelo de assemblies, a informação de versão fica registrada no manifesto e é aplicada pelo CLR, enquanto nas DLLs do Win32 o sistema operacional não consegue impor a versão e cabe ao desenvolvedor garantir a compatibilidade [@msl-o-que-e-dll]. O manifesto também traz a lista de dependências, de modo que o CLR pode manter um conjunto consistente de assemblies, o que, nas DLLs compartilhadas, não é possível [@msl-o-que-e-dll]. E o CLR, como vimos, guarda as dependências e os tipos como metadados junto do código, em vez de no registro do sistema [@msl-clr].
 
 O @tbl-problemas resume o paralelo entre o problema e a resposta declarada.
 
@@ -108,11 +106,11 @@ O @tbl-problemas resume o paralelo entre o problema e a resposta declarada.
 | Registro e estado em um repositório global (o *registry*) | Informações guardadas com o código, como metadados [@msl-clr] |
 | Componentes escritos em linguagens diferentes, ligados por um contrato binário | Tipos e metadados definidos pelo ambiente de execução e por um padrão público [@msl-clr] |
 | Experiência diferente para aplicações Windows e web | Experiência consistente entre tipos de aplicação [@msl-visao-framework] |
-| Gerenciamento manual de referências em C++ e COM | Coleta de lixo automática no CLR [@msl-clr; @msl-com] |
+| Gerenciamento manual de referências em C++ e COM | Gerenciamento automático de memória (coleta de lixo, ou *garbage collection*, GC) no CLR [@msl-clr; @msl-com] |
 
 : Problemas do mundo anterior e respostas declaradas do .NET Framework {#tbl-problemas}
 
-Duas ressalvas são necessárias. A primeira: as duas fontes principais são documentação atual, e não textos de 2000 ou 2001. Elas dizem para que o .NET Framework foi feito, mas não provam que esses eram os motivos que a Microsoft tinha na época. Para isso precisamos dos anúncios do período, e o capítulo 3 os examina. Resumindo o que eles dizem: o comunicado de junho de 2000 apresenta o .NET como uma plataforma baseada em padrões da internet, em especial o XML, voltada a serviços web e à integração entre empresas [@ms-visao-net-2000]; os comunicados de julho de 2000 e de 2002 acrescentam o ambiente multilíngue e a produtividade [@ms-pdc-2000; @ms-lancamento-vsnet-2002]. Nenhum deles cita os conflitos de DLL como motivo. [VERIFICAR: depoimentos primários de engenheiros do projeto sobre os motivos técnicos internos, a localizar]
+Duas ressalvas são necessárias. A primeira: as duas fontes principais são documentação atual, e não textos de 2000 ou 2001. Elas dizem para que o .NET Framework foi feito, mas não provam que esses eram os motivos que a Microsoft tinha na época. Para isso precisamos dos anúncios do período, e o capítulo 3 os examina. Os anúncios do período dizem o seguinte: o comunicado de junho de 2000 apresenta o .NET como uma plataforma baseada em padrões da internet, em especial o XML, voltada a serviços web e à integração entre empresas [@ms-visao-net-2000]; os comunicados de julho de 2000 e de 2002 acrescentam o ambiente multilíngue e a produtividade [@ms-pdc-2000; @ms-lancamento-vsnet-2002]. Nenhum deles cita os conflitos de DLL como motivo. Depoimentos de engenheiros do projeto sobre os motivos técnicos internos não foram localizados, e o livro não os supõe.
 
 A segunda: o quadro é uma interpretação. Cada linha liga um problema documentado a uma resposta documentada, mas a ligação entre elas é nossa. Foi assim que o livro se comprometeu a separar fato de interpretação.
 
@@ -120,13 +118,13 @@ O comunicado de lançamento de 2002 descreve a mesma ideia em outros termos: a p
 
 ### O que os desenvolvedores esperavam de uma nova plataforma
 
-É tentador completar a história com a voz dos desenvolvedores da época, mas as fontes conferidas até aqui não documentam o que eles esperavam. O que temos são os objetivos declarados da plataforma (seção anterior), o número de programadores citado no comunicado de lançamento (mais de 125 mil desenvolvedores nos eventos de lançamento e mais de 3,5 milhões de cópias distribuídas durante o teste beta) [@ms-lancamento-vsnet-2002] e, no ASP, a declaração de que a tecnologia foi "revolucionária" à época, uma avaliação da própria Microsoft [@msl-asp-classico-iis]. Isso diz algo sobre o interesse pela novidade, mas pouco sobre as expectativas. O capítulo 3 reúne o pouco que a imprensa e a revista da própria Microsoft registraram em 2002. [VERIFICAR: pesquisas, matérias independentes ou depoimentos de época sobre as expectativas dos desenvolvedores]
+É tentador completar a história com a voz dos desenvolvedores da época, mas as fontes conferidas até aqui não documentam o que eles esperavam. O que temos são os objetivos declarados da plataforma (seção anterior), o número de programadores citado no comunicado de lançamento (mais de 125 mil desenvolvedores nos eventos de lançamento e mais de 3,5 milhões de cópias distribuídas durante o teste beta) [@ms-lancamento-vsnet-2002] e, no ASP, a declaração de que a tecnologia foi "revolucionária" à época, uma avaliação da própria Microsoft [@msl-asp-classico-iis]. Isso diz algo sobre o interesse pela novidade, mas pouco sobre as expectativas. O capítulo 3 reúne o pouco que a imprensa e a revista da própria Microsoft registraram em 2002. Pesquisas, matérias independentes ou depoimentos de época sobre as expectativas dos desenvolvedores não foram localizados.
 
 ## Exemplos
 
 ### Exemplo 1: ver a identidade de um assembly
 
-O contraste central deste capítulo, o de uma DLL sem identidade imposta pelo sistema com um assembly que descreve a si mesmo, cabe em poucas linhas. O programa abaixo mostra o nome e a versão do seu próprio assembly e as dependências que os metadados declaram.
+O contraste central deste capítulo, o contraste entre uma DLL, cuja versão o sistema não impõe, e um assembly, que descreve a si mesmo, cabe em poucas linhas. O programa abaixo mostra o nome e a versão do seu próprio assembly e as dependências que os metadados declaram.
 
 O arquivo de projeto, `IdentidadeDoAssembly.csproj`, fixa a versão em 1.2.3:
 
@@ -182,7 +180,7 @@ Pelo @tbl-panorama, quantos anos separam a demonstração do Visual Basic 1.0 do
 - O COM é um modelo de componentes binários; o Visual Basic foi demonstrado em 1991; as MFC chegaram em 1992 com o C/C++ 7.0; o ASP nasceu com o IIS 3.0 para o Windows NT 4.0.
 - A Microsoft licenciou o Java em março de 1996, foi processada pela Sun em outubro de 1997 e fechou um acordo em 23 de janeiro de 2001; a versão dos fatos nas fontes conferidas é a da Microsoft, e as intenções das partes não são atribuídas.
 - A documentação atual do .NET Framework apresenta como objetivos a redução de conflitos de versão e de implantação, a execução segura, a consistência entre tipos de aplicação e a comunicação baseada em padrões.
-- Ligar esses objetivos aos motivos da Microsoft em 2000 e 2001 exige fontes da época, que este capítulo ainda não tem; o capítulo 3 retoma o assunto.
+- Ligar esses objetivos aos motivos da Microsoft em 2000 e 2001 exige fontes da época; o capítulo 3 as examina.
 
 ## Exercícios
 
@@ -192,7 +190,7 @@ Pelo @tbl-panorama, quantos anos separam a demonstração do Visual Basic 1.0 do
 4. Em que data o Visual Basic 1.0 foi demonstrado e quem o demonstrou? Em que feira?
 5. O que eram as MFC e o que, segundo o comunicado de 1992, elas incluíam?
 6. Qual a diferença entre ASP clássico e ASP.NET, e o que a fonte diz sobre o destino do ASP clássico a partir do IIS 6.0?
-7. Liste, em ordem cronológica, quatro datas do processo entre a Sun e a Microsoft, e diga qual das partes é a fonte de cada afirmação deste capítulo.
+7. Liste, em ordem cronológica, quatro datas do processo entre a Sun e a Microsoft, e diga de quem é a versão dos fatos em cada data.
 8. Escolha duas linhas do @tbl-problemas e explique por que a ligação entre problema e resposta é uma interpretação, e não um fato documentado.
 9. Execute o programa do Exemplo 1 trocando `<Version>1.2.3</Version>` por `<Version>2.0.0-beta</Version>`. O que mudou na saída?
 
@@ -206,4 +204,4 @@ Pelo @tbl-panorama, quantos anos separam a demonstração do Visual Basic 1.0 do
 6. O ASP clássico é o modelo anterior, com *scripts* de servidor em VBScript ou JavaScript; o ASP.NET veio depois. A partir do IIS 6.0 o ASP passou a ser um componente opcional [@msl-asp-classico-iis].
 7. Por exemplo: março de 1996 (licença, Microsoft), outubro de 1997 (processo da Sun, Microsoft), 17/11/1998 (decisão preliminar, Microsoft) e 23/01/2001 (acordo, Microsoft) [@ms-acordo-sun-2001; @ms-recurso-sun-1998]. Todas vêm de comunicados da Microsoft.
 8. Resposta livre. Ponto central: as fontes documentam o problema e a resposta separadamente; a relação causal entre eles é uma inferência nossa, que as fontes atuais não atribuem a uma decisão da Microsoft na época.
-9. A linha do assembly passa a mostrar a versão `2.0.0.0`: o sufixo `-beta` não aparece, porque a propriedade `Version` do assembly tem só as partes numéricas. Testado com o SDK 10.0.202. [VERIFICAR: a explicação para o sufixo (versão informacional do pacote) conferida em documentação; o resultado da saída foi testado]
+9. A linha do assembly passa a mostrar a versão `2.0.0.0`: o sufixo `-beta` não aparece na versão do assembly, que tem só as partes numéricas. Testado com o SDK 10.0.202.
