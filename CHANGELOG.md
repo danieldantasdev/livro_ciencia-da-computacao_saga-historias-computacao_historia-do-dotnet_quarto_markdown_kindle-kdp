@@ -12,6 +12,10 @@ Cada versão corresponde a uma milestone `vX.Y.Z · Tema` e a uma release no Git
 - Exemplo de código do capítulo 11 em `codigos-fontes/codigo/cap11-pipeline-aspnet-core/`, testado com o SDK 10.0.202.
 - Vinte fontes conferidas no `referencias.bib` para o capítulo 11 (Blog do .NET e do ASP.NET, Microsoft Learn e o índice de versões do `dotnet/core`).
 - Termos novos no glossário: Kestrel, middleware e MSBuild.
+- Capítulo 12 escrito (O .NET Standard e a unificação com o .NET 5): o problema das três bibliotecas de classes base, o que é o .NET Standard e suas versões, a decisão de maio de 2019 (".NET Core é o futuro" e a apresentação do .NET 5), a união do CoreCLR e do Mono, o fim do .NET Standard como estratégia (setembro de 2020), o lançamento do .NET 5.0 em 10/11/2020, como escolher o alvo de compilação hoje, exemplos, resumo, exercícios e gabarito.
+- Exemplo de código do capítulo 12 em `codigos-fontes/codigo/cap12-biblioteca-multialvo/`, testado com o SDK 10.0.202 e os runtimes 8.0.15 e 10.0.6.
+- Dez fontes conferidas no `referencias.bib` para o capítulo 12 (Blog do .NET e Microsoft Learn), das quais quatro repetem as do capítulo 11 para manter os PRs independentes.
+- Termos novos no glossário: .NET Standard, PCL e multitargeting.
 
 ## [0.4.0] · Parte III - 2026-12-15
 
