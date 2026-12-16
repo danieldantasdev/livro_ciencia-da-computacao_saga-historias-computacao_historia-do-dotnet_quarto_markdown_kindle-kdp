@@ -19,6 +19,7 @@ Cada versão corresponde a uma milestone `vX.Y.Z · Tema` e a uma release no Git
 - Capítulo 18 escrito (O presente e o futuro: conclusão e questões em aberto): a regra de separar fato, plano declarado e interpretação, o estado do .NET em dezembro de 2026 (.NET 11 STS e .NET 10 LTS, ambos até 14/11/2028, destaques e requisitos de CPU do .NET 11), o roteiro oficial descentralizado, a IA no .NET (Microsoft.Extensions.AI e Microsoft Agent Framework, sem disponibilidade geral confirmada), cinco questões em aberto, as lições da história, leituras e fontes para continuar, exemplos, resumo, exercícios e gabarito.
 - Exemplo de código do capítulo 18 em `codigos-fontes/codigo/cap18-suporte-pelo-indice-oficial/`, testado com o SDK 10.0.202 (lê o índice oficial de versões do `dotnet/core`).
 - Cinco fontes conferidas no `referencias.bib` para o capítulo 18 (documentação do Microsoft Learn, roteiro do `dotnet/core` e declaração da .NET Foundation), das quais uma repete a do capítulo 16 para manter os PRs independentes.
+- Apêndices A a D escritos: A (linha do tempo de 1991 a 2026, em quatro blocos, com capítulo e fonte de cada data), B (recursos e marcos por versão do .NET Framework, do .NET Core, do .NET Standard e do .NET 5 ao 11, mais marcos por assunto), C (glossário consolidado a partir de `documentacoes/glossario.md`, em ordem alfabética, com os termos dos capítulos 16 e 17) e D (regras de uso das fontes, famílias de fontes, fontes por capítulo e como conferi-las).
 
 ## [0.5.0] · Parte IV - 2026-12-15
 

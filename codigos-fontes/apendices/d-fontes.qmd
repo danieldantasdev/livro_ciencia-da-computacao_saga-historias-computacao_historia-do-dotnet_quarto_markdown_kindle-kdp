@@ -2,8 +2,62 @@
 
 ## Objetivos
 
-Consolidar as fontes consultadas, a partir de `documentacoes/fontes-a-pesquisar.md` e do `referencias.bib`, só com o que foi lido e conferido.
+Consolidar as fontes consultadas, a partir de `documentacoes/fontes-a-pesquisar.md` e do `referencias.bib`, só com o que foi lido e conferido. A lista completa e formatada, com título, endereço e data de acesso de cada fonte, está na seção "Referências" no fim do livro; este apêndice explica de onde vêm as fontes e como conferi-las.
 
 ## Conteúdo
 
-(rascunho a escrever)
+### Regras de uso das fontes
+
+1. **Só entra o que foi lido.** Nenhuma fonte foi para o `referencias.bib` sem ter sido aberta e conferida; o que não pôde ser lido ficou no texto como marcação "a verificar".
+2. **Cada fonte tem data de acesso.** As páginas da internet mudam; a data de acesso diz quando o livro as leu (as leituras vão de 14 e 15/12/2026).
+3. **Fonte primária primeiro.** Anúncios, documentação, páginas de ciclo de vida e repositórios oficiais pesam mais que reportagens; reportagens e análises de terceiros aparecem identificadas como tais.
+4. **Opinião é atribuída.** O que é interpretação de quem escreveu a fonte aparece no texto como interpretação dele.
+5. **Sem citação longa.** O livro parafraseia e cita só trechos curtos, em respeito aos direitos autorais.
+
+### As famílias de fontes
+
+| Família | Para que serve no livro | Exemplos de uso |
+| --- | --- | --- |
+| Blog do .NET e outros blogs da Microsoft | Datas e razões de lançamentos e decisões | Anúncios de cada versão; a abertura de 2014; o Hot Reload |
+| Microsoft Learn | Documentação de cada tecnologia e de cada versão | CLR, BCL, SDK, EF Core, Blazor, MAUI |
+| Políticas de ciclo de vida | Datas de fim de suporte | .NET Framework, .NET moderno, Silverlight, Windows Phone |
+| Ecma International e promessas de patentes | Os padrões e o que eles cobrem | ECMA-334 e ECMA-335; Promessa da Comunidade |
+| Projeto Mono e documentação da Unity | A história e a arquitetura fora do Windows | Capítulo 8 |
+| Repositórios do GitHub (`dotnet/core`, `dotnet/runtime`, `dotnet/sdk`) | Índice de versões, guias de contribuição, issues e PRs | Capítulos 10, 13, 16 e 18 |
+| .NET Foundation | Governança, estatutos e comunidade | Capítulos 10, 16 e 18 |
+| Imprensa especializada e blogs pessoais | Relatos e contexto, sempre identificados como tais | Silverlight, Xamarin, a abertura de 2014 |
+| Documentação das outras plataformas | A comparação com JVM, Node, Go e Rust | Capítulo 17 |
+| Pesquisas de mercado | Dados citados com ano, amostra e limites | Stack Overflow, TIOBE, Octoverse (capítulo 17) |
+
+: Famílias de fontes {#tbl-apx-d1}
+
+### Fontes por capítulo (resumo)
+
+| Capítulos | Fontes principais |
+| --- | --- |
+| 1 a 3 | Microsoft Learn, Blog do .NET, comunicados e arquivos históricos da Microsoft sobre 2000 a 2002 |
+| 4 e 5 | Documentação do CLR e da BCL; ECMA-335 |
+| 6 e 7 | Políticas de ciclo de vida; páginas da Ecma e as promessas de patentes |
+| 8 | Páginas do Mono, textos de Miguel de Icaza, documentação da Unity |
+| 9 | Políticas de fim de suporte; reportagens da imprensa especializada |
+| 10 | Postagens de 2014 a 2016; a .NET Foundation; a análise do ifrOSS |
+| 11 a 15 | Blog do .NET, Microsoft Learn e o índice de versões do `dotnet/core` |
+| 16 | Páginas da .NET Foundation, repositórios do GitHub, postagens de mantenedores |
+| 17 | Documentação oficial de cada plataforma e as pesquisas de 2026 |
+| 18 | Política de suporte, anúncio do .NET 11 e documentação de 2026 |
+
+: Fontes por capítulo {#tbl-apx-d2}
+
+### Como conferir uma fonte
+
+Para reutilizar uma data ou um número do livro, siga o caminho inverso: encontre a citação na seção "Referências", abra o endereço e compare com a data de acesso. Se a página mudou, a página nova vale mais que o livro; se o endereço sumiu, procure a versão arquivada e registre o fato. Para o estado atual do suporte, não confie em nenhuma tabela impressa: use a política oficial e o índice de versões [@ms-politica-dotnet; @dotnet-core-indice-versoes].
+
+### O que ainda precisa de verificação
+
+Os capítulos marcam com "VERIFICAR" cada fato que não pôde ser confirmado em fonte lida. Antes de qualquer envio, a revisão técnica deve resolver ou remover cada marcação. As lacunas mais frequentes são: páginas da Microsoft que bloqueiam o acesso automatizado (comunicados e `support.microsoft.com`), datas exatas de lançamentos antigos, cargos de pessoas em páginas oficiais e dados de mercado sem fonte aberta.
+
+## Resumo
+
+- Só entram fontes lidas e conferidas, cada uma com data de acesso.
+- A lista formatada fica nas "Referências"; este apêndice descreve as famílias de fontes e o caminho para conferi-las.
+- O que não pôde ser confirmado fica marcado no texto, e a revisão deve resolver cada marcação.

@@ -2,8 +2,218 @@
 
 ## Objetivos
 
-Consolidar os termos do livro a partir de `documentacoes/glossario.md`, com a grafia adotada.
+Consolidar os termos do livro a partir de `documentacoes/glossario.md`, com a grafia adotada. Os termos estão em ordem alfabética; o texto de cada verbete diz o que o termo é e qual grafia o livro usa.
 
 ## Conteúdo
 
-(rascunho a escrever)
+**ADO.NET**
+:   A camada de acesso a dados do .NET Framework, com provedores de dados e o `DataSet` desconectado. Grafia: ADO.NET.
+
+**AOT**
+:   *Ahead-of-time* (compilação antecipada): a tradução para código de máquina antes da execução, em vez de durante ela. Grafia: compilação AOT.
+
+**ASMX**
+:   Os serviços web do ASP.NET, em arquivos `.asmx`, anteriores ao WCF. Grafia: ASMX.
+
+**ASP clássico**
+:   O *Active Server Pages* anterior ao ASP.NET, com *scripts* de servidor em VBScript ou JavaScript. Grafia: ASP clássico, para distinguir de ASP.NET.
+
+**ASP.NET MVC**
+:   O modelo web do ASP.NET baseado em modelo, visão e controlador. Grafia: ASP.NET MVC, para distinguir do ASP.NET Core MVC.
+
+**Aspire**
+:   A pilha para construir aplicações distribuídas e nativas da nuvem, com o AppHost (orquestrador) e o ServiceDefaults; primeira prévia em 14/11/2023, disponibilidade geral em 21/05/2024. Grafia: Aspire (na época do lançamento, ".NET Aspire").
+
+**Assembly**
+:   A unidade de implantação e versão do .NET, que traz manifesto, metadados e código em CIL. Grafia: assembly, em itálico na primeira ocorrência, sem tradução ("montagem" não é usado).
+
+**BCL**
+:   *Base Class Library* (biblioteca de classes base): o conjunto de tipos básicos que acompanha a plataforma. Grafia: BCL.
+
+**Blazor**
+:   A estrutura web do ASP.NET Core que escreve a interface em C# e Razor; formas de hospedagem: Server, WebAssembly e Hybrid; no .NET 8, modos de renderização por componente. Grafia: Blazor, nesta capitalização.
+
+**CIL**
+:   *Common Intermediate Language* (linguagem intermediária comum): a linguagem de baixo nível para a qual os compiladores do .NET traduzem o código-fonte, antes da execução. Grafia: CIL.
+
+**CLA**
+:   *Contributor License Agreement* (acordo de licença de contribuição): o termo que quem contribui com um projeto aberto assina para conceder direitos sobre a contribuição. Grafia: CLA, com a expansão em itálico na primeira ocorrência.
+
+**CLI**
+:   *Common Language Infrastructure* (infraestrutura comum de linguagens): a especificação padronizada pela Ecma (ECMA-335) e pela ISO sobre a qual o CLR se apoia. Grafia: CLI, sempre com a expansão na primeira ocorrência, para não confundir com a interface de linha de comando (*command-line interface*, que no livro é só "linha de comando" ou "a dotnet CLI" pelo nome da ferramenta).
+
+**CLR**
+:   *Common Language Runtime* (ambiente comum de execução de linguagens): o componente do .NET que carrega e executa o código, cuidando de memória, tipos e compilação sob demanda. Grafia: a sigla CLR, com a expansão em itálico na primeira ocorrência.
+
+**CLS**
+:   *Common Language Specification* (especificação comum de linguagens): o subconjunto de regras que uma linguagem deve seguir para interoperar com as demais. Grafia: CLS.
+
+**COM**
+:   *Component Object Model* (modelo de objetos componentes): o modelo de componentes binários do Windows anterior ao .NET, base do OLE e do ActiveX. Grafia: COM, com a expansão em itálico na primeira ocorrência.
+
+**Compilação em camadas**
+:   *Tiered compilation*: o modo em que o JIT gera primeiro código rápido e pouco otimizado (Quick JIT) e depois, para os métodos muito chamados, uma versão otimizada em segundo plano; padrão desde o .NET Core 3.0. Grafia: compilação em camadas, com *tiered compilation* em itálico na primeira ocorrência.
+
+**CoreCLR**
+:   O runtime do .NET Core, de código aberto; o nome aparece antes, na variante leve do CLR do Silverlight e do Windows Phone 8. Grafia: CoreCLR.
+
+**CTS**
+:   *Common Type System* (sistema de tipos comum): as regras de tipos compartilhadas pelas linguagens do .NET. Grafia: CTS.
+
+**Código gerenciado**
+:   *Managed code*: o código escrito com um compilador que tem o CLR como alvo e que recebe os serviços do ambiente de execução (coleta de lixo, verificação, integração entre linguagens). Grafia: código gerenciado.
+
+**DLL**
+:   *Dynamic link library* (biblioteca de vínculo dinâmico): arquivo de código compartilhado entre programas no Windows. Grafia: DLL. Um assembly do .NET pode ter a extensão `.dll`, mas não é uma DLL do Win32 (o capítulo 2 explica a diferença).
+
+**ECMA**
+:   A organização internacional de padrões (*Ecma International*) que ratificou os padrões de C# (ECMA-334) e da CLI (ECMA-335). Grafia: ECMA, nos textos de época; Ecma ao citar a documentação atual.
+
+**Edition (Rust)**
+:   O mecanismo do Rust em que cada projeto escolhe uma edição (2015, 2018, 2021, 2024) e projetos de edições diferentes funcionam juntos. Grafia: *edition* em itálico na primeira ocorrência; depois, "edição" do Rust.
+
+**EF Core**
+:   *Entity Framework Core*: o mapeador objeto-relacional (ORM) do .NET, lançado em 27/06/2016 sobre uma base de código nova, em paralelo ao EF6. Grafia: EF Core, com "Entity Framework Core" na primeira ocorrência.
+
+**Execução lado a lado**
+:   *Side-by-side execution*: a capacidade de guardar e executar várias versões de uma aplicação, de um componente ou do runtime no mesmo computador. Grafia: execução lado a lado.
+
+**GAC**
+:   *Global Assembly Cache* (cache global de assemblies): o cache de código de toda a máquina que guarda assemblies de nome forte compartilhados por várias aplicações, específico do .NET Framework. Grafia: GAC, com a expansão em itálico na primeira ocorrência.
+
+**GC**
+:   *Garbage collector* (coletor de lixo): o componente que libera automaticamente a memória gerenciada que não é mais usada. Grafia: GC, com "coletor de lixo" no texto corrido.
+
+**Hipótese de mundo fechado**
+:   *Closed world assumption*: a condição da compilação antecipada de que todo o código chamável em execução seja conhecido na compilação; limita reflexão e código dinâmico no GraalVM Native Image e no Native AOT. Grafia: hipótese de mundo fechado, com o original em itálico na primeira ocorrência.
+
+**Hot Reload**
+:   O recurso que aplica mudanças de código a um programa em execução, sem reiniciá-lo; no `dotnet watch`, foi retirado e restaurado em outubro de 2021. Grafia: Hot Reload, com iniciais maiúsculas; o comando é `dotnet watch`.
+
+**IL2CPP**
+:   O *scripting back end* da Unity que traduz a CIL para C++ antes da compilação nativa (AOT). Grafia: IL2CPP.
+
+**JIT**
+:   *Just-in-time* (compilação sob demanda): a tradução da CIL para código de máquina durante a execução. Grafia: compilação JIT.
+
+**Kestrel**
+:   O servidor HTTP multiplataforma do ASP.NET Core, hospedado no próprio processo da aplicação. Grafia: Kestrel.
+
+**LTS**
+:   *Long-term support* (suporte de longo prazo): categoria de versão que recebe suporte por mais tempo que as demais. Os prazos de cada versão são tratados no capítulo 13, com fonte. Grafia: LTS.
+
+**Metadados**
+:   A descrição dos tipos, dos membros e das referências, gravada no assembly junto da CIL, que o CLR usa em tempo de execução. Grafia: metadados.
+
+**MFC**
+:   *Microsoft Foundation Classes* (classes de fundação da Microsoft): a biblioteca C++ orientada a objetos sobre a API do Windows. Grafia: MFC.
+
+**Middleware**
+:   Cada componente do *pipeline* de requisições do ASP.NET Core, que recebe a requisição, chama o próximo e retoma depois. Grafia: *middleware* em itálico na primeira ocorrência; no plural, "middlewares".
+
+**Moniker**
+:   *Target framework moniker* (TFM): o nome curto do framework de destino de um projeto (por exemplo `net48`, `sl5`, `net10.0`). Grafia: moniker, em itálico na primeira ocorrência, ou TFM.
+
+**Mono**
+:   A implementação de código aberto do .NET criada a partir de 2001 pela equipe da Ximian, baseada nos padrões da Ecma; levou o C# ao Linux, aos celulares e às engines de jogos. Grafia: Mono.
+
+**MSBuild**
+:   O sistema de compilação do .NET, de arquivos de projeto em XML (`.csproj`), usado também pela `dotnet` CLI. Grafia: MSBuild.
+
+**Multitargeting**
+:   Compilar um mesmo projeto para mais de um alvo (por exemplo `netstandard2.0` e `net10.0`), com a propriedade `TargetFrameworks`. Grafia: *multitargeting*, em itálico na primeira ocorrência, ou "compilação para vários alvos".
+
+**Native AOT**
+:   O modelo de publicação que compila a aplicação antecipadamente para um executável nativo autocontido, sem JIT em tempo de execução; foco em aplicativos de console no .NET 7. Grafia: Native AOT, nesta capitalização; a propriedade do projeto é `PublishAot`.
+
+**.NET**
+:   A plataforma, a partir da versão 5; no texto, o número da versão distingue o sentido (".NET 10"). Sem número, o contexto ou o capítulo 1 dizem se é a marca, a plataforma ou a implementação. Grafia: .NET, com o ponto.
+
+**.NET Core**
+:   A implementação multiplataforma e de código aberto das versões 1.0 a 3.1, antes da unificação sob o nome ".NET". Grafia: .NET Core.
+
+**.NET Foundation**
+:   A organização sem fins lucrativos (501(c)(6)) anunciada em 3 de abril de 2014 para apoiar o ecossistema de código aberto do .NET; abriga projetos como o Roslyn e o ASP.NET. Grafia: .NET Foundation.
+
+**.NET Framework**
+:   A implementação original do .NET, para Windows (versões 1.0 a 4.8.1). Grafia: .NET Framework, com F maiúsculo.
+
+**.NET MAUI**
+:   *Multi-platform App UI*: a estrutura de aplicativos nativos de celular e desktop com C# e XAML, lançada em 23/05/2022 como evolução do Xamarin.Forms. Grafia: .NET MAUI, ou MAUI depois da primeira ocorrência.
+
+**.NET Standard**
+:   A especificação formal das APIs do .NET comuns a várias implementações, versionada de 1.0 a 2.1 e sem novas versões depois da 2.1; bibliotecas a miram pelo moniker `netstandard`. Grafia: .NET Standard.
+
+**Ngen**
+:   O Ngen.exe (*Native Image Generator*), ferramenta do .NET Framework que compila a CIL de um assembly antes da execução e guarda o resultado em disco. Grafia: Ngen.exe, ao citar a ferramenta.
+
+**NGWS**
+:   *Next Generation Windows Services* (serviços de Windows de próxima geração): o nome de trabalho da plataforma antes de ela ser apresentada como ".NET" em 22 de junho de 2000. Grafia: NGWS.
+
+**Nome forte**
+:   *Strong name*: a identidade de um assembly que inclui o número de versão e permite guardar várias versões dele no GAC. Grafia: nome forte, com *strong name* em itálico na primeira ocorrência.
+
+**NuGet**
+:   O gerenciador de pacotes do .NET. Grafia: NuGet, nesta capitalização.
+
+**PCL**
+:   *Portable Class Library* (biblioteca de classes portátil): o tipo de biblioteca que mira a interseção das APIs de várias plataformas escolhidas, substituído pelo .NET Standard. Grafia: PCL, com a expansão em itálico na primeira ocorrência.
+
+**PDC**
+:   *Professional Developers Conference* (conferência de desenvolvedores profissionais): o evento da Microsoft onde o .NET Framework chegou aos desenvolvedores em 11 de julho de 2000. Grafia: PDC.
+
+**PGO dinâmico**
+:   *Dynamic Profile-Guided Optimization*: otimização do JIT guiada por observações feitas durante a execução; ativada por padrão desde o .NET 8. Grafia: PGO dinâmico, com a expansão em itálico na primeira ocorrência.
+
+**Promessa da Comunidade**
+:   *Microsoft Community Promise*: o compromisso de patentes da Microsoft para quem implementa as partes obrigatórias das porções obrigatórias de uma especificação coberta, entre elas o ECMA-334 e o ECMA-335. Grafia: Promessa da Comunidade, com *Community Promise* em itálico na primeira ocorrência.
+
+**ReadyToRun**
+:   O formato de compilação antecipada que guarda, no assembly, código nativo junto com o código intermediário, para reduzir o trabalho do JIT na partida; ainda depende do runtime. Grafia: ReadyToRun, ou R2R depois da primeira ocorrência.
+
+**Revisão de API**
+:   O processo do `dotnet/runtime` em que uma proposta de API passa pelo rótulo `api-suggestion` e pela revisão do grupo de design antes de qualquer PR. Grafia: revisão de API, com os rótulos em código.
+
+**Roslyn**
+:   A plataforma de compiladores de código aberto para C# e Visual Basic, que expõe o compilador por meio de APIs. Neste volume aparece como marco da abertura do .NET; o compilador é tema do volume 1. Grafia: Roslyn.
+
+**Runtime**
+:   *Runtime* (ambiente de execução): o componente que executa o código da aplicação. No livro, "ambiente de execução" na primeira ocorrência e "runtime" depois, por ser o termo corrente; a implementação do .NET é o CLR. Grafia: runtime, sem itálico depois da primeira ocorrência.
+
+**SDK**
+:   *Software development kit* (kit de desenvolvimento de software): o conjunto de ferramentas para construir aplicações; no .NET, inclui a ferramenta de linha de comando `dotnet`. Grafia: SDK.
+
+**Silverlight**
+:   A tecnologia de aplicações ricas para navegadores da Microsoft, com o CLR em um *plug-in*; versões 1.0 (2007) a 5, com suporte encerrado em 12 de outubro de 2021. Grafia: Silverlight.
+
+**STS**
+:   *Standard-term support* (suporte de prazo padrão): categoria das versões de numeração ímpar do .NET, com dois anos de suporte na política atual; antes chamada de *Current*. Grafia: STS.
+
+**UWP**
+:   *Universal Windows Platform* (Plataforma Universal do Windows): a plataforma de aplicações introduzida com o Windows 10, com APIs de núcleo comuns a todos os dispositivos Windows; suportada, mas fora de desenvolvimento ativo. Grafia: UWP, com a expansão em itálico na primeira ocorrência.
+
+**VES**
+:   *Virtual Execution System* (sistema virtual de execução): o nome que a CLI padronizada dá ao componente que carrega e executa o código; o CLR é a implementação da Microsoft. Grafia: VES, com a expansão em itálico na primeira ocorrência.
+
+**WCF**
+:   *Windows Communication Foundation*: a estrutura de serviços e mensagens do .NET Framework. Grafia: WCF, com a expansão em itálico na primeira ocorrência.
+
+**Web Forms**
+:   O modelo de páginas do ASP.NET, com controles de servidor, eventos e `ViewState`. Grafia: ASP.NET Web Forms, ou Web Forms.
+
+**Windows Forms**
+:   A estrutura de interface de área de trabalho do .NET Framework, baseada em formulários, controles e eventos. Grafia: Windows Forms; WinForms, em forma abreviada, depois da primeira ocorrência.
+
+**WPF**
+:   *Windows Presentation Foundation*: a estrutura de interface de área de trabalho com XAML, vinculação de dados e gráficos vetoriais. Grafia: WPF, com a expansão em itálico na primeira ocorrência.
+
+**Xamarin**
+:   A empresa fundada em maio de 2011 por Miguel de Icaza e Nat Friedman, e as ferramentas dela (Xamarin.iOS, Xamarin.Android, Xamarin.Forms), compradas pela Microsoft em 2016. Grafia: Xamarin; Xamarin.Forms e similares com o ponto.
+
+**XAML**
+:   *Extensible Application Markup Language*: a linguagem de marcação baseada em XML que descreve a interface do WPF. Grafia: XAML.
+
+## Resumo
+
+- São 69 termos, na grafia que o livro adotou.
+- Um termo novo entra no glossário do repositório quando é fixado; este apêndice é a cópia consolidada dele para a leitura.
