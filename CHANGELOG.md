@@ -20,6 +20,10 @@ Cada versão corresponde a uma milestone `vX.Y.Z · Tema` e a uma release no Git
 - Exemplo de código do capítulo 13 em `codigos-fontes/codigo/cap13-janelas-de-suporte/`, testado com o SDK 10.0.202.
 - Dezoito fontes conferidas no `referencias.bib` para o capítulo 13 (Blog do .NET, Microsoft Learn e o índice de versões do `dotnet/core`), das quais três repetem as dos capítulos 11 e 12 para manter os PRs independentes.
 - Termo novo no glossário: PGO dinâmico.
+- Capítulo 14 escrito (Runtime e ferramentas modernas: GC, tiered JIT, AOT, SDK, NuGet e dotnet CLI): as gerações do coletor de lixo e a LOH, o GC de estação de trabalho, de servidor e em segundo plano, a evolução do coletor no .NET Core 3.0 e no .NET 9, a compilação em camadas (de opcional no 2.1 a padrão no 3.0), o ReadyToRun, o PGO dinâmico, o Native AOT (versões, tamanhos e limitações), o SDK, a `dotnet` CLI e o NuGet, exemplos, resumo, exercícios e gabarito.
+- Exemplo de código do capítulo 14 em `codigos-fontes/codigo/cap14-gc-e-publicacao-aot/`, testado com o SDK 10.0.202 (execução comum e publicação com `PublishAot`).
+- Vinte e uma fontes conferidas no `referencias.bib` para o capítulo 14 (documentação do Microsoft Learn e anúncios do Blog do .NET), das quais nove repetem as dos capítulos 11 e 13 para manter os PRs independentes.
+- Termos novos no glossário: compilação em camadas, Native AOT e ReadyToRun.
 
 ## [0.4.0] · Parte III - 2026-12-15
 
