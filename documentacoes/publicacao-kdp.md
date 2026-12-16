@@ -59,6 +59,21 @@ Conferir no painel como a KDP conta as palavras.
 
 Até três, escolhidas no painel da Kindle Store do Brasil ([categorias](https://kdp.amazon.com/en_US/help/topic/G200652170)). Caminhos prováveis, a confirmar lá: computação e informática, programação e desenvolvimento de software, história da tecnologia. Os nomes exatos só aparecem no painel.
 
+## Direitos, citações e imagens (conferido em 16/12/2026)
+
+| Item | Resultado |
+| --- | --- |
+| Texto | Do autor; a `LICENSE` do repositório reserva todos os direitos a Daniel Dantas |
+| Figuras e imagens no miolo | Nenhuma: não há arquivo de imagem em `codigos-fontes/figuras/` nem referência a imagem nos capítulos, nos apêndices e no prefácio |
+| Capa | Criada a partir de um modelo próprio em SVG, sem fotografia, ilustração nem logotipo de terceiros; não usa o logotipo do .NET |
+| Fontes da capa | Source Serif 4 e Inter, licença SIL OFL 1.1, que permite o uso comercial; os arquivos de licença estão em `codigos-fontes/capa/fontes/` |
+| Citações literais | 317 trechos entre aspas, nenhum com mais de 19 palavras; os mais longos trazem a referência (por exemplo `[@msl-novidades-framework]`) |
+| Código de exemplo | Escrito para o livro e guardado em `codigos-fontes/codigo/`; não copia trechos de terceiros |
+| Nomes de produtos e empresas | Citados pelo nome, sem uso de marca, logotipo ou aparência de produto oficial |
+| Declaração de IA | Texto e capa declarados como gerados por IA (decisão de 16/12/2026) |
+
+Ficou sem conferir: o código de exemplo contra licenças de terceiros trecho a trecho, e a leitura das 317 citações uma a uma contra as fontes; a leitura final do livro (#85) cobre as duas.
+
 ## Decisões do Daniel
 
 | Decisão | Situação |
