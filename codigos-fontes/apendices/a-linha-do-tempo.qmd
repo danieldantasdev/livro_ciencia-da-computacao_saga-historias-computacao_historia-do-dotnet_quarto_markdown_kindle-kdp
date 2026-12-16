@@ -2,8 +2,84 @@
 
 ## Objetivos
 
-Reunir, em uma só linha do tempo, os marcos da plataforma contados nos capítulos, com datas conferidas em fonte (a verificar).
+Reunir, em uma só linha do tempo, os marcos da plataforma contados nos capítulos, com datas conferidas em fonte. Cada linha aponta para o capítulo que a explica e para a fonte usada nele; para o contexto e as ressalvas de cada data, leia o capítulo.
 
 ## Conteúdo
 
-(rascunho a escrever)
+### Como ler
+
+As tabelas seguem a ordem do tempo, divididas por período. A coluna "Cap." indica o capítulo. Datas aproximadas aparecem como o capítulo as escreveu (mês ou ano). Onde o capítulo marcou uma data como a verificar, o apêndice não a repete.
+
+### Antes do .NET (1991 a 2001)
+
+| Data | Marco | Cap. | Fonte |
+| --- | --- | --- | --- |
+| 20/05/1991 | Demonstração do Visual Basic 1.0 | 2 | [@ms-blog-vb-20-anos] |
+| 26/02/1992 | Apresentação do C/C++ 7.0, com as MFC 1.0 | 2 | [@ms-blog-mfc-25-anos] |
+| 22/06/2000 | A Microsoft apresenta a plataforma ".NET" | 3 | [@ms-visao-net-2000] |
+| 26/06/2000 | Anúncio da linguagem C# | 3 | [@ms-csharp-2000] |
+| 13/11/2000 | Beta 1 do Visual Studio.NET; C# e CLI submetidos à ECMA | 3 | [@ms-beta1-ecma-2000] |
+| 23/01/2001 | Acordo que encerra o processo da Sun contra a Microsoft | 2 | [@ms-acordo-sun-2001] |
+| 30/06/2001 | Anúncio do projeto Mono | 8 | [@mono-historia] |
+| 13/12/2001 | A ECMA ratifica os padrões de C# e da CLI | 3 e 7 | [@ms-ecma-ratifica-2001] |
+
+: Antes do .NET {#tbl-apx-a1}
+
+### O .NET Framework (2002 a 2019)
+
+| Data | Marco | Cap. | Fonte |
+| --- | --- | --- | --- |
+| 13/02/2002 | Lançamento do Visual Studio .NET e do .NET Framework 1.0 | 3 e 6 | [@ms-lancamento-vsnet-2002] |
+| 30/06/2004 | Mono 1.0 | 8 | [@mono-historia] |
+| 17/02/2006 | .NET Framework 2.0 | 6 | [@ms-ciclo-dotnet-framework] |
+| 21/11/2006 | .NET Framework 3.0 (WPF, WCF e WF) | 6 | [@ms-ciclo-dotnet-framework] |
+| 04/09/2007 | Silverlight 1.0 | 9 | [@silverlight-versoes] |
+| 12/04/2010 | .NET Framework 4.0 | 6 | [@ms-ciclo-dotnet-framework] |
+| 16/05/2011 | Anúncio da Xamarin | 8 | [@icaza-blog-2011] |
+| 09/10/2012 | .NET Framework 4.5 | 6 | [@ms-ciclo-dotnet-framework] |
+| 18/04/2019 | .NET Framework 4.8 | 6 | [@ms-ciclo-dotnet-framework] |
+
+: O .NET Framework {#tbl-apx-a2}
+
+### A abertura (2014 a 2016)
+
+| Data | Marco | Cap. | Fonte |
+| --- | --- | --- | --- |
+| 03/04/2014 | .NET Foundation anunciada; Roslyn aberto | 10 | [@soma-dotnet-foundation-2014] |
+| 12/11/2014 | O .NET Core será código aberto, sob a licença MIT | 10 | [@dotnet-core-open-source-2014] |
+| 04/12/2014 | Postagem "Introducing .NET Core" | 10 | [@dotnet-introducing-core-2014] |
+| janeiro de 2015 | O Roslyn passa para o GitHub | 10 | [@csharp-github-2015] |
+| 31/03/2016 | Mono sob a licença MIT e na .NET Foundation | 8 e 10 | [@mono-licenca-mit-2016; @dotnet-build-2016] |
+| 27/06/2016 | .NET Core 1.0, ASP.NET Core 1.0 e EF Core 1.0 | 10, 11 e 15 | [@dotnet-core-1-0-2016; @ef-core-1-0-2016] |
+
+: A abertura do código {#tbl-apx-a3}
+
+### O .NET moderno (2017 a 2026)
+
+| Data | Marco | Cap. | Fonte |
+| --- | --- | --- | --- |
+| 11/07/2017 | Fim do suporte ao Windows Phone 8.1 | 9 | [@msl-wp81-fim] |
+| 14/08/2017 | .NET Core 2.0 e .NET Standard 2.0 | 11 e 12 | [@dotnet-core-2-0-2017; @dotnet-standard-2-0-2017] |
+| 06/05/2019 | Anúncio de que o próximo .NET será o .NET 5 | 12 | [@dotnet-core-futuro-2019] |
+| 23/09/2019 | .NET Core 3.0, com Windows Forms e WPF | 11 | [@dotnet-core-3-0-2019] |
+| 10/12/2019 | Fim do suporte ao Windows 10 Mobile | 9 | [@msl-win10-mobile-fim] |
+| 16/09/2020 | Decisão de não lançar nova versão do .NET Standard | 12 | [@dotnet-standard-futuro-2020] |
+| 10/11/2020 | .NET 5.0 | 12 | [@dotnet-5-0-2020] |
+| 12/10/2021 | Fim do suporte ao Silverlight | 9 | [@msl-silverlight-fim] |
+| 20/10/2021 | A Microsoft anuncia que o Hot Reload do `dotnet watch` ficará só no Visual Studio; a decisão é revertida em 23/10/2021 | 16 | [@lyalin-hot-reload-2021; @hunter-hot-reload-cli-2021] |
+| 08/11/2021 | .NET 6 | 13 | [@dotnet-6-2021] |
+| 23/05/2022 | .NET MAUI | 15 | [@maui-2022] |
+| 14/11/2023 | .NET 8 | 13 | [@dotnet-8-2023] |
+| 01/05/2024 | Fim do suporte ao Xamarin | 15 | [@msl-suporte-xamarin] |
+| 21/05/2024 | Aspire disponível de forma geral | 15 | [@aspire-ga-2024] |
+| 11/11/2025 | .NET 10 (LTS) | 13 | [@dotnet-10-2025] |
+| 19/08/2026 | Declaração da .NET Foundation sobre taxas de manutenção de código aberto | 16 | [@foundation-taxas-2026] |
+| 10/11/2026 | .NET 11 (STS) | 13 | [@dotnet-11-2026] |
+
+: O .NET moderno {#tbl-apx-a4}
+
+## Resumo
+
+- A linha do tempo cobre de 1991 (Visual Basic) a 2026 (.NET 11), em quatro blocos.
+- Toda data tem capítulo e fonte; o contexto fica no capítulo.
+- Datas marcadas como a verificar nos capítulos ficaram de fora.
