@@ -1113,7 +1113,8 @@
   title        = {Background garbage collection},
   organization = {Microsoft Learn},
   url          = {https://learn.microsoft.com/en-us/dotnet/standard/garbage-collection/background-gc},
-  urldate      = {2026-12-15}
+  urldate      = {2026-12-16},
+  note         = {Lida em 16/12/2026: a coleta em segundo plano substitui a concorrente no .NET Framework 4 e posteriores; no 4, só para a coleta de estação de trabalho; desde o 4.5, também para a de servidor}
 }
 
 @online{msl-novidades-core-3-0,
@@ -1155,7 +1156,8 @@
   title        = {Native AOT deployment},
   organization = {Microsoft Learn},
   url          = {https://learn.microsoft.com/en-us/dotnet/core/deploying/native-aot/},
-  urldate      = {2026-12-15}
+  urldate      = {2026-12-16},
+  note         = {Lido em 16/12/2026: pré-requisitos do Native AOT no Windows (Visual Studio 2022 ou posterior com a carga Desktop development with C++), no Linux (clang) e no macOS (ferramentas de linha de comando do Xcode); partida mais rápida e menor uso de memória são afirmações da própria página | Atualizada em 03/12/2026; seção Limitations of Native AOT deployment: sem carregamento dinâmico, sem Reflection.Emit, sem C++/CLI, sem COM nativo no Windows, exige trimming e arquivo único, árvores de expressão interpretadas, instanciação antecipada de genéricos sobre tipos por valor, suporte parcial ao ASP.NET Core; iOS e tvOS com suporte experimental}
 }
 
 @online{msl-publicacao-visao-geral,
@@ -1274,7 +1276,8 @@
   title        = {ASP.NET Core Blazor hosting models},
   organization = {Microsoft Learn},
   url          = {https://learn.microsoft.com/en-us/aspnet/core/blazor/hosting-models},
-  urldate      = {2026-12-15}
+  urldate      = {2026-12-16},
+  note         = {Lida em 16/12/2026; limitações do Blazor WebAssembly: restrito às capacidades do navegador, exige suporte a WebAssembly, download maior e carga mais lenta, código exposto ao cliente; desempenho próximo ao nativo só com AOT, ao custo de tamanho}
 }
 
 @online{msl-blazor-renderizacao,
@@ -1664,7 +1667,7 @@
   title        = {Frequently asked questions (FAQ)},
   organization = {go.dev},
   url          = {https://go.dev/doc/faq},
-  urldate      = {2026-12-15},
+  urldate      = {2026-12-16},
   note         = {Sem data de publicação}
 }
 
@@ -2103,14 +2106,6 @@
   note         = {Metadado de atualização de 30/04/2026}
 }
 
-@online{go-faq,
-  title        = {Frequently Asked Questions (FAQ)},
-  organization = {The Go Programming Language},
-  url          = {https://go.dev/doc/faq},
-  urldate      = {2026-12-16},
-  note         = {Sem data de publicação}
-}
-
 @online{go-projeto,
   title        = {The Go Project},
   organization = {The Go Programming Language},
@@ -2400,23 +2395,7 @@
   organization = {NuGet Gallery},
   url          = {https://www.nuget.org/packages/Xamarin.Forms},
   urldate      = {2026-12-16},
-  note         = {Lido em 16/12/2026: 87.105.665 downloads acumulados; consulta: https://azuresearch-usnc.nuget.org/query?q=packageid:Xamarin.Forms\&take=1; a contagem inclui restaurações automáticas}
-}
-
-@online{msl-native-aot,
-  title        = {Native AOT deployment},
-  organization = {Microsoft Learn},
-  url          = {https://learn.microsoft.com/dotnet/core/deploying/native-aot/},
-  urldate      = {2026-12-16},
-  note         = {Atualizada em 03/12/2026; seção Limitations of Native AOT deployment: sem carregamento dinâmico, sem Reflection.Emit, sem C++/CLI, sem COM nativo no Windows, exige trimming e arquivo único, árvores de expressão interpretadas, instanciação antecipada de genéricos sobre tipos por valor, suporte parcial ao ASP.NET Core; iOS e tvOS com suporte experimental}
-}
-
-@online{msl-blazor-hospedagem,
-  title        = {ASP.NET Core Blazor hosting models},
-  organization = {Microsoft Learn},
-  url          = {https://learn.microsoft.com/aspnet/core/blazor/hosting-models},
-  urldate      = {2026-12-16},
-  note         = {Lida em 16/12/2026; limitações do Blazor WebAssembly: restrito às capacidades do navegador, exige suporte a WebAssembly, download maior e carga mais lenta, código exposto ao cliente; desempenho próximo ao nativo só com AOT, ao custo de tamanho}
+  note         = {Lido em 16/12/2026: 87.105.665 downloads acumulados; consulta: https://azuresearch-usnc.nuget.org/query?q=packageid:Xamarin.Forms\&take=1; a contagem inclui restaurações automáticas; a primeira versão listada com data no índice do NuGet é a 1.0.6188, publicada em 28/05/2014 (a 1.0.6186 aparece com data de espaço reservado, 1900-01-01), lida em 16/12/2026 em https://api.nuget.org/v3/registration5-gz-semver2/xamarin.forms/index.json}
 }
 
 @online{ms-maui-politica,
@@ -2428,21 +2407,12 @@
   note         = {Atualizada em 7 de dezembro de 2026; MAUI 11: lançado em 10/11/2026, última correção 11.0.20 (07/12/2026), fim de suporte em 09/05/2028; MAUI 10: lançado em 11/11/2025, fim de suporte em 11/05/2027}
 }
 
-
 @online{msl-lifecycle-vs2026,
   title        = {Visual Studio 2026 - Microsoft Lifecycle},
   organization = {Microsoft Learn},
   url          = {https://learn.microsoft.com/lifecycle/products/visual-studio-2026},
   urldate      = {2026-12-16},
   note         = {Modern Lifecycle Policy; linha do produto: início em 11/11/2025 e retirada em 10/11/2027 (data em formato americano na página)}
-}
-
-@online{msl-gc-segundo-plano,
-  title        = {Background garbage collection},
-  organization = {Microsoft Learn},
-  url          = {https://learn.microsoft.com/dotnet/standard/garbage-collection/background-gc},
-  urldate      = {2026-12-16},
-  note         = {Lida em 16/12/2026: a coleta em segundo plano substitui a concorrente no .NET Framework 4 e posteriores; no 4, só para a coleta de estação de trabalho; desde o 4.5, também para a de servidor}
 }
 
 @online{msl-api-string,
@@ -2483,4 +2453,111 @@
   url          = {https://learn.microsoft.com/dotnet/api/system.reflection.emit.opcodes},
   urldate      = {2026-12-16},
   note         = {Lida em 16/12/2026: páginas dos campos Ldarg_0 (02, ldarg.0), Ldarg_1 (03, ldarg.1), Add (58, add) e Ret (2A, ret)}
+}
+
+@online{msl-tecnologias-indisponiveis,
+  author       = {{Microsoft}},
+  title        = {.NET Framework technologies unavailable on .NET 6+},
+  organization = {Microsoft Learn},
+  url          = {https://learn.microsoft.com/en-us/dotnet/core/porting/net-framework-tech-unavailable},
+  urldate      = {2026-12-16},
+  note         = {Lista, para o .NET 6 em diante, o que não existe: domínios de aplicação (parcialmente expostos), .NET Remoting, segurança de acesso a código e Windows Workflow Foundation; diz que o servidor WCF pode ser usado com os pacotes CoreWCF. Não traz lista própria do .NET Core 3.1}
+}
+
+@online{msl-datas,
+  author       = {{Microsoft}},
+  title        = {Dynamic adaptation to application sizes (DATAS)},
+  organization = {Microsoft Learn},
+  url          = {https://learn.microsoft.com/en-us/dotnet/standard/garbage-collection/datas},
+  urldate      = {2026-12-16},
+  note         = {Diz que o DATAS foi introduzido como recurso opcional no .NET 8 e vem habilitado por padrão no .NET 9, e que ajusta o número de heaps conforme a demanda da aplicação}
+}
+
+@online{nuget-netstandard-library,
+  title        = {NETStandard.Library},
+  organization = {NuGet Gallery},
+  url          = {https://www.nuget.org/packages/NETStandard.Library},
+  urldate      = {2026-12-16},
+  note         = {Índice do NuGet lido em 16/12/2026 (https://api.nuget.org/v3/registration5-gz-semver2/netstandard.library/index.json): versão 1.6.0 publicada em 27/06/2016, 1.6.1 em 15/11/2016 e 2.0.0 em 11/08/2017}
+}
+
+@online{github-advisory-ilcompiler,
+  author       = {{GitHub}},
+  title        = {GHSA-p3jp-9v83-76w9: Microsoft Security Advisory, .NET Brotli Decoder Out-of-bounds Write Vulnerability},
+  organization = {GitHub Advisory Database},
+  url          = {https://github.com/advisories/GHSA-p3jp-9v83-76w9},
+  urldate      = {2026-12-16},
+  note         = {Severidade alta, publicado em 03/11/2026; para o Microsoft.DotNet.ILCompiler, as versões 10.0.0 até antes da 10.0.14 são afetadas e a corrigida é a 10.0.14; a 8.0.x é corrigida na 8.0.33 e a 9.0.x na 9.0.22}
+}
+
+@online{msl-xamarin-ios-limitacoes,
+  author       = {{Microsoft}},
+  title        = {Limitations (Xamarin.iOS)},
+  organization = {Microsoft Learn},
+  url          = {https://learn.microsoft.com/en-us/previous-versions/xamarin/ios/internals/limitations},
+  urldate      = {2026-12-16},
+  note         = {Diz que o \emph{kernel} do iOS impede que uma aplicação gere código dinamicamente e que, por isso, o Xamarin.iOS não aceita nenhuma forma de geração dinâmica de código; a compilação é antecipada (AOT), sem JIT}
+}
+
+@online{ms-blog-xamarin-2016,
+  author       = {{Microsoft}},
+  title        = {Microsoft to acquire Xamarin and empower more developers to build apps on any device},
+  organization = {The Official Microsoft Blog},
+  url          = {https://blogs.microsoft.com/blog/2016/02/24/microsoft-to-acquire-xamarin-and-empower-more-developers-to-build-apps-on-any-device/},
+  urldate      = {2026-12-16},
+  note         = {Anuncia que a Microsoft assinou um acordo para comprar a Xamarin e diz que o fechamento dependia de aprovação regulatória; a página não traz valores nem a data de fechamento. A data de 24/02/2016 está no endereço}
+}
+
+@online{dotnet-11-notas,
+  author       = {{Microsoft}},
+  title        = {.NET 11 (release notes)},
+  organization = {GitHub, dotnet/core},
+  url          = {https://github.com/dotnet/core/blob/main/release-notes/11.0/README.md},
+  urldate      = {2026-12-16},
+  note         = {Descreve o .NET 11 como versão de suporte padrão (STS), com suporte de 10/11/2026 a 14/11/2028}
+}
+
+@online{msl-maui-dotnet11,
+  author       = {{Microsoft}},
+  title        = {What's new in .NET MAUI for .NET 11},
+  organization = {Microsoft Learn},
+  url          = {https://learn.microsoft.com/en-us/dotnet/maui/whats-new/dotnet-11},
+  urldate      = {2026-12-16},
+  note         = {Diz que, no .NET 11, o CoreCLR é o runtime dos aplicativos .NET MAUI em Android, iOS e Mac Catalyst, que o Mono deixa de ser usado e que um projeto que defina UseMonoRuntime como verdadeiro falha na compilação}
+}
+
+@online{ms-nokia-2013,
+  author       = {{Microsoft}},
+  title        = {Microsoft to acquire Nokia's devices \& services business, license Nokia's patents and mapping services},
+  organization = {Microsoft News Center},
+  url          = {https://news.microsoft.com/2013/09/03/microsoft-to-acquire-nokias-devices-services-business-license-nokias-patents-and-mapping-services/},
+  urldate      = {2026-12-16},
+  note         = {Comunicado de 03/09/2013 (data no endereço): 3,79 bilhões de euros pela divisão de dispositivos e serviços e 1,65 bilhão de euros pela licença das patentes, 5,44 bilhões de euros no total, em dinheiro; fechamento esperado para o primeiro trimestre de 2014. O comunicado de conclusão não foi lido}
+}
+
+@online{msl-net-native,
+  author       = {{Microsoft}},
+  title        = {Compile apps with .NET Native},
+  organization = {Microsoft Learn},
+  url          = {https://learn.microsoft.com/en-us/dotnet/framework/net-native/},
+  urldate      = {2026-12-16},
+  note         = {Descreve o .NET Native como tecnologia de pré-compilação de aplicativos UWP, incluída no Visual Studio 2015 e posteriores; diz que continua a receber correções de segurança e de confiabilidade, mas não recursos novos, e recomenda, para aplicativos UWP novos ou a modernizar, o suporte da UWP ao .NET atual com Native AOT, hoje o tipo de projeto padrão para UWP em C# no Visual Studio 2026}
+}
+
+@online{roslyn-licenca-2014,
+  author       = {{Microsoft}},
+  title        = {License.txt (dotnet/roslyn, arquivo mais antigo do histórico, de 19/03/2014)},
+  organization = {GitHub},
+  url          = {https://github.com/dotnet/roslyn/blob/5bb8472093436ffe4e1a57e83bc9ae143b3e9e26/License.txt},
+  urldate      = {2026-12-16},
+  note         = {Primeiro arquivo de licença do histórico do repositório (commit de 19/03/2014): cita a licença Apache 2.0, em nome da Microsoft Open Technologies. O arquivo atual (https://github.com/dotnet/roslyn/blob/main/License.txt) é a licença MIT. A data da troca não foi lida}
+}
+
+@online{dotnet-patents,
+  author       = {{Microsoft}},
+  title        = {PATENTS.TXT: Microsoft Patent Promise for .NET Libraries and Runtime Components},
+  organization = {GitHub, dotnet/runtime},
+  url          = {https://github.com/dotnet/runtime/blob/main/PATENTS.TXT},
+  urldate      = {2026-12-16},
+  note         = {Texto atual: a Microsoft promete não afirmar patentes .NET contra quem faça, use, venda, ofereça, importe ou distribua o código coberto como parte de um runtime .NET ou de uma aplicação feita para rodar nele; a promessa termina se a pessoa mover ação por infração de patente envolvendo o código coberto; e não garante que as patentes sejam válidas nem que o código não infrinja direitos de terceiros}
 }

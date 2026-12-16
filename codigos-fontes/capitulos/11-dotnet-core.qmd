@@ -4,7 +4,7 @@
 
 Ao terminar este capítulo, você será capaz de:
 
-- Descrever as versões do .NET Core 1.0 a 3.1 com datas e marcos conferidos
+- Descrever as versões do .NET Core 1.0 a 3.1 com datas e marcos
 - Explicar por que o ASP.NET foi reescrito e o que mudou na arquitetura
 - Comparar o .NET Core com o .NET Framework quanto a escopo e compatibilidade
 
@@ -26,15 +26,15 @@ O @tbl-versoes-core reúne as datas de lançamento e de fim de suporte. As datas
 | 2.1 | 30/05/2018 | 21/08/2021 | LTS | `Span<T>`, ferramentas globais e suporte a ARM32 e Alpine |
 | 2.2 | 04/12/2018 | 23/12/2019 | *Current* | Eventos do runtime; ganhos concentrados no ASP.NET Core |
 | 3.0 | 23/09/2019 | 03/03/2020 | *Current* | Windows Forms e WPF, JSON novo e executáveis por padrão |
-| 3.1 | 03/12/2019 | 13/12/2022 | LTS | Refinamentos do 3.0, com suporte longo |
+| 3.1 | 03/12/2019 | 13/12/2022 | LTS | Refinamentos do 3.0, com suporte de longo prazo |
 
 : Versões do .NET Core {#tbl-versoes-core}
 
-Fontes das datas: [@dotnet-core-1-0-2016; @dotnet-core-1-1-2016; @dotnet-core-2-0-2017; @dotnet-core-2-1-2018; @dotnet-core-2-2-2018; @dotnet-core-3-0-2019; @dotnet-core-3-1-2019; @dotnet-core-indice-versoes; @msl-fim-suporte-2019; @msl-fim-suporte-2020; @msl-fim-suporte-2022]. A coluna "Tipo" distingue as versões de suporte longo (*Long Term Support*, LTS) das versões *Current*, que a política da época tratava como de vida curta; o capítulo 13 retoma a política atual, com o ciclo anual. [VERIFICAR: o anúncio do 1.1 o chama de "a primeira versão *Current*", mas o índice de versões do `dotnet/core` o classifica como LTS; conferir qual classificação valia em 2016 na política de suporte da época]
+Fontes das datas: [@dotnet-core-1-0-2016; @dotnet-core-1-1-2016; @dotnet-core-2-0-2017; @dotnet-core-2-1-2018; @dotnet-core-2-2-2018; @dotnet-core-3-0-2019; @dotnet-core-3-1-2019; @dotnet-core-indice-versoes; @msl-fim-suporte-2019; @msl-fim-suporte-2020; @msl-fim-suporte-2022]. A coluna "Tipo" distingue as versões de suporte de longo prazo (*Long-term support*, LTS) das versões *Current*, que a política da época tratava como de vida curta; o capítulo 13 retoma a política atual, com o ciclo anual. No índice atual do `dotnet/core`, o 1.1 aparece como LTS, e o anúncio de 2016 chama-o de primeira versão *Current*. A tabela dá ao 1.1 o mesmo fim de suporte do 1.0 (27/06/2019), que é prazo de LTS; o livro registra as duas classificações e não decide entre elas.
 
 ### 2016: a reescrita e os nomes
 
-Em janeiro de 2016, a equipe do ASP.NET desistiu do nome "ASP.NET 5". O texto de Scott Hanselman, republicado no blog do ASP.NET em 19/01/2016, dá a razão: o número 5 sugeria algo maior e melhor que o ASP.NET 4.6, quando se tratava de um framework "completamente reescrito do zero" [@aspnet-5-renomeado-2016]. A mudança foi: ASP.NET 5 virou ASP.NET Core 1.0; ".NET Core 5" virou .NET Core 1.0; e o Entity Framework 7 virou Entity Framework Core 1.0 [@aspnet-5-renomeado-2016]. A mesma postagem avisa que o ASP.NET 4.6 continuava sendo a plataforma mais madura e que o ASP.NET Core 1.0 ainda não tinha SignalR nem Web Pages, nem suporte a VB ou F# [@aspnet-5-renomeado-2016].
+Em janeiro de 2016, a equipe do ASP.NET desistiu do nome "ASP.NET 5". O texto de Scott Hanselman, republicado no blog do ASP.NET em 19/01/2016, dá a razão: o número 5 sugeria algo maior e melhor que o ASP.NET 4.6, quando se tratava de um framework "completamente reescrito do zero" [@aspnet-5-renomeado-2016]. Os nomes mudaram assim: ASP.NET 5 virou ASP.NET Core 1.0; ".NET Core 5" virou .NET Core 1.0; e o Entity Framework 7 virou Entity Framework Core 1.0 [@aspnet-5-renomeado-2016]. A mesma postagem avisa que o ASP.NET 4.6 continuava sendo a plataforma mais madura e que o ASP.NET Core 1.0 ainda não tinha SignalR nem Web Pages, nem suporte a VB ou F# [@aspnet-5-renomeado-2016].
 
 Em 16/05/2016, a versão RC2 trouxe duas mudanças de arquitetura que definem o ASP.NET Core até hoje [@aspnet-core-rc2-2016]. A primeira é a CLI do .NET (`dotnet`), que substituiu as ferramentas `dnvm`, `dnx` e `dnu`. A segunda é que uma aplicação ASP.NET Core passou a ser **um aplicativo de console**: antes, na RC1, era uma biblioteca de classes com uma classe `Startup` que o ambiente de execução encontrava e executava; a partir da RC2, o código de inicialização fica num `Program.cs` com um método `Main`, e o desenvolvedor controla a configuração do servidor, como a porta de escuta [@aspnet-core-rc2-2016]. O mesmo texto explica que o servidor Kestrel recebeu melhorias de vazão e que o IIS passou a ser integrado por um módulo (o ASP.NET Core Module), que lança a aplicação [@aspnet-core-rc2-2016].
 
@@ -44,7 +44,7 @@ O ASP.NET Core é uma reescrita, e não uma versão nova do ASP.NET. As fontes o
 
 **Plataforma aberta e multiplataforma.** O anúncio de 2016 diz que o projeto nasceu de pedidos de clientes do ASP.NET por ".NET no Linux" e da conversa com a equipe do Windows Server sobre o Windows Nano, com o nome de código "Project K" [@dotnet-core-1-0-2016]. O mesmo texto afirma que o ASP.NET MVC era aberto havia muito tempo, mas a plataforma sob ele, o .NET Framework, não era, e que isso deixava a Microsoft sem resposta para quem exigia código aberto [@dotnet-core-1-0-2016]. Quando lançado, o ASP.NET Core era, nas palavras da postagem, uma plataforma web aberta "de cima a baixo", até a documentação [@dotnet-core-1-0-2016].
 
-**Modularidade e desempenho.** A documentação atual descreve o resultado: um *pipeline* de requisições leve e modular, o servidor Kestrel (multiplataforma e de alto desempenho), injeção de dependência integrada e configuração baseada no ambiente [@msl-introducao-aspnetcore]. No lançamento da 1.0, a própria Microsoft informou, a partir de seus laboratórios, uma vazão oito vezes maior que a do Node.js e quase três vezes a do Go, no mesmo equipamento, e dois relatos de clientes (um jogo que teria ganhado dez vezes em desempenho e uma empresa chinesa que disse ter reduzido pela metade o número de máquinas virtuais) [@dotnet-core-1-0-2016]. São números do fabricante, que o próprio texto diz esperar ver confirmados em resultados oficiais do TechEmpower; o livro os registra como alegações. [VERIFICAR: os resultados publicados pelo TechEmpower para o ASP.NET Core 1.x, para uma confirmação independente]
+**Modularidade e desempenho.** A documentação atual descreve o resultado: um *pipeline* de requisições leve e modular, o servidor Kestrel (multiplataforma e de alto desempenho), injeção de dependência integrada e configuração baseada no ambiente [@msl-introducao-aspnetcore]. No lançamento da 1.0, a própria Microsoft informou, a partir de seus laboratórios, uma vazão oito vezes maior que a do Node.js e quase três vezes a do Go, no mesmo equipamento, e dois relatos de clientes (um jogo que teria ganhado dez vezes em desempenho e uma empresa chinesa que disse ter reduzido pela metade o número de máquinas virtuais) [@dotnet-core-1-0-2016]. São números do fabricante, que o próprio texto diz esperar ver confirmados em resultados oficiais do TechEmpower; o livro os registra como alegações. O livro não traz os resultados do TechEmpower para o ASP.NET Core 1.x.
 
 **Uma só cadeia de ferramentas.** A RC2 mostra o terceiro motivo: unir a aplicação web e a aplicação de console sob a mesma ferramenta, a CLI [@aspnet-core-rc2-2016]. O exemplo do capítulo mostra o resultado em poucas linhas.
 
@@ -52,13 +52,13 @@ O ASP.NET Core é uma reescrita, e não uma versão nova do ASP.NET. As fontes o
 
 A troca do formato de projeto é a decisão mais custosa do período. O sistema inicial do ASP.NET Core (`.xproj` com `project.json`) tinha qualidades que a equipe listou: sem listar arquivos no projeto, edição sem IDE, geração direta de pacote NuGet, compilação para vários destinos e troca fácil entre pacote e código-fonte [@project-json-2016]. O problema era a unificação. Scott Hunter explica, em 23/05/2016, que o .NET Core virara a base de aplicações universais do Windows, de ferramentas de linha de comando e, com a compra da Xamarin, de aplicativos para iOS e Android; o `project.json` servia bem a aplicações web e bibliotecas, mas não unificava os outros modelos de aplicação [@project-json-2016]. As alternativas eram mover todos os projetos do .NET para o `project.json`, o que exigiria tocar o Visual Studio, o Xamarin e parceiros como a Unity, ou criar pontes entre `.xproj` e `.csproj`; a escolha foi mover o .NET Core para `.csproj` e MSBuild, de modo que "todos os projetos .NET usem as mesmas ferramentas e o mesmo sistema de compilação" [@project-json-2016]. O texto promete incorporar ao `.csproj` o que faltava: não listar arquivos, operar o projeto pela CLI, gerar pacotes e compilar para vários destinos [@project-json-2016].
 
-O ponto de chegada é de 7 de março de 2017: as ferramentas do .NET Core 1.0 (a CLI e o SDK) saíram junto do Visual Studio 2017, com projetos `.csproj`, e a equipe pediu a todos que migrassem do `project.json` para o `csproj`, sem oferecer esse suporte no Visual Studio 2015 [@dotnet-core-tools-1-0-2017]. A confirmação do fim do `project.json` aparece na documentação atual: o formato existia só nas prévias do .NET Core 1.0 (até a Preview 2), foi totalmente substituído por `PackageReference` em 2017, o comando de migração (`dotnet migrate`) saiu do SDK 3.0, e, a partir do .NET 10, o `dotnet restore` ignora projetos desse tipo [@msl-project-json-dotnet10]. [VERIFICAR: a data em que o `dotnet migrate` foi anunciado como descontinuado e o registro original do plano de migração; a documentação consultada só registra a remoção no SDK 3.0]
+O ponto de chegada é de 7 de março de 2017: as ferramentas do .NET Core 1.0 (a CLI e o SDK) saíram junto do Visual Studio 2017, com projetos `.csproj`, e a equipe pediu a todos que migrassem do `project.json` para o `csproj`, sem oferecer esse suporte no Visual Studio 2015 [@dotnet-core-tools-1-0-2017]. A confirmação do fim do `project.json` aparece na documentação atual: o formato existia só nas prévias do .NET Core 1.0 (até a Preview 2), foi totalmente substituído por `PackageReference` em 2017, o comando de migração (`dotnet migrate`) saiu do SDK 3.0, e, a partir do .NET 10, o `dotnet restore` ignora projetos desse tipo [@msl-project-json-dotnet10]. A documentação lida registra a remoção do comando no SDK 3.0; o livro não data o anúncio da descontinuação.
 
 ### 2.0 a 2.2: compatibilidade e maturidade
 
 O .NET Core 2.0, de 14/08/2017, é o marco da compatibilidade. O anúncio diz que a especificação do .NET Standard 2.0 foi finalizada junto com o .NET Core 2.0, que "mais que dobra" o conjunto de APIs disponíveis, e que projetos do .NET Core e do .NET Standard passaram a poder referenciar pacotes e projetos do .NET Framework [@dotnet-core-2-0-2017; @dotnet-standard-2-0-2017]. O capítulo 12 trata do .NET Standard. O mesmo anúncio recomenda que bibliotecas ainda mirem o .NET Standard, e não o .NET Core, para continuarem utilizáveis no .NET Framework e na Xamarin [@dotnet-core-2-0-2017].
 
-O .NET Core 2.1, de 30/05/2018, foi a primeira versão de suporte longo depois da 1.0 e o ponto de maturidade. O anúncio cita `Span<T>`, um tipo para operar sobre dados sem alocações, as ferramentas distribuídas como pacotes NuGet (`dotnet tool install -g`, inspiradas nas globais do npm), e o primeiro suporte ao Alpine Linux e a processadores ARM32 [@dotnet-core-2-1-2018]. A decisão de tornar o 2.1, e não o 2.0, a versão LTS tem uma explicação no próprio texto: a gestão das dependências de plataforma tinha sido "um problema significativo" no 1.0 e só ficou resolvida no 2.1 [@dotnet-core-2-1-2018]. O .NET Core 2.2, de 04/12/2018, trouxe eventos do runtime consumíveis pela classe `EventListener` e deixou a compilação em camadas ainda como opção, o que o capítulo 14 retoma [@dotnet-core-2-2-2018].
+O .NET Core 2.1, de 30/05/2018, foi a primeira versão de suporte de longo prazo depois da 1.0 e o ponto de maturidade. O anúncio cita `Span<T>`, um tipo para operar sobre dados sem alocações, as ferramentas distribuídas como pacotes NuGet (`dotnet tool install -g`, inspiradas nas globais do npm), e o primeiro suporte ao Alpine Linux e a processadores ARM32 [@dotnet-core-2-1-2018]. A decisão de tornar o 2.1, e não o 2.0, a versão LTS tem uma explicação no próprio texto: a gestão das dependências de plataforma tinha sido "um problema significativo" no 1.0 e só ficou resolvida no 2.1 [@dotnet-core-2-1-2018]. O .NET Core 2.2, de 04/12/2018, trouxe eventos do runtime consumíveis pela classe `EventListener` e deixou a compilação em camadas ainda como opção, o que o capítulo 14 retoma [@dotnet-core-2-2-2018].
 
 ### 3.0: o desktop e o fim do ASP.NET Core no .NET Framework
 
@@ -79,21 +79,21 @@ O que o .NET Core entregou e o que deixou de entregar? A comparação do @tbl-co
 | Código | Parte aberta (código de referência) | Aberto, licenças MIT e Apache 2 [@dotnet-core-1-0-2016] |
 | Web | ASP.NET (Web Forms, MVC 5) | ASP.NET Core, só no .NET Core desde a 3.0 [@msl-compat-3-0-aspnetcore] |
 | Desktop | Windows Forms e WPF | Windows Forms e WPF, só no Windows [@dotnet-core-3-0-2019] |
-| WCF e Web Forms | Sim | Fora de escopo (ver a nota abaixo) |
+| WCF servidor, Workflow e Remoting | Sim | Fora da lista lida, que vale do .NET 6 em diante (ver a nota abaixo) |
 
 : .NET Core e .NET Framework em 2019 {#tbl-core-framework}
 
-[VERIFICAR: a lista oficial do que ficou de fora do .NET Core 3.1 (WCF servidor, Web Forms, Workflow e outros), que não foi lida em fonte primária; a última linha da tabela é inferência a partir da composição descrita no anúncio da 1.0, em que o único modelo de aplicação do .NET Core é o de console e o ASP.NET Core é um modelo adicional]
+Nota: a documentação de portabilidade lista, para o .NET 6 em diante, tecnologias que não existem (domínios de aplicação, só em parte; .NET Remoting; segurança de acesso a código; Windows Workflow Foundation) e diz que o servidor WCF pode ser usado com o CoreWCF [@msl-tecnologias-indisponiveis]. O livro não leu uma lista própria do .NET Core 3.1.
 
 A política da Microsoft em 2016 já dizia que .NET Framework, .NET Core e Xamarin continuariam como produtos distintos, para Windows, nuvem multiplataforma e dispositivos móveis [@dotnet-core-1-0-2016]. O capítulo 12 mostra como essa divisão acabou.
 
 ### Portar código existente
 
-A portabilidade do código existente foi o assunto central do 2.0 e do 3.0. O 2.0 permitiu referenciar bibliotecas do .NET Framework a partir do .NET Core [@dotnet-core-2-0-2017]. O 3.0 levou a mesma ideia ao desktop: segundo o anúncio, a equipe tomou o WPF e o Windows Forms "como estavam" e os fez funcionar no .NET Core, para tornar a migração direta [@dotnet-core-3-0-2019]. A mudança de formato de projeto também pesou: quem migrou do `project.json` teve de passar pelo `csproj` [@dotnet-core-tools-1-0-2017]. [VERIFICAR: dados independentes sobre a adoção e o esforço de migração; as fontes consultadas são testemunhos da própria equipe]
+A portabilidade do código existente foi o assunto central do 2.0 e do 3.0. O 2.0 permitiu referenciar bibliotecas do .NET Framework a partir do .NET Core [@dotnet-core-2-0-2017]. O 3.0 levou a mesma ideia ao desktop: segundo o anúncio, a equipe tomou o WPF e o Windows Forms "como estavam" e os fez funcionar no .NET Core, para tornar a migração direta [@dotnet-core-3-0-2019]. A mudança de formato de projeto também pesou: quem migrou do `project.json` teve de passar pelo `csproj` [@dotnet-core-tools-1-0-2017]. O livro não traz dados independentes sobre a adoção nem sobre o esforço de migração; as fontes lidas são testemunhos da própria equipe.
 
 ### O que fica deste capítulo
 
-Em três anos e meio, o .NET Core saiu de uma prévia ambiciosa a uma plataforma com suporte longo (2.1 e 3.1), voltou ao MSBuild para unificar projetos, reescreveu a web com o ASP.NET Core e alcançou o desktop do Windows. O preço foi a divisão: o ASP.NET Core 3.0 só rodava no .NET Core, e havia agora duas plataformas na máquina do desenvolvedor, com o .NET Framework 4.8 como a última do ramo antigo. Resolver essa divisão é o tema do capítulo seguinte.
+Em três anos e meio, o .NET Core saiu de uma prévia ambiciosa a uma plataforma com suporte de longo prazo (2.1 e 3.1), voltou ao MSBuild para unificar projetos, reescreveu a web com o ASP.NET Core e alcançou o desktop do Windows. O preço foi a divisão: o ASP.NET Core 3.0 só rodava no .NET Core, e havia agora duas plataformas na máquina do desenvolvedor, com o .NET Framework 4.8 como a última do ramo antigo. Resolver essa divisão é o tema do capítulo seguinte.
 
 ## Exemplos
 
@@ -123,7 +123,7 @@ Uma biblioteca mira o .NET Standard 1.6 e roda no .NET Core 2.0. Ela precisa mud
 - A RC2 (maio de 2016) trouxe a CLI `dotnet` e fez do aplicativo web um aplicativo de console, com o `Program.cs` hospedando o servidor.
 - O `project.json` foi abandonado em favor do `.csproj` e do MSBuild, para unificar todos os modelos de aplicação; a mudança se completou com o Visual Studio 2017, em 07/03/2017.
 - O 2.0 aproximou o .NET Core do .NET Framework pelo .NET Standard 2.0; o 3.0 trouxe Windows Forms e WPF; a partir do ASP.NET Core 3.0, ele só roda no .NET Core.
-- Números de desempenho e de adoção dessa época são, em sua maioria, da própria Microsoft; o livro os trata como alegações até que haja confirmação independente.
+- Números de desempenho e de adoção dessa época são, em sua maioria, da própria Microsoft; o livro os registra como alegações da Microsoft.
 
 ## Exercícios
 
@@ -135,7 +135,7 @@ Uma biblioteca mira o .NET Standard 1.6 e roda no .NET Core 2.0. Ela precisa mud
 6. O que foi o .NET Standard 2.0 para o .NET Core 2.0?
 7. Que novidade de peso o .NET Core 3.0 trouxe para o Windows?
 8. O que mudou para o ASP.NET Core a partir da versão 3.0 e como quem usava o .NET Framework podia continuar?
-9. Por que o livro trata como "alegações" os números de desempenho do anúncio da 1.0?
+9. Quem mediu os números de desempenho do anúncio da 1.0, e o que o próprio texto dizia esperar?
 10. Calcule o intervalo de suporte do .NET Core 2.1 (de 30/05/2018 a 21/08/2021) e compare com o "três anos" da política de LTS.
 
 ## Gabarito dos exercícios {.unnumbered}
@@ -143,10 +143,10 @@ Uma biblioteca mira o .NET Standard 1.6 e roda no .NET Core 2.0. Ela precisa mud
 1. 19/01/2016: ASP.NET 5 virou ASP.NET Core 1.0, .NET Core 5 virou .NET Core 1.0 e Entity Framework 7 virou Entity Framework Core 1.0 [@aspnet-5-renomeado-2016].
 2. Na RC1, a aplicação era uma biblioteca de classes com `Startup`, executada pelo DNX; na RC2, passou a ser um aplicativo de console com `Program.cs` e método `Main`, executado pela CLI do .NET [@aspnet-core-rc2-2016].
 3. Para unificar as ferramentas de todos os modelos de aplicação .NET (desktop, web, móvel, UWP) sob o mesmo sistema de compilação, em vez de manter dois formatos e pontes entre eles [@project-json-2016].
-4. 1.0 (27/06/2016), 2.1 (30/05/2018) e 3.1 (03/12/2019); a classificação do 1.1 está marcada para verificação [@dotnet-core-indice-versoes; @dotnet-core-2-1-2018; @dotnet-core-3-1-2019].
+4. 1.0 (27/06/2016), 2.1 (30/05/2018) e 3.1 (03/12/2019); o 1.1 aparece como LTS no índice e como *Current* no anúncio, como mostra a tabela [@dotnet-core-indice-versoes; @dotnet-core-2-1-2018; @dotnet-core-3-1-2019].
 5. A gestão de dependências de plataforma foi resolvida só no 2.1, e a equipe preferiu esperar [@dotnet-core-2-1-2018].
 6. A especificação foi finalizada junto com o .NET Core 2.0, que a implementa e passou a poder referenciar bibliotecas do .NET Framework [@dotnet-core-2-0-2017].
 7. O suporte a Windows Forms e WPF, só no Windows e com código aberto [@dotnet-core-3-0-2019].
 8. O ASP.NET Core passou a rodar só no .NET Core; quem usava o .NET Framework podia manter a versão 2.1, com suporte estendido para os pacotes no .NET Framework [@aspnet-core-3-0-primeiro-olhar-2018; @msl-compat-3-0-aspnetcore].
-9. Porque vêm de medições do próprio fabricante em laboratório, e o anúncio ainda esperava números oficiais de terceiros [@dotnet-core-1-0-2016].
-10. Três anos e 83 dias: de 30/05/2018 a 30/05/2021 são três anos, e mais 83 dias até 21/08/2021. A diferença se explica porque os três anos contam a partir da declaração da versão como LTS, e não do lançamento [@dotnet-core-2-1-2018; @aspnet-core-3-0-primeiro-olhar-2018].
+9. A própria Microsoft, em laboratório; o anúncio dizia esperar a confirmação por números oficiais de terceiros [@dotnet-core-1-0-2016].
+10. Três anos e 83 dias: de 30/05/2018 a 30/05/2021 são três anos, e mais 83 dias até 21/08/2021; o suporte cumpre o mínimo de três anos, com 83 dias de folga [@dotnet-core-2-1-2018; @dotnet-core-indice-versoes].

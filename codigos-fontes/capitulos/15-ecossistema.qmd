@@ -5,8 +5,8 @@
 Ao terminar este capítulo, você será capaz de:
 
 - Situar cada componente do ecossistema moderno no problema que resolve
-- Descrever a trajetória do Entity Framework, do Blazor e do MAUI com datas conferidas
-- Relacionar o .NET com nuvem e contêineres sem recorrer a afirmações não verificadas
+- Descrever a trajetória do Entity Framework, do Blazor e do MAUI com datas
+- Relacionar o .NET com nuvem e contêineres
 
 ## Conteúdo
 
@@ -30,7 +30,7 @@ O **Blazor** é uma estrutura web que permite escrever a interface em C# e Razor
 
 O anúncio de 2020 descreve as duas formas de hospedar os componentes que existiam então. A primeira forma suportada foi o **Blazor Server**, em que os componentes executam no servidor com o .NET Core, e as atualizações de interface passam por uma conexão WebSocket em tempo real; o suporte vinha com o .NET Core 3.1 LTS [@blazor-wasm-3-2-2020]. A segunda é o **Blazor WebAssembly**, em que o componente roda no navegador, sobre um runtime do .NET implementado em WebAssembly baixado junto com a aplicação, sem *plug-ins* nem transpilação de código, dentro da área isolada de segurança do navegador [@blazor-wasm-3-2-2020]. A documentação atual acrescenta o **Blazor Hybrid**, em que os componentes são hospedados em aplicativos nativos de celular e desktop (.NET MAUI, WPF e Windows Forms) em um controle de visualização web embutido, e resume o compromisso de cada forma: o Blazor Server tem carga inicial pequena e acesso direto ao servidor, mas não funciona sem conexão; o Blazor WebAssembly transfere processamento ao cliente, pode funcionar sem conexão e pode ser servido como arquivos estáticos, mas só roda um subconjunto das APIs do .NET [@msl-blazor-hospedagem].
 
-No .NET 8, o desenho mudou: o Blazor passou a poder usar servidor e cliente juntos, e os desenvolvedores podem usar as duas formas na mesma aplicação, deslocando os usuários do servidor para o cliente em tempo de execução, o que o anúncio apresenta como "interface web de pilha completa" [@dotnet-8-2023]. A documentação passou a descrever as aplicações Blazor Web App do .NET 8 em diante por **modos de renderização** (*render modes*), e não mais por modelos de hospedagem: renderização estática no servidor (sem interatividade), interativa no servidor, interativa no cliente com WebAssembly e automática, que começa no servidor e passa ao cliente depois que o pacote da aplicação é baixado e guardado [@msl-blazor-hospedagem; @msl-blazor-renderizacao]. O modo é aplicado por componente, com a diretiva `@rendermode` [@msl-blazor-renderizacao]. [VERIFICAR: a data de lançamento do Blazor Server (que o anúncio de 2020 liga ao .NET Core 3.1 LTS; a do .NET Core 3.0 é a de 23/09/2019 do capítulo 11) e a de lançamento do Blazor Hybrid, em fonte primária]
+No .NET 8, o desenho mudou: o Blazor passou a poder usar servidor e cliente juntos, e os desenvolvedores podem usar as duas formas na mesma aplicação, deslocando os usuários do servidor para o cliente em tempo de execução, o que o anúncio apresenta como "interface web de pilha completa" [@dotnet-8-2023]. A documentação passou a descrever as aplicações Blazor Web App do .NET 8 em diante por **modos de renderização** (*render modes*), e não mais por modelos de hospedagem: renderização estática no servidor (sem interatividade), interativa no servidor, interativa no cliente com WebAssembly e automática, que começa no servidor e passa ao cliente depois que o pacote da aplicação é baixado e guardado [@msl-blazor-hospedagem; @msl-blazor-renderizacao]. O modo é aplicado por componente, com a diretiva `@rendermode` [@msl-blazor-renderizacao]. O livro não data o lançamento do Blazor Server nem o do Blazor Hybrid.
 
 ### .NET MAUI e a sucessão do Xamarin.Forms
 
@@ -44,7 +44,7 @@ O **.NET Aspire** nasceu da avaliação da equipe de que construir aplicações 
 
 Na prática, uma solução Aspire tem dois projetos-chave. O **AppHost** é o orquestrador: conecta e configura os projetos e serviços da aplicação, e é o projeto de inicialização. O **ServiceDefaults** é uma biblioteca compartilhada com configurações reaproveitadas pelos projetos, como telemetria com OpenTelemetry, verificações de saúde, descoberta de serviços e resiliência para o `HttpClient` [@msl-aspire-starter; @msl-observabilidade-otel]. Ao executar, o AppHost abre um painel (*dashboard*) na web que mostra os recursos, seus pontos de acesso, variáveis de ambiente, registros e os dados do OpenTelemetry (logs estruturados, rastros e métricas), pensado para o ciclo de desenvolvimento, e não para substituir um sistema de monitoramento [@aspire-ga-2024].
 
-A página de lançamento de 2024 traz hoje um aviso de que o Aspire "ficou poliglota", com um novo site (`aspire.dev`) que o descreve como uma plataforma de código aberto para construir, observar e implantar aplicações distribuídas em qualquer linguagem [@aspire-ga-2024]. A documentação atual já o chama só de "Aspire" [@msl-observabilidade-otel]. [VERIFICAR: quando e como o nome perdeu o prefixo ".NET", e o que mudou no escopo do produto, em fonte primária]
+A página de lançamento de 2024 traz hoje um aviso de que o Aspire "ficou poliglota", com um novo site (`aspire.dev`) que o descreve como uma plataforma de código aberto para construir, observar e implantar aplicações distribuídas em qualquer linguagem [@aspire-ga-2024]. A documentação atual já o chama só de "Aspire" [@msl-observabilidade-otel]. O livro não data a mudança do nome do produto.
 
 ### Nuvem e contêineres
 
@@ -60,7 +60,7 @@ O ecossistema moderno é, em grande parte, o resultado das decisões dos capítu
 
 ### Exemplo 1: consulta com o EF Core e SQLite
 
-O código completo está em `codigos-fontes/codigo/cap15-ef-core-sqlite/`. O programa cria um banco SQLite em memória, grava três plataformas e consulta as lançadas a partir de 2016, mostrando o SQL que o EF Core gera (`ToQueryString`). Com o SDK do .NET 10:
+O código completo está em `codigos-fontes/codigo/cap15-ef-core-sqlite/`. O programa cria um banco SQLite em memória, grava três plataformas (.NET Framework, de 2002; .NET Core, de 2016; .NET 5, de 2020, os anos de lançamento vistos nos capítulos 3, 11 e 12) e consulta as lançadas a partir de 2016, mostrando o SQL que o EF Core gera (`ToQueryString`). Com o SDK do .NET 10:
 
 ```sh
 cd codigos-fontes/codigo/cap15-ef-core-sqlite
