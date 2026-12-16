@@ -41,7 +41,7 @@ Fontes: [@ms-ciclo-dotnet-framework; @msl-versoes-dependencias; @msl-novidades-f
 
 : Versões do .NET Core {#tbl-apx-b2}
 
-*Current* é o nome que a política da época dava ao que hoje se chama STS; a 1.1 aparece assim segundo o anúncio (capítulo 11).
+*Current* é o nome que a política da época dava ao que hoje se chama suporte de prazo padrão (STS); a 1.1 aparece assim segundo o anúncio (capítulo 11).
 
 Fontes: [@dotnet-core-indice-versoes; @msl-fim-suporte-2022; @dotnet-core-1-1-2016; @dotnet-core-2-0-2017; @dotnet-core-2-1-2018; @dotnet-core-2-2-2018; @dotnet-core-3-0-2019; @dotnet-core-3-1-2019].
 

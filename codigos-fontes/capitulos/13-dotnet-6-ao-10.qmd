@@ -5,7 +5,7 @@
 Ao terminar este capítulo, você será capaz de:
 
 - Montar o quadro de versões do .NET 6 ao .NET 11 com datas e suporte
-- Explicar o ciclo anual de lançamentos e a diferença entre versões LTS e as demais
+- Explicar o ciclo anual de lançamentos e a diferença entre as versões de suporte de longo prazo (LTS) e as demais
 - Resumir os principais ganhos de desempenho por versão com base nas postagens oficiais
 
 ## Conteúdo
@@ -51,7 +51,7 @@ O exemplo do capítulo calcula essas janelas a partir das datas do quadro.
 
 **.NET 10 (novembro de 2025).** Versão LTS, descrita como "a mais rápida até agora", com melhor *inlining* e devirtualização no JIT, o suporte a AVX10.2 e a Arm64 SVE e melhorias no Native AOT, além do C# 14 [@dotnet-10-2025]. O anúncio informa mais de 478 mil pacotes no NuGet, baixados mais de 800 bilhões de vezes [@dotnet-10-2025]. É a versão em suporte de longo prazo no fim da escrita deste livro.
 
-**.NET 11 (novembro de 2026).** Versão STS, com o C# 15 (tipos de união), um *host* de CLI em Native AOT e o .NET MAUI usando o CoreCLR como runtime por padrão, o que fecha o arco da unificação dos runtimes iniciada no capítulo 12 [@dotnet-11-2026]. O capítulo 18 trata do estado atual.
+**.NET 11 (novembro de 2026).** Versão STS, com o C# 15 (tipos de união), um *host* de interface de linha de comando em Native AOT e o .NET MAUI usando o CoreCLR como runtime por padrão, o que fecha o arco da unificação dos runtimes iniciada no capítulo 12 [@dotnet-11-2026]. O capítulo 18 trata do estado atual.
 
 ### O papel das postagens de desempenho
 
