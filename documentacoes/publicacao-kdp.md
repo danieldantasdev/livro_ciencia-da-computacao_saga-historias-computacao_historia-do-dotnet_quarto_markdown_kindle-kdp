@@ -85,3 +85,4 @@ Ficou sem conferir: o código de exemplo contra licenças de terceiros trecho a 
 | ISBN | Sem ISBN no e-book; a KDP atribui o ASIN. O ISBN só entra se houver impresso |
 | Pré-venda e data de lançamento | Sem pré-venda; data a definir |
 | Texto da página do autor | A escrever pelo Daniel |
+| Plano de lançamento | Rascunhado em [plano-de-lancamento.md](plano-de-lancamento.md); divulgação e promoções a decidir |
