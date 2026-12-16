@@ -55,3 +55,6 @@ Uma palavra para cada ideia. O agente usa estes termos em código, textos, taref
 | .NET Foundation | A organização sem fins lucrativos (501(c)(6)) anunciada em 3 de abril de 2014 para apoiar o ecossistema de código aberto do .NET; abriga projetos como o Roslyn e o ASP.NET. Grafia: .NET Foundation. | "Fundação .NET" |
 | CoreCLR | O runtime do .NET Core, de código aberto; o nome aparece antes, na variante leve do CLR do Silverlight e do Windows Phone 8. Grafia: CoreCLR. | "Core CLR" |
 | CLA | *Contributor License Agreement* (acordo de licença de contribuição): o termo que quem contribui com um projeto aberto assina para conceder direitos sobre a contribuição. Grafia: CLA, com a expansão em itálico na primeira ocorrência. | — |
+| Kestrel | O servidor HTTP multiplataforma do ASP.NET Core, hospedado no próprio processo da aplicação. Grafia: Kestrel. | — |
+| Middleware | Cada componente do *pipeline* de requisições do ASP.NET Core, que recebe a requisição, chama o próximo e retoma depois. Grafia: *middleware* em itálico na primeira ocorrência; no plural, "middlewares". | "camada intermediária" |
+| MSBuild | O sistema de compilação do .NET, de arquivos de projeto em XML (`.csproj`), usado também pela `dotnet` CLI. Grafia: MSBuild. | — |

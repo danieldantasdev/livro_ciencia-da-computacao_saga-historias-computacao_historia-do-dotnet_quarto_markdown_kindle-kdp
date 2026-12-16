@@ -6,6 +6,13 @@ Cada versão corresponde a uma milestone `vX.Y.Z · Tema` e a uma release no Git
 
 ## [Não lançado]
 
+### Adicionado
+
+- Capítulo 11 escrito (.NET Core 1.0 a 3.1 e a reescrita do ASP.NET): quadro de versões do .NET Core com datas de lançamento e de fim de suporte, a renomeação do ASP.NET 5 e a RC2 (aplicativo web como aplicativo de console, CLI `dotnet`), as razões da reescrita do ASP.NET, a troca do `project.json` pelo `csproj` e pelo MSBuild, os marcos do 2.0 ao 2.2, o desktop no 3.0 e o ASP.NET Core só no .NET Core, o .NET Core diante do .NET Framework, exemplos, resumo, exercícios e gabarito.
+- Exemplo de código do capítulo 11 em `codigos-fontes/codigo/cap11-pipeline-aspnet-core/`, testado com o SDK 10.0.202.
+- Vinte fontes conferidas no `referencias.bib` para o capítulo 11 (Blog do .NET e do ASP.NET, Microsoft Learn e o índice de versões do `dotnet/core`).
+- Termos novos no glossário: Kestrel, middleware e MSBuild.
+
 ## [0.4.0] · Parte III - 2026-12-15
 
 ### Adicionado
