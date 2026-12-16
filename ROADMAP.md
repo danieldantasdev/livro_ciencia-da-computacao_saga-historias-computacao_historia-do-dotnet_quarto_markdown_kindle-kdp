@@ -4,11 +4,7 @@ O planejamento vivo fica no GitHub Project do repositório (visualizações Tabe
 
 ## Agora
 
-- v0.6.0 · Parte V e revisão geral (junho de 2027): capítulos 16 a 18, apêndices A a D (linha do tempo, recursos por versão, glossário e fontes) e revisão técnica, didática e de português.
-
-## Próximo
-
-- v1.0.0 · Envio ao KDP (julho de 2027): capa, metadados, validação do EPUB no Kindle Previewer e publicação.
+- v1.0.0 · Envio ao KDP (julho de 2027): revisão técnica, didática e de português do livro inteiro, capa, metadados, validação do EPUB no Kindle Previewer e publicação.
 
 ## Fora do escopo
 
