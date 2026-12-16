@@ -18,14 +18,14 @@ O capítulo 12 terminou com uma promessa feita em maio de 2019: depois do .NET 5
 
 O @tbl-versoes-dotnet reúne as versões do .NET 6 ao .NET 10, com o .NET 11 por ser a versão em vigor ao fim da escrita deste livro. As datas de lançamento vêm dos anúncios no Blog do .NET; as de fim de suporte, do índice de versões do repositório `dotnet/core`.
 
-| Versão | Lançamento | Tipo | Fim do suporte | Marcos de destaque |
-| --- | --- | --- | --- | --- |
-| .NET 6 | 08/11/2021 | LTS | 12/11/2024 | Plataforma unificada; C# 10; PGO dinâmico (opcional); *Hot Reload*; APIs mínimas |
-| .NET 7 | 08/11/2022 | STS | 14/05/2024 | C# 11; .NET MAUI incluído; desempenho em ARM64 |
-| .NET 8 | 14/11/2023 | LTS | 10/11/2026 | PGO dinâmico por padrão; Native AOT; Aspire; Blazor de pilha completa; C# 12 |
-| .NET 9 | 12/11/2024 | STS | 10/11/2026 | GC de servidor adaptativo; exceções mais rápidas; Aspire 9 |
-| .NET 10 | 11/11/2025 | LTS | 14/11/2028 | C# 14; JIT com melhor inlining e devirtualização; AVX10.2 |
-| .NET 11 | 10/11/2026 | STS | 14/11/2028 | C# 15 (tipos de união); MAUI com CoreCLR por padrão |
+| Versão | Lançamento | Fim do suporte | Marcos de destaque |
+| --- | --- | --- | --- |
+| .NET 6 (LTS) | 08/11/2021 | 12/11/2024 | Plataforma unificada; C# 10; PGO dinâmico (opcional); *Hot Reload*; APIs mínimas |
+| .NET 7 (STS) | 08/11/2022 | 14/05/2024 | C# 11; .NET MAUI incluído; desempenho em ARM64 |
+| .NET 8 (LTS) | 14/11/2023 | 10/11/2026 | PGO dinâmico por padrão; Native AOT; Aspire; Blazor de pilha completa; C# 12 |
+| .NET 9 (STS) | 12/11/2024 | 10/11/2026 | GC de servidor adaptativo; exceções mais rápidas; Aspire 9 |
+| .NET 10 (LTS) | 11/11/2025 | 14/11/2028 | C# 14; JIT com melhor *inlining* e devirtualização; AVX10.2 |
+| .NET 11 (STS) | 10/11/2026 | 14/11/2028 | C# 15 (tipos de união); MAUI com CoreCLR por padrão |
 
 : Versões do .NET 6 ao .NET 11 {#tbl-versoes-dotnet}
 
