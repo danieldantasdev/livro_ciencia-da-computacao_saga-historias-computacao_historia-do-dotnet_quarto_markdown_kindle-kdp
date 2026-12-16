@@ -10,10 +10,143 @@ Ao terminar este capítulo, você será capaz de:
 
 ## Conteúdo
 
-(rascunho a escrever)
+### Como este capítulo trata pessoas
+
+Os quinze capítulos anteriores contaram a história por produtos, datas e decisões. Este conta o lado humano, e a regra de leitura é mais estrita: **só entra o que uma fonte pública diz**. Quando uma pessoa aparece, o livro registra o papel que a própria fonte lhe dá (um cargo exibido numa página, a autoria de uma postagem), nunca uma intenção, uma opinião ou um mérito que ninguém documentou. Pessoas ligadas à linguagem C# são tema do volume 1; aqui entram as ligadas à plataforma.
+
+Isso deixa lacunas, e elas ficam à vista. Duas das pessoas mais citadas nas conversas sobre o .NET, Scott Guthrie e Anders Hejlsberg, aparecem neste livro só como o que as fontes dos capítulos anteriores já registraram: Guthrie anunciou a abertura de 2014, segundo o relato de Miguel de Icaza [@icaza-open-source-2014]. O papel atual delas não foi conferido em página oficial. [VERIFICAR: o cargo e o histórico de Scott Guthrie e de Anders Hejlsberg em páginas oficiais da Microsoft, e as entrevistas públicas em que contam a origem do .NET; a página de liderança da Microsoft lida em 15/12/2026 não listava Guthrie]
+
+### Quem aparece nas fontes, e com qual papel
+
+O @tbl-pessoas reúne as pessoas que as fontes deste livro permitem situar, com o papel que a **própria fonte** indica. Os cargos mudam; valem na data de leitura.
+
+| Pessoa | Papel documentado | Fonte |
+| --- | --- | --- |
+| Miguel de Icaza | Na página pessoal, diz trabalhar na Microsoft com ferramentas e linguagens, sobretudo na pilha móvel .NET (Xamarin) e no Visual Studio para Mac; lista o Mono, o Xamarin, o GNOME e o Gnumeric entre os projetos | [@icaza-pagina-pessoal] |
+| Scott Hanselman | Na página "sobre", descreve-se como vice-presidente e membro do corpo técnico na Microsoft e no GitHub; cobre .NET, código aberto, Azure, GitHub e IA | [@hanselman-sobre] |
+| Stephen Toub | Autor da postagem anual de desempenho do .NET 10 (10/09/2025), com o cargo de *Distinguished Engineer* exibido na caixa de autor | [@dotnet-10-desempenho-2025] |
+| Richard Lander | Gerente de produto, autor da postagem do .NET 6 RC2 (12/10/2021) | [@dotnet-6-rc2-2021] |
+| Scott Hunter | Diretor de gerenciamento de programa, autor do pedido de desculpas de 23/10/2021 | [@hunter-hot-reload-cli-2021] |
+| Dmitry Lyalin | Gerente de programa principal, autor da postagem de 20/10/2021 sobre o Hot Reload | [@lyalin-hot-reload-2021] |
+| Jon Galloway | Gerente de programa na equipe de comunidade da divisão de desenvolvedores, segundo a caixa de autor (o cabeçalho e a biografia divergem na grafia do cargo) | [@dotnet-melhores-2025] |
+
+: Pessoas e papéis documentados {#tbl-pessoas}
+
+Duas observações sobre a tabela. A primeira é que ela é uma amostra de quem **assina** o que o livro cita, e não uma lista de quem "fez" o .NET: o trabalho de equipes inteiras de engenharia, que não assinam postagens, não deixa rastro nessas fontes. A segunda é que, de Icaza, o livro já usou o relato de 2014 sobre a abertura [@icaza-open-source-2014], e o índice do blog dele traz um aviso de que o que ali se escreve é pessoal e não representa o empregador [@icaza-pagina-pessoal]; é assim que o livro o trata, como testemunha, e não como porta-voz. [VERIFICAR: se o texto de 2014 de Icaza ainda está acessível no arquivo do blog dele, já que o índice lido em 15/12/2026 não o listava]
+
+Há ainda os nomes que o capítulo 10 mostrou pela autoria: Immo Landwerth, citado como autor de uma das postagens do anúncio de 2014 [@dotnet-core-open-source-2014], e S. Somasegar, executivo da Microsoft que assina o anúncio da .NET Foundation [@soma-dotnet-foundation-2014]. O que cada um fez fora dessas postagens fica sem registro aqui. [VERIFICAR: papéis de Immo Landwerth, David Fowler e Damian Edwards no ASP.NET Core, e de Richard Lander na equipe do .NET, em fontes oficiais; as páginas lidas não os confirmaram]
+
+### Comunidade e eventos
+
+A comunidade aparece nas fontes em três formas: eventos, grupos locais e contribuição direta ao código.
+
+**Eventos.** O .NET Conf é a conferência anual online do .NET. A edição de 2026 foi a 16ª, de 10 a 13 de novembro, e celebrou o lançamento do .NET 11 e do Visual Studio 2026; a página diz que o evento é virtual desde o começo, que atrai mais de 100 mil espectadores ao vivo e que patrocina centenas de eventos locais [@dotnet-conf-2026; @dotnet-conf-2026-microsoft]. Os patrocinadores listados incluem a .NET Foundation e a Microsoft. [VERIFICAR: o ano da primeira edição (a conta "16ª em 2026" indica 2011, mas a página não o diz), quem a organiza oficialmente e o histórico das edições anteriores] A página de comunidade lista ainda os *Community Standups*, transmissões ao vivo da equipe com a comunidade: na leitura, o de 16/12/2026 trata de IA no .NET [@dotnet-live-standups].
+
+**Grupos locais.** A .NET Foundation diz pagar integralmente as taxas do Meetup de quem hospeda um grupo de usuários de .NET, apoia a transmissão online dos encontros e mantém um grupo virtual com uma lista de eventos passados [@dotnet-foundation-meetups]. A página oficial de comunidade aponta também o Microsoft Q&A, o Stack Overflow e as redes sociais como canais [@dotnet-comunidade]. [VERIFICAR: o Microsoft MVP Program (a data de criação e o número de MVPs de .NET), a INETA e os eventos e comunidades brasileiras de .NET; nenhuma página oficial pôde ser lida]
+
+**Alcance.** O relatório Octoverse 2026, do GitHub, publicado em 28/10/2026, coloca o Brasil em terceiro lugar entre os países em número de desenvolvedores na plataforma, com 10,2 milhões em setembro de 2026 [@octoverse-2026]. O número mede desenvolvedores no GitHub, e não de .NET. [VERIFICAR: dados de uso de C# e de contribuição para repositórios .NET no Octoverse 2026; o texto lido não os trazia de forma confiável]
+
+### A transição cultural
+
+O capítulo 10 mostrou o que a Microsoft **prometeu** em 2014: repositório público como sistema principal, revisões públicas, documentos de design compartilhados e contribuições por *pull request* [@dotnet-core-open-source-2014]. Cultura, porém, se vê quando uma decisão colide com a promessa. Um caso bem documentado, de outubro de 2021, mostra o novo hábito em ação e os seus limites.
+
+**O caso do Hot Reload.** O *Hot Reload* aplica mudanças de código a um programa em execução, sem reiniciá-lo; o comando `dotnet watch` é a forma de usá-lo pela linha de comando. O @tbl-hot-reload reconstrói a sequência pelas postagens e pelas páginas do GitHub.
+
+| Data | Fato | Fonte |
+| --- | --- | --- |
+| 20/10/2021 | Dmitry Lyalin publica que, a partir do lançamento do .NET 6, o Hot Reload funcionará só pelo Visual Studio 2022, para atender à maioria dos usuários; a razão é o tamanho da fila de trabalho | [@lyalin-hot-reload-2021] |
+| 21/10/2021 | Um usuário abre a issue dotnet/sdk #22247, "Hot Reload removed from dotnet watch - Why?", pedindo a justificativa; a postagem recebe um esclarecimento no mesmo dia | [@sdk-issue-22247; @lyalin-hot-reload-2021] |
+| 22/10/2021 | Um usuário abre o PR dotnet/sdk #22262, que reverte a remoção; na leitura, a descrição tinha cerca de 2.100 reações positivas | [@sdk-pr-22262] |
+| 23/10/2021 | O PR é mesclado; Scott Hunter publica um pedido de desculpas e diz que o código voltará no lançamento do SDK do .NET 6; a postagem de 20/10 recebe uma nota de reversão | [@hunter-hot-reload-cli-2021; @lyalin-hot-reload-2021; @sdk-pr-22262] |
+
+: A remoção e a reversão do Hot Reload no `dotnet watch` {#tbl-hot-reload}
+
+Hunter admite, na própria postagem, dois erros: a equipe subestimou quantos desenvolvedores dependiam do uso pela linha de comando junto com o Visual Studio, e **removeu o código-fonte**, em vez de apenas deixar de chamar o caminho de código [@hunter-hot-reload-cli-2021]. Dos três dias entre a decisão e a reversão, dois foram de discussão pública no repositório. O fato central, para este capítulo, é que a reversão entrou pelo mesmo mecanismo de contribuição aberta que a Microsoft havia prometido: foi um membro da comunidade que abriu o PR, e a Microsoft o aprovou [@sdk-pr-22262; @hunter-hot-reload-cli-2021].
+
+O que as fontes **não** mostram também importa. A premissa de que a decisão veio no RC2 não se confirmou: o anúncio foi na postagem de 20/10, e a do RC2 (12/10) não trata do tema [@dotnet-6-rc2-2021; @lyalin-hot-reload-2021]. Também não foram achados pronunciamentos públicos de integrantes do conselho da .NET Foundation sobre o episódio, nem uma mudança de processo concreta; Hunter fala só em compromisso geral de desenvolver o .NET em público e aprender com os erros [@hunter-hot-reload-cli-2021]. Comentários na issue que falam em "fiasco" ou em "dependência de fornecedor" (*vendor lock-in*) são opiniões de usuários, e o livro as registra assim [@sdk-issue-22247]. [VERIFICAR: a cobertura da imprensa e a posição da .NET Foundation sobre o episódio, e o fato de o Hot Reload ter voltado ao `dotnet watch` no lançamento de 08/11/2021, que só aparece num comentário de usuário]
+
+A leitura do livro, sem dar a ela mais peso do que as fontes dão: o episódio mostra uma empresa que escolheu atender primeiro ao produto comercial (o Visual Studio) e uma comunidade que, com um repositório público, uma issue e um PR, conseguiu rever a escolha em poucos dias. Mostra também que a abertura é um processo com atritos: a decisão foi tomada e anunciada antes da discussão.
+
+### Governança e contribuição
+
+**Como entra uma contribuição.** O guia do `dotnet/runtime` descreve o fluxo [@runtime-contributing]. A pessoa abre primeiro uma issue (dispensável em mudanças triviais), diz que pretende implementar, faz o *fork*, cria uma branch a partir da `main` e abre o PR. Antes do merge, é preciso assinar o acordo de licença de contribuição da .NET Foundation, uma vez só; um robô marca o PR como `cla-not-required`, `cla-required` ou `cla-signed`. Integrantes da equipe da Microsoft revisam todos os PRs, e o merge ocorre quando os responsáveis pela área aprovam e as verificações passam [@runtime-contributing]. O guia também lista o que será recusado: PRs só de estilo, PRs grandes sem discussão prévia, APIs novas sem issue e mudanças incompatíveis [@runtime-contributing]. Cada área tem um líder e responsáveis, numa tabela pública, com uma lista de colaboradores que ajudam na triagem [@runtime-area-owners].
+
+**Propostas de API.** Para a biblioteca de classes, o caminho é mais formal [@runtime-api-review]: uma issue com o rótulo `api-suggestion`, a discussão com o responsável da área, a marcação `api-ready-for-review` e a revisão por um grupo de design (o FXDC), cujos resultados são `api-approved`, `api-needs-work` ou recusa. As reuniões são transmitidas no YouTube e as notas vão para o repositório `dotnet/apireviews`. A regra é que o PR só se abre depois da aprovação [@runtime-api-review]. O capítulo 13 mostrou o efeito prático: o ciclo anual do .NET depende de um funil previsível de propostas.
+
+**A .NET Foundation.** Os estatutos, na redação de 28/07/2020, dizem que o conselho tem de três a sete diretores, que a Microsoft, como membro fundador, indica um e que até seis são eleitos pelos membros [@foundation-estatutos]. O mandato é de dois anos, com limite de dois mandatos seguidos, por voto único transferível; um comitê de indicação prepara a lista [@foundation-eleicao]. Os estatutos dão ao diretor indicado pela Microsoft um poder de veto sobre mudanças nas políticas de adesão, de eleição, de governança de projetos e de propriedade intelectual, e exigem o consentimento escrito do membro fundador para emendas que reduzam materialmente seus direitos [@foundation-estatutos]. A adesão é pedida por formulário e aprovada pelo comitê de adesão, e membros ativos podem se candidatar ao conselho; há comitês de adesão, de projetos e de divulgação [@foundation-adesao; @foundation-comites]. A Fundação adota o *Contributor Covenant* 2.0 como código de conduta, com quatro níveis de consequência: correção, advertência, banimento temporário e permanente [@foundation-conduta].
+
+Convém comparar com o texto de 2014 do capítulo 10, que prometia uma "organização independente" [@soma-dotnet-foundation-2014]. A página atual se descreve como independente, mas os estatutos mantêm um papel especial para a Microsoft [@foundation-estatutos]. O livro registra os dois fatos, sem julgar. [VERIFICAR: a composição da diretoria, porque a página lida em 15/12/2026 listava nove nomes, acima do máximo de sete previsto nos estatutos, e mandatos de 2026 a 2029, acima dos dois anos da política; a política de governança de projetos e as atas de 2026 não foram lidas; o "Technical Steering Group" de 2016 (capítulo 10) não aparece nas páginas lidas]
+
+### Sustentabilidade: quando a comunidade é mantida por poucos
+
+Código aberto não paga, sozinho, quem o mantém. Entre 2025 e 2026, vários mantenedores de bibliotecas muito usadas no ecossistema trocaram o modelo de licença ou de cobrança, e as razões que eles dão são a parte documentada do assunto. O @tbl-sustentabilidade resume os casos que foram lidos em fonte primária.
+
+| Biblioteca | O que mudou | Razão dada | Fonte |
+| --- | --- | --- | --- |
+| Fluent Assertions | Anúncio de 13/01/2025: a versão 8 e as seguintes passam a ter licença comercial paga da Xceed, com licença gratuita para uso não comercial; as versões 7 e anteriores seguem sob a Apache 2.0 | Sustentabilidade do desenvolvimento, segundo o FAQ da empresa | [@xceed-fluent-assertions-2025; @xceed-fluent-assertions-faq] |
+| AutoMapper e MediatR | Anúncio de 02/04/2025; lançamento das edições comerciais em 02/07/2025, com licença dupla (RPL 1.5 e comercial) e edição gratuita para receita anual abaixo de 5 milhões de dólares | Sustentabilidade de longo prazo, depois de perder o patrocínio corporativo que o mantenedor tinha | [@bogard-comercial-2025; @bogard-edicoes-2025] |
+| Moq | O repositório diz que a versão 4 usa a licença BSD-3 e a 5 usa a MIT, e o repositório traz selos do SponsorLink, ferramenta que pode exibir avisos a quem não patrocina | O SponsorLink se descreve como forma de dar visibilidade às necessidades de financiamento | [@moq-issue-1728; @sponsorlink] |
+
+: Mudanças de modelo em bibliotecas do ecossistema {#tbl-sustentabilidade}
+
+Sobre a Microsoft, a fonte mais clara é o próprio mantenedor do AutoMapper, que escreveu que não acha que cabe à Microsoft "pagar" a ele [@bogard-comercial-2025]; é a opinião de uma pessoa, e não uma posição da empresa. A .NET Foundation publicou em 19/08/2026 uma declaração do conselho sobre as chamadas taxas de manutenção de código aberto (*open source maintenance fees*). O texto não toma partido a favor nem contra; diz que quem consome um pacote não deve supor que ele siga só a licença do repositório e que os termos do binário precisam ser lidos; que um modelo que cobra só por binários, serviços ou suporte, com o código e a compilação livres, é em geral compatível com os critérios de elegibilidade dos projetos da Fundação; e que um muro de pagamento sobre o código coloca a elegibilidade em questão [@foundation-taxas-2026]. [VERIFICAR: o anúncio original do SponsorLink (agosto de 2023) e a reação da comunidade; o caso do MassTransit, cuja página de projeto lida não indicava licença comercial; o caso do Duende IdentityServer (2020 e 2021), do qual só se leu a página atual; a data de adoção da declaração da Fundação, que aparece como um espaço em branco no documento]
+
+### O que fica deste capítulo
+
+Em 2014, a Microsoft prometeu uma plataforma construída em público. As fontes de 2021 a 2026 mostram o que isso virou na prática: um funil público de contribuições e propostas, uma fundação com regras escritas (e com um papel especial para a empresa), uma comunidade que consegue reverter uma decisão em três dias e um ecossistema que discute, sem consenso, quem paga a quem mantém. O que as fontes não mostram é o que as pessoas pensavam: a história interna, as disputas e as motivações ficam fora do que se pode afirmar.
 
 ## Exemplos
 
+### Exemplo 1: o Hot Reload em dias
+
+O código completo está em `codigos-fontes/codigo/cap16-hot-reload-em-dias/`. O programa guarda as quatro datas do @tbl-hot-reload e imprime quantos dias cada uma ficou do anúncio. Com o SDK do .NET 10:
+
+```sh
+cd codigos-fontes/codigo/cap16-hot-reload-em-dias
+dotnet run
+```
+
+A saída esperada tem quatro linhas, de 0 a 3 dias, e a frase "Da decisão à reversão: 3 dias." Testado com o SDK 10.0.202 (C# 14).
+
+### Exemplo 2: o fluxo de uma contribuição
+
+Uma pessoa quer adicionar um método novo público a uma classe da biblioteca de classes. Que passos o guia pede? Resposta: abrir uma issue de proposta de API (rótulo `api-suggestion`), esperar a revisão e a aprovação (`api-approved`) e só então abrir o PR, depois de assinar o acordo de licença de contribuição, se ainda não o assinou [@runtime-contributing; @runtime-api-review].
+
+### Exemplo 3: ler uma fonte com cuidado
+
+Um comentário numa issue diz que a decisão foi um "fiasco" da .NET Foundation. Como o livro trata a frase? Como opinião de um usuário, atribuída a ele, e não como fato: nenhuma fonte lida mostra a Fundação envolvida na decisão [@sdk-issue-22247].
+
 ## Resumo
 
+- O livro registra de cada pessoa só o papel que uma fonte pública lhe dá; as lacunas (por exemplo, o cargo de Scott Guthrie) estão marcadas.
+- Comunidade, nas fontes lidas, significa eventos (o .NET Conf, em 2026 na 16ª edição), grupos locais apoiados pela .NET Foundation e contribuição direta ao código.
+- Em outubro de 2021, a Microsoft anunciou que o Hot Reload do `dotnet watch` ficaria só no Visual Studio e, três dias depois, reverteu a decisão, a partir de um PR da comunidade e com um pedido de desculpas.
+- As contribuições a `dotnet/runtime` seguem um fluxo escrito (issue, CLA, PR, revisão por responsáveis de área) e as APIs novas passam por uma revisão formal.
+- Os estatutos da .NET Foundation (2020) dão à Microsoft, como membro fundador, um diretor indicado e um veto sobre certas políticas.
+- Entre 2025 e 2026, bibliotecas populares adotaram licenças comerciais ou duplas; a Fundação publicou, em agosto de 2026, uma declaração sobre taxas de manutenção sem tomar partido.
+
 ## Exercícios
+
+1. Por que este livro não afirma o que Scott Guthrie pensava ou queria em 2014?
+2. Que papéis a tabela do capítulo atribui a Stephen Toub e a Scott Hunter, e de que fonte cada um vem?
+3. O que o .NET Conf de 2026 celebrou e quantas edições a página diz que já houve?
+4. Resuma, em quatro datas, o caso do Hot Reload.
+5. Que dois erros Scott Hunter admite na postagem de 23/10/2021?
+6. Por que a reversão do Hot Reload é considerada um exemplo da cultura aberta, e que ressalva o livro faz?
+7. Que passos o guia do `dotnet/runtime` pede para uma contribuição entrar?
+8. O que a Microsoft pode fazer, segundo os estatutos, que os demais membros do conselho não podem?
+9. Cite dois casos de mudança de licença do ecossistema e a razão dada pelos mantenedores.
+10. O que a declaração da .NET Foundation de 19/08/2026 diz sobre um modelo que cobra só pelos binários?
+
+## Gabarito dos exercícios {.unnumbered}
+
+1. Porque nenhuma fonte lida documenta isso; o livro só registra papéis e fatos de fonte, e marca a lacuna [@icaza-open-source-2014].
+2. Toub: autor da postagem de desempenho do .NET 10, com o cargo de *Distinguished Engineer* [@dotnet-10-desempenho-2025]. Hunter: diretor de gerenciamento de programa, autor do pedido de desculpas [@hunter-hot-reload-cli-2021].
+3. O lançamento do .NET 11 e do Visual Studio 2026; a página diz que foi a 16ª edição [@dotnet-conf-2026].
+4. 20/10/2021, anúncio de que o Hot Reload ficaria só no Visual Studio; 21/10, issue pedindo a justificativa; 22/10, PR da comunidade revertendo a remoção; 23/10, merge e pedido de desculpas [@lyalin-hot-reload-2021; @sdk-issue-22247; @sdk-pr-22262; @hunter-hot-reload-cli-2021].
+5. Subestimou quantos desenvolvedores dependiam do uso pela linha de comando e removeu o código-fonte em vez de só deixar de chamá-lo [@hunter-hot-reload-cli-2021].
+6. Porque a reversão veio por um PR da comunidade, aprovado pela Microsoft; a ressalva é que a decisão foi anunciada antes da discussão e que as fontes não mostram mudança de processo [@sdk-pr-22262; @hunter-hot-reload-cli-2021].
+7. Abrir uma issue, fazer o fork e a branch, assinar o CLA, abrir o PR e passar pela revisão e pelas verificações; APIs novas exigem aprovação prévia [@runtime-contributing; @runtime-api-review].
+8. Indicar um diretor e vetar mudanças em certas políticas, além de exigir seu consentimento para emendas que reduzam seus direitos [@foundation-estatutos].
+9. Por exemplo, Fluent Assertions (versão 8 comercial, para a sustentabilidade do desenvolvimento) e AutoMapper/MediatR (licença dupla, pela sustentabilidade de longo prazo depois de perder um patrocínio) [@xceed-fluent-assertions-faq; @bogard-comercial-2025].
+10. Que, com o código e a compilação livres, esse modelo é em geral compatível com os critérios de elegibilidade [@foundation-taxas-2026].
