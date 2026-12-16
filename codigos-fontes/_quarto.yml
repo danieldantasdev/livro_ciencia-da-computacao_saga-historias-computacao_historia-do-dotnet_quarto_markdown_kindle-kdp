@@ -13,7 +13,7 @@ serie:
 book:
   title: "A História do .NET: da Origem ao Presente"
   subtitle: "Origens, versões, decisões de design, ecossistema e pessoas"
-  author: "danieldantasdev"
+  author: "Daniel Dantas"
   chapters:
     - index.qmd
     - part: "Parte I · Antes do .NET"
@@ -56,6 +56,7 @@ bibliography: referencias.bib
 format:
   epub:
     css: templates/epub.css
+    epub-cover-image: capa/volume-2/capa.jpg
     toc: true
   pdf:
     documentclass: scrbook
@@ -71,4 +72,8 @@ format:
           \usepackage{fvextra}
           \AtBeginDocument{\RecustomVerbatimEnvironment{Highlighting}{Verbatim}{breaklines,breakanywhere,commandchars=\\\{\},fontsize=\footnotesize}}
           \setlength{\emergencystretch}{3em}
+          \usepackage{xcolor}
+          \definecolor{roxosaga}{HTML}{5B3BB0}
+          \addtokomafont{disposition}{\color{roxosaga}}
+          \AtBeginDocument{\hypersetup{colorlinks=true,linkcolor=roxosaga,urlcolor=roxosaga,citecolor=roxosaga}}
           \sloppy

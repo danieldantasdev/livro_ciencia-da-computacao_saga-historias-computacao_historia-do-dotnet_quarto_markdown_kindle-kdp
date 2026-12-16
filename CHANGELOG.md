@@ -6,8 +6,13 @@ Cada versão corresponde a uma milestone `vX.Y.Z · Tema` e a uma release no Git
 
 ## [Não lançado]
 
+### Adicionado
+
+- Capa do e-book: fundo roxo escuro, título com serifa e uma linha do tempo como forma do volume 2, em JPEG de 1600 x 2560 px. O EPUB passa a levar a capa. A identidade vale para a saga inteira, e o volume 1 poderá reaproveitá-la.
+
 ### Alterado
 
+- O autor do livro passa a ser Daniel Dantas nos metadados. O miolo ganha o roxo da saga nos títulos e nos links, no EPUB e no PDF, e nas linhas das tabelas, no EPUB.
 - EPUB e PDF: as tabelas de versões dos capítulos 11 e 13 passam a ter quatro colunas, com o tipo de suporte junto da versão; o EPUB usa tabelas de largura total com quebra de palavra; no PDF o código passa a quebrar linha em fonte menor, o cabeçalho de página fica só com o número e as tabelas quebram o texto das células, sem passar da margem.
 - Apêndices, glossário e referências: nenhuma marca de verificação resta no livro. O apêndice B passa a ter tabelas de até quatro colunas, com o tipo de suporte junto da versão e a data de fim de suporte do .NET 10 e do .NET 11 em 14/11/2028 (o capítulo 13 usa a mesma data), o apêndice A corrige a fonte do anúncio do .NET 5 e a descrição da submissão à ECMA, e o apêndice D passa a descrever as lacunas declaradas ao leitor. Trinta e cinco entradas do `referencias.bib` ganham autor e organização.
 - Prefácio: primeiro texto, que apresenta o livro como o volume 2 da saga, a regra de fontes e a forma de ler.

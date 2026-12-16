@@ -1,0 +1,20 @@
+<line x1="190" y1="1300" x2="190" y2="1400" stroke="#B9A9E0" stroke-width="3" opacity="0.28"/>
+<line x1="342" y1="1264" x2="342" y2="1400" stroke="#B9A9E0" stroke-width="3" opacity="0.28"/>
+<line x1="495" y1="1198" x2="495" y2="1400" stroke="#B9A9E0" stroke-width="3" opacity="0.28"/>
+<line x1="648" y1="1112" x2="648" y2="1400" stroke="#B9A9E0" stroke-width="3" opacity="0.28"/>
+<line x1="800" y1="1010" x2="800" y2="1400" stroke="#B9A9E0" stroke-width="3" opacity="0.28"/>
+<line x1="952" y1="895" x2="952" y2="1400" stroke="#B9A9E0" stroke-width="3" opacity="0.28"/>
+<line x1="1105" y1="767" x2="1105" y2="1400" stroke="#B9A9E0" stroke-width="3" opacity="0.28"/>
+<line x1="1258" y1="629" x2="1258" y2="1400" stroke="#B9A9E0" stroke-width="3" opacity="0.28"/>
+<line x1="1410" y1="480" x2="1410" y2="1400" stroke="#B9A9E0" stroke-width="3" opacity="0.28"/>
+<line x1="150" y1="1400" x2="1450" y2="1400" stroke="#B9A9E0" stroke-width="3" opacity="0.5"/>
+<path d="M190 1300 L342 1264 L495 1198 L648 1112 L800 1010 L952 895 L1105 767 L1258 629 L1410 480" fill="none" stroke="url(#acc)" stroke-width="10" stroke-linejoin="round"/>
+<circle cx="190" cy="1300" r="18" fill="#1A0F3D" stroke="url(#acc)" stroke-width="10"/>
+<circle cx="342" cy="1264" r="22" fill="#1A0F3D" stroke="url(#acc)" stroke-width="10"/>
+<circle cx="495" cy="1198" r="27" fill="#1A0F3D" stroke="url(#acc)" stroke-width="10"/>
+<circle cx="648" cy="1112" r="32" fill="#1A0F3D" stroke="url(#acc)" stroke-width="10"/>
+<circle cx="800" cy="1010" r="36" fill="#1A0F3D" stroke="url(#acc)" stroke-width="10"/>
+<circle cx="952" cy="895" r="40" fill="#1A0F3D" stroke="url(#acc)" stroke-width="10"/>
+<circle cx="1105" cy="767" r="45" fill="#1A0F3D" stroke="url(#acc)" stroke-width="10"/>
+<circle cx="1258" cy="629" r="50" fill="#1A0F3D" stroke="url(#acc)" stroke-width="10"/>
+<circle cx="1410" cy="480" r="54" fill="#F4EFFF" stroke="url(#acc)" stroke-width="10"/>
