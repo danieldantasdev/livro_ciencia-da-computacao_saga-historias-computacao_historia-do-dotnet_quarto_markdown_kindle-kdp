@@ -6,6 +6,8 @@ Cada versão corresponde a uma milestone `vX.Y.Z · Tema` e a uma release no Git
 
 ## [Não lançado]
 
+## [0.5.0] · Parte IV - 2026-12-15
+
 ### Adicionado
 
 - Capítulo 11 escrito (.NET Core 1.0 a 3.1 e a reescrita do ASP.NET): quadro de versões do .NET Core com datas de lançamento e de fim de suporte, a renomeação do ASP.NET 5 e a RC2 (aplicativo web como aplicativo de console, CLI `dotnet`), as razões da reescrita do ASP.NET, a troca do `project.json` pelo `csproj` e pelo MSBuild, os marcos do 2.0 ao 2.2, o desktop no 3.0 e o ASP.NET Core só no .NET Core, o .NET Core diante do .NET Framework, exemplos, resumo, exercícios e gabarito.

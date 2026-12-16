@@ -21,7 +21,7 @@ Livro em português do Brasil, escrito em Quarto (Markdown) e publicado como e-b
 | I. Antes do .NET | 1 a 3 | v0.2.0 | escrita |
 | II. .NET Framework | 4 a 7 | v0.3.0 | escrita |
 | III. Alternativas e a virada aberta | 8 a 10 | v0.4.0 | escrita |
-| IV. .NET moderno | 11 a 15 | v0.5.0 | a escrever |
+| IV. .NET moderno | 11 a 15 | v0.5.0 | escrita |
 | V. Pessoas, impacto e futuro | 16 a 18 e apêndices | v0.6.0 | a escrever |
 
 Os pontos marcados com `[VERIFICAR]` no texto ainda dependem de conferência em fonte primária antes do envio ao KDP. O plano completo está no [ROADMAP](ROADMAP.md).
