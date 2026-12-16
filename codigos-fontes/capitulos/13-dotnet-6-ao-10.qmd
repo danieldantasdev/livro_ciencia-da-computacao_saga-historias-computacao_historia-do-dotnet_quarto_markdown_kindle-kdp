@@ -1,10 +1,10 @@
-# Do .NET 6 ao .NET 10: ciclo anual, LTS e desempenho {#sec-dotnet-6-ao-10}
+# Do .NET 6 ao .NET 11: ciclo anual, LTS e desempenho {#sec-dotnet-6-ao-10}
 
 ## Objetivos
 
 Ao terminar este capítulo, você será capaz de:
 
-- Montar o quadro de versões do .NET 6 ao .NET 10 com datas e suporte conferidos
+- Montar o quadro de versões do .NET 6 ao .NET 11 com datas e suporte
 - Explicar o ciclo anual de lançamentos e a diferença entre versões LTS e as demais
 - Resumir os principais ganhos de desempenho por versão com base nas postagens oficiais
 
@@ -12,7 +12,7 @@ Ao terminar este capítulo, você será capaz de:
 
 ### Uma plataforma, uma data por ano
 
-O capítulo 12 terminou com uma promessa feita em maio de 2019: depois do .NET 5, "uma versão principal por ano, todo mês de novembro" [@dotnet-5-intro-2019]. Este capítulo mostra o que foi feito dela. De 2021 a 2025, o .NET lançou uma versão por novembro, sem exceção, e passou a ser uma plataforma que se descreve por três perguntas simples: quando sai, quanto tempo dura e o que ficou mais rápido. A regra de leitura continua a dos capítulos anteriores: as fontes são, na maior parte, postagens da própria equipe; os números de desempenho são dela, e o livro os registra como alegações com a fonte ao lado.
+O capítulo 12 terminou com uma promessa feita em maio de 2019: depois do .NET 5, "uma versão principal por ano, todo mês de novembro" [@dotnet-5-intro-2019]. Este capítulo mostra o que foi feito dela. De 2021 a 2026, o .NET lançou uma versão por novembro, sem exceção, e passou a ser uma plataforma que se descreve por três perguntas simples: quando sai, quanto tempo dura e o que ficou mais rápido. A regra de leitura continua a dos capítulos anteriores: as fontes são, na maior parte, postagens da própria equipe; os números de desempenho são dela, e o livro os registra como alegações com a fonte ao lado.
 
 ### O quadro de versões
 
@@ -29,13 +29,13 @@ O @tbl-versoes-dotnet reúne as versões do .NET 6 ao .NET 10, com o .NET 11 por
 
 : Versões do .NET 6 ao .NET 11 {#tbl-versoes-dotnet}
 
-Fontes: [@dotnet-6-2021; @dotnet-7-2022; @dotnet-8-2023; @dotnet-9-2024; @dotnet-10-2025; @dotnet-11-2026; @dotnet-core-indice-versoes]. A sigla LTS, de suporte longo, e a STS, de suporte padrão, são explicadas a seguir. [VERIFICAR: o dia do fim do suporte do .NET 10; o anúncio de lançamento fala em 10/11/2028, o índice do `dotnet/core` e a documentação de instalação falam em 14/11/2028, e a página de política de suporte diz só "novembro de 2028"] [VERIFICAR: o índice de versões lista a data da versão 9.0.0 como 03/12/2024, mas o anúncio de lançamento no blog é de 12/11/2024; o livro usa a data do blog]
+Fontes: [@dotnet-6-2021; @dotnet-7-2022; @dotnet-8-2023; @dotnet-9-2024; @dotnet-10-2025; @dotnet-11-2026; @dotnet-core-indice-versoes]. A sigla LTS, de suporte de longo prazo, e a STS, de suporte de prazo padrão, são explicadas a seguir. O índice de versões do `dotnet/core` registra o fim do suporte do .NET 10 em 14/11/2028, o anúncio de lançamento fala em 10/11/2028 e a página de política diz só novembro de 2028; por isso a tabela traz o mês. O índice lista a versão 9.0.0 em 03/12/2024, e o anúncio de lançamento no blog é de 12/11/2024; o livro usa a data do blog.
 
 ### O ciclo anual
 
-O calendário é o primeiro ganho para quem usa a plataforma, e a política de suporte o formaliza. Segundo a documentação de ciclo de vida, o .NET lança uma versão principal por ano, por volta de novembro; as versões de número par são de **suporte longo** (*Long Term Support*, LTS) e as de número ímpar são de **suporte padrão** (*Standard Term Support*, STS) [@msl-ciclo-dotnet-faq; @msl-lancamentos-e-suporte]. A qualidade e o regime de correções são os mesmos nas duas trilhas; o que muda é a duração do suporte [@dotnet-11-2026]. As versões de suporte longo têm no mínimo três anos de suporte, ou um ano depois do lançamento da LTS seguinte, se isso for mais tarde [@msl-lancamentos-e-suporte]. As correções saem todo mês e dão suporte até a correção seguinte, com o comportamento de *roll forward* do runtime: as aplicações, por padrão, passam a rodar sobre a correção mais recente instalada [@msl-lancamentos-e-suporte].
+O calendário é o primeiro ganho para quem usa a plataforma, e a política de suporte o formaliza. Segundo a documentação de ciclo de vida, o .NET lança uma versão principal por ano, por volta de novembro; as versões de número par são de **suporte de longo prazo** (*Long-term support*, LTS) e as de número ímpar são de **suporte de prazo padrão** (*Standard-term support*, STS; o capítulo 11 usa *Current*, termo da política da época que o glossário equipara à STS) [@msl-ciclo-dotnet-faq; @msl-lancamentos-e-suporte]. A qualidade e o regime de correções são os mesmos nas duas trilhas; o que muda é a duração do suporte [@dotnet-11-2026]. As versões de suporte de longo prazo têm no mínimo três anos de suporte, ou um ano depois do lançamento da LTS seguinte, se isso for mais tarde [@msl-lancamentos-e-suporte]. As correções saem todo mês e dão suporte até a correção seguinte, com o comportamento de *roll forward* do runtime: as aplicações, por padrão, passam a rodar sobre a correção mais recente instalada [@msl-lancamentos-e-suporte].
 
-A duração do suporte padrão **mudou** no meio do período. Até o .NET 8, as versões STS tinham 18 meses: eram suportadas até seis meses depois do lançamento da versão seguinte (o .NET 7, de 08/11/2022, por exemplo, tem fim de suporte em 14/05/2024, seis meses depois do .NET 8) [@dotnet-sts-24-meses-2025; @dotnet-core-indice-versoes]. Em 16/09/2025, a equipe anunciou que o suporte padrão passava a **24 meses**, doze meses depois da versão seguinte, com efeito já no .NET 9, que por isso teria seu fim de suporte em 10/11/2026, em vez de 12/05/2026 [@dotnet-sts-24-meses-2025]. O anúncio dá a razão: componentes distribuídos fora do ciclo do .NET têm ciclo próprio, e o prazo mais curto dificultava a adoção desses componentes, que dependem de versões do runtime [@dotnet-sts-24-meses-2025]. As versões LTS não mudaram [@dotnet-sts-24-meses-2025]. Com isso, o .NET 8 (LTS) e o .NET 9 (STS) terminaram o suporte no mesmo dia, 10/11/2026 [@dotnet-8-9-fim-2026]. (O capítulo 12 registrou que o anúncio do .NET 5 previa suporte por três meses depois do .NET 6, e o fim real ficou seis meses depois; a regra de seis meses é a que a equipe descreve, em 2025, para as STS anteriores ao .NET 9 [@dotnet-5-0-2020; @dotnet-sts-24-meses-2025]. [VERIFICAR: quando a regra passou de três para seis meses, em fonte primária])
+A duração do suporte de prazo padrão **mudou** no meio do período. Até o .NET 8, as versões STS tinham 18 meses: eram suportadas até seis meses depois do lançamento da versão seguinte (o .NET 7, de 08/11/2022, por exemplo, tem fim de suporte em 14/05/2024, seis meses depois do .NET 8) [@dotnet-sts-24-meses-2025; @dotnet-core-indice-versoes]. Em 16/09/2025, a equipe anunciou que o suporte de prazo padrão passava a **24 meses**, doze meses depois da versão seguinte, com efeito já no .NET 9, que por isso teria seu fim de suporte em 10/11/2026, em vez de 12/05/2026 [@dotnet-sts-24-meses-2025]. O anúncio dá a razão: componentes distribuídos fora do ciclo do .NET têm ciclo próprio, e o prazo mais curto dificultava a adoção desses componentes, que dependem de versões do runtime [@dotnet-sts-24-meses-2025]. As versões LTS não mudaram [@dotnet-sts-24-meses-2025]. Com isso, o .NET 8 (LTS) e o .NET 9 (STS) terminaram o suporte no mesmo dia, 10/11/2026 [@dotnet-8-9-fim-2026]. Isso deixa o fim do suporte do .NET 8 quatro dias aquém dos três anos e um dia aquém de um ano depois do lançamento do .NET 10, os dois critérios da regra das versões LTS; o livro não traz o motivo de o suporte do .NET 8 terminar em 10/11/2026. (O capítulo 12 registrou que o anúncio do .NET 5 previa suporte por três meses depois do .NET 6, e o fim real ficou seis meses depois; a regra de seis meses é a que a equipe descreve, em 2025, para as STS anteriores ao .NET 9 [@dotnet-5-0-2020; @dotnet-sts-24-meses-2025]. O livro não data a passagem de três para seis meses.)
 
 O exemplo do capítulo calcula essas janelas a partir das datas do quadro.
 
@@ -43,13 +43,13 @@ O exemplo do capítulo calcula essas janelas a partir das datas do quadro.
 
 **.NET 6 (novembro de 2021).** Foi apresentado como a versão LTS que unificava a plataforma entre navegador, nuvem, desktop, IoT e dispositivos móveis, com as mesmas bibliotecas e o compartilhamento de código [@dotnet-6-2021]. Trouxe o C# 10, o F# 6 e o primeiro suporte nativo ao Apple Silicon (Arm64) [@dotnet-6-2021]. Entre as novidades do dia a dia, a recarga a quente (*Hot Reload*) sem reconstruir nem reiniciar o aplicativo, as APIs mínimas do ASP.NET Core e um gerador de código-fonte para o serializador JSON [@dotnet-6-2021]. 
 
-**.NET 7 (novembro de 2022).** Versão de suporte padrão, com o C# 11, o F# 7 e o .NET MAUI, que o anúncio diz estar "agora parte do .NET 7" [@dotnet-7-2022]. A equipe ressalta o suporte a mais arquiteturas (como a IBM Power, ppc64le), a migração por ferramenta (o *Upgrade Assistant*) e o trabalho de desempenho em ARM64, com o objetivo declarado de igualar o desempenho do ARM64 ao do x64 [@dotnet-7-2022]. O anúncio informa 28 mil contribuições de mais de 8.900 contribuidores durante a versão e um ecossistema de mais de 330 mil pacotes [@dotnet-7-2022].
+**.NET 7 (novembro de 2022).** Versão de suporte de prazo padrão, com o C# 11, o F# 7 e o .NET MAUI, que o anúncio diz estar "agora parte do .NET 7" [@dotnet-7-2022]. A equipe ressalta o suporte a mais arquiteturas (como a IBM Power, ppc64le), a migração por ferramenta (o *Upgrade Assistant*) e o trabalho de desempenho em ARM64, com o objetivo declarado de igualar o desempenho do ARM64 ao do x64 [@dotnet-7-2022]. O anúncio informa 28 mil contribuições de mais de 8.900 contribuidores durante a versão e um ecossistema de mais de 330 mil pacotes [@dotnet-7-2022].
 
 **.NET 8 (novembro de 2023).** Versão LTS, cujo anúncio destaca as aplicações nativas da nuvem e a integração com IA: o PGO dinâmico (otimização guiada por perfil, em tempo de execução) passou a vir ativado por padrão, com melhora de até 20% no desempenho, e o conjunto de instruções AVX-512 foi suportado [@dotnet-8-2023]. O Native AOT (compilação antecipada) avançou, as imagens de contêiner passaram a ter um usuário sem privilégios, o Blazor ganhou a pilha completa de interface web e o **.NET Aspire** foi apresentado [@dotnet-8-2023]. O C# 12 saiu junto [@dotnet-8-2023]. Os capítulos 14 e 15 voltam a vários desses itens.
 
-**.NET 9 (novembro de 2024).** Versão STS, com "mais de 1.000 mudanças relacionadas a desempenho" [@dotnet-9-2024]. O anúncio destaca o GC de servidor, que passou a se adaptar às necessidades de memória da aplicação, e não aos recursos da máquina; a volta da vetorização (Arm64 SVE e Intel AVX10); e exceções 50% mais rápidas, porque o modelo de exceções do Native AOT foi adotado [@dotnet-9-2024]. O Aspire 9 saiu junto [@dotnet-9-2024].
+**.NET 9 (novembro de 2024).** Versão STS, com "mais de 1.000 mudanças relacionadas a desempenho" [@dotnet-9-2024]. O anúncio destaca o GC de servidor, que passou a se adaptar às necessidades de memória da aplicação, e não aos recursos da máquina; a vetorização (Arm64 SVE e Intel AVX10); e exceções 50% mais rápidas, porque o modelo de exceções do Native AOT foi adotado [@dotnet-9-2024]. O Aspire 9 saiu junto [@dotnet-9-2024].
 
-**.NET 10 (novembro de 2025).** Versão LTS, descrita como "a mais rápida até agora", com melhor *inlining* e devirtualização no JIT, o suporte a AVX10.2 e a Arm64 SVE e melhorias no Native AOT, além do C# 14 [@dotnet-10-2025]. O anúncio informa mais de 478 mil pacotes no NuGet, baixados mais de 800 bilhões de vezes [@dotnet-10-2025]. É a versão em suporte longo no fim da escrita deste livro.
+**.NET 10 (novembro de 2025).** Versão LTS, descrita como "a mais rápida até agora", com melhor *inlining* e devirtualização no JIT, o suporte a AVX10.2 e a Arm64 SVE e melhorias no Native AOT, além do C# 14 [@dotnet-10-2025]. O anúncio informa mais de 478 mil pacotes no NuGet, baixados mais de 800 bilhões de vezes [@dotnet-10-2025]. É a versão em suporte de longo prazo no fim da escrita deste livro.
 
 **.NET 11 (novembro de 2026).** Versão STS, com o C# 15 (tipos de união), um *host* de CLI em Native AOT e o .NET MAUI usando o CoreCLR como runtime por padrão, o que fecha o arco da unificação dos runtimes iniciada no capítulo 12 [@dotnet-11-2026]. O capítulo 18 trata do estado atual.
 
@@ -67,13 +67,13 @@ Desde 2017, uma pessoa escreve, quase todo verão, uma análise da versão que s
 
 : Postagens anuais de desempenho {#tbl-desempenho}
 
-Os números são da própria Microsoft. O livro os usa para mostrar **o que a equipe escolheu destacar**, e não como medição independente. [VERIFICAR: os textos completos das postagens de desempenho dos .NET 7, 9 e 10 (lidas só no início), os números por versão em fonte independente e a metodologia do TechEmpower para os anos citados]
+Os números são da própria Microsoft. O livro os usa para mostrar **o que a equipe escolheu destacar**, e não como medição independente. O livro leu o início das postagens de desempenho dos .NET 7, 9 e 10 e não traz medições independentes dos números por versão.
 
 ### O que essas versões mudaram para quem usa
 
 Do ponto de vista de quem escreve aplicações, três mudanças práticas decorrem do ciclo.
 
-1. **Previsibilidade.** Quem planeja uma migração sabe que há uma versão por novembro e que, a cada dois anos, uma delas é de suporte longo. O quadro permite calcular o tempo disponível de cada uma.
+1. **Previsibilidade.** Quem planeja uma migração sabe que há uma versão por novembro e que, a cada dois anos, uma delas é de suporte de longo prazo. O quadro permite calcular o tempo disponível de cada uma.
 2. **Escolha de trilha.** A documentação orienta: quem constrói um serviço e o atualiza com regularidade deve usar a versão mais recente, LTS ou STS; quem distribui aplicações a consumidores e precisa de estabilidade deve preferir uma LTS (a recomendação atual cita o .NET 10) [@msl-lancamentos-e-suporte].
 3. **SDK sempre novo.** A mesma documentação recomenda atualizar para o SDK mais recente, mesmo que seja de uma versão STS, porque ele consegue mirar todos os runtimes disponíveis [@msl-lancamentos-e-suporte].
 
@@ -116,11 +116,11 @@ Um serviço interno é atualizado todos os meses e a equipe não se incomoda de 
 1. Qual foi a promessa de calendário feita em maio de 2019 e quando ela se cumpriu pela primeira vez?
 2. Que versões do .NET entre o 6 e o 11 são LTS e quais são STS?
 3. Quanto tempo de suporte têm as versões LTS e STS segundo a política atual?
-4. O que mudou na política de suporte padrão em setembro de 2025 e qual versão foi a primeira afetada?
+4. O que mudou na política de suporte de prazo padrão em setembro de 2025 e qual versão foi a primeira afetada?
 5. Por que o .NET 8 e o .NET 9 terminaram o suporte no mesmo dia?
 6. Qual foi o ganho que a Microsoft atribuiu ao PGO dinâmico no .NET 8?
 7. Qual mudança do GC o anúncio do .NET 9 destaca?
-8. O que o livro quer dizer ao tratar os números de desempenho como "alegações"?
+8. Quem produziu os números de desempenho citados neste capítulo?
 9. Calcule o tempo entre o lançamento do .NET 6 (08/11/2021) e o fim do seu suporte (12/11/2024).
 10. Uma empresa distribui um aplicativo a clientes que atualizam raramente. Que trilha a documentação sugere?
 
@@ -133,6 +133,6 @@ Um serviço interno é atualizado todos os meses e a equipe não se incomoda de 
 5. O .NET 8, LTS, termina doze meses depois do .NET 10; o .NET 9, STS, passou a ter 24 meses e termina na mesma data [@dotnet-sts-24-meses-2025; @dotnet-8-9-fim-2026].
 6. Até 20% de melhora no desempenho das aplicações, com o PGO dinâmico ativado por padrão [@dotnet-8-2023].
 7. O GC de servidor passou a se adaptar às necessidades de memória da aplicação, e não aos recursos da máquina [@dotnet-9-2024].
-8. Que vêm de medições do próprio fabricante, e o livro as registra com a fonte, sem as validar de forma independente.
+8. A Microsoft, nas postagens de lançamento e de desempenho; por isso o livro registra os números com a fonte ao lado.
 9. Três anos e quatro dias (de 08/11/2021 a 08/11/2024, mais quatro dias), que é a janela de uma versão LTS [@dotnet-core-indice-versoes].
-10. Uma versão de suporte longo (LTS), como o .NET 10, porque a estabilidade importa mais que os recursos mais recentes [@msl-lancamentos-e-suporte].
+10. Uma versão de suporte de longo prazo (LTS), como o .NET 10, porque a estabilidade importa mais que os recursos mais recentes [@msl-lancamentos-e-suporte].

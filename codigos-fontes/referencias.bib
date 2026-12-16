@@ -1155,7 +1155,8 @@
   title        = {Native AOT deployment},
   organization = {Microsoft Learn},
   url          = {https://learn.microsoft.com/en-us/dotnet/core/deploying/native-aot/},
-  urldate      = {2026-12-15}
+  urldate      = {2026-12-15},
+  note         = {Lido em 16/12/2026: pré-requisitos do Native AOT no Windows (Visual Studio 2022 ou posterior com a carga Desktop development with C++), no Linux (clang) e no macOS (ferramentas de linha de comando do Xcode); partida mais rápida e menor uso de memória são afirmações da própria página}
 }
 
 @online{msl-publicacao-visao-geral,
@@ -2483,4 +2484,39 @@
   url          = {https://learn.microsoft.com/dotnet/api/system.reflection.emit.opcodes},
   urldate      = {2026-12-16},
   note         = {Lida em 16/12/2026: páginas dos campos Ldarg_0 (02, ldarg.0), Ldarg_1 (03, ldarg.1), Add (58, add) e Ret (2A, ret)}
+}
+
+@online{msl-tecnologias-indisponiveis,
+  author       = {{Microsoft}},
+  title        = {.NET Framework technologies unavailable on .NET 6+},
+  organization = {Microsoft Learn},
+  url          = {https://learn.microsoft.com/en-us/dotnet/core/porting/net-framework-tech-unavailable},
+  urldate      = {2026-12-16},
+  note         = {Lista, para o .NET 6 em diante, o que não existe: domínios de aplicação (parcialmente expostos), .NET Remoting, segurança de acesso a código e Windows Workflow Foundation; diz que o servidor WCF pode ser usado com os pacotes CoreWCF. Não traz lista própria do .NET Core 3.1}
+}
+
+@online{msl-datas,
+  author       = {{Microsoft}},
+  title        = {Dynamic adaptation to application sizes (DATAS)},
+  organization = {Microsoft Learn},
+  url          = {https://learn.microsoft.com/en-us/dotnet/standard/garbage-collection/datas},
+  urldate      = {2026-12-16},
+  note         = {Diz que o DATAS foi introduzido como recurso opcional no .NET 8 e vem habilitado por padrão no .NET 9, e que ajusta o número de heaps conforme a demanda da aplicação}
+}
+
+@online{nuget-netstandard-library,
+  title        = {NETStandard.Library},
+  organization = {NuGet Gallery},
+  url          = {https://www.nuget.org/packages/NETStandard.Library},
+  urldate      = {2026-12-16},
+  note         = {Índice do NuGet lido em 16/12/2026 (https://api.nuget.org/v3/registration5-gz-semver2/netstandard.library/index.json): versão 1.6.0 publicada em 27/06/2016, 1.6.1 em 15/11/2016 e 2.0.0 em 11/08/2017}
+}
+
+@online{github-advisory-ilcompiler,
+  author       = {{GitHub}},
+  title        = {GHSA-p3jp-9v83-76w9: Microsoft Security Advisory, .NET Brotli Decoder Out-of-bounds Write Vulnerability},
+  organization = {GitHub Advisory Database},
+  url          = {https://github.com/advisories/GHSA-p3jp-9v83-76w9},
+  urldate      = {2026-12-16},
+  note         = {Severidade alta, publicado em 03/11/2026; para o Microsoft.DotNet.ILCompiler, as versões 10.0.0 até antes da 10.0.14 são afetadas e a corrigida é a 10.0.14; a 8.0.x é corrigida na 8.0.33 e a 9.0.x na 9.0.22}
 }
