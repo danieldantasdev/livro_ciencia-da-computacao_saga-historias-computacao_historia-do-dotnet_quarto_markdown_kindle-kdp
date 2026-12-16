@@ -4,16 +4,141 @@
 
 Ao terminar este capítulo, você será capaz de:
 
-- Explicar o funcionamento geral do GC, da compilação em camadas e do AOT, sem entrar em detalhe não verificado
-- Descrever o papel do SDK, do NuGet e da dotnet CLI no fluxo de trabalho atual
-- Executar um exemplo simples de publicação com AOT e comparar com a publicação comum (a verificar a versão)
+- Explicar o funcionamento geral do coletor de lixo (gerações, modos de estação de trabalho e de servidor), da compilação em camadas e do Native AOT, com base na documentação oficial
+- Descrever o papel do SDK, do NuGet e da `dotnet` CLI no fluxo de trabalho atual e como eles se formaram
+- Publicar um programa pequeno de forma comum e com Native AOT e comparar o resultado
 
 ## Conteúdo
 
-(rascunho a escrever)
+### Por dentro e por fora
+
+Os capítulos 11 a 13 contaram as versões. Este olha para o que mudou **dentro** do runtime (o coletor de lixo e os compiladores) e **em volta** dele (SDK, NuGet e linha de comando). São três assuntos de motor e um de oficina, e a ordem é a de quem aprende: primeiro a memória, depois o código de máquina, depois as ferramentas que o produzem. A regra de leitura continua a dos capítulos anteriores: as fontes são, em sua maioria, a documentação e o blog da própria equipe, e o que for número de desempenho é alegação dela, registrada com a fonte ao lado.
+
+### O coletor de lixo e suas gerações
+
+O coletor de lixo (*garbage collector*, GC) libera a memória gerenciada que não é mais usada. A documentação descreve o *heap* gerenciado dividido em três **gerações**, 0, 1 e 2, para tratar de forma separada os objetos de vida curta e os de vida longa [@msl-gc-fundamentos]. Os objetos novos nascem na geração 0; os que sobrevivem a uma coleta são promovidos para a geração 1 e, depois, para a 2 [@msl-gc-fundamentos]. A ideia por trás é que compactar uma parte do *heap* é mais rápido que compactar tudo, e a maior parte dos objetos morre cedo; por isso a geração 0 é a que o coletor examina com mais frequência [@msl-gc-fundamentos].
+
+Objetos de 85.000 bytes ou mais, em geral vetores, vão para um *heap* separado, o dos objetos grandes (*large object heap*, LOH), que em regra não é compactado; a documentação diz que ele é, às vezes, chamado de geração 3, mas que é coletado como parte da geração 2 [@msl-gc-fundamentos]. O exemplo do capítulo mostra as duas coisas: um objeto novo nasce na geração 0 e sobe uma geração a cada coleta, e um vetor de 100.000 bytes já nasce reportado como geração 2.
+
+### Estação de trabalho, servidor e segundo plano
+
+O runtime oferece dois sabores de coletor [@msl-gc-estacao-servidor]:
+
+- **GC de estação de trabalho** (*workstation GC*): pensado para aplicações de cliente; é o padrão para aplicações independentes. Para aplicações hospedadas, como as do ASP.NET, quem define o padrão é o *host* [@msl-gc-estacao-servidor].
+- **GC de servidor** (*server GC*): pensado para aplicações de servidor que precisam de vazão e escalabilidade. A coleta ocorre em várias *threads* dedicadas, com um *heap* e uma *thread* por processador lógico, e as coletas dos *heaps* acontecem ao mesmo tempo [@msl-gc-estacao-servidor].
+
+A documentação adverte que o GC de servidor pode consumir muitos recursos: com 12 processos que o usam em uma máquina de quatro processadores lógicos, as coletas simultâneas competem entre si; e, em uma máquina com um só processador lógico, usa-se sempre o de estação de trabalho, qualquer que seja a configuração [@msl-gc-estacao-servidor].
+
+Os dois sabores podem funcionar em **segundo plano** (*background GC*, ou concorrente): a coleta da geração 2 ocorre em *threads* dedicadas, e as coletas das gerações 0 e 1 podem acontecer durante ela, o que reduz as pausas da aplicação; o modo vem ativado por padrão e é configurável pela opção `System.GC.Concurrent` nas aplicações .NET Core e .NET 5 em diante [@msl-gc-segundo-plano].
+
+O coletor também mudou com as versões. O anúncio do .NET Core 3.0 informou que o coletor passou a usar menos memória por padrão, "muitas vezes bem menos", e a aproveitar melhor máquinas com mais de 64 núcleos; e que o coletor e o *pool* de *threads* ficaram mais adequados a contêineres com memória ou CPU limitadas [@dotnet-core-3-0-2019]. No .NET 9, o GC de servidor foi "significativamente alterado" para se adaptar às necessidades de memória da aplicação, e não aos recursos do ambiente (máquina, VM ou contêiner); o texto diz que isso interessa a quem usava o GC de estação de trabalho para controlar o uso de memória de aplicações na nuvem [@dotnet-9-2024]. [VERIFICAR: a página de documentação sobre GC de estação de trabalho e de servidor tem última atualização de 03/03/2023 e não menciona a mudança do .NET 9; conferir a documentação específica da mudança, inclusive o nome e a configuração do modo adaptativo]
+
+### Compilação em camadas
+
+A compilação JIT tem um problema de fundo: o tempo de compilar entra no tempo de execução. Gerar código bem otimizado custa mais tempo, e para um método chamado uma vez isso é desperdício. O anúncio do .NET Core 2.1 apresentou a **compilação em camadas** (*tiered compilation*) como a resposta: o compilador gera primeiro o código o mais rápido possível, com otimizações mínimas (primeira camada), e, quando detecta que certos métodos são executados muito, produz uma versão mais otimizada (segunda camada), compilada em paralelo, que passa a ser usada no lugar da primeira [@dotnet-core-2-1-2018]. O texto chama o modelo de otimização adaptativa e diz que ele também ajuda aplicações de longa duração, como servidores web [@dotnet-core-2-1-2018].
+
+A recepção da ideia foi cautelosa. Em 2.1, a compilação em camadas era uma prévia ativada por configuração [@dotnet-core-2-1-2018]. No .NET Core 2.2, a equipe a ativou por padrão no *Preview 2*, mas voltou atrás antes da versão final: "ainda não estávamos prontos", e ela continuou opcional, com a expectativa de ser padrão no 3.0 [@dotnet-core-2-2-2018]. A documentação atual confirma o resultado: nas versões 2.1 e 2.2 vinha desativada; do .NET Core 3.0 em diante, vem ativada [@msl-config-compilacao]. É o mesmo desenho que aparece em outros pontos da história do livro: um recurso nasce opcional, e só vira padrão depois de provado.
+
+Na prática, com a compilação em camadas ativada, o runtime usa, ao iniciar, o código pré-gerado (ReadyToRun) de um método, se existir; do contrário, compila o método com o **Quick JIT**, que produz código menos otimizado, porém mais rápido de gerar; e, para os métodos chamados com frequência, cria depois a versão totalmente otimizada em segundo plano e a troca [@msl-novidades-core-3-0]. A mesma página do .NET Core 3.0 apresenta o formato **ReadyToRun** (R2R), uma forma de compilação antecipada que reduz o trabalho do JIT ao carregar a aplicação; os binários R2R são maiores, porque guardam o código intermediário e o nativo, e exigem uma publicação autocontida para um sistema e uma arquitetura específicos [@msl-novidades-core-3-0]. As opções de configuração (`TieredCompilation`, `TieredPGO` e `TieredCompilationQuickJit`, por exemplo) estão na documentação de configuração de compilação [@msl-config-compilacao].
+
+Duas evoluções completam o quadro. No .NET 7, a substituição na pilha (*on-stack replacement*, OSR) permitiu trocar o código de um método em execução por uma versão mais otimizada, no meio da chamada, e a otimização guiada por perfil (*profile-guided optimization*, PGO) passou a funcionar com a OSR, ativada com `<TieredPGO>true</TieredPGO>` [@msl-novidades-dotnet-7]. No .NET 8, o **PGO dinâmico** passou a vir ativado por padrão e trabalha junto com a compilação em camadas: o código da camada 0 recebe instrumentação, e a camada seguinte usa o que foi observado; a documentação afirma que, em média, ele aumenta o desempenho em cerca de 15% e que, em um conjunto de aproximadamente 4.600 testes, 23% melhoraram 20% ou mais [@msl-novidades-dotnet-8-runtime]. O anúncio do .NET 8 resume o ganho como "até 20%" [@dotnet-8-2023]. São números da Microsoft; o livro os registra como alegações.
+
+### Native AOT
+
+A compilação em camadas melhora o JIT; o **Native AOT** o elimina. Publicar uma aplicação como Native AOT produz um executável autocontido, compilado antecipadamente para código nativo, sem JIT em tempo de execução, que pode rodar em máquinas sem o runtime do .NET e em ambientes restritos nos quais o JIT não é permitido [@msl-native-aot]. A documentação lista as vantagens (partida mais rápida, menor uso de memória, nenhuma dependência do runtime instalado e, com frequência, implantação menor que a de uma aplicação autocontida comum) e as desvantagens (suporte parcial a bibliotecas, compilação mais lenta, uma compilação por plataforma e depuração mais complexa) [@msl-publicacao-visao-geral]. O benefício é mais significativo, diz o texto, em cargas com muitas instâncias implantadas, como a infraestrutura de nuvem [@msl-native-aot].
+
+A trajetória por versões:
+
+- **.NET 7**: o Native AOT aparece, com foco em aplicativos de console e com a exigência de que a aplicação seja reduzida (*trimmed*) [@msl-novidades-dotnet-7].
+- **.NET 8**: o suporte chega a x64 e Arm64 no macOS; os tamanhos diminuem (um "Olá, mundo" no Linux x64 passou de 3,76 MB para 1,84 MB, e no Windows x64, de 2,85 MB para 1,77 MB, segundo a documentação); a preferência de otimização, entre tamanho e velocidade, passa a ser configurável; e o ASP.NET Core ganha suporte [@msl-novidades-dotnet-8-runtime; @msl-native-aot]. O gabarito de console do SDK ganha a opção `dotnet new console --aot`, que configura a publicação nativa, ativa os analisadores de compatibilidade e emula o AOT na depuração [@msl-novidades-dotnet-8-sdk].
+- **.NET 10**: o anúncio relaciona melhorias no Native AOT entre as novidades de desempenho da versão [@dotnet-10-2025].
+
+O preço está na lista de limitações. Segundo a documentação, uma aplicação Native AOT não tem carregamento dinâmico (por exemplo, `Assembly.LoadFile`), nem geração de código em tempo de execução (`System.Reflection.Emit`), nem C++/CLI, nem COM embutido no Windows; exige a redução do código, o que tem suas próprias restrições; implica um único arquivo; inclui as bibliotecas do runtime, o que aumenta o tamanho em relação a uma aplicação dependente do framework; interpreta as expressões de `System.Linq.Expressions`, mais lentas que o código compilado em execução; e gera, de antemão, todas as instanciações genéricas com tipos de valor, o que pode aumentar o tamanho em disco [@msl-native-aot]. O ASP.NET Core também tem só um suporte parcial [@msl-native-aot]. A publicação analisa o projeto e as dependências e emite avisos para cada limitação em que a aplicação possa esbarrar em execução [@msl-native-aot]. Em resumo, o Native AOT troca flexibilidade dinâmica por partida rápida e implantação enxuta, e serve a quem aceita essa troca. [VERIFICAR: as afirmações de partida mais rápida e menor uso de memória vêm da documentação e do blog da Microsoft; faltam medições independentes e a página de pré-requisitos do compilador nativo por sistema operacional, que o livro não leu]
+
+Para o livro, vale lembrar a diferença entre as duas formas de "antecipado" que já apareceram: o ReadyToRun acelera a partida, mas ainda depende do runtime e do JIT; o Native AOT dispensa os dois. O capítulo 8 já tinha mostrado o AOT em outro contexto, o do Xamarin.iOS.
+
+### O SDK, a `dotnet` CLI e o NuGet
+
+O **SDK** (*software development kit*) do .NET é o conjunto de ferramentas que constrói aplicações; a **interface de linha de comando** do .NET, a `dotnet` CLI, vem com ele e é descrita como uma cadeia de ferramentas multiplataforma para desenvolver, compilar, executar e publicar aplicações [@msl-dotnet-cli-visao-geral]. A estrutura de um comando é sempre a mesma: o *driver* (`dotnet`), o comando e, se houver, argumentos e opções, como em `dotnet new console`, `dotnet build` e `dotnet publish` [@msl-dotnet-cli-visao-geral]. O *driver* tem duas funções: executar uma aplicação dependente do framework (`dotnet app.dll`) ou executar um comando; neste caso, primeiro escolhe a versão do SDK, que é a mais recente instalada, a menos que exista um arquivo `global.json` que a fixe [@msl-dotnet-cli-visao-geral]. Isso explica a recomendação do capítulo 13: o SDK mais novo serve a todas as versões do runtime.
+
+A CLI tem origem na virada do .NET Core. No RC2 do ASP.NET Core, em maio de 2016, a "CLI do .NET" foi introduzida e substituiu as ferramentas `dnvm`, `dnx` e `dnu` por uma só, e a aplicação web virou uma aplicação de console com `Program.cs` e `Main` [@aspnet-core-rc2-2016]. Depois vieram os acréscimos que a tornaram o centro do fluxo: no .NET Core 2.0, `dotnet restore` virou um comando implícito, chamado por `run`, `build` e `publish` [@dotnet-core-2-0-2017]; no 2.1, as **ferramentas globais** (`dotnet tool install -g`), aplicações de console empacotadas e obtidas como pacotes NuGet [@dotnet-core-2-1-2018]; e, no .NET 6, a recarga a quente (*Hot Reload*), que aplica mudanças sem reconstruir nem reiniciar a aplicação [@dotnet-6-2021].
+
+O **NuGet** é o mecanismo de compartilhamento de código do .NET: define como os pacotes são criados, hospedados e consumidos e fornece as ferramentas para cada papel [@msl-nuget-introducao]. Um pacote é um único arquivo ZIP com a extensão `.nupkg`, que contém o código compilado (DLLs), arquivos relacionados e um manifesto descritivo, com informações como o número da versão [@msl-nuget-introducao]. O repositório público é o nuget.org, mas há também hospedagem privada, em rede ou no sistema de arquivos local [@msl-nuget-introducao]. A compatibilidade de destino, que o capítulo 12 mostrou com o .NET Standard e o *multitargeting*, é o que o NuGet usa para extrair de um pacote só os assemblies necessários ao projeto [@msl-nuget-introducao]. A `dotnet` CLI cobre parte das funções do NuGet (criar e consumir pacotes) dentro da mesma cadeia de ferramentas [@msl-nuget-introducao]. O comando de adicionar um pacote mudou de forma na versão 10: `dotnet package add`, em lugar de `dotnet add package` nas anteriores [@msl-nuget-dotnet-cli]. [VERIFICAR: a versão em que `dotnet package add` apareceu e se o formato antigo continua aceito] O anúncio do .NET 10 informa mais de 478 mil pacotes no NuGet, baixados mais de 800 bilhões de vezes [@dotnet-10-2025].
+
+### O que fica deste capítulo
+
+O runtime ficou mais adaptativo em cada camada: o coletor de lixo ajusta o uso de memória ao ambiente, o JIT compila em camadas e se apoia no que observa da própria execução, e o Native AOT oferece a saída oposta, sem JIT. As ferramentas ficaram mais simples: uma CLI só, o restauro implícito, o NuGet como forma comum de distribuição. O capítulo 15 sobe um nível e olha para o que se construiu em cima dessa base.
 
 ## Exemplos
 
+### Exemplo 1: gerações e modo do coletor
+
+O código completo está em `codigos-fontes/codigo/cap14-gc-e-publicacao-aot/`. O programa cria um vetor, pergunta a geração dele com `GC.GetGeneration`, força coletas e mostra o modo do coletor e se o código é compilado em tempo de execução. Com o SDK do .NET 10:
+
+```sh
+cd codigos-fontes/codigo/cap14-gc-e-publicacao-aot
+dotnet run
+```
+
+A saída é:
+
+```text
+Geração ao nascer: 0
+Após a 1ª coleta da geração 0: 1
+Após a coleta da geração 1: 2
+Geração de um objeto de 100 000 bytes: 2
+GC de servidor: False
+Código compilado em tempo de execução (JIT): True
+```
+
+O objeto sobe uma geração a cada coleta, como a documentação descreve, e o vetor grande já aparece como geração 2, porque a LOH é coletada com ela [@msl-gc-fundamentos]. Testado com o SDK 10.0.202. O modo de servidor aparece como `False` porque o padrão de um programa de console independente é o GC de estação de trabalho [@msl-gc-estacao-servidor].
+
+### Exemplo 2: publicar de forma comum e com Native AOT
+
+No mesmo projeto, compare as duas formas de publicar:
+
+```sh
+dotnet publish -c Release -o publicado-comum
+dotnet publish -c Release -p:PublishAot=true -o publicado-aot
+```
+
+A propriedade `PublishAot` é a indicada pela documentação para ativar o Native AOT [@msl-publicacao-visao-geral]. No macOS Arm64 de teste, a primeira publicação gerou uma DLL de 5.632 bytes mais o executável de partida de 124.712 bytes, que dependem do runtime instalado. A segunda gerou um único executável nativo de 1.102.720 bytes (cerca de 1,05 MiB), que roda sem o runtime. Ao executá-lo, a última linha da saída muda para `Código compilado em tempo de execução (JIT): False`, porque não há JIT [@msl-native-aot]. O resto da saída é igual: o coletor de lixo faz parte do executável nativo. Testado com o SDK 10.0.202. O tamanho depende do sistema e da versão; o livro não mediu tempo de partida nem uso de memória, e deixa a comparação para o exercício 9. [VERIFICAR: ao publicar com `PublishAot` com o SDK 10.0.202, o NuGet emitiu o aviso NU1903, de vulnerabilidade de severidade alta, para o pacote `Microsoft.DotNet.ILCompiler` 10.0.6; conferir o aviso de segurança e se há versão corrigida]
+
+### Exemplo 3: escolher entre ReadyToRun e Native AOT
+
+Uma equipe tem um serviço que carrega *plug-ins* com `Assembly.LoadFile` e quer reduzir o tempo de partida. Qual das duas formas serve? Resposta: o ReadyToRun, porque o Native AOT não permite o carregamento dinâmico; o R2R reduz o trabalho do JIT na partida sem remover a capacidade dinâmica, ao custo de um binário maior [@msl-native-aot; @msl-novidades-core-3-0].
+
 ## Resumo
 
+- O coletor de lixo divide o *heap* em gerações 0, 1 e 2; objetos de 85.000 bytes ou mais vão para a LOH, coletada junto com a geração 2.
+- Há o GC de estação de trabalho (padrão das aplicações independentes) e o de servidor (vários *heaps* e *threads*); o modo de segundo plano reduz as pausas da geração 2.
+- O .NET Core 3.0 reduziu o uso de memória do coletor; o .NET 9 tornou o GC de servidor adaptativo, segundo o anúncio.
+- A compilação em camadas nasceu opcional no 2.1, continuou opcional no 2.2 e virou padrão no 3.0; o PGO dinâmico virou padrão no .NET 8, com ganho médio de cerca de 15%, segundo a Microsoft.
+- O Native AOT, a partir do .NET 7, produz um executável nativo autocontido, sem JIT, com limitações (sem carregamento dinâmico nem `Reflection.Emit`, entre outras).
+- A `dotnet` CLI vem com o SDK e substituiu `dnvm`, `dnx` e `dnu` no RC2 de 2016; o NuGet distribui os pacotes (`.nupkg`) e a CLI cobre parte das suas funções.
+
 ## Exercícios
+
+1. Quais são as três gerações do coletor de lixo e onde nasce um objeto novo?
+2. Onde ficam os objetos de 85.000 bytes ou mais e em que geração eles são coletados?
+3. Qual é a diferença entre o GC de estação de trabalho e o de servidor?
+4. O que o modo de segundo plano do GC melhora e a que geração se aplica?
+5. Descreva a compilação em camadas com suas palavras e diga em que versão ela passou a vir ativada por padrão.
+6. Qual era a situação da compilação em camadas no .NET Core 2.2 e por quê?
+7. O que é o PGO dinâmico e em que versão passou a ser o padrão?
+8. Cite quatro limitações de uma aplicação Native AOT.
+9. Publique o exemplo 2 das duas formas e meça o tempo de partida e o tamanho de cada resultado. O que você concluiu? (Registre o sistema e a versão do SDK.)
+10. O que a `dotnet` CLI substituiu em 2016 e que funções do NuGet ela cobre?
+
+## Gabarito dos exercícios {.unnumbered}
+
+1. Geração 0 (jovem, onde nascem os objetos novos), geração 1 (intermediária) e geração 2 (longa duração) [@msl-gc-fundamentos].
+2. Na LOH (*large object heap*), que a documentação diz ser às vezes chamada de geração 3 e que é coletada como parte da geração 2 [@msl-gc-fundamentos].
+3. O de estação de trabalho coleta na *thread* do usuário que provocou a coleta e é o padrão de aplicações independentes; o de servidor usa um *heap* e uma *thread* dedicada por processador lógico, para vazão e escalabilidade [@msl-gc-estacao-servidor].
+4. Reduz as pausas da aplicação, porque as coletas das gerações 0 e 1 podem ocorrer durante a coleta da geração 2, a única a que o modo se aplica [@msl-gc-segundo-plano].
+5. O JIT gera primeiro código rápido e pouco otimizado (Quick JIT) e, para os métodos muito chamados, gera depois uma versão otimizada em segundo plano; passou a ser padrão no .NET Core 3.0 [@dotnet-core-2-1-2018; @msl-novidades-core-3-0; @msl-config-compilacao].
+6. Opcional (desativada por padrão): a equipe a ativou no *Preview 2*, mas decidiu que ainda não estava pronta para a versão final [@dotnet-core-2-2-2018].
+7. A otimização guiada por perfil em tempo de execução, que usa a instrumentação da camada 0 para otimizar a camada seguinte; é o padrão desde o .NET 8 [@msl-novidades-dotnet-8-runtime].
+8. Por exemplo: sem carregamento dinâmico, sem `System.Reflection.Emit`, sem C++/CLI, sem COM embutido no Windows, exigência de redução do código, único arquivo, expressões de `System.Linq.Expressions` interpretadas [@msl-native-aot].
+9. Resposta pessoal. O resultado esperado, segundo a documentação, é uma aplicação nativa de partida mais rápida e sem dependência do runtime instalado; o tamanho do executável nativo é maior que o da DLL comum, que depende do runtime [@msl-native-aot; @msl-publicacao-visao-geral].
+10. As ferramentas `dnvm`, `dnx` e `dnu`; a `dotnet` CLI cobre a criação e o consumo de pacotes dentro da cadeia de ferramentas do .NET [@aspnet-core-rc2-2016; @msl-nuget-introducao].
