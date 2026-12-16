@@ -27,7 +27,7 @@ Previsão sem fonte fica de fora. Quem escreve sobre tecnologia erra mais ao pre
 **O que o .NET 11 traz.** Segundo o anúncio, os destaques são [@dotnet-11-2026]:
 
 - C# 15, com tipos de união (*union types*) e hierarquias fechadas, versão padrão da linguagem para `net11.0`; a segurança de memória do C# 15 segue em prévia (a linguagem é tema do volume 1);
-- no SDK, o executor da CLI em Native AOT, ligado por padrão, e um servidor do MSBuild "quente";
+- no SDK, o executor da `dotnet` CLI em Native AOT, ligado por padrão, e um servidor do MSBuild "quente";
 - o *runtime async*, ainda em prévia;
 - no ASP.NET Core, validação assíncrona e OpenAPI 3.2 por padrão; componentes de IA para o Blazor, ainda experimentais;
 - no .NET MAUI, o CoreCLR como runtime padrão em todas as plataformas (o capítulo 8 mostrou o Mono como runtime do Xamarin);
@@ -58,7 +58,7 @@ As cinco questões abaixo saem das fontes deste volume. Para cada uma, o livro d
 
 **1. A sustentabilidade do ecossistema.** O capítulo 16 mostrou mantenedores de bibliotecas muito usadas adotando licenças comerciais ou duplas entre 2025 e 2026, e a declaração da .NET Foundation de 19/08/2026, que não toma partido a favor nem contra taxas de manutenção e diz que um modelo que cobra só por binários, serviços ou suporte é em geral compatível com os critérios da Fundação, enquanto um muro de pagamento sobre o código coloca a elegibilidade em questão [@foundation-taxas-2026]. O que se sabe é a posição do conselho; o que não se sabe é como a comunidade de empresas e de mantenedores vai se acomodar.
 
-**2. Native AOT, WebAssembly e dispositivos.** O Native AOT avançou (o executor da CLI passa a usá-lo no .NET 11), mas o anúncio diz que no .NET MAUI ele é uma alternativa opcional e que o suporte ao Android é experimental, e que um recurso novo (uniões de F# no `System.Text.Json`) não funciona com o Native AOT nem com a geração de código por fonte [@dotnet-11-2026]. O capítulo 14 já mostrara a restrição de fundo: a compilação antecipada pede o mundo fechado. A página do runtime lista melhorias para WebAssembly, mas a lista de limitações está em outras páginas [@msl-novidades-dotnet-11-runtime]. Para o Native AOT, a documentação (atualizada em 03/12/2026) lista estas limitações [@msl-native-aot]:
+**2. Native AOT, WebAssembly e dispositivos.** O Native AOT avançou (o executor da `dotnet` CLI passa a usá-lo no .NET 11), mas o anúncio diz que no .NET MAUI ele é uma alternativa opcional e que o suporte ao Android é experimental, e que um recurso novo (uniões de F# no `System.Text.Json`) não funciona com o Native AOT nem com a geração de código por fonte [@dotnet-11-2026]. O capítulo 14 já mostrara a restrição de fundo: a compilação antecipada pede o mundo fechado. A página do runtime lista melhorias para WebAssembly, mas a lista de limitações está em outras páginas [@msl-novidades-dotnet-11-runtime]. Para o Native AOT, a documentação (atualizada em 03/12/2026) lista estas limitações [@msl-native-aot]:
 
 - sem carregamento dinâmico (`Assembly.LoadFile`);
 - sem geração de código em tempo de execução (`System.Reflection.Emit`);
@@ -83,7 +83,7 @@ O livro conta o .NET de 2000 (o anúncio da visão, capítulo 3) a 2026 (o .NET 
 
 1. **Compatibilidade é uma promessa que se paga caro e que se repete.** O .NET Framework prometeu execução lado a lado e compatibilidade retroativa (capítulo 6); o .NET Core nasceu para largar parte dela e ganhar velocidade de evolução (capítulo 11); o Go e o Rust, no capítulo 17, mostram outras formas de prometê-la.
 2. **Padrão aberto não basta; implementação aberta decide.** O padrão ECMA existia desde 2001 (capítulo 7), mas a portabilidade só chegou com o Mono e, depois, com o código aberto da própria Microsoft (capítulos 8 e 10).
-3. **Cada plataforma reduzida teve vida curta.** O Compact Framework, o Silverlight, o Windows Phone e a UWP acabaram, enquanto a plataforma central se abriu (capítulo 9); a unificação do .NET 5 (capítulo 12) foi a resposta.
+3. **A Microsoft deixou de investir em cada plataforma reduzida.** O Compact Framework, o Silverlight e o Windows Phone acabaram, e a UWP, embora suportada, saiu de desenvolvimento ativo, enquanto a plataforma central se abriu (capítulo 9); a unificação do .NET 5 (capítulo 12) foi a resposta.
 4. **Cultura aberta se mede nos conflitos.** O caso do Hot Reload, em 2021, mostrou uma decisão anunciada antes da discussão e revertida em três dias pelo processo público (capítulo 16).
 5. **A plataforma é feita de ferramentas e de pessoas, e a segunda é a que mais falta nas fontes.** O livro só pôde afirmar o que está escrito; a história das equipes que não assinam postagens segue quase toda por contar.
 
@@ -121,11 +121,11 @@ Um sistema roda no .NET 9 em 15/12/2026. Ele tem suporte? Resposta: não; o .NET
 ## Resumo
 
 - Em 15/12/2026, o .NET 11 (STS, lançado em 10/11/2026) e o .NET 10 (LTS, lançado em 11/11/2025) têm suporte, ambos até 14/11/2028; o .NET 8 e o .NET 9 saíram de suporte em 10/11/2026.
-- O .NET 11 traz C# 15, o executor da CLI em Native AOT, o CoreCLR como runtime padrão do MAUI e requisitos de CPU mais altos; vários recursos seguem em prévia.
+- O .NET 11 traz C# 15, o executor da `dotnet` CLI em Native AOT, o CoreCLR como runtime padrão do MAUI e requisitos de CPU mais altos; vários recursos seguem em prévia.
 - O roteiro oficial é descentralizado: um índice de roteiros por repositório, sem datas no arquivo central.
 - Em IA, o ecossistema tem abstrações, um framework de agentes e componentes em prévia ou experimentais; o estado de disponibilidade geral não pôde ser confirmado.
 - As questões em aberto são a sustentabilidade do ecossistema, o Native AOT e o WebAssembly, o futuro do MAUI, o .NET Framework e o lugar do .NET entre as plataformas.
-- As lições do livro, como interpretação: compatibilidade tem custo, padrão aberto não basta, plataformas reduzidas tiveram vida curta, a cultura aberta se mede nos conflitos e falta a história das pessoas.
+- As lições do livro, como interpretação: compatibilidade tem custo, padrão aberto não basta, a Microsoft deixou de investir nas plataformas reduzidas, a cultura aberta se mede nos conflitos e falta a história das pessoas.
 
 ## Exercícios
 
@@ -136,7 +136,7 @@ Um sistema roda no .NET 9 em 15/12/2026. Ele tem suporte? Resposta: não; o .NET
 5. Que mudança de requisito de CPU o .NET 11 traz?
 6. Qual a relação entre o Microsoft Agent Framework e o Semantic Kernel, segundo a documentação?
 7. O que a declaração da .NET Foundation de 19/08/2026 diz sobre um modelo que cobra só pelos binários?
-8. Por que o livro não afirma a data do .NET 12?
+8. Qual é a diferença entre um plano declarado e uma interpretação? Dê um exemplo sobre o .NET 12.
 9. Classifique como fato, plano declarado ou interpretação: "o MAUI usa o CoreCLR como runtime padrão no .NET 11".
 10. Cite duas lições do livro e o capítulo que as sustenta.
 
@@ -144,11 +144,11 @@ Um sistema roda no .NET 9 em 15/12/2026. Ele tem suporte? Resposta: não; o .NET
 
 1. .NET 10 (LTS) e .NET 11 (STS), ambos até 14/11/2028 [@ms-politica-dotnet].
 2. Que têm a mesma qualidade e a mesma política de serviço; a diferença é a duração [@dotnet-11-2026].
-3. Por exemplo, os tipos de união do C# 15 e o executor da CLI em Native AOT (padrão no SDK) e o *runtime async*, que segue em prévia; também os componentes de IA do Blazor (experimentais) e a busca vetorial do EF Core 11 (experimental) [@dotnet-11-2026].
+3. Por exemplo, os tipos de união do C# 15 e o executor da `dotnet` CLI em Native AOT (padrão no SDK) e o *runtime async*, que segue em prévia; também os componentes de IA do Blazor (experimentais) e a busca vetorial do EF Core 11 (experimental) [@dotnet-11-2026].
 4. Um índice de links para os roteiros de cada repositório; mostra um planejamento descentralizado, sem versão-alvo no arquivo central [@dotnet-roadmap].
 5. O mínimo passa a ser x86-64-v2 e, no Windows Arm64, a extensão LSE [@msl-novidades-dotnet-11-runtime].
 6. É descrito como sucessor direto do Semantic Kernel e do AutoGen [@msl-agent-framework].
 7. Que, com o código e a compilação livres, é em geral compatível com os critérios de elegibilidade [@foundation-taxas-2026].
-8. Porque nenhuma fonte lida o confirma; o padrão anual é só uma inferência.
+8. Plano declarado é o que uma fonte anuncia; interpretação é a leitura do livro. O .NET 12 em novembro de 2027 não é plano declarado, porque nenhuma fonte citada o anuncia; é uma interpretação a partir do ciclo anual.
 9. Fato, segundo o anúncio [@dotnet-11-2026].
 10. Por exemplo: padrão aberto não basta, implementação aberta decide (capítulos 7, 8 e 10); a cultura aberta se mede nos conflitos (capítulo 16).
