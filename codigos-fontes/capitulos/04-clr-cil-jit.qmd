@@ -18,18 +18,7 @@ Uma observação de método. A descrição abaixo vem da documentação atual da
 
 ### O ciclo completo, em quatro passos
 
-A documentação do processo de execução gerenciada resume o caminho em quatro passos: escolher um compilador que tenha como alvo o *runtime*; compilar o código-fonte para a *CIL* (*Common Intermediate Language*, linguagem intermediária comum) e gerar os metadados; compilar a CIL para código nativo em tempo de execução, por meio de um compilador JIT; e executar o código [@msl-execucao-gerenciada]. O @tbl-ciclo detalha a sequência em quatro passos, agora do ponto de vista do que o CLR recebe.
-
-| Passo | O que acontece | Produto |
-| --- | --- | --- |
-| 1 | O compilador de linguagem (C#, Visual Basic, F# e outros) traduz o código-fonte para CIL, gera os metadados e grava tudo num arquivo executável portável | Assembly, com CIL e metadados |
-| 2 | O CLR carrega o assembly | Tipos conhecidos pelo CLR |
-| 3 | O compilador JIT traduz cada método, na primeira chamada | Código de máquina |
-| 4 | O código de máquina executa, com os serviços do CLR | Programa em execução |
-
-: Do código-fonte à execução no .NET {#tbl-ciclo}
-
-A @fig-ciclo-do-codigo mostra os mesmos quatro passos em fluxo, com o produto de cada um.
+A documentação do processo de execução gerenciada resume o caminho em quatro passos: escolher um compilador que tenha como alvo o *runtime*; compilar o código-fonte para a *CIL* (*Common Intermediate Language*, linguagem intermediária comum) e gerar os metadados; compilar a CIL para código nativo em tempo de execução, por meio de um compilador JIT; e executar o código [@msl-execucao-gerenciada]. No primeiro passo, o compilador de linguagem (C#, Visual Basic, F# e outros) grava o resultado num arquivo executável portável, o assembly. A @fig-ciclo-do-codigo detalha a sequência em quatro passos, agora do ponto de vista do que o CLR recebe, com o produto de cada passo.
 
 ![Fluxo do código-fonte à execução no .NET, com o produto de cada passo. Fonte: elaborada a partir da documentação da Microsoft sobre o processo de execução gerenciada [@msl-execucao-gerenciada].](../figuras/ciclo-do-codigo.png){#fig-ciclo-do-codigo width=70% fig-alt="Fluxo vertical em quatro passos numerados, ligados por setas para baixo. Passo 1, compilador de linguagem: traduz o código-fonte para CIL e gera os metadados; produto, o assembly com CIL e metadados. Passo 2, CLR: carrega o assembly; produto, tipos conhecidos pelo CLR. Passo 3, compilador JIT: traduz cada método na primeira chamada; produto, código de máquina. Passo 4, execução: o código de máquina roda com os serviços do CLR; produto, programa em execução."}
 
@@ -143,7 +132,7 @@ Detalhes do GC (modos de estação de trabalho e servidor, GC em segundo plano, 
 
 ### Juntando as peças
 
-Retomando o ciclo do @tbl-ciclo com os nomes certos: o compilador (de C#, de Visual Basic ou de outra linguagem) segue o CTS e, se o componente for público, o CLS, e grava um assembly com CIL e metadados; o CLR carrega o assembly, usa os metadados para localizar tipos e resolver chamadas, verifica o código, compila cada método por JIT na primeira chamada e fornece serviços durante a execução, entre eles a coleta de lixo [@msl-execucao-gerenciada; @msl-clr]. O @tbl-papeis resume o papel de cada peça.
+Retomando o ciclo da @fig-ciclo-do-codigo com os nomes certos: o compilador (de C#, de Visual Basic ou de outra linguagem) segue o CTS e, se o componente for público, o CLS, e grava um assembly com CIL e metadados; o CLR carrega o assembly, usa os metadados para localizar tipos e resolver chamadas, verifica o código, compila cada método por JIT na primeira chamada e fornece serviços durante a execução, entre eles a coleta de lixo [@msl-execucao-gerenciada; @msl-clr]. O @tbl-papeis resume o papel de cada peça.
 
 | Peça | O que faz | Onde aparece |
 | --- | --- | --- |
@@ -199,7 +188,7 @@ Por que a primeira chamada de um método costuma ser mais lenta que as seguintes
 
 ## Exercícios
 
-1. Cite os quatro passos do @tbl-ciclo e diga em qual deles surgem os metadados.
+1. Cite os quatro passos da @fig-ciclo-do-codigo e diga em qual deles surgem os metadados.
 2. O que significa dizer que um assembly é "autodescritivo", e que problema do capítulo 2 isso ajuda a resolver?
 3. Explique a diferença entre o CLR e a CLI.
 4. Descreva o que acontece na primeira e na segunda chamada de um método, segundo o modelo do JIT.

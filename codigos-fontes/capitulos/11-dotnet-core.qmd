@@ -70,24 +70,11 @@ O .NET Core 3.0 saiu em 23/09/2019 [@dotnet-core-3-0-2019]. O anúncio lista Win
 
 ### O .NET Core diante do .NET Framework
 
-O que o .NET Core entregou e o que deixou de entregar? A comparação do @tbl-core-framework resume o estado de 2019, com a referência a cada ponto.
+O que o .NET Core entregou e o que deixou de entregar? A @fig-core-e-framework-2019 resume o estado de 2019 em cinco aspectos, com as fontes na legenda.
 
-| Aspecto | .NET Framework 4.8 | .NET Core 3.1 |
-| --- | --- | --- |
-| Sistemas | Windows | Windows, macOS e Linux [@dotnet-core-1-0-2016] |
-| Implantação | Instalado na máquina, atrelado ao Windows | Na máquina ou junto da aplicação [@dotnet-core-1-0-2016] |
-| Código | Parte aberta (código de referência) | Aberto, licenças MIT e Apache 2 [@dotnet-core-1-0-2016] |
-| Web | ASP.NET (Web Forms, MVC 5) | ASP.NET Core, só no .NET Core desde a 3.0 [@msl-compat-3-0-aspnetcore] |
-| Desktop | Windows Forms e WPF | Windows Forms e WPF, só no Windows [@dotnet-core-3-0-2019] |
-| WCF servidor, Workflow e .NET Remoting | Sim | Fora da lista lida, que vale do .NET 6 em diante (ver a nota abaixo) |
+![.NET Framework 4.8 e .NET Core 3.1 em 2019, lado a lado. Fonte: elaborada a partir dos anúncios do .NET Core 1.0 e 3.0 e da documentação de compatibilidade do ASP.NET Core 3.0 [@dotnet-core-1-0-2016; @msl-compat-3-0-aspnetcore; @dotnet-core-3-0-2019].](../figuras/core-e-framework-2019.png){#fig-core-e-framework-2019 width=70% fig-alt="Comparação em duas colunas, com o .NET Framework 4.8 à esquerda e o .NET Core 3.1 à direita, em cinco aspectos. Sistemas: Windows contra Windows, macOS e Linux. Implantação: instalado na máquina, atrelado ao Windows, contra na máquina ou junto da aplicação. Código: parte aberta, o código de referência, contra aberto, com licenças MIT e Apache 2. Web: ASP.NET, com Web Forms e MVC 5, contra ASP.NET Core, só no .NET Core desde a 3.0. Desktop: Windows Forms e WPF contra Windows Forms e WPF, só no Windows."}
 
-: .NET Core e .NET Framework em 2019 {#tbl-core-framework}
-
-A @fig-core-e-framework-2019 põe os dois lado a lado em cinco dos seis aspectos da tabela; a última linha, sobre WCF servidor, Workflow e .NET Remoting, fica só na tabela, porque o livro não leu uma lista de tecnologias do .NET Core 3.1 (ver a nota abaixo).
-
-![.NET Framework 4.8 e .NET Core 3.1 em 2019, lado a lado. Fonte: elaborada a partir da tabela anterior e das fontes que ela cita [@dotnet-core-1-0-2016; @msl-compat-3-0-aspnetcore; @dotnet-core-3-0-2019].](../figuras/core-e-framework-2019.png){#fig-core-e-framework-2019 width=70% fig-alt="Comparação em duas colunas, com o .NET Framework 4.8 à esquerda e o .NET Core 3.1 à direita, em cinco aspectos. Sistemas: Windows contra Windows, macOS e Linux. Implantação: instalado na máquina, atrelado ao Windows, contra na máquina ou junto da aplicação. Código: parte aberta, o código de referência, contra aberto, com licenças MIT e Apache 2. Web: ASP.NET, com Web Forms e MVC 5, contra ASP.NET Core, só no .NET Core desde a 3.0. Desktop: Windows Forms e WPF contra Windows Forms e WPF, só no Windows. A sexta linha da tabela (WCF servidor, Workflow e .NET Remoting) não está na figura."}
-
-Nota: a documentação de portabilidade lista, para o .NET 6 em diante, tecnologias que não existem (domínios de aplicação, só em parte; .NET Remoting; segurança de acesso a código; Windows Workflow Foundation) e diz que o servidor WCF pode ser usado com o CoreWCF [@msl-tecnologias-indisponiveis]. O livro não leu uma lista própria do .NET Core 3.1.
+Nota: a figura não compara WCF servidor, Workflow e .NET Remoting. A documentação de portabilidade lista, para o .NET 6 em diante, tecnologias que não existem (domínios de aplicação, só em parte; .NET Remoting; segurança de acesso a código; Windows Workflow Foundation) e diz que o servidor WCF pode ser usado com o CoreWCF [@msl-tecnologias-indisponiveis]. O livro não leu uma lista própria do .NET Core 3.1, por isso não os compara.
 
 A política da Microsoft em 2016 já dizia que .NET Framework, .NET Core e Xamarin continuariam como produtos distintos, para Windows, nuvem multiplataforma e dispositivos móveis [@dotnet-core-1-0-2016]. O capítulo 12 mostra como essa divisão acabou.
 

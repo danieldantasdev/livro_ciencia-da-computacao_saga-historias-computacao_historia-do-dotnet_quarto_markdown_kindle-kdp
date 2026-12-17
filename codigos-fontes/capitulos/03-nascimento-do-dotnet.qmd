@@ -30,23 +30,9 @@ A relação com o processo da Sun, por sua vez, só pode ser descrita como crono
 
 ### Cronologia pública, de 2000 a 2002
 
-O @tbl-cronologia reúne os marcos públicos documentados. Todos os dados vêm de comunicados da Microsoft, salvo indicação.
+A @fig-linha-do-tempo-2000-2002 reúne os marcos públicos documentados, de 22/06/2000 a 13/02/2002. Todos os dados vêm de comunicados da Microsoft, salvo indicação. A plataforma ".NET" substituiu o nome de trabalho NGWS, e o C# foi anunciado com a proposta de padronização na Ecma; o Beta 1 foi do Visual Studio .NET e do .NET Framework. O trecho tracejado marca o intervalo entre novembro de 2000 e dezembro de 2001, e o lançamento de 13/02/2002 aparece em destaque.
 
-| Data | Marco |
-| --- | --- |
-| 22/06/2000 | A Microsoft apresenta a plataforma ".NET", que substitui o nome de trabalho NGWS, no evento Forum 2000 [@ms-visao-net-2000; @ms-pdc-2000] |
-| 26/06/2000 | Anúncio da linguagem C#, com a proposta de padronização na Ecma [@ms-csharp-2000] |
-| 11/07/2000 | PDC 2000, em Orlando: disponibilidade inicial do .NET Framework e do Visual Studio .NET para os participantes [@ms-pdc-2000] |
-| 13/11/2000 | Beta 1 do Visual Studio .NET e do .NET Framework; anúncio da submissão de C# e da CLI à Ecma [@ms-beta1-ecma-2000] |
-| 13/12/2001 | A Ecma ratifica os padrões de C# e da CLI [@ms-ecma-ratifica-2001] |
-| janeiro de 2002 | Versões finais disponíveis para assinantes do MSDN [@ms-lancamento-vsnet-2002] |
-| 13/02/2002 | Lançamento oficial do Visual Studio .NET e do .NET Framework [@ms-lancamento-vsnet-2002] |
-
-: Cronologia pública da plataforma, de 2000 a 2002 {#tbl-cronologia}
-
-A @fig-linha-do-tempo-2000-2002 repete esses marcos em linha do tempo: o trecho tracejado marca o intervalo entre novembro de 2000 e dezembro de 2001, e o lançamento de 13/02/2002 aparece em destaque.
-
-![Linha do tempo pública da plataforma, de 2000 a 2002, sem escala entre os marcos. Fonte: elaborada a partir dos comunicados da Microsoft [@ms-visao-net-2000; @ms-csharp-2000; @ms-pdc-2000; @ms-beta1-ecma-2000; @ms-ecma-ratifica-2001; @ms-lancamento-vsnet-2002].](../figuras/linha-do-tempo-2000-2002.png){#fig-linha-do-tempo-2000-2002 width=85% fig-alt="Linha do tempo vertical com sete marcos, em ordem, agrupados sob os anos 2000, 2001 e 2002, com um trecho tracejado entre 2000 e 2001: 22/06/2000, apresentação da plataforma .NET no evento Forum 2000; 26/06/2000, anúncio da linguagem C#; 11/07/2000, PDC 2000, com o .NET Framework e o Visual Studio .NET disponíveis para os participantes; 13/11/2000, Beta 1 e anúncio da submissão de C# e da CLI (Common Language Infrastructure, a infraestrutura comum de linguagens) à Ecma; 13/12/2001, a Ecma ratifica os padrões de C# e da CLI; janeiro de 2002, versões finais para assinantes do MSDN; 13/02/2002, lançamento oficial do Visual Studio .NET e do .NET Framework, em destaque."}
+![Linha do tempo pública da plataforma, de 2000 a 2002, sem escala entre os marcos. Fonte: elaborada a partir dos comunicados da Microsoft: 22/06/2000 [@ms-visao-net-2000; @ms-pdc-2000]; 26/06/2000 [@ms-csharp-2000]; 11/07/2000 [@ms-pdc-2000]; 13/11/2000 [@ms-beta1-ecma-2000]; 13/12/2001 [@ms-ecma-ratifica-2001]; janeiro e 13/02/2002 [@ms-lancamento-vsnet-2002].](../figuras/linha-do-tempo-2000-2002.png){#fig-linha-do-tempo-2000-2002 width=85% fig-alt="Linha do tempo vertical com sete marcos, em ordem, agrupados sob os anos 2000, 2001 e 2002, com um trecho tracejado entre 2000 e 2001: 22/06/2000, apresentação da plataforma .NET no evento Forum 2000; 26/06/2000, anúncio da linguagem C#; 11/07/2000, PDC 2000, com o .NET Framework e o Visual Studio .NET disponíveis para os participantes; 13/11/2000, Beta 1 e anúncio da submissão de C# e da CLI (Common Language Infrastructure, a infraestrutura comum de linguagens) à Ecma; 13/12/2001, a Ecma ratifica os padrões de C# e da CLI; janeiro de 2002, versões finais para assinantes do MSDN; 13/02/2002, lançamento oficial do Visual Studio .NET e do .NET Framework, em destaque."}
 
 Há uma divergência a registrar. O comunicado de 13 de novembro de 2000 apresenta a "submissão formal" de C# e da CLI à Ecma como anúncio daquele dia, copatrocinada pela Intel e pela Hewlett-Packard [@ms-beta1-ecma-2000]. Já o comunicado da ratificação, de 2001, afirma que a Microsoft submeteu as especificações à Ecma em outubro de 2000 [@ms-ecma-ratifica-2001]. E o de 26 de junho de 2000 já dizia que a empresa havia submetido a especificação da linguagem à Ecma [@ms-csharp-2000]. As três afirmações podem se referir a etapas diferentes (a proposta, a submissão do rascunho completo e o anúncio). As fontes conferidas não permitem dizer a data e o conteúdo exatos de cada etapa; faltam documentos da própria Ecma.
 
@@ -124,7 +110,7 @@ Ao fim do capítulo 3, a Parte I cumpriu o seu trabalho: descreveu o que a palav
 
 ## Exemplos
 
-### Exemplo 1: ler a cronologia do @tbl-cronologia
+### Exemplo 1: ler a cronologia da @fig-linha-do-tempo-2000-2002
 
 Pergunta: quanto tempo passou entre o anúncio da plataforma ".NET" e o lançamento oficial do .NET Framework? De 22/06/2000 a 13/02/2002 passaram-se cerca de 1 ano e 8 meses. Entre a disponibilidade inicial para desenvolvedores na PDC (11/07/2000) e o lançamento, foram cerca de 1 ano e 7 meses [@ms-pdc-2000; @ms-lancamento-vsnet-2002].
 
@@ -163,7 +149,7 @@ Em 2000, ".NET" é uma visão e uma família de produtos para a internet [@ms-vi
 1. *Next Generation Windows Services* (NGWS), ou "serviços de Windows de próxima geração" [@ms-visao-net-2000].
 2. Entre eles: Windows.NET, MSN.NET, Office.NET e bCentral para .NET [@ms-visao-net-2000]. Como o nome ".NET" servia a produtos de consumo, a serviços e à ferramenta de desenvolvimento, uma frase como "usamos .NET" não dizia a qual deles se referia.
 3. Que o .NET Framework incorpora avanços do COM e do ASP [@ms-pdc-2000]. Liga-se à apresentação dessas tecnologias no capítulo 2 como as bases do mundo anterior.
-4. Resposta livre a partir do @tbl-cronologia; por exemplo, 22/06/2000, 26/06/2000, 11/07/2000, 13/12/2001 e 13/02/2002, com as fontes da tabela.
+4. Resposta livre a partir da @fig-linha-do-tempo-2000-2002; por exemplo, 22/06/2000, 26/06/2000, 11/07/2000, 13/12/2001 e 13/02/2002, com as fontes que a legenda da figura associa a cada data.
 5. Porque os comunicados da Microsoft indicam submissão em junho de 2000, anúncio em novembro de 2000 e submissão "em outubro de 2000", sem esclarecer as etapas [@ms-csharp-2000; @ms-beta1-ecma-2000; @ms-ecma-ratifica-2001].
 6. Mudanças significativas entre Beta 1, Beta 2, RC e versão final; classes combinadas ou simplificadas; leitores com exemplos antigos que não compilavam [@msdn-mag-2002-nota-editor].
 7. Porque vêm do próprio anunciante (3,5 milhões de cópias beta, 350 mil clientes, 125 mil participantes), sem verificação independente [@ms-lancamento-vsnet-2002].
