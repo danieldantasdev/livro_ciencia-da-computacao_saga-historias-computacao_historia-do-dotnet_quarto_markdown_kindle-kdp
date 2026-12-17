@@ -8,7 +8,7 @@ Rascunho dos dados que vão ao painel da KDP (tarefa #28). As regras abaixo fora
 - **Palavras-chave:** até sete, de duas a três palavras cada, segundo a recomendação da KDP ([palavras-chave](https://kdp.amazon.com/en_US/help/topic/G201298500)); não repetir o título, o autor nem o nome de categoria. Podem ser trocadas depois.
 - **Categorias:** até três, conforme o conteúdo e o público; podem ser trocadas depois ([categorias](https://kdp.amazon.com/en_US/help/topic/G200652170), [metadados](https://kdp.amazon.com/en_US/help/topic/G201097560)).
 - **Capa:** JPEG ou TIFF, 1600 x 2560 px, RGB, menos de 50 MB ([critérios da capa](https://kdp.amazon.com/en_US/help/topic/G200645690)).
-- **Royalties:** 35% ou 70% do preço sem impostos; no 70%, desconta-se o custo de entrega (em média US$ 0,06 por unidade, mas varia com o tamanho do arquivo; o EPUB atual tem cerca de 0,68 MB). Nas vendas a clientes do Brasil, do Japão, do México e da Índia, o 70% exige que o livro esteja no KDP Select ([royalties](https://kdp.amazon.com/en_US/help/topic/G200644210), [preços](https://kdp.amazon.com/en_US/help/topic/G200634560)).
+- **Royalties:** 35% ou 70% do preço sem impostos; no 70%, desconta-se o custo de entrega (em média US$ 0,06 por unidade, mas varia com o tamanho do arquivo; o EPUB atual, com os sete diagramas em PNG, tem cerca de 2,2 MB; antes dos diagramas tinha 0,68 MB, então o custo de entrega sobe e deve ser conferido no painel). Nas vendas a clientes do Brasil, do Japão, do México e da Índia, o 70% exige que o livro esteja no KDP Select ([royalties](https://kdp.amazon.com/en_US/help/topic/G200644210), [preços](https://kdp.amazon.com/en_US/help/topic/G200634560)).
 - **KDP Select:** o livro fica exclusivo na Amazon por períodos de 90 dias; a inscrição renova a cada 90 dias, a menos que se desmarque antes da renovação, e o cancelamento direto vale nos três primeiros dias do período (depois, falar com a KDP); a inscrição inclui o livro no Kindle Unlimited ([KDP Select](https://kdp.amazon.com/en_US/help/topic/G200798990), [inscrição](https://kdp.amazon.com/en_US/help/topic/GD9PMU58BV24QFZ7), [cancelamento](https://kdp.amazon.com/en_US/help/topic/GBJCKVEPSBYVRQBC)).
 - **Preço na Amazon.com.br (reais; [preços](https://kdp.amazon.com/en_US/help/topic/G200634560)):** com 35%, de R$ 1,99 a R$ 400,00 para arquivos de menos de 3 MB e de R$ 3,99 para arquivos de 3 a 10 MB; com 70%, de R$ 5,99 a R$ 31,99.
 - **Conteúdo gerado por IA:** a KDP exige informar texto, imagens (incluindo a capa) e traduções "gerados por IA", isto é, criados por uma ferramenta de IA, mesmo com edição substancial depois. Texto que a pessoa criou e só melhorou com IA é "assistido por IA" e não precisa ser informado ([diretrizes de conteúdo](https://kdp.amazon.com/en_US/help/topic/G200672390)).
@@ -65,13 +65,13 @@ Até três, escolhidas no painel da Kindle Store do Brasil ([categorias](https:/
 | Item | Resultado |
 | --- | --- |
 | Texto | Criado com uma ferramenta de IA sob a direção do autor, e declarado como gerado por IA; a `LICENSE` do repositório reserva todos os direitos a Daniel Dantas |
-| Figuras e imagens no miolo | Diagramas próprios em `codigos-fontes/figuras/` (por ora, a linha do tempo do capítulo 3), desenhados em SVG, sem fotografia nem imagem de terceiros, criados com uma ferramenta de IA sob a direção do autor e declarados como gerados por IA |
+| Figuras e imagens no miolo | Diagramas próprios em `codigos-fontes/figuras/` (sete: capítulos 3, 4 (duas), 5, 11, 12 e 13), desenhados em SVG, sem fotografia nem imagem de terceiros, criados com uma ferramenta de IA sob a direção do autor e declarados como gerados por IA |
 | Capa | Criada a partir de um modelo próprio em SVG, sem fotografia, ilustração nem logotipo de terceiros; não usa o logotipo do .NET |
 | Fontes da capa | Source Serif 4 e Inter, licença SIL OFL 1.1, que permite o uso comercial; os arquivos de licença estão em `codigos-fontes/capa/fontes/` |
 | Citações literais | 317 trechos entre aspas, nenhum com mais de 19 palavras; os mais longos trazem a referência (por exemplo `[@msl-novidades-framework]`) |
 | Código de exemplo | Escrito para o livro e guardado em `codigos-fontes/codigo/`; não copia trechos de terceiros |
 | Nomes de produtos e empresas | Citados pelo nome, sem uso de marca, logotipo ou aparência de produto oficial |
-| Declaração de IA | Texto e capa declarados como gerados por IA (decisão de 16/12/2026) |
+| Declaração de IA | Texto, capa e diagramas do miolo declarados como gerados por IA (decisão de 16/12/2026, estendida aos diagramas em 16/12/2026) |
 
 Ficou sem conferir: o código de exemplo contra licenças de terceiros trecho a trecho, e a leitura das 317 citações uma a uma contra as fontes; a leitura final do livro (#85) cobre as duas.
 
@@ -104,7 +104,7 @@ Também escrevo porque acredito em compartilhar o que aprendo. Já escrevo artig
 | Participação no KDP Select | **Decidido (16/12/2026): sim.** É a condição para o 70% nas vendas no Brasil; custa 90 dias de exclusividade do e-book na Amazon, renovada a cada 90 dias, e o livro entra no Kindle Unlimited |
 | Royalties | **Decidido (16/12/2026): 70%**, com o livro no KDP Select |
 | Preço | **Decidido (16/12/2026): R$ 24,90** na Amazon.com.br, dentro da faixa do 70% (R$ 5,99 a R$ 31,99) |
-| Declaração de IA | **Decidido (16/12/2026): declarar** texto e capa como gerados por IA, porque as duas foram criadas com uma ferramenta de IA |
+| Declaração de IA | **Decidido (16/12/2026): declarar** texto, capa e diagramas do miolo como gerados por IA, porque os três foram criados com uma ferramenta de IA |
 | ISBN | Sem ISBN no e-book; a KDP atribui o ASIN. O ISBN só entra se houver impresso |
 | Título e subtítulo | **Decidido (16/12/2026):** "A História do .NET" e "da Origem ao Presente" |
 | Volume 1 | **Decidido (16/12/2026):** será publicado depois; hoje "previsto e ainda não publicado" (a troca de frases entrou no PR #89) |
