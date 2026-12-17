@@ -5,7 +5,7 @@ Rascunho dos dados que vão ao painel da KDP (tarefa #28). As regras abaixo fora
 ## Regras vigentes lidas
 
 - **Título e subtítulo:** juntos, menos de 200 caracteres; só o título que está na capa; a KDP também recomenda títulos curtos, de até cerca de 60 caracteres ([metadados](https://kdp.amazon.com/en_US/help/topic/G201097560), [palavras-chave](https://kdp.amazon.com/en_US/help/topic/G201298500)). Título, subtítulo e autor principal não mudam depois da publicação.
-- **Palavras-chave:** até sete, de duas a três palavras cada, segundo a recomendação da KDP ([palavras-chave](https://kdp.amazon.com/en_US/help/topic/G201298500)); não repetir o título, o autor nem o nome de categoria. Podem ser trocadas depois.
+- **Palavras-chave:** até sete, de duas a três palavras cada, segundo a recomendação da KDP ([palavras-chave](https://kdp.amazon.com/en_US/help/topic/G201298500)); as sete do painel passam disso (seção "Palavras-chave"); não repetir o título, o autor nem o nome de categoria. Podem ser trocadas depois.
 - **Categorias:** até três, conforme o conteúdo e o público; podem ser trocadas depois ([categorias](https://kdp.amazon.com/en_US/help/topic/G200652170), [metadados](https://kdp.amazon.com/en_US/help/topic/G201097560)).
 - **Capa:** JPEG ou TIFF, 1600 x 2560 px, RGB, menos de 50 MB ([critérios da capa](https://kdp.amazon.com/en_US/help/topic/G200645690)).
 - **Royalties:** 35% ou 70% do preço sem impostos; no 70%, desconta-se o custo de entrega (em média US$ 0,06 por unidade, mas varia com o tamanho do arquivo; o EPUB de 17/12/2026, com as 28 figuras em PNG na largura do SVG (1x), tem cerca de 4,9 MB; com o dobro da largura (2x) tinha 7,6 MB, e antes das figuras, 0,68 MB; o custo de entrega sobe com o tamanho e deve ser conferido no painel). Nas vendas a clientes do Brasil, do Japão, do México e da Índia, o 70% exige que o livro esteja no KDP Select ([royalties](https://kdp.amazon.com/en_US/help/topic/G200644210), [preços](https://kdp.amazon.com/en_US/help/topic/G200634560)).
@@ -97,23 +97,29 @@ Descrição da série (1591 caracteres; o painel mostra o limite de 4.000). Os t
 
 A série mostra só o volume 2 até o volume 1 sair; nesse dia, trocar a frase do volume 1 e acrescentar o volume à série.
 
-## Palavras-chave (candidatas)
+## Palavras-chave (decididas no painel, 17/12/2026)
 
-De duas a três palavras cada, sem repetir o título, o subtítulo nem o autor ([palavras-chave](https://kdp.amazon.com/en_US/help/topic/G201298500)):
+As sete palavras-chave colocadas no painel, na ordem do painel ([palavras-chave](https://kdp.amazon.com/en_US/help/topic/G201298500)):
 
-1. ambiente de execução
-2. coletor de lixo
-3. compilação JIT
-4. código aberto Microsoft
-5. Mono Xamarin Unity
-6. ciclo de suporte
-7. plataforma de desenvolvimento
+1. história da tecnologia
+2. história do software
+3. .NET Core e .NET 5
+4. ambiente de execução CLR
+5. compilação JIT
+6. Mono Xamarin Unity
+7. ciclo de suporte LTS
 
-Conferir no painel como a KDP conta as palavras.
+Várias passam de três palavras, acima da recomendação da KDP; o painel as aceitou. Podem ser trocadas depois da publicação.
 
-## Categorias (decididas, nomes a confirmar no painel)
+## Categorias (decididas no painel, 17/12/2026)
 
-Até três, escolhidas no painel da Kindle Store do Brasil ([categorias](https://kdp.amazon.com/en_US/help/topic/G200652170)): programação, desenvolvimento de software e história da computação. Os nomes exatos só aparecem no painel.
+Os três caminhos escolhidos no painel da Kindle Store do Brasil ([categorias](https://kdp.amazon.com/en_US/help/topic/G200652170)):
+
+1. Livros Kindle › Computação, Informática e Mídias Digitais › Programação e desenvolvimento de software › Programação da Microsoft
+2. Livros Kindle › Computação, Informática e Mídias Digitais › Programação e desenvolvimento de software › Idiomas e Ferramentas › C#
+3. Livros Kindle › Computação, Informática e Mídias Digitais › Ciência da computação › Engenharia de Software › Sistemas de Informação
+
+Podem ser trocadas depois da publicação.
 
 ## Direitos, citações e imagens (conferido em 16/12/2026)
 
@@ -165,7 +171,7 @@ Passos que cabem ao Daniel, na ordem; a ordem dos campos no painel não foi veri
 
 **No painel (Kindle eBook)**
 
-1. Criar a série (seção "Série"), se ainda não existir. Detalhes: título, subtítulo, série e volume (conteúdo principal, número 2), autor, idioma, edição, descrição, direitos de publicação, palavras-chave e as categorias (os nomes exatos só aparecem no painel).
+1. Criar a série (seção "Série"), se ainda não existir. Detalhes: título, subtítulo, série e volume (conteúdo principal, número 2), autor, idioma, edição, descrição, direitos de publicação, palavras-chave e as categorias (seções "Palavras-chave" e "Categorias").
 2. Declaração de IA: texto, capa e figuras como gerados por IA.
 3. Conteúdo: marcar **com DRM** (gestão de direitos digitais, decidido em 17/12/2026; a KDP pergunta no painel, e o Daniel confere na tela se a escolha pode ser desfeita depois da publicação, porque a regra não foi lida); enviar o EPUB e a capa `codigos-fontes/capa/volume-2/capa.jpg`; sem ISBN.
 4. Prévia: conferir no visualizador do painel.
@@ -194,6 +200,6 @@ Passos que cabem ao Daniel, na ordem; a ordem dos campos no painel não foi veri
 | Canais de divulgação | **Decidido (16/12/2026):** LinkedIn, Medium e GitHub; anúncio pago só como teste opcional |
 | Série | **Decidido (17/12/2026):** "Histórias da Computação", ordenada, o volume 2 como conteúdo principal e número 2, com descrição própria (seção "Série") |
 | Texto da página do autor | **Decidido (16/12/2026):** texto abaixo, aprovado pelo Daniel |
-| Categorias | **Decidido (16/12/2026):** três caminhos (programação, desenvolvimento de software e história da computação); os nomes exatos, a confirmar no painel |
+| Categorias | **Decidido (17/12/2026):** os três caminhos da seção "Categorias", escolhidos no painel (Programação da Microsoft, C# e Sistemas de Informação); substituem os três temas decididos em 16/12/2026 (programação, desenvolvimento de software e história da computação) |
 | Pré-venda e lançamento | **Decidido (16/12/2026):** sem pré-venda; a data depende do fim da leitura final (#85) e do prazo de revisão da KDP |
 | Plano de lançamento | Rascunhado em [plano-de-lancamento.md](plano-de-lancamento.md); canais e anúncio decididos; promoções depois do lançamento |
