@@ -4,7 +4,7 @@
 
 Ao terminar este capítulo, você será capaz de:
 
-- Montar um quadro de versões do .NET Framework 1.0 a 4.8 com as datas que a política de ciclo de vida registra
+- Montar uma linha do tempo das versões do .NET Framework 1.0 a 4.8 com as datas que a política de ciclo de vida registra
 - Descrever os recursos e as decisões de instalação de cada versão, separando o que a documentação afirma do que é interpretação
 - Reconhecer o modelo de instalação lado a lado e a implantação atrelada ao Windows
 
@@ -18,35 +18,32 @@ Uma advertência de método. As datas e os números de versão vêm de duas pág
 
 ### Duas numerações: a do produto e a do CLR
 
-Antes do quadro, convém desfazer uma confusão. A documentação diz que cada versão do .NET Framework contém o CLR, as bibliotecas de classes base e outras bibliotecas gerenciadas, e que o CLR tem a sua própria numeração: o número da versão do .NET Framework aumenta a cada lançamento, mas o do CLR nem sempre [@msl-versoes-dependencias]. Os exemplos que ela dá: o .NET Framework 4 e as versões posteriores incluem o CLR 4, ao passo que o .NET Framework 2.0, 3.0 e 3.5 incluem o CLR 2.0, e não houve CLR 3 [@msl-versoes-dependencias]. O capítulo 4 já tinha avisado: o número do produto não corresponde necessariamente ao do CLR [@msl-clr].
+Antes da figura, convém desfazer uma confusão. A documentação diz que cada versão do .NET Framework contém o CLR, as bibliotecas de classes base e outras bibliotecas gerenciadas, e que o CLR tem a sua própria numeração: o número da versão do .NET Framework aumenta a cada lançamento, mas o do CLR nem sempre [@msl-versoes-dependencias]. Os exemplos que ela dá: o .NET Framework 4 e as versões posteriores incluem o CLR 4, ao passo que o .NET Framework 2.0, 3.0 e 3.5 incluem o CLR 2.0, e não houve CLR 3 [@msl-versoes-dependencias]. O capítulo 4 já tinha avisado: o número do produto não corresponde necessariamente ao do CLR [@msl-clr].
 
-### O quadro de versões
+### As versões, as datas e o CLR
 
-O @tbl-versoes junta o que as duas páginas oficiais permitem afirmar. A coluna "Início do suporte" é a data de início listada na política de ciclo de vida [@ms-ciclo-dotnet-framework]; a coluna "CLR" e a coluna "Visual Studio" vêm da página de versões [@msl-versoes-dependencias]; para a versão 1.0, que a política não lista, a linha traz a data do lançamento, 13 de fevereiro de 2002 [@ms-lancamento-vsnet-2002].
+A @fig-versoes-do-net-framework-e-clr junta o que as duas páginas oficiais permitem afirmar. A data é a de início listada na política de ciclo de vida [@ms-ciclo-dotnet-framework]; o CLR de cada versão vem da página de versões [@msl-versoes-dependencias]; para a versão 1.0, que a política não lista, a data é a do lançamento, 13 de fevereiro de 2002 [@ms-lancamento-vsnet-2002].
 
-| Versão | Início do suporte | CLR | Visual Studio que a inclui |
-| --- | --- | --- | --- |
-| 1.0 | 13/02/2002 | 1.0 | Visual Studio .NET |
-| 1.1 | sem data conferida | 1.1 | 2003 |
-| 2.0 | 17/02/2006 | 2.0 | 2005 |
-| 3.0 | 21/11/2006 | 2.0 | (sem indicação) |
-| 3.5 | 19/11/2007 (SP1, conforme a tabela) | 2.0 | 2008 |
-| 4.0 | 12/04/2010 | 4 | 2010 |
-| 4.5 | 09/10/2012 | 4 | 2012 |
-| 4.5.1 | 15/01/2014 | 4 | 2013 |
-| 4.5.2 | 05/05/2014 | 4 | (sem indicação) |
-| 4.6 | 29/07/2015 | 4 | 2015 |
-| 4.6.1 | 30/11/2015 | 4 | 2017 (com cargas de trabalho) |
-| 4.6.2 | 02/08/2016 | 4 | (sem indicação) |
-| 4.7 | 11/04/2017 | 4 | (sem indicação) |
-| 4.7.1 | 17/10/2017 | 4 | (sem indicação) |
-| 4.7.2 | 30/04/2018 | 4 | 2019 (com cargas de trabalho) |
-| 4.8 | 18/04/2019 | 4 | (sem indicação) |
-| 4.8.1 | 09/08/2022 | 4 | (sem indicação) |
+![Versões do .NET Framework, com a data de início do suporte e o CLR de cada uma. Fonte: elaborada a partir de [@ms-ciclo-dotnet-framework] (datas), [@msl-versoes-dependencias] (CLR) e [@ms-lancamento-vsnet-2002] (data da versão 1.0).](../figuras/versoes-do-net-framework-e-clr.png){#fig-versoes-do-net-framework-e-clr width=70% fig-alt="Linha do tempo vertical com três colunas: início do suporte, versão e CLR, com uma barra à direita que agrupa as versões de mesmo CLR. Versão, data e CLR: 1.0, 13/02/2002, CLR 1.0; 1.1, sem data conferida, CLR 1.1; 2.0, 17/02/2006, 3.0, 21/11/2006, e 3.5 SP1, 19/11/2007, todas no CLR 2.0; 4.0, 12/04/2010; 4.5, 09/10/2012; 4.5.1, 15/01/2014; 4.5.2, 05/05/2014; 4.6, 29/07/2015; 4.6.1, 30/11/2015; 4.6.2, 02/08/2016; 4.7, 11/04/2017; 4.7.1, 17/10/2017; 4.7.2, 30/04/2018; 4.8, 18/04/2019; e 4.8.1, 09/08/2022, todas no CLR 4."}
 
-: Quadro de versões do .NET Framework {#tbl-versoes tbl-colwidths="[12,38,10,40]"}
+Três observações sobre a figura. A primeira: a política de ciclo de vida lista a versão "3.5 Service Pack 1" com início em 19/11/2007, e não a 3.5 original [@ms-ciclo-dotnet-framework]; o livro reproduz a fonte e marca a lacuna. A segunda: a versão 1.1 fica sem data porque nenhuma das fontes conferidas a traz. A terceira: as versões 2.0, 3.0 e 3.5 compartilham o CLR 2.0, e todas a partir da 4.0 compartilham o CLR 4, o que a barra à direita mostra. A política de ciclo de vida registra o início do ciclo de cada versão, que pode diferir do lançamento; por isso o livro não afirma o dia de lançamento do 3.5 original nem o da 1.1.
 
-Três observações sobre o quadro. A primeira: a política de ciclo de vida lista a versão "3.5 Service Pack 1" com início em 19/11/2007, e não a 3.5 original [@ms-ciclo-dotnet-framework]; o livro reproduz a fonte e marca a lacuna. A segunda: a linha da versão 1.1 fica sem data porque nenhuma das fontes conferidas a traz. A terceira: a coluna do Visual Studio mostra que algumas versões só chegaram ao Visual Studio por meio de cargas de trabalho (*workloads*), o que a página registra como nota de rodapé [@msl-versoes-dependencias]. A política de ciclo de vida registra o início do ciclo de cada versão, que pode diferir do lançamento; por isso o livro não afirma o dia de lançamento do 3.5 original nem o da 1.1.
+A página de versões também diz com que Visual Studio cada versão chegou, como mostra a @tbl-visual-studio. Para as versões 3.0, 4.5.2, 4.6.2, 4.7, 4.7.1, 4.8 e 4.8.1 a página não traz indicação. Algumas versões só chegaram ao Visual Studio por meio de cargas de trabalho (*workloads*), o que a página registra como nota de rodapé [@msl-versoes-dependencias].
+
+| Versão | Visual Studio que a inclui |
+| --- | --- |
+| 1.0 | Visual Studio .NET |
+| 1.1 | 2003 |
+| 2.0 | 2005 |
+| 3.5 | 2008 |
+| 4.0 | 2010 |
+| 4.5 | 2012 |
+| 4.5.1 | 2013 |
+| 4.6 | 2015 |
+| 4.6.1 | 2017 (com cargas de trabalho) |
+| 4.7.2 | 2019 (com cargas de trabalho) |
+
+: Visual Studio que inclui cada versão do .NET Framework [@msl-versoes-dependencias] {#tbl-visual-studio}
 
 ### As decisões de design, versão a versão
 
@@ -118,7 +115,7 @@ Dessas passagens sai a leitura que o livro propõe, assinalada como interpretaç
 
 ### O fim do desenvolvimento ativo
 
-A página de ciclo de vida mostra o outro lado do quadro: o suporte de cada versão. As versões 2.0 e 3.0 têm fim listado em 13/07/2011; as 4.0, 4.5 e 4.5.1, em 13/01/2016; as 4.5.2, 4.6 e 4.6.1, em 27/04/2022 (a advertência da própria página, na frase seguinte, fala em 26 de abril); a 4.6.2, em 13/01/2027; e a 3.5 SP1, em 10/01/2029 [@ms-ciclo-dotnet-framework]. As versões 4.7, 4.7.1, 4.7.2, 4.8 e 4.8.1 não trazem data de fim na tabela, e a política indica que o produto segue o ciclo de vida de componente do Windows em que está instalado [@ms-ciclo-dotnet-framework]. A própria página adverte que as 4.5.2, 4.6 e 4.6.1 foram aposentadas em 26 de abril de 2022 porque foram assinadas com certificados SHA-1, algoritmo que deixou de ser seguro [@ms-ciclo-dotnet-framework]. Há ainda um efeito no Visual Studio: a partir do Visual Studio 2022, ele deixou de incluir componentes das versões 4.0 a 4.5.1, por não serem mais suportadas, e não compila aplicações para elas [@msl-versoes-dependencias].
+A página de ciclo de vida mostra o outro lado das datas da @fig-versoes-do-net-framework-e-clr: o suporte de cada versão. As versões 2.0 e 3.0 têm fim listado em 13/07/2011; as 4.0, 4.5 e 4.5.1, em 13/01/2016; as 4.5.2, 4.6 e 4.6.1, em 27/04/2022 (a advertência da própria página, na frase seguinte, fala em 26 de abril); a 4.6.2, em 13/01/2027; e a 3.5 SP1, em 10/01/2029 [@ms-ciclo-dotnet-framework]. As versões 4.7, 4.7.1, 4.7.2, 4.8 e 4.8.1 não trazem data de fim na tabela, e a política indica que o produto segue o ciclo de vida de componente do Windows em que está instalado [@ms-ciclo-dotnet-framework]. A própria página adverte que as 4.5.2, 4.6 e 4.6.1 foram aposentadas em 26 de abril de 2022 porque foram assinadas com certificados SHA-1, algoritmo que deixou de ser seguro [@ms-ciclo-dotnet-framework]. Há ainda um efeito no Visual Studio: a partir do Visual Studio 2022, ele deixou de incluir componentes das versões 4.0 a 4.5.1, por não serem mais suportadas, e não compila aplicações para elas [@msl-versoes-dependencias].
 
 E o desenvolvimento? A documentação atual diz que não é preciso migrar as aplicações do .NET Framework, mas que, para novos projetos, se deve usar o .NET em vez do .NET Framework [@msl-versoes-dependencias]. O livro lê isso como o fim do desenvolvimento ativo de novos recursos, com a 4.8.1 como última versão, mas a documentação consultada não usa essa expressão.
 
@@ -142,7 +139,7 @@ Executado com o SDK 10.0.202 em um Mac, ele imprime `.NETCoreApp,Version=v10.0` 
 
 ### Exemplo 2: calcular a janela de uma versão
 
-Usando o @tbl-versoes e a página de ciclo de vida: o .NET Framework 4.0 começou em 12/04/2010 e teve fim listado em 13/01/2016. Quanto tempo foi isso? Cerca de 5 anos e 9 meses [@ms-ciclo-dotnet-framework].
+Usando a @fig-versoes-do-net-framework-e-clr e a página de ciclo de vida: o .NET Framework 4.0 começou em 12/04/2010 e teve fim listado em 13/01/2016. Quanto tempo foi isso? Cerca de 5 anos e 9 meses [@ms-ciclo-dotnet-framework].
 
 ### Exemplo 3: decidir a versão-alvo
 
@@ -151,7 +148,7 @@ Uma equipe tem uma aplicação feita para o .NET Framework 4.5.1 e quer rodá-la
 ## Resumo
 
 - Cada versão do .NET Framework traz o CLR e as bibliotecas; o CLR tem numeração própria: o 2.0, o 3.0 e o 3.5 usam o CLR 2.0, e da 4.0 à 4.8.1 o CLR é o 4.
-- O quadro de versões vai da 1.0 (lançamento em 13/02/2002) à 4.8.1 (início do suporte em 09/08/2022), com as datas da política de ciclo de vida; a 1.1 e a 3.5 original ficam sem data.
+- A linha do tempo de versões vai da 1.0 (lançamento em 13/02/2002) à 4.8.1 (início do suporte em 09/08/2022), com as datas da política de ciclo de vida; a 1.1 e a 3.5 original ficam sem data conferida.
 - Recursos marcantes: genéricos (2.0), WPF, WCF e WF (3.0), LINQ (3.5), GC e JIT em segundo plano (4.5) e RyuJIT (4.6).
 - A convivência de versões mudou: lado a lado (1.x), camadas sobre o CLR 2.0 (2.0 a 3.5) e atualizações no lugar sobre o CLR 4 (4.x).
 - O GAC compartilha assemblies de nome forte entre aplicações, mas a recomendação oficial é preferir dependências privadas.

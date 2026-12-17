@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1092" width="1000" height="1092">
+<defs>
+<style>
+@font-face{font-family:"Inter";src:url(data:font/ttf;base64,@@FONTE_SANS@@);font-weight:100 900}
+text{font-family:"Inter",sans-serif}
+</style>
+</defs>
+<title>Versões do .NET Framework e o CLR de cada uma</title>
+<desc>Linha do tempo vertical das versões do .NET Framework, com a data de início do suporte, em ordem e sem escala, e o CLR de cada uma indicado por uma barra à direita. Versão, data de início do suporte e CLR: 1.0, 13/02/2002, CLR 1.0; 1.1, sem data conferida, CLR 1.1; 2.0, 17/02/2006, CLR 2.0; 3.0, 21/11/2006, CLR 2.0; 3.5 SP1, 19/11/2007, CLR 2.0; 4.0, 12/04/2010, CLR 4; 4.5, 09/10/2012, CLR 4; 4.5.1, 15/01/2014, CLR 4; 4.5.2, 05/05/2014, CLR 4; 4.6, 29/07/2015, CLR 4; 4.6.1, 30/11/2015, CLR 4; 4.6.2, 02/08/2016, CLR 4; 4.7, 11/04/2017, CLR 4; 4.7.1, 17/10/2017, CLR 4; 4.7.2, 30/04/2018, CLR 4; 4.8, 18/04/2019, CLR 4; 4.8.1, 09/08/2022, CLR 4. O CLR é 1.0 na versão 1.0, 1.1 na 1.1, 2.0 nas versões 2.0, 3.0 e 3.5, e 4 da 4.0 à 4.8.1.</desc>
+<rect width="1000" height="1092" fill="#FFFFFF"/>
+<text x="430" y="37" text-anchor="end" font-size="34" font-weight="700" fill="#5B3BB0">Início do suporte</text>
+<text x="516" y="37" text-anchor="start" font-size="34" font-weight="700" fill="#5B3BB0">Versão</text>
+<text x="780" y="37" text-anchor="start" font-size="34" font-weight="700" fill="#5B3BB0">CLR</text>
+<line x1="470" y1="112" x2="470" y2="1040" stroke="#5B3BB0" stroke-width="6"/>
+<circle cx="470" cy="112" r="14" fill="#FFFFFF" stroke="#5B3BB0" stroke-width="6"/>
+<text x="430" y="123" text-anchor="end" font-size="34" font-weight="700" fill="#5B3BB0">13/02/2002</text>
+<text x="516" y="123" text-anchor="start" font-size="34" font-weight="400" fill="#1F1535">1.0</text>
+<circle cx="470" cy="170" r="14" fill="#FFFFFF" stroke="#5B3BB0" stroke-width="6"/>
+<text x="430" y="181" text-anchor="end" font-size="34" font-weight="400" fill="#1F1535">sem data conferida</text>
+<text x="516" y="181" text-anchor="start" font-size="34" font-weight="400" fill="#1F1535">1.1</text>
+<circle cx="470" cy="228" r="14" fill="#FFFFFF" stroke="#5B3BB0" stroke-width="6"/>
+<text x="430" y="239" text-anchor="end" font-size="34" font-weight="700" fill="#5B3BB0">17/02/2006</text>
+<text x="516" y="239" text-anchor="start" font-size="34" font-weight="400" fill="#1F1535">2.0</text>
+<circle cx="470" cy="286" r="14" fill="#FFFFFF" stroke="#5B3BB0" stroke-width="6"/>
+<text x="430" y="297" text-anchor="end" font-size="34" font-weight="700" fill="#5B3BB0">21/11/2006</text>
+<text x="516" y="297" text-anchor="start" font-size="34" font-weight="400" fill="#1F1535">3.0</text>
+<circle cx="470" cy="344" r="14" fill="#FFFFFF" stroke="#5B3BB0" stroke-width="6"/>
+<text x="430" y="355" text-anchor="end" font-size="34" font-weight="700" fill="#5B3BB0">19/11/2007</text>
+<text x="516" y="355" text-anchor="start" font-size="34" font-weight="400" fill="#1F1535">3.5 SP1</text>
+<circle cx="470" cy="402" r="14" fill="#FFFFFF" stroke="#5B3BB0" stroke-width="6"/>
+<text x="430" y="413" text-anchor="end" font-size="34" font-weight="700" fill="#5B3BB0">12/04/2010</text>
+<text x="516" y="413" text-anchor="start" font-size="34" font-weight="400" fill="#1F1535">4.0</text>
+<circle cx="470" cy="460" r="14" fill="#FFFFFF" stroke="#5B3BB0" stroke-width="6"/>
+<text x="430" y="471" text-anchor="end" font-size="34" font-weight="700" fill="#5B3BB0">09/10/2012</text>
+<text x="516" y="471" text-anchor="start" font-size="34" font-weight="400" fill="#1F1535">4.5</text>
+<circle cx="470" cy="518" r="14" fill="#FFFFFF" stroke="#5B3BB0" stroke-width="6"/>
+<text x="430" y="529" text-anchor="end" font-size="34" font-weight="700" fill="#5B3BB0">15/01/2014</text>
+<text x="516" y="529" text-anchor="start" font-size="34" font-weight="400" fill="#1F1535">4.5.1</text>
+<circle cx="470" cy="576" r="14" fill="#FFFFFF" stroke="#5B3BB0" stroke-width="6"/>
+<text x="430" y="587" text-anchor="end" font-size="34" font-weight="700" fill="#5B3BB0">05/05/2014</text>
+<text x="516" y="587" text-anchor="start" font-size="34" font-weight="400" fill="#1F1535">4.5.2</text>
+<circle cx="470" cy="634" r="14" fill="#FFFFFF" stroke="#5B3BB0" stroke-width="6"/>
+<text x="430" y="645" text-anchor="end" font-size="34" font-weight="700" fill="#5B3BB0">29/07/2015</text>
+<text x="516" y="645" text-anchor="start" font-size="34" font-weight="400" fill="#1F1535">4.6</text>
+<circle cx="470" cy="692" r="14" fill="#FFFFFF" stroke="#5B3BB0" stroke-width="6"/>
+<text x="430" y="703" text-anchor="end" font-size="34" font-weight="700" fill="#5B3BB0">30/11/2015</text>
+<text x="516" y="703" text-anchor="start" font-size="34" font-weight="400" fill="#1F1535">4.6.1</text>
+<circle cx="470" cy="750" r="14" fill="#FFFFFF" stroke="#5B3BB0" stroke-width="6"/>
+<text x="430" y="761" text-anchor="end" font-size="34" font-weight="700" fill="#5B3BB0">02/08/2016</text>
+<text x="516" y="761" text-anchor="start" font-size="34" font-weight="400" fill="#1F1535">4.6.2</text>
+<circle cx="470" cy="808" r="14" fill="#FFFFFF" stroke="#5B3BB0" stroke-width="6"/>
+<text x="430" y="819" text-anchor="end" font-size="34" font-weight="700" fill="#5B3BB0">11/04/2017</text>
+<text x="516" y="819" text-anchor="start" font-size="34" font-weight="400" fill="#1F1535">4.7</text>
+<circle cx="470" cy="866" r="14" fill="#FFFFFF" stroke="#5B3BB0" stroke-width="6"/>
+<text x="430" y="877" text-anchor="end" font-size="34" font-weight="700" fill="#5B3BB0">17/10/2017</text>
+<text x="516" y="877" text-anchor="start" font-size="34" font-weight="400" fill="#1F1535">4.7.1</text>
+<circle cx="470" cy="924" r="14" fill="#FFFFFF" stroke="#5B3BB0" stroke-width="6"/>
+<text x="430" y="935" text-anchor="end" font-size="34" font-weight="700" fill="#5B3BB0">30/04/2018</text>
+<text x="516" y="935" text-anchor="start" font-size="34" font-weight="400" fill="#1F1535">4.7.2</text>
+<circle cx="470" cy="982" r="14" fill="#FFFFFF" stroke="#5B3BB0" stroke-width="6"/>
+<text x="430" y="993" text-anchor="end" font-size="34" font-weight="700" fill="#5B3BB0">18/04/2019</text>
+<text x="516" y="993" text-anchor="start" font-size="34" font-weight="400" fill="#1F1535">4.8</text>
+<circle cx="470" cy="1040" r="14" fill="#FFFFFF" stroke="#5B3BB0" stroke-width="6"/>
+<text x="430" y="1051" text-anchor="end" font-size="34" font-weight="700" fill="#5B3BB0">09/08/2022</text>
+<text x="516" y="1051" text-anchor="start" font-size="34" font-weight="400" fill="#1F1535">4.8.1</text>
+<rect x="745" y="90" width="12" height="44" rx="6" fill="#5B3BB0"/>
+<text x="780" y="123" text-anchor="start" font-size="34" font-weight="700" fill="#5B3BB0">1.0</text>
+<rect x="745" y="148" width="12" height="44" rx="6" fill="#5B3BB0"/>
+<text x="780" y="181" text-anchor="start" font-size="34" font-weight="700" fill="#5B3BB0">1.1</text>
+<rect x="745" y="206" width="12" height="160" rx="6" fill="#5B3BB0"/>
+<text x="780" y="297" text-anchor="start" font-size="34" font-weight="700" fill="#5B3BB0">2.0</text>
+<rect x="745" y="380" width="12" height="682" rx="6" fill="#5B3BB0"/>
+<text x="780" y="732" text-anchor="start" font-size="34" font-weight="700" fill="#5B3BB0">4</text>
+</svg>

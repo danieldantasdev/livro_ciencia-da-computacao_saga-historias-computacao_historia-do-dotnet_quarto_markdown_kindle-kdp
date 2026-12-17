@@ -20,16 +20,9 @@ A regra do capítulo é separar três camadas, em cada caso: o que a Microsoft *
 
 O Silverlight nasceu como a versão para navegadores da tecnologia de interface do WPF (o capítulo 5 explicou o WPF e o XAML). Uma postagem de blog da Microsoft, de novembro de 2007, resume a ideia: o WPF seria a plataforma de interface mais completa para o Windows, e o Silverlight levaria a mesma estrutura de interface à web, de modo que os desenvolvedores de aplicações ricas para a internet (*rich internet applications*, RIA) pudessem usar o mesmo modelo [@msl-silverlight-2-renomeado]. A mesma postagem anuncia a mudança de nome da versão 1.1 para 2.0, justificada pelo tamanho do que a versão trazia: o CLR, a biblioteca de classes base, o *Dynamic Language Runtime*, a estrutura de interface, a gestão de direitos digitais (*digital rights management*, DRM) e outros componentes [@msl-silverlight-2-renomeado]. Em outras palavras, o Silverlight 2 colocava um CLR dentro de um *plug-in* de navegador e permitia escrever em C# e Visual Basic o código que roda no cliente.
 
-Um quadro de versões com as datas de lançamento publicadas por um engenheiro da Microsoft permite situar os primeiros anos [@silverlight-versoes]:
+As datas de lançamento das duas primeiras versões foram publicadas por um engenheiro da Microsoft e aparecem na @fig-silverlight-windows-phone-e-uwp, mais adiante neste capítulo [@silverlight-versoes].
 
-| Versão | Data de lançamento |
-| --- | --- |
-| Silverlight 1.0 | 4 de setembro de 2007 |
-| Silverlight 2.0 | 14 de outubro de 2008 |
-
-: Versões do Silverlight {#tbl-silverlight-versoes}
-
-O quadro do engenheiro é de março de 2009, anterior às versões 3 a 5; o livro não data essas versões.
+A publicação do engenheiro é de março de 2009, anterior às versões 3 a 5; o livro não data essas versões.
 
 Uma postagem de blog da Microsoft sobre o roteiro de suporte diz que a empresa daria suporte ao Silverlight 5 até 12 de outubro de 2021 e que continuava a lançar atualizações de segurança e de compatibilidade para ele [@msl-silverlight-roteiro]. É a única versão que a postagem menciona.
 
@@ -55,17 +48,9 @@ O negócio de aparelhos também mudou de mãos. Em setembro de 2013, a Microsoft
 
 O fim se deu em etapas documentadas. O Windows Phone 8.1 teve o fim do suporte em 11 de julho de 2017, quando deixou de receber atualizações de segurança, correções e suporte assistido gratuito [@msl-wp81-fim]. Em 8 de outubro de 2017, Joe Belfiore, vice-presidente do Windows e ex-gerente de programa do Windows Phone, escreveu numa rede social que a Microsoft continuaria a dar suporte (correções e atualizações de segurança), mas que criar novos recursos e novos aparelhos já não era o foco [@engadget-belfiore-2017]. Segundo o *Engadget*, ele explicou a razão como a dificuldade de convencer desenvolvedores a escrever aplicações: a Microsoft tentou pagar a empresas por aplicações e até escreveu algumas ela mesma, mas a base de usuários era baixa demais para a maioria das empresas investir; ele próprio passou a usar Android [@engadget-belfiore-2017]. O mesmo texto acrescenta fatores que são do próprio jornalista, e não de Belfiore: a lentidão para responder à Apple e ao Google e uma estratégia de aparelhos inconsistente [@engadget-belfiore-2017]. O livro registra as duas camadas, a do executivo e a do jornalista, e não adota nenhuma como "a causa".
 
-O ato formal foi um aviso publicado em dezembro de 2018: o Windows 10 Mobile, versão 1709 (outubro de 2017), seria a última versão do sistema, e o suporte terminaria em 10 de dezembro de 2019 [@msl-win10-mobile-fim]. O @tbl-windows-phone resume os marcos documentados.
+O ato formal foi um aviso publicado em dezembro de 2018: o Windows 10 Mobile, versão 1709 (outubro de 2017), seria a última versão do sistema, e o suporte terminaria em 10 de dezembro de 2019 [@msl-win10-mobile-fim]. A @fig-silverlight-windows-phone-e-uwp resume os marcos datados deste capítulo, do Silverlight à UWP.
 
-| Marco | Data | Fonte |
-| --- | --- | --- |
-| Anúncio do acordo de compra da divisão de aparelhos da Nokia | 03/09/2013 | [@ms-nokia-2013] |
-| Fim do suporte ao Windows Phone 8.1 | 11/07/2017 | [@msl-wp81-fim] |
-| Mensagem de Belfiore: novos recursos e aparelhos deixam de ser o foco | 08/10/2017 | [@engadget-belfiore-2017] |
-| Última versão do Windows 10 Mobile (1709) | outubro de 2017 | [@msl-win10-mobile-fim] |
-| Fim do suporte ao Windows 10 Mobile | 10/12/2019 | [@msl-win10-mobile-fim] |
-
-: Marcos do Windows Phone e do Windows 10 Mobile {#tbl-windows-phone}
+![Marcos do Silverlight, do Windows Phone, do Windows 10 Mobile e do Windows 10, em ordem de data e sem escala entre os marcos. Fonte: elaborada a partir de [@silverlight-versoes] (versões 1.0 e 2.0), [@register-silverlight-2010] (outubro de 2010), [@ms-nokia-2013] (03/09/2013), [@msl-win10-ciclo] (29/07/2015 e 14/10/2025), [@msl-wp81-fim] (11/07/2017), [@engadget-belfiore-2017] (08/10/2017), [@msl-win10-mobile-fim] (outubro de 2017 e 10/12/2019) e [@msl-silverlight-fim] (12/10/2021).](../figuras/silverlight-windows-phone-e-uwp.png){#fig-silverlight-windows-phone-e-uwp width=70% fig-alt="Linha do tempo vertical com 11 marcos, cada um com data à esquerda e descrição à direita: 04/09/2007, Silverlight 1.0; 14/10/2008, Silverlight 2.0; outubro de 2010, na PDC, Bob Muglia diz que a estratégia do Silverlight mudou; 03/09/2013, acordo para a Microsoft comprar a divisão de aparelhos da Nokia; 29/07/2015, início do ciclo de vida do Windows 10, que traz a UWP; 11/07/2017, fim do suporte ao Windows Phone 8.1; 08/10/2017, Joe Belfiore diz que novos recursos e aparelhos deixam de ser o foco; outubro de 2017, última versão do Windows 10 Mobile (1709); 10/12/2019, fim do suporte ao Windows 10 Mobile; 12/10/2021, fim do suporte ao Silverlight; e 14/10/2025, fim do suporte ao Windows 10."}
 
 ### UWP: a visão do aplicativo universal
 

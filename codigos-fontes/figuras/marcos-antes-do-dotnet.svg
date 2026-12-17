@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1038" width="1000" height="1038">
+<defs>
+<style>
+@font-face{font-family:"Inter";src:url(data:font/ttf;base64,@@FONTE_SANS@@);font-weight:100 900}
+text{font-family:"Inter",sans-serif}
+</style>
+</defs>
+<title>Marcos do mundo anterior ao .NET</title>
+<desc>Linha do tempo com sete marcos, em ordem de data e sem escala: 20/05/1991, Bill Gates demonstra o Visual Basic 1.0, em Atlanta; 26/02/1992, C/C++ 7.0 e as Microsoft Foundation Classes 1.0; março de 1996, Microsoft e Sun assinam o contrato de licença do Java; outubro de 1997, A Sun abre processo contra a Microsoft; 17/11/1998, Decisão preliminar do tribunal, da qual a Microsoft recorreu; 23/01/2001, Acordo que encerra o processo e a ação da Microsoft contra a Sun; 13/02/2002, Lançamento do Visual Studio .NET e do .NET Framework, em destaque.</desc>
+<rect width="1000" height="1038" fill="#FFFFFF"/>
+<line x1="400" y1="62" x2="400" y2="898" stroke="#5B3BB0" stroke-width="6"/>
+<circle cx="400" cy="62" r="16" fill="#FFFFFF" stroke="#5B3BB0" stroke-width="6"/>
+<text x="360" y="73" text-anchor="end" font-size="34" font-weight="700" fill="#5B3BB0">20/05/1991</text>
+<text x="446" y="73" text-anchor="start" font-size="34" font-weight="400" fill="#1F1535">Bill Gates demonstra o</text>
+<text x="446" y="117" text-anchor="start" font-size="34" font-weight="400" fill="#1F1535">Visual Basic 1.0, em</text>
+<text x="446" y="161" text-anchor="start" font-size="34" font-weight="400" fill="#1F1535">Atlanta</text>
+<circle cx="400" cy="216" r="16" fill="#FFFFFF" stroke="#5B3BB0" stroke-width="6"/>
+<text x="360" y="227" text-anchor="end" font-size="34" font-weight="700" fill="#5B3BB0">26/02/1992</text>
+<text x="446" y="227" text-anchor="start" font-size="34" font-weight="400" fill="#1F1535">C/C++ 7.0 e as Microsoft</text>
+<text x="446" y="271" text-anchor="start" font-size="34" font-weight="400" fill="#1F1535">Foundation Classes 1.0</text>
+<circle cx="400" cy="326" r="16" fill="#FFFFFF" stroke="#5B3BB0" stroke-width="6"/>
+<text x="360" y="337" text-anchor="end" font-size="34" font-weight="700" fill="#5B3BB0">março de 1996</text>
+<text x="446" y="337" text-anchor="start" font-size="34" font-weight="400" fill="#1F1535">Microsoft e Sun assinam o</text>
+<text x="446" y="381" text-anchor="start" font-size="34" font-weight="400" fill="#1F1535">contrato de licença do</text>
+<text x="446" y="425" text-anchor="start" font-size="34" font-weight="400" fill="#1F1535">Java</text>
+<circle cx="400" cy="480" r="16" fill="#FFFFFF" stroke="#5B3BB0" stroke-width="6"/>
+<text x="360" y="491" text-anchor="end" font-size="34" font-weight="700" fill="#5B3BB0">outubro de 1997</text>
+<text x="446" y="491" text-anchor="start" font-size="34" font-weight="400" fill="#1F1535">A Sun abre processo contra</text>
+<text x="446" y="535" text-anchor="start" font-size="34" font-weight="400" fill="#1F1535">a Microsoft</text>
+<circle cx="400" cy="590" r="16" fill="#FFFFFF" stroke="#5B3BB0" stroke-width="6"/>
+<text x="360" y="601" text-anchor="end" font-size="34" font-weight="700" fill="#5B3BB0">17/11/1998</text>
+<text x="446" y="601" text-anchor="start" font-size="34" font-weight="400" fill="#1F1535">Decisão preliminar do</text>
+<text x="446" y="645" text-anchor="start" font-size="34" font-weight="400" fill="#1F1535">tribunal, da qual a</text>
+<text x="446" y="689" text-anchor="start" font-size="34" font-weight="400" fill="#1F1535">Microsoft recorreu</text>
+<circle cx="400" cy="744" r="16" fill="#FFFFFF" stroke="#5B3BB0" stroke-width="6"/>
+<text x="360" y="755" text-anchor="end" font-size="34" font-weight="700" fill="#5B3BB0">23/01/2001</text>
+<text x="446" y="755" text-anchor="start" font-size="34" font-weight="400" fill="#1F1535">Acordo que encerra o</text>
+<text x="446" y="799" text-anchor="start" font-size="34" font-weight="400" fill="#1F1535">processo e a ação da</text>
+<text x="446" y="843" text-anchor="start" font-size="34" font-weight="400" fill="#1F1535">Microsoft contra a Sun</text>
+<circle cx="400" cy="898" r="30" fill="#FFFFFF" stroke="#5B3BB0" stroke-width="6"/><circle cx="400" cy="898" r="17" fill="#5B3BB0"/>
+<text x="360" y="909" text-anchor="end" font-size="34" font-weight="700" fill="#5B3BB0">13/02/2002</text>
+<text x="446" y="909" text-anchor="start" font-size="34" font-weight="700" fill="#1F1535">Lançamento do Visual</text>
+<text x="446" y="953" text-anchor="start" font-size="34" font-weight="700" fill="#1F1535">Studio .NET e do .NET</text>
+<text x="446" y="997" text-anchor="start" font-size="34" font-weight="700" fill="#1F1535">Framework</text>
+</svg>
