@@ -13,6 +13,7 @@ Cada versão corresponde a uma milestone `vX.Y.Z · Tema` e a uma release no Git
 
 ### Alterado
 
+- Referências: quatro endereços passam a apontar para o endereço atual das páginas (três comunicados da Microsoft, de 2000, 2002 e 2013, e o texto da Mozilla sobre a Rust Foundation).
 - Capítulos 15 e 16: as referências do AppHost, do ServiceDefaults e da issue do Moq sobre o SponsorLink apontam agora para páginas que abrem. No capítulo 15, o AppHost deixa de ser descrito como projeto de inicialização, e a solução gerada pelo modelo C# é descrita com dois projetos que se destacam, e não como a única forma de usar o Aspire.
 - Texto: o prefácio, o capítulo 1 e as demais menções ao volume 1 da saga, sobre o C#, agora informam que ele é previsto e ainda não foi publicado.
 - Glossário (apêndice C): ganham verbete ASP.NET Core, Current, Entity Framework, LINQ, Unity, .NET Compact Framework e WinRT. O texto passa a escrever "Ecma" para a organização, com "ECMA" só nos números dos padrões, e os números levam artigo masculino ("o ECMA-335").
