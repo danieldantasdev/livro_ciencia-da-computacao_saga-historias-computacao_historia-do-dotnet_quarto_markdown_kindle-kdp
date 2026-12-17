@@ -22,12 +22,16 @@ A documentação do processo de execução gerenciada resume o caminho em quatro
 
 | Passo | O que acontece | Produto |
 | --- | --- | --- |
-| 1 | O compilador de linguagem (C#, Visual Basic, F# e outros) traduz o código-fonte para CIL, gera os metadados e grava tudo num arquivo executável portável | CIL, metadados e assembly |
-| 2 | O CLR carrega o assembly | Tipos conhecidos pelo *runtime* |
+| 1 | O compilador de linguagem (C#, Visual Basic, F# e outros) traduz o código-fonte para CIL, gera os metadados e grava tudo num arquivo executável portável | Assembly, com CIL e metadados |
+| 2 | O CLR carrega o assembly | Tipos conhecidos pelo CLR |
 | 3 | O compilador JIT traduz cada método, na primeira chamada | Código de máquina |
 | 4 | O código de máquina executa, com os serviços do CLR | Programa em execução |
 
 : Do código-fonte à execução no .NET {#tbl-ciclo}
+
+A @fig-ciclo-do-codigo mostra os mesmos quatro passos em fluxo, com o produto de cada um.
+
+![Fluxo do código-fonte à execução no .NET, com o produto de cada passo. Fonte: elaborada a partir da documentação da Microsoft sobre o processo de execução gerenciada [@msl-execucao-gerenciada].](../figuras/ciclo-do-codigo.png){#fig-ciclo-do-codigo width=70% fig-alt="Fluxo vertical em quatro passos numerados, ligados por setas para baixo. Passo 1, compilador de linguagem: traduz o código-fonte para CIL e gera os metadados; produto, o assembly com CIL e metadados. Passo 2, CLR: carrega o assembly; produto, tipos conhecidos pelo CLR. Passo 3, compilador JIT: traduz cada método na primeira chamada; produto, código de máquina. Passo 4, execução: o código de máquina roda com os serviços do CLR; produto, programa em execução."}
 
 Cada etapa merece uma seção, mas vale fixar de antemão a ideia central: **o compilador de linguagem não gera código de máquina; ele gera uma descrição intermediária, independente do processador, e deixa a tradução final para a hora da execução**. É essa divisão de trabalho que torna possível o resto do capítulo.
 
@@ -125,9 +129,13 @@ Os pontos principais, ainda segundo a documentação [@msl-gc-fundamentos]:
 
 - **Alocação.** Ao iniciar um processo, o *runtime* reserva uma região contígua de espaço de endereços, o *heap* gerenciado, e mantém um ponteiro para o endereço do próximo objeto. Alocar é, em essência, somar um valor a esse ponteiro, quase tão rápido quanto alocar na pilha.
 - **Alcançabilidade.** Na coleta, o GC examina as raízes da aplicação (campos estáticos, variáveis locais na pilha de uma *thread*, registradores da CPU, alças do GC e a fila de finalização) e monta um grafo dos objetos alcançáveis. O que não está no grafo é lixo.
-- **Gerações.** O *heap* é dividido em três gerações (0, 1 e 2). Objetos novos nascem na geração 0; os que sobrevivem a uma coleta são promovidos. A base dessa divisão são três observações: compactar uma parte do *heap* é mais rápido que compactar tudo, objetos novos tendem a viver pouco e objetos novos tendem a se relacionar entre si.
-- **Objetos grandes.** Objetos de 85.000 bytes ou mais, em geral vetores, ficam num *heap* de objetos grandes, em regra sem compactação.
+- **Gerações.** O *heap* é dividido em três gerações (0, 1 e 2). Objetos novos nascem na geração 0; os que sobrevivem a uma coleta são promovidos para a geração 1 e, depois, para a 2. A base dessa divisão são três observações: compactar uma parte do *heap* é mais rápido que compactar tudo, objetos novos tendem a viver pouco e objetos novos tendem a se relacionar entre si.
+- **Objetos grandes.** Objetos de 85.000 bytes ou mais, em geral vetores, ficam num *heap* de objetos grandes, que a documentação trata como parte do *heap* gerenciado e que, em regra, não é compactado.
 - **Recursos não gerenciados.** O GC não sabe liberar sozinho um recurso do sistema operacional, como uma alça de arquivo; para isso a documentação recomenda um método `Dispose`.
+
+A @fig-geracoes-do-gc mostra o caminho de um objeto pelas gerações e, em quadro tracejado, o *heap* de objetos grandes.
+
+![Gerações do coletor de lixo e *heap* de objetos grandes. Fonte: elaborada a partir da documentação da Microsoft sobre os fundamentos da coleta de lixo [@msl-gc-fundamentos].](../figuras/geracoes-do-coletor-de-lixo.png){#fig-geracoes-do-gc width=70% fig-alt="Fluxo vertical. Um objeto novo entra na geração 0 do heap gerenciado. Ao sobreviver a uma coleta, é promovido para a geração 1 e, ao sobreviver a uma coleta, para a geração 2. Dentro do heap gerenciado, numa caixa tracejada abaixo das gerações, está o heap de objetos grandes, para objetos de 85.000 bytes ou mais, em geral vetores."}
 
 O mesmo programa do exemplo mostra as gerações em ação: um objeto recém-criado informa `GC.GetGeneration(objeto)` igual a 0 e, depois de uma chamada a `GC.Collect()`, igual a 1. Na saída que obtivemos, com o SDK 10.0.202, foram "Geração antes da coleta: 0" e "Geração depois da coleta: 1". A documentação avisa que, em quase todos os casos, não é preciso chamar `GC.Collect`; o uso no exemplo é só para observar a promoção, e o livro não o recomenda em código de produção [@msl-gc-fundamentos].
 
