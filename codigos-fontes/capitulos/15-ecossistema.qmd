@@ -42,7 +42,7 @@ O fim do Xamarin é datado: o suporte a todos os SDKs do Xamarin, incluindo o Xa
 
 O **.NET Aspire** nasceu da avaliação da equipe de que construir aplicações para a nuvem ainda era difícil demais: os desenvolvedores eram afastados da lógica de negócio pela complexidade da nuvem [@aspire-preview-2023]. A primeira prévia saiu em 14/11/2023, junto com o .NET 8, como uma pilha "opinativa" para criar aplicações nativas da nuvem resilientes, observáveis e configuráveis, com um conjunto de componentes que traz por padrão descoberta de serviços, telemetria, resiliência e verificações de saúde [@aspire-preview-2023; @dotnet-8-2023]. Em 21/05/2024, ele foi anunciado como "disponível em geral", instalado pela carga de trabalho `aspire` e incluído no Visual Studio 2022 17.10 [@aspire-ga-2024].
 
-Na prática, uma solução Aspire tem dois projetos-chave. O **AppHost** é o orquestrador: conecta e configura os projetos e serviços da aplicação, e é o projeto de inicialização. O **ServiceDefaults** é uma biblioteca compartilhada com configurações reaproveitadas pelos projetos, como telemetria com OpenTelemetry, verificações de saúde, descoberta de serviços e resiliência para o `HttpClient` [@msl-aspire-starter; @msl-observabilidade-otel]. Ao executar, o AppHost abre um painel (*dashboard*) na web que mostra os recursos, seus pontos de acesso, variáveis de ambiente, registros e os dados do OpenTelemetry (logs estruturados, rastros e métricas), pensado para o ciclo de desenvolvimento, e não para substituir um sistema de monitoramento [@aspire-ga-2024].
+Na prática, na solução gerada pelo modelo C#, dois projetos se destacam. O **AppHost** é o orquestrador: define quais serviços da aplicação rodam, como se conectam e em que ordem começam. O **ServiceDefaults** é uma biblioteca compartilhada com configurações reaproveitadas pelos projetos, como telemetria com OpenTelemetry, verificações de saúde, descoberta de serviços e resiliência para o `HttpClient` [@aspire-primeiro-app; @aspire-service-defaults; @msl-observabilidade-otel]. Ao executar, o AppHost abre um painel (*dashboard*) na web que mostra os recursos, seus pontos de acesso, variáveis de ambiente, registros e os dados do OpenTelemetry (logs estruturados, rastros e métricas), pensado para o ciclo de desenvolvimento, e não para substituir um sistema de monitoramento [@aspire-ga-2024].
 
 A página de lançamento de 2024 traz hoje um aviso de que o Aspire "ficou poliglota", com um novo site (`aspire.dev`) que o descreve como uma plataforma de código aberto para construir, observar e implantar aplicações distribuídas em qualquer linguagem [@aspire-ga-2024]. A documentação atual já o chama só de "Aspire" [@msl-observabilidade-otel]. O livro não data a mudança do nome do produto.
 
@@ -107,7 +107,7 @@ Uma aplicação em .NET Framework usa o EF6 com um modelo EDMX e quase não muda
 5. O que são os modos de renderização do Blazor no .NET 8?
 6. Em que sentido o .NET MAUI é a "evolução" do Xamarin.Forms?
 7. Quando terminou o suporte ao Xamarin e o que a documentação oferece a quem tem um aplicativo Xamarin.Forms?
-8. Quais são os dois projetos centrais de uma solução Aspire e o que cada um faz?
+8. Quais são os dois projetos que se destacam na solução Aspire gerada pelo modelo C# e o que cada um faz?
 9. O que o SDK passou a fazer por padrão, desde o SDK 8.0.200, em relação a contêineres?
 10. Execute o exemplo 1, troque o filtro para `p.Ano < 2016` e explique o SQL gerado.
 
@@ -120,6 +120,6 @@ Uma aplicação em .NET Framework usa o EF6 com um modelo EDMX e quase não muda
 5. Maneiras de renderizar um componente: estática no servidor, interativa no servidor, interativa no cliente (WebAssembly) e automática, aplicadas por componente com `@rendermode` [@msl-blazor-renderizacao].
 6. Estende o Xamarin.Forms do celular ao desktop, com os controles reconstruídos para desempenho e extensibilidade e um único projeto [@msl-maui-o-que-e].
 7. Em 01/05/2024; um caminho de migração, com o *.NET Upgrade Assistant* [@msl-suporte-xamarin; @msl-maui-upgrade].
-8. O AppHost, orquestrador que conecta e configura os projetos, e o ServiceDefaults, biblioteca com as configurações compartilhadas (telemetria, saúde, resiliência) [@msl-aspire-starter; @msl-observabilidade-otel].
+8. O AppHost, orquestrador que define quais serviços rodam, como se conectam e em que ordem começam, e o ServiceDefaults, biblioteca com as configurações compartilhadas (telemetria, saúde, resiliência) [@aspire-primeiro-app; @aspire-service-defaults; @msl-observabilidade-otel].
 9. Incluir o suporte à publicação de imagens de contêiner sem Dockerfile e sem pacotes extras [@msl-publicacao-conteiner].
 10. A cláusula do SQL passa a `WHERE "p"."Ano" < 2016`, e a saída tem só `.NET Framework`; o EF Core traduz o predicado LINQ para o SQL [@msl-ef-versoes-passadas].
