@@ -83,7 +83,7 @@ Daniel Dantas é analista e desenvolvedor de sistemas, com mais de dez anos de e
 
 É graduado em Análise e Desenvolvimento de Sistemas pelo Senac RJ e mestrando em Sistemas e Computação no Instituto Militar de Engenharia (IME), na linha de Engenharia de Software. Tem pós-graduações lato sensu pela XP Educação, em Inteligência Artificial Aplicada e em Arquitetura de Software e Soluções, e pela Anhanguera, em Engenharia de Software, em Docência em Sistemas de Informação e em Matemática Orientada à Computação Aplicada.
 
-Escreve artigos técnicos no Medium sobre desenvolvimento de software, arquitetura e boas práticas. É apaixonado pela família da linguagem C, do C e do C++ ao C#, e estuda estruturas de dados em livros acadêmicos, aplicando os conceitos em C. É o autor da saga *Histórias da Computação*, que conta de onde vêm as linguagens e as plataformas de que a gente depende todo dia. Este livro é o volume 2, sobre o .NET; o volume 1, sobre o C#, está previsto para a saga.
+Escreve artigos técnicos no Medium sobre desenvolvimento de software, arquitetura e boas práticas. É apaixonado pela família da linguagem C, do C e do C++ ao C#, e estuda estruturas de dados em livros acadêmicos, aplicando os conceitos em C. É o autor da saga *Histórias da Computação*, que conta de onde vêm as linguagens e as plataformas de que a gente depende todo dia. Este livro é o volume 2, sobre o .NET; o volume 1, sobre o C#, está previsto e ainda não foi publicado.
 
 **Por que escrevi este livro**
 
@@ -95,7 +95,7 @@ Também escrevo porque acredito em compartilhar o que aprendo. Já escrevo artig
 
 **Links:** GitHub (https://github.com/danieldantasdev), Medium (https://danieldantasdev.medium.com) e LinkedIn (https://www.linkedin.com/in/danieldantasdev/), a escolher no painel. Quando o volume 1 for publicado, trocar "previsto" por "disponível" e pôr o link.
 
-**Origem dos fatos:** o currículo de abril de 2025 e o LinkedIn, passados pelo Daniel em 16/12/2026; "mais de dez anos", a Engenharia de Software concluída e o Senac DN foram ditos por ele. **Redação do assistente, aprovada em 16/12/2026:** "Desde que comecei a programar, fiquei fascinado", "o C pela clareza com que mostra como o computador funciona", "o C++ pelo que acrescentou" e "Usando o .NET todos os dias, percebi". **A conferir:** o limite de caracteres da biografia no painel; se passar, cortar a lista de pós-graduações.
+**No livro:** o prefácio traz o motivo e a seção "Sobre o autor" traz uma versão curta desta biografia (sem a lista de tecnologias e sem a frase sobre estruturas de dados); o texto do livro é o vigente. **Origem dos fatos:** o currículo de abril de 2025 e o LinkedIn, passados pelo Daniel em 16/12/2026; "mais de dez anos", a Engenharia de Software concluída e o Senac DN foram ditos por ele. **Redação do assistente, aprovada em 16/12/2026:** "Desde que comecei a programar, fiquei fascinado", "o C pela clareza com que mostra como o computador funciona", "o C++ pelo que acrescentou" e "Usando o .NET todos os dias, percebi". **A conferir:** o limite de caracteres da biografia no painel; se passar, cortar a lista de pós-graduações.
 
 ## Decisões do Daniel
 
@@ -107,7 +107,7 @@ Também escrevo porque acredito em compartilhar o que aprendo. Já escrevo artig
 | Declaração de IA | **Decidido (16/12/2026): declarar** texto e capa como gerados por IA, porque as duas foram criadas com uma ferramenta de IA |
 | ISBN | Sem ISBN no e-book; a KDP atribui o ASIN. O ISBN só entra se houver impresso |
 | Título e subtítulo | **Decidido (16/12/2026):** "A História do .NET" e "da Origem ao Presente" |
-| Volume 1 | **Decidido (16/12/2026):** será publicado depois; hoje "previsto e ainda não publicado" (a troca de frases está no PR do texto) |
+| Volume 1 | **Decidido (16/12/2026):** será publicado depois; hoje "previsto e ainda não publicado" (a troca de frases entrou no PR #89) |
 | Canais de divulgação | **Decidido (16/12/2026):** LinkedIn, Medium e GitHub; anúncio pago só como teste opcional |
 | Texto da página do autor | **Decidido (16/12/2026):** texto abaixo, aprovado pelo Daniel |
 | Categorias | **Decidido (16/12/2026):** três caminhos (programação, desenvolvimento de software e história da computação); os nomes exatos, a confirmar no painel |

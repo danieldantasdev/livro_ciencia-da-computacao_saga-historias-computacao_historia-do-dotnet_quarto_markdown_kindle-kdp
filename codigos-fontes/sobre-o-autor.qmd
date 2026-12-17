@@ -1,0 +1,7 @@
+# Sobre o autor {.unnumbered}
+
+Daniel Dantas é analista e desenvolvedor de sistemas, com mais de dez anos de experiência em desenvolvimento de software e foco em back-end com C#, .NET e ASP.NET Core. Atua no Departamento Nacional do Senac (Senac DN).
+
+É graduado em Análise e Desenvolvimento de Sistemas pelo Senac RJ e mestrando em Sistemas e Computação no Instituto Militar de Engenharia (IME), na linha de Engenharia de Software. Tem pós-graduações lato sensu pela XP Educação, em Inteligência Artificial Aplicada e em Arquitetura de Software e Soluções, e pela Anhanguera, em Engenharia de Software, em Docência em Sistemas de Informação e em Matemática Orientada à Computação Aplicada.
+
+Escreve artigos técnicos no Medium sobre desenvolvimento de software, arquitetura e boas práticas. Escreve a saga *Histórias da Computação*, que conta de onde vêm as linguagens e as plataformas de que dependemos todos os dias. Este livro é o volume 2, sobre o .NET; o volume 1, previsto e ainda não publicado, é sobre o C#.
