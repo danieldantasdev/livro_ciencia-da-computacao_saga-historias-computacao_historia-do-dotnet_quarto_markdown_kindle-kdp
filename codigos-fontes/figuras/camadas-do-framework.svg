@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 834" width="1000" height="834">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1214" width="1000" height="1214">
 <defs>
 <style>
 @font-face{font-family:"Inter";src:url(data:font/ttf;base64,@@FONTE_SANS@@);font-weight:100 900}
@@ -6,27 +6,44 @@ text{font-family:"Inter",sans-serif}
 </style>
 </defs>
 <title>Peças do .NET Framework</title>
-<desc>Dentro do quadro .NET Framework, quatro caixas irmãs no alto: área de trabalho (Windows Forms e WPF), web (ASP.NET Web Forms e ASP.NET MVC), serviços (ASMX e WCF) e ADO.NET (acesso a dados). Abaixo delas, a BCL, a base comum, e, na base, em caixa preenchida, o CLR, o motor da plataforma.</desc>
-<rect width="1000" height="834" fill="#FFFFFF"/>
-<rect x="40" y="30" width="920" height="774" rx="32" fill="none" stroke="#5B3BB0" stroke-width="5"/><text x="80" y="85" text-anchor="start" font-size="34" font-weight="700" fill="#5B3BB0">.NET Framework</text>
-<rect x="80" y="120" width="410" height="172" rx="24" fill="#FFFFFF" stroke="#5B3BB0" stroke-width="5"/>
+<desc>Dentro do quadro .NET Framework, quatro caixas irmãs no alto, cada uma com a ideia central das suas peças: área de trabalho, com Windows Forms (formulários, controles e eventos) e WPF (XAML, vinculação de dados e gráficos vetoriais); web, com ASP.NET Web Forms (páginas com controles de servidor e eventos) e ASP.NET MVC (modelo, visão e controlador); serviços, com ASMX e WCF (serviços web e mensagens entre pontos de extremidade); e ADO.NET (provedores de dados e DataSet desconectado). Abaixo delas, a BCL, a base comum, com tipos básicos, coleções, entrada e saída, e, na base, em caixa preenchida, o CLR, o motor da plataforma.</desc>
+<rect width="1000" height="1214" fill="#FFFFFF"/>
+<rect x="40" y="30" width="920" height="1154" rx="32" fill="none" stroke="#5B3BB0" stroke-width="5"/>
+<text x="80" y="96" text-anchor="start" font-size="34" font-weight="700" fill="#5B3BB0">.NET Framework</text>
+<rect x="80" y="120" width="410" height="392" rx="24" fill="#FFFFFF" stroke="#5B3BB0" stroke-width="5"/>
 <text x="110" y="173" text-anchor="start" font-size="34" font-weight="700" fill="#1F1535">Área de trabalho</text>
-<text x="110" y="217" text-anchor="start" font-size="34" font-weight="400" fill="#1F1535">Windows Forms</text>
-<text x="110" y="261" text-anchor="start" font-size="34" font-weight="400" fill="#1F1535">e WPF</text>
-<rect x="510" y="120" width="410" height="172" rx="24" fill="#FFFFFF" stroke="#5B3BB0" stroke-width="5"/>
+<text x="110" y="217" text-anchor="start" font-size="34" font-weight="700" fill="#5B3BB0">Windows Forms</text>
+<text x="110" y="261" text-anchor="start" font-size="34" font-weight="400" fill="#1F1535">formulários,</text>
+<text x="110" y="305" text-anchor="start" font-size="34" font-weight="400" fill="#1F1535">controles e eventos</text>
+<text x="110" y="349" text-anchor="start" font-size="34" font-weight="700" fill="#5B3BB0">WPF</text>
+<text x="110" y="393" text-anchor="start" font-size="34" font-weight="400" fill="#1F1535">XAML, vinculação de</text>
+<text x="110" y="437" text-anchor="start" font-size="34" font-weight="400" fill="#1F1535">dados e gráficos</text>
+<text x="110" y="481" text-anchor="start" font-size="34" font-weight="400" fill="#1F1535">vetoriais</text>
+<rect x="510" y="120" width="410" height="392" rx="24" fill="#FFFFFF" stroke="#5B3BB0" stroke-width="5"/>
 <text x="540" y="173" text-anchor="start" font-size="34" font-weight="700" fill="#1F1535">Web</text>
-<text x="540" y="217" text-anchor="start" font-size="34" font-weight="400" fill="#1F1535">ASP.NET Web Forms</text>
-<text x="540" y="261" text-anchor="start" font-size="34" font-weight="400" fill="#1F1535">e ASP.NET MVC</text>
-<rect x="80" y="316" width="410" height="128" rx="24" fill="#FFFFFF" stroke="#5B3BB0" stroke-width="5"/>
-<text x="110" y="369" text-anchor="start" font-size="34" font-weight="700" fill="#1F1535">Serviços</text>
-<text x="110" y="413" text-anchor="start" font-size="34" font-weight="400" fill="#1F1535">ASMX e WCF</text>
-<rect x="510" y="316" width="410" height="128" rx="24" fill="#FFFFFF" stroke="#5B3BB0" stroke-width="5"/>
-<text x="540" y="369" text-anchor="start" font-size="34" font-weight="700" fill="#1F1535">ADO.NET</text>
-<text x="540" y="413" text-anchor="start" font-size="34" font-weight="400" fill="#1F1535">acesso a dados</text>
-<rect x="80" y="484" width="840" height="128" rx="24" fill="#FFFFFF" stroke="#5B3BB0" stroke-width="5"/>
-<text x="110" y="537" text-anchor="start" font-size="34" font-weight="700" fill="#1F1535">BCL, a base comum</text>
-<text x="110" y="581" text-anchor="start" font-size="34" font-weight="400" fill="#1F1535">tipos básicos, coleções, entrada e saída</text>
-<rect x="80" y="636" width="840" height="128" rx="24" fill="#5B3BB0"/>
-<text x="110" y="689" text-anchor="start" font-size="34" font-weight="700" fill="#FFFFFF">CLR</text>
-<text x="110" y="733" text-anchor="start" font-size="34" font-weight="400" fill="#FFFFFF">o motor da plataforma</text>
+<text x="540" y="217" text-anchor="start" font-size="34" font-weight="700" fill="#5B3BB0">ASP.NET Web Forms</text>
+<text x="540" y="261" text-anchor="start" font-size="34" font-weight="400" fill="#1F1535">páginas com</text>
+<text x="540" y="305" text-anchor="start" font-size="34" font-weight="400" fill="#1F1535">controles de</text>
+<text x="540" y="349" text-anchor="start" font-size="34" font-weight="400" fill="#1F1535">servidor e eventos</text>
+<text x="540" y="393" text-anchor="start" font-size="34" font-weight="700" fill="#5B3BB0">ASP.NET MVC</text>
+<text x="540" y="437" text-anchor="start" font-size="34" font-weight="400" fill="#1F1535">modelo, visão e</text>
+<text x="540" y="481" text-anchor="start" font-size="34" font-weight="400" fill="#1F1535">controlador</text>
+<rect x="80" y="536" width="410" height="304" rx="24" fill="#FFFFFF" stroke="#5B3BB0" stroke-width="5"/>
+<text x="110" y="589" text-anchor="start" font-size="34" font-weight="700" fill="#1F1535">Serviços</text>
+<text x="110" y="633" text-anchor="start" font-size="34" font-weight="700" fill="#5B3BB0">ASMX e WCF</text>
+<text x="110" y="677" text-anchor="start" font-size="34" font-weight="400" fill="#1F1535">serviços web e</text>
+<text x="110" y="721" text-anchor="start" font-size="34" font-weight="400" fill="#1F1535">mensagens entre</text>
+<text x="110" y="765" text-anchor="start" font-size="34" font-weight="400" fill="#1F1535">pontos de</text>
+<text x="110" y="809" text-anchor="start" font-size="34" font-weight="400" fill="#1F1535">extremidade</text>
+<rect x="510" y="536" width="410" height="304" rx="24" fill="#FFFFFF" stroke="#5B3BB0" stroke-width="5"/>
+<text x="540" y="589" text-anchor="start" font-size="34" font-weight="700" fill="#1F1535">ADO.NET</text>
+<text x="540" y="633" text-anchor="start" font-size="34" font-weight="400" fill="#1F1535">provedores de dados</text>
+<text x="540" y="677" text-anchor="start" font-size="34" font-weight="400" fill="#1F1535">e DataSet</text>
+<text x="540" y="721" text-anchor="start" font-size="34" font-weight="400" fill="#1F1535">desconectado</text>
+<rect x="80" y="864" width="840" height="128" rx="24" fill="#FFFFFF" stroke="#5B3BB0" stroke-width="5"/>
+<text x="110" y="917" text-anchor="start" font-size="34" font-weight="700" fill="#1F1535">BCL, a base comum</text>
+<text x="110" y="961" text-anchor="start" font-size="34" font-weight="400" fill="#1F1535">tipos básicos, coleções, entrada e saída</text>
+<rect x="80" y="1016" width="840" height="128" rx="24" fill="#5B3BB0" stroke="#5B3BB0" stroke-width="5"/>
+<text x="110" y="1069" text-anchor="start" font-size="34" font-weight="700" fill="#FFFFFF">CLR</text>
+<text x="110" y="1113" text-anchor="start" font-size="34" font-weight="400" fill="#FFFFFF">o motor da plataforma</text>
 </svg>

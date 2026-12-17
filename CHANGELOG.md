@@ -18,7 +18,6 @@ Cada versão corresponde a uma milestone `vX.Y.Z · Tema` e a uma release no Git
 - Livro: o capítulo 5 ganha um diagrama das camadas do .NET Framework, com descrição em texto para leitores de tela.
 - Livro: o capítulo 11 ganha um diagrama que põe o .NET Core 3.1 ao lado do .NET Framework 4.8, com descrição em texto para leitores de tela.
 - Livro: o capítulo 12 ganha uma linha do tempo do .NET Standard ao .NET 5, com descrição em texto para leitores de tela.
-- Livro: o capítulo 13 ganha um calendário de suporte do .NET 6 ao .NET 11, com as versões de suporte de longo prazo e de prazo padrão, com descrição em texto para leitores de tela.
 - Livro: o capítulo 4 ganha dois diagramas, o ciclo do código-fonte à execução e as gerações do coletor de lixo, com descrição em texto para leitores de tela.
 - Livro: o capítulo 3 ganha o primeiro diagrama, uma linha do tempo de 2000 a 2002 com os marcos da cronologia pública, com descrição em texto para leitores de tela.
 - Livro: o prefácio traz o motivo de o autor ter escrito o livro, uma seção de agradecimentos vem logo depois dele e a seção "Sobre o autor" vem em seguida, antes da Parte I.
@@ -26,13 +25,13 @@ Cada versão corresponde a uma milestone `vX.Y.Z · Tema` e a uma release no Git
 
 ### Alterado
 
-- Livro: as 29 figuras passam a ser geradas na largura do SVG (1x) e não mais no dobro, e o EPUB cai de cerca de 7,6 MB para 4,9 MB, o que reduz o custo de entrega na KDP.
-- Publicação: `documentacoes/publicacao-kdp.md` passa a registrar as 29 figuras, o tamanho do EPUB e a declaração de IA para diagramas e gráficos.
-- Livro: no capítulo 17, a tabela de cadência e suporte passa a trazer a cadência e as regras que o gráfico não mostra.
+- Livro: figura e tabela deixam de repetir o mesmo conteúdo nos capítulos 5, 12, 13 e 17: no 5 e no 12, a ideia central de cada camada e quem implementa cada versão passam para a figura; no 13, as datas passam para a tabela e o calendário sai; no 17, a cadência de cada plataforma vira uma lista no texto. O livro passa de 29 para 28 figuras, em 16 capítulos.
+- Livro: as figuras passam a ser geradas na largura do SVG (1x) e não mais no dobro, e o EPUB cai de cerca de 7,6 MB para 4,9 MB, o que reduz o custo de entrega na KDP.
+- Publicação: `documentacoes/publicacao-kdp.md` passa a registrar as 28 figuras, o tamanho do EPUB e a declaração de IA para diagramas e gráficos.
 - Livro: nos capítulos 1, 4 e 7, as tabelas que repetiam os diagramas saem, e os números dos padrões do capítulo 7 passam para uma frase.
 - Livro: nos capítulos 1, 2, 8, 9 e 10, a tabela que repetia a linha do tempo sai, e as fontes de cada data ficam na legenda da figura; nos capítulos 6 e 11, a tabela deixa de repetir a figura e fica só com o que ela não traz (o Visual Studio de cada versão do .NET Framework; o marco de cada versão do .NET Core).
 - EPUB: as figuras e as legendas passam a sair centralizadas.
-- Livro: nos capítulos 3, 4 e 11, a tabela que repetia o que a figura já mostra sai, e as fontes ficam na legenda da figura; nos capítulos 5 e 13, a tabela deixa de repetir a figura e fica só com o que a figura não traz (a ideia central de cada camada; os marcos de cada versão), e o calendário de suporte do capítulo 13 passa a trazer as datas escritas junto ao nome de cada versão.
+- Livro: nos capítulos 3, 4 e 11, a tabela que repetia o que a figura já mostra sai, e as fontes ficam na legenda da figura; no capítulo 13, a tabela deixa de repetir a figura e fica só com o que a figura não traz (os marcos de cada versão).
 - Referências: quatro endereços passam a apontar para o endereço atual das páginas (três comunicados da Microsoft, de 2000, 2002 e 2013, e o texto da Mozilla sobre a Rust Foundation).
 - Capítulos 15 e 16: as referências do AppHost, do ServiceDefaults e da issue do Moq sobre o SponsorLink apontam agora para páginas que abrem. No capítulo 15, o AppHost deixa de ser descrito como projeto de inicialização, e a solução gerada pelo modelo C# é descrita com dois projetos que se destacam, e não como a única forma de usar o Aspire.
 - Texto: o prefácio, o capítulo 1 e as demais menções ao volume 1 da saga, sobre o C#, agora informam que ele é previsto e ainda não foi publicado.
