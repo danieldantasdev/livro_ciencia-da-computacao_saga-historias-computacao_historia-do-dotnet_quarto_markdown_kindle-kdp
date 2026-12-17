@@ -65,7 +65,7 @@ Até três, escolhidas no painel da Kindle Store do Brasil ([categorias](https:/
 | Item | Resultado |
 | --- | --- |
 | Texto | Criado com uma ferramenta de IA sob a direção do autor, e declarado como gerado por IA; a `LICENSE` do repositório reserva todos os direitos a Daniel Dantas |
-| Figuras e imagens no miolo | Nenhuma: não há arquivo de imagem em `codigos-fontes/figuras/` nem referência a imagem nos capítulos, nos apêndices e no prefácio |
+| Figuras e imagens no miolo | Diagramas próprios em `codigos-fontes/figuras/` (por ora, a linha do tempo do capítulo 3), desenhados em SVG, sem fotografia nem imagem de terceiros, criados com uma ferramenta de IA sob a direção do autor e declarados como gerados por IA |
 | Capa | Criada a partir de um modelo próprio em SVG, sem fotografia, ilustração nem logotipo de terceiros; não usa o logotipo do .NET |
 | Fontes da capa | Source Serif 4 e Inter, licença SIL OFL 1.1, que permite o uso comercial; os arquivos de licença estão em `codigos-fontes/capa/fontes/` |
 | Citações literais | 317 trechos entre aspas, nenhum com mais de 19 palavras; os mais longos trazem a referência (por exemplo `[@msl-novidades-framework]`) |

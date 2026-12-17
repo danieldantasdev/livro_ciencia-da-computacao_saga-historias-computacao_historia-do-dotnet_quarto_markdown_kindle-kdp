@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1184" width="1000" height="1184">
+<defs>
+<style>
+@font-face{font-family:"Inter";src:url(data:font/ttf;base64,@@FONTE_SANS@@);font-weight:100 900}
+text{font-family:"Inter",sans-serif}
+</style>
+</defs>
+<title>Linha do tempo de 2000 a 2002</title>
+<desc>Sete marcos públicos do .NET, do anúncio da plataforma em 22/06/2000 ao lançamento oficial em 13/02/2002, em ordem de data e sem escala.</desc>
+<rect width="1000" height="1184" fill="#FFFFFF"/>
+<line x1="360" y1="60" x2="360" y2="1046" stroke="#5B3BB0" stroke-width="6"/>
+<rect x="352" y="562" width="16" height="52" fill="#FFFFFF"/>
+<line x1="360" y1="562" x2="360" y2="614" stroke="#5B3BB0" stroke-width="6" stroke-dasharray="10 12"/>
+<rect x="290" y="30" width="140" height="60" rx="30" fill="#5B3BB0"/>
+<text x="360" y="72" text-anchor="middle" font-size="34" font-weight="700" fill="#FFFFFF">2000</text>
+<circle cx="360" cy="138" r="16" fill="#FFFFFF" stroke="#5B3BB0" stroke-width="6"/>
+<text x="320" y="149" text-anchor="end" font-size="34" font-weight="700" fill="#5B3BB0">22/06/2000</text>
+<text x="406" y="149" font-size="34" font-weight="400" fill="#1F1535">Apresentação da plataforma</text>
+<text x="406" y="193" font-size="34" font-weight="400" fill="#1F1535">“.NET” no Forum 2000</text>
+<circle cx="360" cy="262" r="16" fill="#FFFFFF" stroke="#5B3BB0" stroke-width="6"/>
+<text x="320" y="273" text-anchor="end" font-size="34" font-weight="700" fill="#5B3BB0">26/06/2000</text>
+<text x="406" y="273" font-size="34" font-weight="400" fill="#1F1535">Anúncio da linguagem C#</text>
+<circle cx="360" cy="342" r="16" fill="#FFFFFF" stroke="#5B3BB0" stroke-width="6"/>
+<text x="320" y="353" text-anchor="end" font-size="34" font-weight="700" fill="#5B3BB0">11/07/2000</text>
+<text x="406" y="353" font-size="34" font-weight="400" fill="#1F1535">PDC 2000: .NET Framework e</text>
+<text x="406" y="397" font-size="34" font-weight="400" fill="#1F1535">Visual Studio .NET disponíveis</text>
+<text x="406" y="441" font-size="34" font-weight="400" fill="#1F1535">para os participantes</text>
+<circle cx="360" cy="510" r="16" fill="#FFFFFF" stroke="#5B3BB0" stroke-width="6"/>
+<text x="320" y="521" text-anchor="end" font-size="34" font-weight="700" fill="#5B3BB0">13/11/2000</text>
+<text x="406" y="521" font-size="34" font-weight="400" fill="#1F1535">Beta 1; anúncio da submissão</text>
+<text x="406" y="565" font-size="34" font-weight="400" fill="#1F1535">de C# e da CLI à Ecma</text>
+<rect x="290" y="608" width="140" height="60" rx="30" fill="#5B3BB0"/>
+<text x="360" y="650" text-anchor="middle" font-size="34" font-weight="700" fill="#FFFFFF">2001</text>
+<circle cx="360" cy="716" r="16" fill="#FFFFFF" stroke="#5B3BB0" stroke-width="6"/>
+<text x="320" y="727" text-anchor="end" font-size="34" font-weight="700" fill="#5B3BB0">13/12/2001</text>
+<text x="406" y="727" font-size="34" font-weight="400" fill="#1F1535">A Ecma ratifica os padrões</text>
+<text x="406" y="771" font-size="34" font-weight="400" fill="#1F1535">de C# e da CLI</text>
+<rect x="290" y="814" width="140" height="60" rx="30" fill="#5B3BB0"/>
+<text x="360" y="856" text-anchor="middle" font-size="34" font-weight="700" fill="#FFFFFF">2002</text>
+<circle cx="360" cy="922" r="16" fill="#FFFFFF" stroke="#5B3BB0" stroke-width="6"/>
+<text x="320" y="933" text-anchor="end" font-size="34" font-weight="700" fill="#5B3BB0">jan. de 2002</text>
+<text x="406" y="933" font-size="34" font-weight="400" fill="#1F1535">Versões finais para</text>
+<text x="406" y="977" font-size="34" font-weight="400" fill="#1F1535">assinantes do MSDN</text>
+<circle cx="360" cy="1046" r="30" fill="#FFFFFF" stroke="#5B3BB0" stroke-width="6"/><circle cx="360" cy="1046" r="17" fill="#5B3BB0"/>
+<text x="320" y="1057" text-anchor="end" font-size="34" font-weight="700" fill="#5B3BB0">13/02/2002</text>
+<text x="406" y="1057" font-size="34" font-weight="700" fill="#1F1535">Lançamento oficial do</text>
+<text x="406" y="1101" font-size="34" font-weight="700" fill="#1F1535">Visual Studio .NET e do</text>
+<text x="406" y="1145" font-size="34" font-weight="700" fill="#1F1535">.NET Framework</text>
+</svg>

@@ -44,6 +44,10 @@ O @tbl-cronologia reúne os marcos públicos documentados. Todos os dados vêm d
 
 : Cronologia pública da plataforma, de 2000 a 2002 {#tbl-cronologia}
 
+A @fig-linha-do-tempo-2000-2002 repete esses marcos em linha do tempo: o trecho tracejado marca o intervalo entre novembro de 2000 e dezembro de 2001, e o lançamento de 13/02/2002 aparece em destaque.
+
+![Linha do tempo pública da plataforma, de 2000 a 2002, sem escala entre os marcos. Fonte: elaborada a partir dos comunicados da Microsoft [@ms-visao-net-2000; @ms-csharp-2000; @ms-pdc-2000; @ms-beta1-ecma-2000; @ms-ecma-ratifica-2001; @ms-lancamento-vsnet-2002].](../figuras/linha-do-tempo-2000-2002.png){#fig-linha-do-tempo-2000-2002 width=85% fig-alt="Linha do tempo vertical com sete marcos, em ordem, agrupados sob os anos 2000, 2001 e 2002, com um trecho tracejado entre 2000 e 2001: 22/06/2000, apresentação da plataforma .NET no evento Forum 2000; 26/06/2000, anúncio da linguagem C#; 11/07/2000, PDC 2000, com o .NET Framework e o Visual Studio .NET disponíveis para os participantes; 13/11/2000, Beta 1 e anúncio da submissão de C# e da CLI (Common Language Infrastructure, a infraestrutura comum de linguagens) à Ecma; 13/12/2001, a Ecma ratifica os padrões de C# e da CLI; janeiro de 2002, versões finais para assinantes do MSDN; 13/02/2002, lançamento oficial do Visual Studio .NET e do .NET Framework, em destaque."}
+
 Há uma divergência a registrar. O comunicado de 13 de novembro de 2000 apresenta a "submissão formal" de C# e da CLI à Ecma como anúncio daquele dia, copatrocinada pela Intel e pela Hewlett-Packard [@ms-beta1-ecma-2000]. Já o comunicado da ratificação, de 2001, afirma que a Microsoft submeteu as especificações à Ecma em outubro de 2000 [@ms-ecma-ratifica-2001]. E o de 26 de junho de 2000 já dizia que a empresa havia submetido a especificação da linguagem à Ecma [@ms-csharp-2000]. As três afirmações podem se referir a etapas diferentes (a proposta, a submissão do rascunho completo e o anúncio). As fontes conferidas não permitem dizer a data e o conteúdo exatos de cada etapa; faltam documentos da própria Ecma.
 
 ### Do nome de trabalho ao nome comercial
