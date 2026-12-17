@@ -8,6 +8,7 @@ Cada versão corresponde a uma milestone `vX.Y.Z · Tema` e a uma release no Git
 
 ### Adicionado
 
+- Livro: três diagramas e um gráfico, com descrição em texto para leitores de tela: a compilação em camadas (capítulo 14), as formas de hospedagem e os modos de renderização do Blazor (capítulo 15), o tempo de suporte das plataformas comparadas (capítulo 17) e o índice do roteiro oficial do .NET (capítulo 18).
 - Livro: cinco diagramas, com descrição em texto para leitores de tela: o mapa das cinco partes (capítulo 1), a primeira chamada e as chamadas seguintes do JIT (capítulo 4), o que os padrões cobrem e o que ficou de fora (capítulo 7), os dois runtimes do .NET 5 (capítulo 12) e o JIT ao lado do Native AOT (capítulo 14).
 - Livro: quatro gráficos de barras, com descrição em texto para leitores de tela: a parcela de contribuições da comunidade ao .NET Core (capítulo 10), o tamanho de um "Olá, mundo" com Native AOT no .NET 7 e no .NET 8 (capítulo 14), e, no capítulo 17, quem quer continuar a usar cada linguagem na pesquisa do Stack Overflow e o índice TIOBE de dezembro de 2026.
 - Livro: sete linhas do tempo e calendários, com descrição em texto para leitores de tela: os marcos de versão do .NET Framework, do .NET Core e do .NET (capítulo 1), o mundo anterior ao .NET (capítulo 2), as versões do .NET Framework com o CLR de cada uma (capítulo 6), os primeiros marcos do Mono (capítulo 8), o Silverlight, o Windows Phone e a UWP (capítulo 9), a cronologia da abertura do .NET (capítulo 10) e o calendário de suporte do .NET Core 1.0 ao 3.1 (capítulo 11).
@@ -24,6 +25,7 @@ Cada versão corresponde a uma milestone `vX.Y.Z · Tema` e a uma release no Git
 
 ### Alterado
 
+- Livro: no capítulo 17, a tabela de cadência e suporte passa a trazer a cadência e as regras que o gráfico não mostra.
 - Livro: nos capítulos 1, 4 e 7, as tabelas que repetiam os diagramas saem, e os números dos padrões do capítulo 7 passam para uma frase.
 - Livro: nos capítulos 1, 2, 8, 9 e 10, a tabela que repetia a linha do tempo sai, e as fontes de cada data ficam na legenda da figura; nos capítulos 6 e 11, a tabela deixa de repetir a figura e fica só com o que ela não traz (o Visual Studio de cada versão do .NET Framework; o marco de cada versão do .NET Core).
 - EPUB: as figuras e as legendas passam a sair centralizadas.

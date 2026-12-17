@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1096" width="1000" height="1096">
+<defs>
+<style>
+@font-face{font-family:"Inter";src:url(data:font/ttf;base64,@@FONTE_SANS@@);font-weight:100 900}
+text{font-family:"Inter",sans-serif}
+</style>
+</defs>
+<title>Compilação em camadas do .NET</title>
+<desc>Fluxo em três passos, de cima para baixo. Partida do método: o runtime usa o código pré-gerado ReadyToRun, se existir. Sem código pré-gerado: Quick JIT, que gera código menos otimizado, mas mais rápido. Método chamado com frequência: o runtime cria a versão totalmente otimizada em segundo plano e a troca. Dois blocos tracejados acrescentam duas evoluções: no .NET 7, a substituição na pilha troca o código de um método em execução, no meio da chamada; no .NET 8, o PGO dinâmico, ativado por padrão, instrumenta o código da camada 0 e a camada seguinte usa o que foi observado.</desc>
+<rect width="1000" height="1096" fill="#FFFFFF"/>
+<rect x="60" y="30" width="880" height="172" rx="24" fill="#FFFFFF" stroke="#5B3BB0" stroke-width="5"/>
+<text x="90" y="83" text-anchor="start" font-size="34" font-weight="700" fill="#1F1535">Partida do método</text>
+<text x="90" y="127" text-anchor="start" font-size="34" font-weight="400" fill="#1F1535">o runtime usa o código pré-gerado</text>
+<text x="90" y="171" text-anchor="start" font-size="34" font-weight="400" fill="#1F1535">(ReadyToRun), se existir</text>
+<line x1="500" y1="202" x2="500" y2="236" stroke="#5B3BB0" stroke-width="6"/><polygon points="484,232 516,232 500,258" fill="#5B3BB0"/>
+<rect x="60" y="258" width="880" height="172" rx="24" fill="#FFFFFF" stroke="#5B3BB0" stroke-width="5"/>
+<text x="90" y="311" text-anchor="start" font-size="34" font-weight="700" fill="#1F1535">Sem código pré-gerado: Quick JIT</text>
+<text x="90" y="355" text-anchor="start" font-size="34" font-weight="400" fill="#1F1535">código menos otimizado, mas mais rápido de</text>
+<text x="90" y="399" text-anchor="start" font-size="34" font-weight="400" fill="#1F1535">gerar</text>
+<line x1="500" y1="430" x2="500" y2="464" stroke="#5B3BB0" stroke-width="6"/><polygon points="484,460 516,460 500,486" fill="#5B3BB0"/>
+<rect x="60" y="486" width="880" height="172" rx="24" fill="#FFFFFF" stroke="#5B3BB0" stroke-width="5"/>
+<text x="90" y="539" text-anchor="start" font-size="34" font-weight="700" fill="#1F1535">Método chamado com frequência</text>
+<text x="90" y="583" text-anchor="start" font-size="34" font-weight="400" fill="#1F1535">o runtime cria a versão totalmente</text>
+<text x="90" y="627" text-anchor="start" font-size="34" font-weight="400" fill="#1F1535">otimizada em segundo plano e a troca</text>
+<rect x="40" y="698" width="920" height="172" rx="24" fill="#FFFFFF" stroke="#5B3BB0" stroke-width="5" stroke-dasharray="16 12"/>
+<text x="70" y="751" text-anchor="start" font-size="34" font-weight="700" fill="#1F1535">.NET 7: substituição na pilha (OSR)</text>
+<text x="70" y="795" text-anchor="start" font-size="34" font-weight="400" fill="#1F1535">troca o código de um método em execução por</text>
+<text x="70" y="839" text-anchor="start" font-size="34" font-weight="400" fill="#1F1535">uma versão mais otimizada, no meio da chamada</text>
+<rect x="40" y="894" width="920" height="172" rx="24" fill="#FFFFFF" stroke="#5B3BB0" stroke-width="5" stroke-dasharray="16 12"/>
+<text x="70" y="947" text-anchor="start" font-size="34" font-weight="700" fill="#1F1535">.NET 8: PGO dinâmico, ativado por padrão</text>
+<text x="70" y="991" text-anchor="start" font-size="34" font-weight="400" fill="#1F1535">o código da camada 0 recebe instrumentação, e</text>
+<text x="70" y="1035" text-anchor="start" font-size="34" font-weight="400" fill="#1F1535">a camada seguinte usa o que foi observado</text>
+</svg>

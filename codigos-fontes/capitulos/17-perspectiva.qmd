@@ -44,21 +44,23 @@ O capítulo 14 apresentou o coletor de lixo do .NET, geracional, com modos de es
 
 ### Critério 3: ciclo de versões e compatibilidade
 
-Aqui há dados comparáveis. O @tbl-ciclo reúne o que as páginas oficiais dizem sobre a cadência e o tempo de suporte.
+Aqui há dados comparáveis. A @fig-tempo-de-suporte-das-plataformas compara o tempo de suporte de uma versão, e o @tbl-ciclo reúne o que as páginas oficiais dizem sobre a cadência e as demais regras de suporte.
 
-| Plataforma | Cadência | Suporte | Fonte |
+![Tempo de suporte de uma versão em cada plataforma, em meses (leitura de 15/12/2026). O Node.js conta 30 meses de correções críticas no total; para o Java, a Adoptium diz "ao menos quatro anos"; as contagens não partem do mesmo ponto, e as barras dão só a ordem de grandeza; o exemplo 1 usa, para o Java, as metas da Microsoft (60 meses) [@java-ms-openjdk-suporte]; Go e Rust não têm duração fixa e ficam fora. Fonte: elaborada a partir de [@ms-politica-dotnet] (.NET), [@node-versoes] (Node.js) e [@java-adoptium-suporte] (Java).](../figuras/tempo-de-suporte-das-plataformas.png){#fig-tempo-de-suporte-das-plataformas width=70% fig-alt="Gráfico de barras horizontais, com o eixo marcado de 0 a 60 meses, do tempo de suporte de uma versão: .NET de suporte de longo prazo, 36 meses; .NET de suporte de prazo padrão, 24 meses; Node.js LTS, 30 meses; e Java, segundo a Adoptium, ao menos 48 meses, em barra só com contorno. Uma nota diz que Go e Rust ficam fora, por não terem duração fixa."}
+
+| Plataforma | Cadência | Outras regras de suporte | Fonte |
 | --- | --- | --- | --- |
-| .NET | Uma versão por ano, em novembro; LTS e STS se alternam (8 e 10 são LTS; 9 e 11, STS) | LTS: 3 anos; STS: 2 anos | [@ms-politica-dotnet] |
-| Java | Uma versão a cada seis meses; uma LTS a cada dois anos desde 2021 | Metas da Microsoft Build of OpenJDK: 21 LTS até 09/2028 e 25 LTS até 09/2030; a Adoptium diz "ao menos quatro anos" | [@java-ms-openjdk-suporte; @java-adoptium-suporte] |
-| Node.js | Versões pares viram LTS, as ímpares ficam seis meses em "Current"; do Node 27 em diante o ciclo é anual | LTS: correções críticas por 30 meses no total | [@node-versoes] |
+| .NET | Uma versão por ano, em novembro; LTS e STS se alternam (8 e 10 são LTS; 9 e 11, STS) | Os prazos estão na figura; o suporte das versões de prazo padrão passou de 18 para 24 meses em 2025 | [@ms-politica-dotnet] |
+| Java | Uma versão a cada seis meses; uma LTS a cada dois anos desde 2021 | Metas da Microsoft Build of OpenJDK: 21 LTS até 09/2028 e 25 LTS até 09/2030 | [@java-ms-openjdk-suporte; @java-adoptium-suporte] |
+| Node.js | Versões pares viram LTS, as ímpares ficam seis meses em "Current"; do Node 27 em diante o ciclo é anual | Só as versões LTS têm o tempo mostrado na figura | [@node-versoes] |
 | Go | Duas versões por ano (1.26.0 em 10/02/2026 e 1.27.0 em 19/08/2026) | Cada versão é suportada até haver duas mais novas | [@go-releases] |
 | Rust | Uma versão a cada seis semanas (1.100.0 em 12/11/2026) | Só a stable mais recente | [@rust-livro-apendice; @rust-blog] |
 
-: Cadência e suporte de cada plataforma (leitura de 15/12/2026) {#tbl-ciclo}
+: Cadência e outras regras de suporte de cada plataforma (leitura de 15/12/2026) {#tbl-ciclo}
 
-A leitura que a tabela permite: o .NET tem a cadência mais lenta entre as comparadas (uma versão por ano) e uma janela de suporte intermediária; o Rust tem a cadência mais rápida e a janela mais curta, mas compensa com uma promessa de compatibilidade por *editions*, em que cada projeto escolhe a edição (2015, 2018, 2021 e 2024) e os projetos de edições diferentes funcionam juntos [@rust-edicoes]. O Go promete, para a especificação Go 1, que programas escritos para ela continuam compilando e rodando, mas a promessa vale para o código-fonte, e não para o binário [@go-compat]. O exemplo 1 do capítulo calcula quantas versões de cada linha estão com suporte ao mesmo tempo, a partir dos valores da tabela.
+A leitura que a figura e a tabela permitem: o .NET tem a cadência mais lenta entre as comparadas (uma versão por ano) e uma janela de suporte intermediária; o Rust tem a cadência mais rápida e a janela mais curta, mas compensa com uma promessa de compatibilidade por *editions*, em que cada projeto escolhe a edição (2015, 2018, 2021 e 2024) e os projetos de edições diferentes funcionam juntos [@rust-edicoes]. O Go promete, para a especificação Go 1, que programas escritos para ela continuam compilando e rodando, mas a promessa vale para o código-fonte, e não para o binário [@go-compat]. O exemplo 1 do capítulo calcula quantas versões de cada linha estão com suporte ao mesmo tempo, a partir dos valores da tabela.
 
-Um aviso sobre as datas: as políticas mudam. O próprio Node anuncia que muda o ciclo no Node 27 [@node-versoes], e o .NET mudou o suporte das versões de suporte de prazo padrão (STS) de 18 para 24 meses em 2025 (capítulo 13) [@dotnet-sts-24-meses-2025]. As linhas do @tbl-ciclo valem para a data de leitura.
+Um aviso sobre as datas: as políticas mudam. O próprio Node anuncia que muda o ciclo no Node 27 [@node-versoes], e o .NET mudou o suporte das versões de suporte de prazo padrão (STS) de 18 para 24 meses em 2025 (capítulo 13) [@dotnet-sts-24-meses-2025]. A figura e as linhas do @tbl-ciclo valem para a data de leitura.
 
 ### Critério 4: governança
 
@@ -112,7 +114,7 @@ Entre as plataformas comparadas, o .NET se parece mais com a JVM em design (a co
 
 ### Exemplo 1: a janela de suporte em números
 
-O código completo está em `codigos-fontes/codigo/cap17-janelas-de-suporte-comparadas/`. O programa guarda a cadência e a janela de suporte de cada plataforma, lidas nas páginas oficiais do @tbl-ciclo, e calcula quantas versões da mesma linha ficam com suporte ao mesmo tempo. Com o SDK do .NET 10:
+O código completo está em `codigos-fontes/codigo/cap17-janelas-de-suporte-comparadas/`. O programa guarda a cadência e a janela de suporte de cada plataforma, lidas nas páginas oficiais, resumidas na @fig-tempo-de-suporte-das-plataformas e no @tbl-ciclo, e calcula quantas versões da mesma linha ficam com suporte ao mesmo tempo. Com o SDK do .NET 10:
 
 ```sh
 cd codigos-fontes/codigo/cap17-janelas-de-suporte-comparadas
