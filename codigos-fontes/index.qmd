@@ -2,10 +2,12 @@
 
 Quem escreve em .NET usa, todo dia, decisões que alguém tomou há vinte anos: o código que vira uma linguagem intermediária, o coletor de lixo que libera a memória, a biblioteca de classes que já vem pronta. Poucas vezes a pessoa pergunta por que o .NET é assim. Este livro tenta responder.
 
+Escrevi este livro porque amo o .NET e todo o universo que vem do C, do C++ e do C#. Desde que comecei a programar, fiquei fascinado por essa família de linguagens: o C pela clareza com que mostra como o computador funciona, o C++ pelo que acrescentou ao C e o C# pela plataforma que nasceu com ele. Usando o .NET todos os dias, percebi que dá para usar a plataforma sem saber por que ela é como é: por que existe um ambiente de execução, por que há tantas versões e nomes, por que o código se abriu em 2014. Quis entender isso e contar a história. Também escrevo porque acredito em compartilhar o que aprendo.
+
 Ele é o volume 2 da saga *Histórias da Computação*. O volume 1, previsto e ainda não publicado, é dedicado à linguagem C#. Este conta a da plataforma que a executa: como nasceu em 2000 e 2002, o que o .NET Framework trouxe e prendeu ao Windows, por que o Mono, o Xamarin e o Unity levaram a ideia para outros lugares, como a Microsoft abriu o código a partir de 2014 e o que o .NET é hoje. No fim, o livro olha para as pessoas e para a comunidade, compara a plataforma com a JVM, o Node, o Go e o Rust e diz o que se sabe sobre o futuro.
 
 Uma história de mais de duas décadas tem muito a contar e muito a esquecer. Por isso o livro adota uma regra: toda data, número e afirmação sobre o que aconteceu vem de uma fonte que foi lida, e a fonte está citada. Quando uma fonte não existe ou não foi possível lê-la, o texto diz isso em vez de preencher o vazio. Quando o livro interpreta, ele avisa que é interpretação. O que as pessoas pensavam ou queriam só aparece quando elas mesmas o disseram em público.
 
-Os capítulos seguem a ordem do tempo, com uma exceção explicada no capítulo 1. Cada um abre com objetivos, traz exemplos que foram executados e fecha com um resumo e exercícios com gabarito. Os quatro apêndices reúnem a linha do tempo, os recursos por versão, o glossário e as fontes, para consulta rápida.
+Os capítulos seguem a ordem do tempo, com uma exceção explicada no capítulo 1. Cada um abre com objetivos, traz exemplos que foram executados e fecha com um resumo e exercícios com gabarito. Os quatro apêndices de consulta reúnem a linha do tempo, os recursos por versão, o glossário e as fontes, para consulta rápida.
 
 Você não precisa saber programar em C# para acompanhar a história, mas ela fica mais viva se você já abriu um projeto .NET. Se o livro ajudar você a entender melhor a plataforma que usa, ele terá cumprido o que prometeu.
