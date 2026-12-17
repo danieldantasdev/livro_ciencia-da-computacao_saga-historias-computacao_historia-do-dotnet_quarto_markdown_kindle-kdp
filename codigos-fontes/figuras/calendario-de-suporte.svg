@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 724" width="1000" height="724">
+<defs>
+<style>
+@font-face{font-family:"Inter";src:url(data:font/ttf;base64,@@FONTE_SANS@@);font-weight:100 900}
+text{font-family:"Inter",sans-serif}
+</style>
+</defs>
+<title>Calendário de suporte do .NET 6 ao .NET 11</title>
+<desc>Barras horizontais do lançamento ao fim do suporte de cada versão, de 2021 a 2028. LTS, suporte de longo prazo, em barra preenchida: .NET 6, de 08/11/2021 a 12/11/2024; .NET 8, de 14/11/2023 a 10/11/2026; .NET 10, de 11/11/2025 a 14/11/2028. STS, suporte de prazo padrão, em barra só com contorno: .NET 7, de 08/11/2022 a 14/05/2024; .NET 9, de 12/11/2024 a 10/11/2026; .NET 11, de 10/11/2026 a 14/11/2028.</desc>
+<rect width="1000" height="724" fill="#FFFFFF"/>
+<line x1="270" y1="76" x2="270" y2="546" stroke="#B794F6" stroke-width="2"/>
+<line x1="356" y1="76" x2="356" y2="546" stroke="#B794F6" stroke-width="2"/>
+<text x="356" y="45" text-anchor="middle" font-size="34" font-weight="700" fill="#5B3BB0">2022</text>
+<line x1="442" y1="76" x2="442" y2="546" stroke="#B794F6" stroke-width="2"/>
+<line x1="528" y1="76" x2="528" y2="546" stroke="#B794F6" stroke-width="2"/>
+<text x="528" y="45" text-anchor="middle" font-size="34" font-weight="700" fill="#5B3BB0">2024</text>
+<line x1="614" y1="76" x2="614" y2="546" stroke="#B794F6" stroke-width="2"/>
+<line x1="700" y1="76" x2="700" y2="546" stroke="#B794F6" stroke-width="2"/>
+<text x="700" y="45" text-anchor="middle" font-size="34" font-weight="700" fill="#5B3BB0">2026</text>
+<line x1="786" y1="76" x2="786" y2="546" stroke="#B794F6" stroke-width="2"/>
+<line x1="872" y1="76" x2="872" y2="546" stroke="#B794F6" stroke-width="2"/>
+<text x="872" y="45" text-anchor="middle" font-size="34" font-weight="700" fill="#5B3BB0">2028</text>
+<line x1="958" y1="76" x2="958" y2="546" stroke="#B794F6" stroke-width="2"/>
+<text x="30" y="139" text-anchor="start" font-size="34" font-weight="700" fill="#1F1535">.NET 6 (LTS)</text>
+<rect x="343.3" y="106" width="259.0" height="44" rx="12" fill="#5B3BB0"/>
+<text x="30" y="215" text-anchor="start" font-size="34" font-weight="400" fill="#1F1535">.NET 7 (STS)</text>
+<rect x="429.3" y="182" width="130.2" height="44" rx="12" fill="#FFFFFF" stroke="#5B3BB0" stroke-width="5"/>
+<text x="30" y="291" text-anchor="start" font-size="34" font-weight="700" fill="#1F1535">.NET 8 (LTS)</text>
+<rect x="516.7" y="258" width="257.1" height="44" rx="12" fill="#5B3BB0"/>
+<text x="30" y="367" text-anchor="start" font-size="34" font-weight="400" fill="#1F1535">.NET 9 (STS)</text>
+<rect x="602.3" y="334" width="171.5" height="44" rx="12" fill="#FFFFFF" stroke="#5B3BB0" stroke-width="5"/>
+<text x="30" y="443" text-anchor="start" font-size="34" font-weight="700" fill="#1F1535">.NET 10 (LTS)</text>
+<rect x="688.0" y="410" width="258.7" height="44" rx="12" fill="#5B3BB0"/>
+<text x="30" y="519" text-anchor="start" font-size="34" font-weight="400" fill="#1F1535">.NET 11 (STS)</text>
+<rect x="773.7" y="486" width="173.0" height="44" rx="12" fill="#FFFFFF" stroke="#5B3BB0" stroke-width="5"/>
+<rect x="30" y="584" width="64" height="44" rx="12" fill="#5B3BB0"/><text x="114" y="617" text-anchor="start" font-size="34" font-weight="400" fill="#1F1535">suporte de longo prazo (LTS)</text>
+<rect x="30" y="650" width="64" height="44" rx="12" fill="#FFFFFF" stroke="#5B3BB0" stroke-width="5"/><text x="114" y="683" text-anchor="start" font-size="34" font-weight="400" fill="#1F1535">suporte de prazo padrão (STS)</text>
+</svg>
