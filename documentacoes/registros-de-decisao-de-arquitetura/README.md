@@ -13,3 +13,4 @@ Um ADR registra uma decisão que vale por muito tempo: por que foi tomada, que o
 | Número | Título | Situação |
 | --- | --- | --- |
 | [ADR001](ADR001-identidade-visual-da-saga.md) | Identidade visual da saga Histórias da Computação | Proposto |
+| [ADR002](ADR002-estilo-dos-diagramas-da-saga.md) | Estilo dos diagramas da saga Histórias da Computação | Proposto |
