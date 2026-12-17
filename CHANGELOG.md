@@ -59,6 +59,7 @@ Cada versão corresponde a uma milestone `vX.Y.Z · Tema` e a uma release no Git
 ### Corrigido
 
 - EPUB: a capa passa a caber inteira na altura e na largura da tela, na vertical e na horizontal; na horizontal ela aparecia maior que a tela.
+- EPUB: a página da capa ganha um fundo na cor das bordas da imagem, para que as faixas em volta da capa, quando a tela é de outro formato, se fundam com ela em vez de aparecerem em preto.
 
 ## [0.6.0] · Parte V e revisão geral - 2026-12-15
 
