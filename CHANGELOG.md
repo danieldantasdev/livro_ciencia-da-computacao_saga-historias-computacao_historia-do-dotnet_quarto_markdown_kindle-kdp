@@ -60,6 +60,7 @@ Cada versão corresponde a uma milestone `vX.Y.Z · Tema` e a uma release no Git
 
 - EPUB: a capa passa a caber inteira na altura e na largura da tela, na vertical e na horizontal; na horizontal ela aparecia maior que a tela.
 - EPUB: a página da capa ganha um fundo na cor das bordas da imagem, para que as faixas em volta da capa, quando a tela é de outro formato, se fundam com ela em vez de aparecerem em preto.
+- Referências: os dois links do MassTransit passam a apontar para endereços que respondem sem redirecionar (suporte em `/reference/support` e a página inicial da documentação), depois de o relatório do Kindle Previewer apontá-los como inválidos.
 
 ## [0.6.0] · Parte V e revisão geral - 2026-12-15
 
