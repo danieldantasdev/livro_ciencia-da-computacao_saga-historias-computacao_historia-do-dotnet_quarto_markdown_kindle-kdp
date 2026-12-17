@@ -19,7 +19,7 @@ Rascunho dos dados que vão ao painel da KDP (tarefa #28). As regras abaixo fora
 | --- | --- |
 | Título | A História do .NET |
 | Subtítulo | da Origem ao Presente |
-| Série e volume | Histórias da Computação, volume 2 |
+| Série e volume | Histórias da Computação, volume 2 (detalhes na seção "Série") |
 | Autor | Daniel Dantas |
 | Idioma | Português (Brasil) |
 | Edição | 1ª edição |
@@ -30,17 +30,72 @@ Título e subtítulo são os da capa ("A História do .NET" e "da Origem ao Pres
 
 ## Descrição da página
 
-> Quem programa em .NET usa, todo dia, decisões de design que remontam a 2000. Este livro conta por que a plataforma é como é.
+Texto a colar no painel, revisado em 17/12/2026 (2665 caracteres; o painel mostra o limite de 4.000). Os títulos das seções ("O que você vai encontrar", "O que o livro faz de diferente" e "Para quem é") vão em negrito pela barra de formatação do campo. O subtítulo longo do livro não entrou na descrição.
+
+> Quem programa em .NET usa, todo dia, decisões que alguém tomou há mais de vinte anos: o código que vira uma linguagem intermediária, o coletor de lixo que libera a memória, a biblioteca de classes que já vem pronta. Raramente se pergunta por que o .NET é assim. Este livro faz essa pergunta e responde a ela com fontes, do mundo que existia antes da plataforma até o presente.
 >
-> **A História do .NET** conta o mundo anterior à plataforma (COM, Visual Basic e a disputa com a Sun) e o lançamento de 2002. Segue a arquitetura e as versões do .NET Framework, o Mono, o Xamarin e o Unity, a abertura do código em 2014, o .NET Core, o .NET Standard e a unificação no .NET 5, e o ciclo anual de versões até o .NET 11. Termina nas pessoas, na comunidade e na comparação com a JVM, o Node, o Go e o Rust.
+> O que você vai encontrar
 >
-> **O que o livro faz de diferente**
+> Parte I, Antes do .NET. O mundo de COM, Visual Basic, MFC e Java, a disputa com a Sun e o nascimento do .NET: nomes de código, o anúncio de 2000 e o lançamento de 2002.
 >
-> - Datas, números e afirmações sobre o que aconteceu vêm de fontes citadas. Onde nenhuma fonte documenta, o livro diz que há uma lacuna, e a interpretação vem avisada.
-> - Cada capítulo traz objetivos, resumo e exercícios com gabarito, e o código de exemplo foi executado.
-> - São 18 capítulos e 4 apêndices: linha do tempo, recursos por versão, glossário e fontes.
+> Parte II, .NET Framework. A arquitetura (CLR, CIL e JIT), a biblioteca de classes e as camadas de aplicação (Windows Forms, ASP.NET, ADO.NET, WCF e WPF), as versões 1.0 a 4.8 e a padronização na Ecma e na ISO, com a promessa de portabilidade.
 >
-> É o volume 2 da saga *Histórias da Computação*; o volume 1, sobre a história do C#, está previsto e ainda não foi publicado. O livro conta a história da plataforma; não ensina a programar.
+> Parte III, Alternativas e a virada aberta. O Mono, o Xamarin e o Unity, o fim do Silverlight, do Windows Phone e da UWP, e a virada de 2014: a .NET Foundation, o código aberto, o Roslyn e o .NET Core.
+>
+> Parte IV, .NET moderno. O .NET Core 1.0 a 3.1, o .NET Standard e a unificação no .NET 5, o ciclo anual de versões até o .NET 11, com o ciclo de suporte de longo prazo (LTS) e de prazo padrão (STS), o ambiente de execução (runtime) e as ferramentas atuais (coletor de lixo, compilação em camadas, compilação AOT, SDK, NuGet e a dotnet CLI) e o ecossistema: Entity Framework, Blazor, MAUI, Aspire, nuvem e contêineres.
+>
+> Parte V, Pessoas, impacto e futuro. A cultura da comunidade, do tempo da Microsoft fechada ao código aberto; a comparação com a JVM, o Node, o Go e o Rust; e as questões que seguem em aberto.
+>
+> Quatro apêndices reúnem a linha do tempo, os recursos por versão, o glossário e a lista de fontes, para consulta rápida.
+>
+> O que o livro faz de diferente
+>
+> As datas, os números e as afirmações sobre o que aconteceu vêm de fontes citadas no próprio texto. Onde nenhuma fonte documenta algo, o livro diz que há uma lacuna em vez de preencher o vazio, e a interpretação vem sempre avisada. O que as pessoas pensavam ou queriam só aparece quando elas mesmas o disseram em público.
+>
+> São 18 capítulos, todos com objetivos, resumo e exercícios com gabarito, e os exemplos de código foram executados. Diagramas e gráficos próprios, 28 ao todo, mostram as camadas, as linhas do tempo e os ciclos de suporte.
+>
+> Para quem é
+>
+> Para quem programa em .NET e quer saber por que a plataforma é como é, e para quem estuda ou ensina computação e procura uma narrativa com fontes. O livro conta a história da plataforma; não ensina a programar.
+>
+> Este é o volume 2 da saga Histórias da Computação. O volume 1, sobre o C#, está previsto e ainda não publicado.
+
+Envelhece com o tempo: a contagem de 28 figuras (confere com `codigos-fontes/figuras/`, 28 SVG em 16 capítulos), que também aparece nos metadados e na seção "Direitos, citações e imagens", e a frase do volume 1 ("previsto e ainda não publicado"), que aparece também na descrição da série e na página do autor. Nos dois casos, atualizar o texto no painel e aqui.
+
+## Série
+
+Configuração no painel, em Biblioteca, "Criar série" (17/12/2026):
+
+| Campo | Valor |
+| --- | --- |
+| Idioma | Português (Brasil) |
+| Nome da série | Histórias da Computação |
+| Ordem de leitura | Ordenada (mostra o número junto ao título, como o "Vol. 2" da capa) |
+| Imagem da série | Automática, a partir das capas |
+| Relação do livro com a série | Conteúdo principal |
+| Número do livro | 2 |
+
+Descrição da série (1591 caracteres; o painel mostra o limite de 4.000). Os três títulos ("O que a saga faz de diferente", "Os volumes" e "Para quem é") vão em negrito se o campo da série oferecer formatação; se não oferecer, ficam como linhas soltas, e vale conferir na tela.
+
+> Histórias da Computação é uma saga que conta de onde vêm as linguagens e as plataformas de que quem programa depende todo dia. Em vez de ensinar a usar uma tecnologia, a saga pergunta por que ela é como é: quem tomou as decisões, em que contexto, o que existia antes e o que mudou depois.
+>
+> O que a saga faz de diferente
+>
+> As datas, os números e as afirmações sobre o que aconteceu vêm de fontes citadas no próprio texto. Quando nenhuma fonte documenta algo, o texto diz que há uma lacuna em vez de preencher o vazio, e quando interpreta, avisa que é interpretação. O que as pessoas pensavam ou queriam só aparece quando elas mesmas o disseram em público.
+>
+> No volume 2, cada capítulo abre com objetivos, fecha com um resumo e traz exercícios com gabarito, e os exemplos de código foram executados. A linha do tempo, o glossário e a lista de fontes ficam reunidos nos apêndices, para consulta rápida.
+>
+> Os volumes
+>
+> Volume 1: sobre o C#. Previsto e ainda não publicado.
+>
+> Volume 2: A História do .NET, da Origem ao Presente. Conta o mundo anterior à plataforma (COM, Visual Basic e a disputa com a Sun), o lançamento em 2002, o .NET Framework, o Mono, o Xamarin e o Unity, a abertura do código em 2014, o .NET Core, o .NET Standard e a unificação no .NET 5, o ciclo anual de versões, as pessoas e a comunidade, e a comparação com a JVM, o Node, o Go e o Rust.
+>
+> Para quem é
+>
+> Para quem programa e quer entender a história por trás das ferramentas que usa, e para quem estuda ou ensina computação e precisa de uma narrativa com fontes. A saga conta a história das tecnologias; não ensina a programar.
+
+A série mostra só o volume 2 até o volume 1 sair; nesse dia, trocar a frase do volume 1 e acrescentar o volume à série.
 
 ## Palavras-chave (candidatas)
 
@@ -110,7 +165,7 @@ Passos que cabem ao Daniel, na ordem; a ordem dos campos no painel não foi veri
 
 **No painel (Kindle eBook)**
 
-1. Detalhes: título, subtítulo, série e volume, autor, idioma, edição, descrição, direitos de publicação, palavras-chave e as categorias (os nomes exatos só aparecem no painel).
+1. Criar a série (seção "Série"), se ainda não existir. Detalhes: título, subtítulo, série e volume (conteúdo principal, número 2), autor, idioma, edição, descrição, direitos de publicação, palavras-chave e as categorias (os nomes exatos só aparecem no painel).
 2. Declaração de IA: texto, capa e figuras como gerados por IA.
 3. Conteúdo: marcar **com DRM** (gestão de direitos digitais, decidido em 17/12/2026; a KDP pergunta no painel, e o Daniel confere na tela se a escolha pode ser desfeita depois da publicação, porque a regra não foi lida); enviar o EPUB e a capa `codigos-fontes/capa/volume-2/capa.jpg`; sem ISBN.
 4. Prévia: conferir no visualizador do painel.
@@ -137,6 +192,7 @@ Passos que cabem ao Daniel, na ordem; a ordem dos campos no painel não foi veri
 | Título e subtítulo | **Decidido (16/12/2026):** "A História do .NET" e "da Origem ao Presente" |
 | Volume 1 | **Decidido (16/12/2026):** será publicado depois; hoje "previsto e ainda não publicado" (a troca de frases entrou no PR #89) |
 | Canais de divulgação | **Decidido (16/12/2026):** LinkedIn, Medium e GitHub; anúncio pago só como teste opcional |
+| Série | **Decidido (17/12/2026):** "Histórias da Computação", ordenada, o volume 2 como conteúdo principal e número 2, com descrição própria (seção "Série") |
 | Texto da página do autor | **Decidido (16/12/2026):** texto abaixo, aprovado pelo Daniel |
 | Categorias | **Decidido (16/12/2026):** três caminhos (programação, desenvolvimento de software e história da computação); os nomes exatos, a confirmar no painel |
 | Pré-venda e lançamento | **Decidido (16/12/2026):** sem pré-venda; a data depende do fim da leitura final (#85) e do prazo de revisão da KDP |
