@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1116" width="1000" height="1116">
+<defs>
+<style>
+@font-face{font-family:"Inter";src:url(data:font/ttf;base64,@@FONTE_SANS@@);font-weight:100 900}
+text{font-family:"Inter",sans-serif}
+</style>
+</defs>
+<title>Uso declarado na pesquisa do Stack Overflow, 2026 e 2025</title>
+<desc>Gráfico de barras horizontais agrupadas, com o eixo marcado de 0% a 60%, do uso declarado na pesquisa do Stack Overflow de 2026 (barra preenchida) e de 2025 (barra só com contorno). Linguagens, 2026 e 2025: JavaScript, 62,0% e 66,0%; Java, 27,6% e 29,4%; C#, 27,1% e 27,8%; Rust, 18,0% e 14,9%; Go, 16,5% e 16,4%. Tecnologias web: Node.js, 46,4% e 48,7%; ASP.NET Core, 19,9% e 19,7%.</desc>
+<rect width="1000" height="1116" fill="#FFFFFF"/>
+<text x="310.0" y="943" text-anchor="middle" font-size="34" font-weight="400" fill="#1F1535">0%</text>
+<line x1="452.9" y1="80" x2="452.9" y2="896" stroke="#B794F6" stroke-width="2"/>
+<text x="452.8571428571429" y="943" text-anchor="middle" font-size="34" font-weight="400" fill="#1F1535">20%</text>
+<line x1="595.7" y1="80" x2="595.7" y2="896" stroke="#B794F6" stroke-width="2"/>
+<text x="595.7142857142858" y="943" text-anchor="middle" font-size="34" font-weight="400" fill="#1F1535">40%</text>
+<line x1="738.6" y1="80" x2="738.6" y2="896" stroke="#B794F6" stroke-width="2"/>
+<text x="738.5714285714286" y="943" text-anchor="middle" font-size="34" font-weight="400" fill="#1F1535">60%</text>
+<line x1="310" y1="80" x2="310" y2="896" stroke="#5B3BB0" stroke-width="4"/>
+<text x="30" y="61" text-anchor="start" font-size="34" font-weight="700" fill="#5B3BB0">Linguagens</text>
+<text x="30" y="146" text-anchor="start" font-size="34" font-weight="700" fill="#1F1535">JavaScript</text>
+<rect x="310" y="94" width="442.9" height="38" rx="10" fill="#5B3BB0"/>
+<rect x="760.9" y="91" width="135" height="44" fill="#FFFFFF"/>
+<text x="768.8571428571429" y="124" text-anchor="start" font-size="34" font-weight="700" fill="#5B3BB0">62,0%</text>
+<rect x="312.5" y="140.5" width="466.4" height="33" rx="8" fill="#FFFFFF" stroke="#5B3BB0" stroke-width="5"/>
+<rect x="789.4" y="135" width="135" height="44" fill="#FFFFFF"/>
+<text x="797.4285714285714" y="168" text-anchor="start" font-size="34" font-weight="400" fill="#1F1535">66,0%</text>
+<text x="30" y="250" text-anchor="start" font-size="34" font-weight="700" fill="#1F1535">Java</text>
+<rect x="310" y="198" width="197.1" height="38" rx="10" fill="#5B3BB0"/>
+<rect x="515.1" y="195" width="135" height="44" fill="#FFFFFF"/>
+<text x="523.1428571428571" y="228" text-anchor="start" font-size="34" font-weight="700" fill="#5B3BB0">27,6%</text>
+<rect x="312.5" y="244.5" width="205.0" height="33" rx="8" fill="#FFFFFF" stroke="#5B3BB0" stroke-width="5"/>
+<rect x="528.0" y="239" width="135" height="44" fill="#FFFFFF"/>
+<text x="536.0" y="272" text-anchor="start" font-size="34" font-weight="400" fill="#1F1535">29,4%</text>
+<text x="30" y="354" text-anchor="start" font-size="34" font-weight="700" fill="#1F1535">C#</text>
+<rect x="310" y="302" width="193.6" height="38" rx="10" fill="#5B3BB0"/>
+<rect x="511.6" y="299" width="135" height="44" fill="#FFFFFF"/>
+<text x="519.5714285714286" y="332" text-anchor="start" font-size="34" font-weight="700" fill="#5B3BB0">27,1%</text>
+<rect x="312.5" y="348.5" width="193.6" height="33" rx="8" fill="#FFFFFF" stroke="#5B3BB0" stroke-width="5"/>
+<rect x="516.6" y="343" width="135" height="44" fill="#FFFFFF"/>
+<text x="524.5714285714286" y="376" text-anchor="start" font-size="34" font-weight="400" fill="#1F1535">27,8%</text>
+<text x="30" y="458" text-anchor="start" font-size="34" font-weight="700" fill="#1F1535">Rust</text>
+<rect x="310" y="406" width="128.6" height="38" rx="10" fill="#5B3BB0"/>
+<rect x="446.6" y="403" width="135" height="44" fill="#FFFFFF"/>
+<text x="454.57142857142856" y="436" text-anchor="start" font-size="34" font-weight="700" fill="#5B3BB0">18,0%</text>
+<rect x="312.5" y="452.5" width="101.4" height="33" rx="8" fill="#FFFFFF" stroke="#5B3BB0" stroke-width="5"/>
+<rect x="424.4" y="447" width="135" height="44" fill="#FFFFFF"/>
+<text x="432.42857142857144" y="480" text-anchor="start" font-size="34" font-weight="400" fill="#1F1535">14,9%</text>
+<text x="30" y="562" text-anchor="start" font-size="34" font-weight="700" fill="#1F1535">Go</text>
+<rect x="310" y="510" width="117.9" height="38" rx="10" fill="#5B3BB0"/>
+<rect x="435.9" y="507" width="135" height="44" fill="#FFFFFF"/>
+<text x="443.8571428571429" y="540" text-anchor="start" font-size="34" font-weight="700" fill="#5B3BB0">16,5%</text>
+<rect x="312.5" y="556.5" width="112.1" height="33" rx="8" fill="#FFFFFF" stroke="#5B3BB0" stroke-width="5"/>
+<rect x="435.1" y="551" width="135" height="44" fill="#FFFFFF"/>
+<text x="443.1428571428571" y="584" text-anchor="start" font-size="34" font-weight="400" fill="#1F1535">16,4%</text>
+<text x="30" y="655" text-anchor="start" font-size="34" font-weight="700" fill="#5B3BB0">Tecnologias web</text>
+<text x="30" y="740" text-anchor="start" font-size="34" font-weight="700" fill="#1F1535">Node.js</text>
+<rect x="310" y="688" width="331.4" height="38" rx="10" fill="#5B3BB0"/>
+<rect x="649.4" y="685" width="135" height="44" fill="#FFFFFF"/>
+<text x="657.4285714285714" y="718" text-anchor="start" font-size="34" font-weight="700" fill="#5B3BB0">46,4%</text>
+<rect x="312.5" y="734.5" width="342.9" height="33" rx="8" fill="#FFFFFF" stroke="#5B3BB0" stroke-width="5"/>
+<rect x="665.9" y="729" width="135" height="44" fill="#FFFFFF"/>
+<text x="673.8571428571429" y="762" text-anchor="start" font-size="34" font-weight="400" fill="#1F1535">48,7%</text>
+<text x="30" y="844" text-anchor="start" font-size="34" font-weight="700" fill="#1F1535">ASP.NET Core</text>
+<rect x="310" y="792" width="142.1" height="38" rx="10" fill="#5B3BB0"/>
+<rect x="460.1" y="789" width="135" height="44" fill="#FFFFFF"/>
+<text x="468.1428571428571" y="822" text-anchor="start" font-size="34" font-weight="700" fill="#5B3BB0">19,9%</text>
+<rect x="312.5" y="838.5" width="135.7" height="33" rx="8" fill="#FFFFFF" stroke="#5B3BB0" stroke-width="5"/>
+<rect x="458.7" y="833" width="135" height="44" fill="#FFFFFF"/>
+<text x="466.7142857142857" y="866" text-anchor="start" font-size="34" font-weight="400" fill="#1F1535">19,7%</text>
+<rect x="30" y="987" width="64" height="38" rx="10" fill="#5B3BB0"/><text x="114" y="1017" text-anchor="start" font-size="34" font-weight="400" fill="#1F1535">2026</text>
+<rect x="32.5" y="1049.5" width="59" height="33" rx="8" fill="#FFFFFF" stroke="#5B3BB0" stroke-width="5"/><text x="114" y="1077" text-anchor="start" font-size="34" font-weight="400" fill="#1F1535">2025</text>
+</svg>

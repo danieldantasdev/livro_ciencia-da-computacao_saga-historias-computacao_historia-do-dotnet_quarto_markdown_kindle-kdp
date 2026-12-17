@@ -76,19 +76,9 @@ A comparação deve ser lida com cuidado. Quase todas têm um grupo central pequ
 
 Esta seção traz dados de pesquisas de mercado, cada um com fonte e data. Eles medem coisas diferentes e **não devem ser somados nem tratados como "participação de mercado"**.
 
-**Stack Overflow Developer Survey 2026.** A 16ª edição reuniu respostas de 169 países entre 23/06/2026 e 05/08/2026, com 30.903 respostas válidas; a pergunta sobre linguagens teve 14.099 respondentes [@so-2026-metodologia; @so-2026-linguagens]. O @tbl-so mostra o uso declarado.
+**Stack Overflow Developer Survey 2026.** A 16ª edição reuniu respostas de 169 países entre 23/06/2026 e 05/08/2026, com 30.903 respostas válidas; a pergunta sobre linguagens teve 14.099 respondentes [@so-2026-metodologia; @so-2026-linguagens]. A @fig-pesquisa-stack-overflow-2026 mostra o uso declarado em 2026 e em 2025, de cinco linguagens e de duas tecnologias web.
 
-| Linguagem ou tecnologia | Uso em 2026 | Uso em 2025 |
-| --- | --- | --- |
-| JavaScript | 62,0% | 66,0% |
-| Java | 27,6% | 29,4% |
-| C# | 27,1% | 27,8% |
-| Rust | 18,0% | 14,9% |
-| Go | 16,5% | 16,4% |
-| Node.js (tecnologia web) | 46,4% | 48,7% |
-| ASP.NET Core (tecnologia web) | 19,9% | 19,7% |
-
-: Uso declarado na pesquisa do Stack Overflow {#tbl-so}
+![Uso declarado na pesquisa do Stack Overflow, em 2026 e em 2025, por linguagem e por tecnologia web; os números não se somam e não são participação de mercado. Fonte: elaborada a partir da pesquisa do Stack Overflow [@so-2026-metodologia; @so-2026-linguagens].](../figuras/pesquisa-stack-overflow-2026.png){#fig-pesquisa-stack-overflow-2026 width=70% fig-alt="Gráfico de barras horizontais agrupadas, com o eixo marcado de 0% a 60%, do uso declarado na pesquisa do Stack Overflow de 2026 (barra preenchida) e de 2025 (barra só com contorno). Linguagens, 2026 e 2025: JavaScript, 62,0% e 66,0%; Java, 27,6% e 29,4%; C#, 27,1% e 27,8%; Rust, 18,0% e 14,9%; Go, 16,5% e 16,4%. Tecnologias web: Node.js, 46,4% e 48,7%; ASP.NET Core, 19,9% e 19,7%."}
 
 Na mesma pesquisa, a parcela de usuários de Rust que dizem querer continuar a usá-lo é de 67,4%, a maior das comparadas, contra 50,0% para C#, 49,5% para Go e 38,5% para Java [@so-2026-linguagens]. A metodologia diz que a divulgação foi feita pelo Stack Overflow e por listas de e-mail de pessoas que aceitaram receber convites de pesquisa, o que é uma amostra de voluntários, e não aleatória [@so-2026-metodologia]; a página mostra também forte concentração demográfica (86% de homens, entre 21.149 respostas à pergunta correspondente). Os números dizem o que **essas pessoas** declaram.
 
