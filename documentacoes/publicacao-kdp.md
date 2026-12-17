@@ -97,6 +97,33 @@ Também escrevo porque acredito em compartilhar o que aprendo. Já escrevo artig
 
 **No livro:** o prefácio traz o motivo e a seção "Sobre o autor" traz uma versão curta desta biografia (sem a lista de tecnologias e sem a frase sobre estruturas de dados); o texto do livro é o vigente. **Origem dos fatos:** o currículo de abril de 2025 e o LinkedIn, passados pelo Daniel em 16/12/2026; "mais de dez anos", a Engenharia de Software concluída e o Senac DN foram ditos por ele. **Redação do assistente, aprovada em 16/12/2026:** "Desde que comecei a programar, fiquei fascinado", "o C pela clareza com que mostra como o computador funciona", "o C++ pelo que acrescentou" e "Usando o .NET todos os dias, percebi". **A conferir:** o limite de caracteres da biografia no painel; se passar, cortar a lista de pós-graduações.
 
+## Roteiro de envio no painel da KDP
+
+Passos que cabem ao Daniel, na ordem; a ordem dos campos no painel não foi verificada. Os valores a colar estão nas seções acima; o que depende do painel fica marcado.
+
+**Antes de abrir o painel**
+
+1. Gerar o EPUB final (`cd codigos-fontes && quarto render --to epub`); o arquivo sai em `codigos-fontes/_book/`. Em 17/12/2026 ele tem cerca de 4,9 MB. O PDF não vai para o painel; o workflow `publicar` o gera e o anexa ao release.
+2. Abrir o EPUB no Kindle Previewer e corrigir os avisos. Olhar o texto das figuras mais densas (`mapa-das-cinco-partes` e as figuras `linha-do-tempo-*`), porque os PNGs estão em 1x; se ficarem borrados, uma hipótese é 1,5x, que ainda precisa ser medida (tamanho do EPUB e custo de entrega).
+3. Terminar a leitura final do livro (#85) e conferir a grafia do nome "Evellyn de Oliveira" nos agradecimentos.
+4. Reconfirmar, contra as fontes `so-2026-metodologia` e `so-2026-linguagens` do `referencias.bib`, os números do Stack Overflow no capítulo 17.
+
+**No painel (Kindle eBook)**
+
+1. Detalhes: título, subtítulo, série e volume, autor, idioma, edição, descrição, direitos de publicação, palavras-chave e as categorias (os nomes exatos só aparecem no painel).
+2. Declaração de IA: texto, capa e figuras como gerados por IA.
+3. Conteúdo: marcar **com DRM** (gestão de direitos digitais, decidido em 17/12/2026; a KDP pergunta no painel, e o Daniel confere na tela se a escolha pode ser desfeita depois da publicação, porque a regra não foi lida); enviar o EPUB e a capa `codigos-fontes/capa/volume-2/capa.jpg`; sem ISBN.
+4. Prévia: conferir no visualizador do painel.
+5. Marcar a inscrição no KDP Select. Preço: royalties de 70% e R$ 24,90 na Amazon.com.br; conferir no painel o custo de entrega do EPUB e os preços das outras lojas.
+6. Sem pré-venda: a publicação é imediata depois da revisão da KDP. Enviar para revisão.
+
+**Depois da publicação**
+
+1. Conferir a página no ar e anotar o link e o ASIN.
+2. Anotar o link e o ASIN no `README.md` e no `CHANGELOG.md`, no mesmo PR que fecha a #28, para não precisar de outro depois do merge.
+3. Ao mesclar o PR que fecha a #28 (com `Closes #28`; a branch não nasce de `gh issue develop`), a skill `github-mesclar-pr` fecha a versão com `changelog-versao --fechar v1.0.0 --tema "Envio ao KDP"`; depois do merge, o workflow `publicar` cria a tag, o release e anexa o EPUB e o PDF.
+4. Seguir o [plano de lançamento](plano-de-lancamento.md): LinkedIn, Medium e GitHub.
+
 ## Decisões do Daniel
 
 | Decisão | Situação |
@@ -105,6 +132,7 @@ Também escrevo porque acredito em compartilhar o que aprendo. Já escrevo artig
 | Royalties | **Decidido (16/12/2026): 70%**, com o livro no KDP Select |
 | Preço | **Decidido (16/12/2026): R$ 24,90** na Amazon.com.br, dentro da faixa do 70% (R$ 5,99 a R$ 31,99) |
 | Declaração de IA | **Decidido (16/12/2026): declarar** texto, capa e figuras do miolo (diagramas e gráficos) como gerados por IA, porque o texto, a capa e as figuras foram criados com uma ferramenta de IA |
+| DRM | **Decidido (17/12/2026): com DRM** (gestão de direitos digitais), para proteger as vendas do e-book; a escolha é feita no painel ao enviar o arquivo, e o Daniel confere na tela se ela pode ser desfeita depois da publicação, porque a regra da KDP não foi lida |
 | ISBN | Sem ISBN no e-book; a KDP atribui o ASIN. O ISBN só entra se houver impresso |
 | Título e subtítulo | **Decidido (16/12/2026):** "A História do .NET" e "da Origem ao Presente" |
 | Volume 1 | **Decidido (16/12/2026):** será publicado depois; hoje "previsto e ainda não publicado" (a troca de frases entrou no PR #89) |
