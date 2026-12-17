@@ -14,6 +14,6 @@ a { color: #5B3BB0; }
 
 /* Capa */
 html { height: 100%; }
-body#cover { height: 100%; margin: 0; padding: 0; }
+body#cover { height: 100%; margin: 0; padding: 0; background-color: #180E3A; background-image: linear-gradient(to bottom, #251553 0%, #211146 25%, #180E3A 50%, #130A2E 75%, #100A2B 100%); }
 #cover-image { width: 100%; height: 100%; height: 100vh; }
 #cover-image svg { display: block; width: 100%; height: 100%; height: 100vh; }
