@@ -25,6 +25,8 @@ Cada versão corresponde a uma milestone `vX.Y.Z · Tema` e a uma release no Git
 
 ### Alterado
 
+- Livro: as 29 figuras passam a ser geradas na largura do SVG (1x) e não mais no dobro, e o EPUB cai de cerca de 7,6 MB para 4,9 MB, o que reduz o custo de entrega na KDP.
+- Publicação: `documentacoes/publicacao-kdp.md` passa a registrar as 29 figuras, o tamanho do EPUB e a declaração de IA para diagramas e gráficos.
 - Livro: no capítulo 17, a tabela de cadência e suporte passa a trazer a cadência e as regras que o gráfico não mostra.
 - Livro: nos capítulos 1, 4 e 7, as tabelas que repetiam os diagramas saem, e os números dos padrões do capítulo 7 passam para uma frase.
 - Livro: nos capítulos 1, 2, 8, 9 e 10, a tabela que repetia a linha do tempo sai, e as fontes de cada data ficam na legenda da figura; nos capítulos 6 e 11, a tabela deixa de repetir a figura e fica só com o que ela não traz (o Visual Studio de cada versão do .NET Framework; o marco de cada versão do .NET Core).
