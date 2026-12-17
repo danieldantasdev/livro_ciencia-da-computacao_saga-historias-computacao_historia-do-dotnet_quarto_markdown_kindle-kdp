@@ -1,41 +1,55 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 628" width="1000" height="628">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 986" width="1000" height="986">
 <defs>
 <style>
 @font-face{font-family:"Inter";src:url(data:font/ttf;base64,@@FONTE_SANS@@);font-weight:100 900}
 text{font-family:"Inter",sans-serif}
 </style>
 </defs>
-<title>APIs por versão do .NET Standard</title>
-<desc>Gráfico de barras horizontais, com o eixo começando em zero, do número de APIs de cada versão do .NET Standard, num total de 37.118 APIs na versão 2.1: versão 1.0, 7.949; versão 1.3, 13.122; versão 1.6, 13.501; versão 2.0, 32.638; versão 2.1, 37.118.</desc>
-<rect width="1000" height="628" fill="#FFFFFF"/>
-<text x="30" y="51" text-anchor="start" font-size="34" font-weight="700" fill="#5B3BB0">Versão</text>
-<text x="170.0" y="557" text-anchor="middle" font-size="34" font-weight="400" fill="#1F1535">0</text>
-<line x1="342.4" y1="76" x2="342.4" y2="510" stroke="#B794F6" stroke-width="2"/>
-<text x="342.4230831402554" y="557" text-anchor="middle" font-size="34" font-weight="400" fill="#1F1535">10.000</text>
-<line x1="514.8" y1="76" x2="514.8" y2="510" stroke="#B794F6" stroke-width="2"/>
-<text x="514.8461662805108" y="557" text-anchor="middle" font-size="34" font-weight="400" fill="#1F1535">20.000</text>
-<line x1="687.3" y1="76" x2="687.3" y2="510" stroke="#B794F6" stroke-width="2"/>
-<text x="687.2692494207662" y="557" text-anchor="middle" font-size="34" font-weight="400" fill="#1F1535">30.000</text>
-<line x1="170" y1="76" x2="170" y2="510" stroke="#5B3BB0" stroke-width="4"/>
-<text x="30" y="139" text-anchor="start" font-size="34" font-weight="700" fill="#1F1535">1.0</text>
-<rect x="170" y="102" width="137.1" height="52" rx="10" fill="#5B3BB0"/>
-<rect x="315.1" y="104" width="135" height="48" fill="#FFFFFF"/>
-<text x="323.059108788189" y="139" text-anchor="start" font-size="34" font-weight="700" fill="#5B3BB0">7.949</text>
-<text x="30" y="223" text-anchor="start" font-size="34" font-weight="700" fill="#1F1535">1.3</text>
-<rect x="170" y="186" width="226.3" height="52" rx="10" fill="#5B3BB0"/>
-<rect x="404.3" y="188" width="156" height="48" fill="#FFFFFF"/>
-<text x="412.2535696966431" y="223" text-anchor="start" font-size="34" font-weight="700" fill="#5B3BB0">13.122</text>
-<text x="30" y="307" text-anchor="start" font-size="34" font-weight="700" fill="#1F1535">1.6</text>
-<rect x="170" y="270" width="232.8" height="52" rx="10" fill="#5B3BB0"/>
-<rect x="410.8" y="272" width="156" height="48" fill="#FFFFFF"/>
-<text x="418.78840454765884" y="307" text-anchor="start" font-size="34" font-weight="700" fill="#5B3BB0">13.501</text>
-<text x="30" y="391" text-anchor="start" font-size="34" font-weight="700" fill="#1F1535">2.0</text>
-<rect x="170" y="354" width="562.8" height="52" rx="10" fill="#5B3BB0"/>
-<rect x="740.8" y="356" width="156" height="48" fill="#FFFFFF"/>
-<text x="748.7544587531656" y="391" text-anchor="start" font-size="34" font-weight="700" fill="#5B3BB0">32.638</text>
-<text x="30" y="475" text-anchor="start" font-size="34" font-weight="700" fill="#1F1535">2.1</text>
-<rect x="170" y="438" width="640.0" height="52" rx="10" fill="#5B3BB0"/>
-<rect x="818.0" y="440" width="156" height="48" fill="#FFFFFF"/>
-<text x="826.0" y="475" text-anchor="start" font-size="34" font-weight="700" fill="#5B3BB0">37.118</text>
-<text x="170" y="609" text-anchor="start" font-size="34" font-weight="400" fill="#1F1535">número de APIs</text>
+<title>APIs por versão do .NET Standard e quem as implementa</title>
+<desc>Gráfico de barras horizontais, com o eixo começando em zero, do número de APIs de cada versão do .NET Standard, num total de 37.118 APIs na versão 2.1, com quem implementa cada versão acima da barra: versão 1.0, 7.949 APIs, .NET Framework 4.5 em diante e .NET Core 1.0 em diante; versão 1.3, 13.122, .NET Framework 4.6 em diante; versão 1.6, 13.501, .NET Framework 4.6.1 (com ressalvas) em diante; versão 2.0, 32.638, .NET Framework 4.6.1 (com ressalvas) em diante, .NET Core 2.0 e Mono 5.4; versão 2.1, 37.118, .NET Core 3.0 em diante e Mono 6.4, mas não o .NET Framework.</desc>
+<rect width="1000" height="986" fill="#FFFFFF"/>
+<text x="30" y="51" text-anchor="start" font-size="34" font-weight="700" fill="#5B3BB0">Versão, quem a implementa e número de APIs</text>
+<text x="170.0" y="915" text-anchor="middle" font-size="34" font-weight="400" fill="#1F1535">0</text>
+<line x1="342.4" y1="70" x2="342.4" y2="868" stroke="#B794F6" stroke-width="2"/>
+<text x="342.4230831402554" y="915" text-anchor="middle" font-size="34" font-weight="400" fill="#1F1535">10.000</text>
+<line x1="514.8" y1="70" x2="514.8" y2="868" stroke="#B794F6" stroke-width="2"/>
+<text x="514.8461662805108" y="915" text-anchor="middle" font-size="34" font-weight="400" fill="#1F1535">20.000</text>
+<line x1="687.3" y1="70" x2="687.3" y2="868" stroke="#B794F6" stroke-width="2"/>
+<text x="687.2692494207662" y="915" text-anchor="middle" font-size="34" font-weight="400" fill="#1F1535">30.000</text>
+<line x1="170" y1="70" x2="170" y2="868" stroke="#5B3BB0" stroke-width="4"/>
+<rect x="24" y="78" width="917" height="46" fill="#FFFFFF"/>
+<text x="30" y="113" text-anchor="start" font-size="34" font-weight="400" fill="#1F1535">.NET Framework 4.5 em diante; .NET Core 1.0 em diante</text>
+<text x="30" y="173" text-anchor="start" font-size="34" font-weight="700" fill="#1F1535">1.0</text>
+<rect x="170" y="136" width="137.1" height="52" rx="10" fill="#5B3BB0"/>
+<rect x="315.1" y="138" width="135" height="48" fill="#FFFFFF"/>
+<text x="323.059108788189" y="173" text-anchor="start" font-size="34" font-weight="700" fill="#5B3BB0">7.949</text>
+<rect x="24" y="222" width="492" height="46" fill="#FFFFFF"/>
+<text x="30" y="257" text-anchor="start" font-size="34" font-weight="400" fill="#1F1535">.NET Framework 4.6 em diante</text>
+<text x="30" y="317" text-anchor="start" font-size="34" font-weight="700" fill="#1F1535">1.3</text>
+<rect x="170" y="280" width="226.3" height="52" rx="10" fill="#5B3BB0"/>
+<rect x="404.3" y="282" width="156" height="48" fill="#FFFFFF"/>
+<text x="412.2535696966431" y="317" text-anchor="start" font-size="34" font-weight="700" fill="#5B3BB0">13.122</text>
+<rect x="24" y="366" width="798" height="46" fill="#FFFFFF"/>
+<text x="30" y="401" text-anchor="start" font-size="34" font-weight="400" fill="#1F1535">.NET Framework 4.6.1 (com ressalvas) em diante</text>
+<text x="30" y="461" text-anchor="start" font-size="34" font-weight="700" fill="#1F1535">1.6</text>
+<rect x="170" y="424" width="232.8" height="52" rx="10" fill="#5B3BB0"/>
+<rect x="410.8" y="426" width="156" height="48" fill="#FFFFFF"/>
+<text x="418.78840454765884" y="461" text-anchor="start" font-size="34" font-weight="700" fill="#5B3BB0">13.501</text>
+<rect x="24" y="510" width="815" height="46" fill="#FFFFFF"/>
+<text x="30" y="545" text-anchor="start" font-size="34" font-weight="400" fill="#1F1535">.NET Framework 4.6.1 (com ressalvas) em diante;</text>
+<rect x="24" y="554" width="407" height="46" fill="#FFFFFF"/>
+<text x="30" y="589" text-anchor="start" font-size="34" font-weight="400" fill="#1F1535">.NET Core 2.0; Mono 5.4</text>
+<text x="30" y="649" text-anchor="start" font-size="34" font-weight="700" fill="#1F1535">2.0</text>
+<rect x="170" y="612" width="562.8" height="52" rx="10" fill="#5B3BB0"/>
+<rect x="740.8" y="614" width="156" height="48" fill="#FFFFFF"/>
+<text x="748.7544587531656" y="649" text-anchor="start" font-size="34" font-weight="700" fill="#5B3BB0">32.638</text>
+<rect x="24" y="698" width="696" height="46" fill="#FFFFFF"/>
+<text x="30" y="733" text-anchor="start" font-size="34" font-weight="400" fill="#1F1535">.NET Core 3.0 em diante; Mono 6.4; não o</text>
+<rect x="24" y="742" width="254" height="46" fill="#FFFFFF"/>
+<text x="30" y="777" text-anchor="start" font-size="34" font-weight="400" fill="#1F1535">.NET Framework</text>
+<text x="30" y="837" text-anchor="start" font-size="34" font-weight="700" fill="#1F1535">2.1</text>
+<rect x="170" y="800" width="640.0" height="52" rx="10" fill="#5B3BB0"/>
+<rect x="818.0" y="802" width="156" height="48" fill="#FFFFFF"/>
+<text x="826.0" y="837" text-anchor="start" font-size="34" font-weight="700" fill="#5B3BB0">37.118</text>
+<text x="170" y="967" text-anchor="start" font-size="34" font-weight="400" fill="#1F1535">número de APIs</text>
 </svg>
