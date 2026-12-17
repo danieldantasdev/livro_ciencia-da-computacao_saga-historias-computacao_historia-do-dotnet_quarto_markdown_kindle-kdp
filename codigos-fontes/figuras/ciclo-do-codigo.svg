@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1060" width="1000" height="1060">
+<defs>
+<style>
+@font-face{font-family:"Inter";src:url(data:font/ttf;base64,@@FONTE_SANS@@);font-weight:100 900}
+text{font-family:"Inter",sans-serif}
+</style>
+</defs>
+<title>Do código-fonte à execução no .NET</title>
+<desc>Fluxo em quatro passos: o compilador de linguagem gera o assembly com CIL e metadados; o CLR carrega o assembly; o compilador JIT traduz cada método na primeira chamada; o código de máquina executa.</desc>
+<rect width="1000" height="1060" fill="#FFFFFF"/>
+<rect x="140" y="30" width="820" height="216" rx="24" fill="#FFFFFF" stroke="#5B3BB0" stroke-width="5"/>
+<text x="170" y="83" text-anchor="start" font-size="34" font-weight="700" fill="#1F1535">Compilador de linguagem</text>
+<text x="170" y="127" text-anchor="start" font-size="34" font-weight="400" fill="#1F1535">traduz o código-fonte para CIL e</text>
+<text x="170" y="171" text-anchor="start" font-size="34" font-weight="400" fill="#1F1535">gera os metadados</text>
+<text x="170" y="215" text-anchor="start" font-size="34" font-weight="700" fill="#5B3BB0">Produto: assembly (CIL e metadados)</text>
+<rect x="140" y="306" width="820" height="172" rx="24" fill="#FFFFFF" stroke="#5B3BB0" stroke-width="5"/>
+<text x="170" y="359" text-anchor="start" font-size="34" font-weight="700" fill="#1F1535">CLR</text>
+<text x="170" y="403" text-anchor="start" font-size="34" font-weight="400" fill="#1F1535">carrega o assembly</text>
+<text x="170" y="447" text-anchor="start" font-size="34" font-weight="700" fill="#5B3BB0">Produto: tipos conhecidos pelo CLR</text>
+<rect x="140" y="538" width="820" height="216" rx="24" fill="#FFFFFF" stroke="#5B3BB0" stroke-width="5"/>
+<text x="170" y="591" text-anchor="start" font-size="34" font-weight="700" fill="#1F1535">Compilador JIT</text>
+<text x="170" y="635" text-anchor="start" font-size="34" font-weight="400" fill="#1F1535">traduz cada método na</text>
+<text x="170" y="679" text-anchor="start" font-size="34" font-weight="400" fill="#1F1535">primeira chamada</text>
+<text x="170" y="723" text-anchor="start" font-size="34" font-weight="700" fill="#5B3BB0">Produto: código de máquina</text>
+<rect x="140" y="814" width="820" height="216" rx="24" fill="#FFFFFF" stroke="#5B3BB0" stroke-width="5"/>
+<text x="170" y="867" text-anchor="start" font-size="34" font-weight="700" fill="#1F1535">Execução</text>
+<text x="170" y="911" text-anchor="start" font-size="34" font-weight="400" fill="#1F1535">o código de máquina roda com os</text>
+<text x="170" y="955" text-anchor="start" font-size="34" font-weight="400" fill="#1F1535">serviços do CLR</text>
+<text x="170" y="999" text-anchor="start" font-size="34" font-weight="700" fill="#5B3BB0">Produto: programa em execução</text>
+<circle cx="70" cy="138" r="38" fill="#5B3BB0"/><text x="70" y="150" text-anchor="middle" font-size="38" font-weight="700" fill="#FFFFFF">1</text>
+<line x1="70" y1="176" x2="70" y2="332" stroke="#5B3BB0" stroke-width="6"/><polygon points="54,328 86,328 70,354" fill="#5B3BB0"/>
+<circle cx="70" cy="392" r="38" fill="#5B3BB0"/><text x="70" y="404" text-anchor="middle" font-size="38" font-weight="700" fill="#FFFFFF">2</text>
+<line x1="70" y1="430" x2="70" y2="586" stroke="#5B3BB0" stroke-width="6"/><polygon points="54,582 86,582 70,608" fill="#5B3BB0"/>
+<circle cx="70" cy="646" r="38" fill="#5B3BB0"/><text x="70" y="658" text-anchor="middle" font-size="38" font-weight="700" fill="#FFFFFF">3</text>
+<line x1="70" y1="684" x2="70" y2="862" stroke="#5B3BB0" stroke-width="6"/><polygon points="54,858 86,858 70,884" fill="#5B3BB0"/>
+<circle cx="70" cy="922" r="38" fill="#5B3BB0"/><text x="70" y="934" text-anchor="middle" font-size="38" font-weight="700" fill="#FFFFFF">4</text>
+</svg>

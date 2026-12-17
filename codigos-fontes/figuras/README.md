@@ -26,7 +26,7 @@ O script embute a Inter (de `../capa/fontes/`) e exporta pelo Quick Look do macO
 | Apoio, opcional, só para formas (nunca texto) | #B794F6 |
 | Texto | #1F1535, Inter, 34 px em 1000 px de largura |
 
-A primeira linha do SVG traz `viewBox`, `width` e `height` iguais, com largura e altura pares (o script confere); 1000 px de largura é o padrão. A largura no capítulo é `85%`. Nada pode depender só da cor: o destaque usa tamanho, preenchimento e negrito.
+A primeira linha do SVG traz `viewBox`, `width` e `height` iguais, com largura e altura pares (o script confere); 1000 px de largura é o padrão. A largura no capítulo é `85%` para figuras largas e `70%` para fluxos verticais. Nada pode depender só da cor: o destaque usa tamanho, preenchimento e negrito.
 
 ## Como usar no capítulo
 
