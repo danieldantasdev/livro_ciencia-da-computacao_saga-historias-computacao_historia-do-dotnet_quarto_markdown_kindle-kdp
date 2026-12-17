@@ -24,19 +24,21 @@ As bibliotecas de classes portáteis (PCL), citadas no capítulo 10, eram a solu
 
 O .NET Standard é, na descrição atual da documentação, uma especificação formal das APIs do .NET disponíveis em várias implementações, criada para dar maior uniformidade ao ecossistema [@msl-net-standard]. A ideia, na postagem de 2016, é que o desenvolvedor domine **uma** biblioteca de classes base, que as bibliotecas que miram o .NET Standard rodem em todas as plataformas .NET e que os fornecedores de plataforma não precisem adivinhar quais APIs oferecer para consumir o que há no NuGet [@dotnet-standard-intro-2016]. O .NET Standard substituiria as PCL como forma de construir bibliotecas para várias plataformas [@dotnet-standard-intro-2016].
 
-As regras de versionamento são duas: cada versão é **aditiva** (inclui todas as APIs das anteriores, sem quebras) e **imutável** (depois de lançada, é congelada) [@msl-net-standard]. Quem escreve a biblioteca escolhe uma versão: uma versão mais alta permite usar mais APIs, mas restringe os lugares onde a biblioteca roda [@msl-net-standard]. O @tbl-net-standard mostra a progressão do conjunto de APIs.
+As regras de versionamento são duas: cada versão é **aditiva** (inclui todas as APIs das anteriores, sem quebras) e **imutável** (depois de lançada, é congelada) [@msl-net-standard]. Quem escreve a biblioteca escolhe uma versão: uma versão mais alta permite usar mais APIs, mas restringe os lugares onde a biblioteca roda [@msl-net-standard]. A @fig-apis-por-versao-do-net-standard mostra a progressão do conjunto de APIs, e o @tbl-net-standard diz quem implementa cada versão.
 
-| Versão | APIs (de 37.118) | Quem a implementa, em resumo |
-| --- | --- | --- |
-| 1.0 | 7.949 | .NET Framework 4.5 em diante, .NET Core 1.0 em diante |
-| 1.3 | 13.122 | .NET Framework 4.6 em diante |
-| 1.6 | 13.501 | .NET Framework 4.6.1 (com ressalvas) em diante |
-| 2.0 | 32.638 | .NET Framework 4.6.1 (com ressalvas) em diante, .NET Core 2.0, Mono 5.4 |
-| 2.1 | 37.118 | .NET Core 3.0 em diante, Mono 6.4; **não** o .NET Framework |
+![Número de APIs de cada versão do .NET Standard, de um total de 37.118 na versão 2.1. Fonte: elaborada a partir da documentação do .NET Standard [@msl-net-standard], consultada em 15/12/2026.](../figuras/apis-por-versao-do-net-standard.png){#fig-apis-por-versao-do-net-standard width=85% fig-alt="Gráfico de barras horizontais, com o eixo começando em zero, do número de APIs de cada versão do .NET Standard, num total de 37.118 APIs na versão 2.1: versão 1.0, 7.949; versão 1.3, 13.122; versão 1.6, 13.501; versão 2.0, 32.638; versão 2.1, 37.118."}
 
-: Versões do .NET Standard (amostra) {#tbl-net-standard}
+| Versão | Quem a implementa, em resumo |
+| --- | --- |
+| 1.0 | .NET Framework 4.5 em diante, .NET Core 1.0 em diante |
+| 1.3 | .NET Framework 4.6 em diante |
+| 1.6 | .NET Framework 4.6.1 (com ressalvas) em diante |
+| 2.0 | .NET Framework 4.6.1 (com ressalvas) em diante, .NET Core 2.0, Mono 5.4 |
+| 2.1 | .NET Core 3.0 em diante, Mono 6.4; **não** o .NET Framework |
 
-Fonte do quadro: [@msl-net-standard]. Os números foram consultados na documentação em 15/12/2026 e se referem ao conjunto total de 37.118 APIs da versão 2.1. Duas leituras: o salto de 13.501 para 32.638 APIs entre a 1.6 e a 2.0 é o que a documentação chama de "mais que dobrou", e o .NET Core 2.0 e o .NET Standard 2.0 foram anunciados no mesmo dia (14/08/2017) [@dotnet-core-2-0-2017; @dotnet-standard-2-0-2017]; e a versão 2.1, que chegou ao .NET Core 3.0, nunca foi suportada pelo .NET Framework [@msl-net-standard]. A documentação atual recomenda mirar o .NET Standard 2.0, e não o 2.1, quando o objetivo for alcançar o .NET Framework, e avisa que, a partir do .NET 9, um aviso de compilação é emitido para projetos que mirem o .NET Standard 1.x [@msl-net-standard]. O pacote NETStandard.Library 1.6.0 foi publicado no NuGet em 27/06/2016 e o 2.0.0 em 11/08/2017 [@nuget-netstandard-library]; o livro não data as demais versões do .NET Standard.
+: Quem implementa cada versão do .NET Standard (amostra) {#tbl-net-standard}
+
+Fonte do quadro e do gráfico: [@msl-net-standard]. Os números do gráfico se referem ao conjunto total de 37.118 APIs da versão 2.1. Duas leituras: o salto de 13.501 para 32.638 APIs entre a 1.6 e a 2.0 é o que a documentação chama de "mais que dobrou", e o .NET Core 2.0 e o .NET Standard 2.0 foram anunciados no mesmo dia (14/08/2017) [@dotnet-core-2-0-2017; @dotnet-standard-2-0-2017]; e a versão 2.1, que chegou ao .NET Core 3.0, nunca foi suportada pelo .NET Framework [@msl-net-standard]. A documentação atual recomenda mirar o .NET Standard 2.0, e não o 2.1, quando o objetivo for alcançar o .NET Framework, e avisa que, a partir do .NET 9, um aviso de compilação é emitido para projetos que mirem o .NET Standard 1.x [@msl-net-standard]. O pacote NETStandard.Library 1.6.0 foi publicado no NuGet em 27/06/2016 e o 2.0.0 em 11/08/2017 [@nuget-netstandard-library]; o livro não data as demais versões do .NET Standard.
 
 O modo de usar é por **moniker**: bibliotecas que miram o .NET Standard usam `netstandard2.0`, por exemplo, no arquivo de projeto [@msl-net-standard]. O capítulo 9 mostrou o mesmo mecanismo com as plataformas extintas.
 

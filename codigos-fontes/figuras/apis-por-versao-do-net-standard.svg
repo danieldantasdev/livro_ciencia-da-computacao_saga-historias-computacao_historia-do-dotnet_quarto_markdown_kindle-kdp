@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 628" width="1000" height="628">
+<defs>
+<style>
+@font-face{font-family:"Inter";src:url(data:font/ttf;base64,@@FONTE_SANS@@);font-weight:100 900}
+text{font-family:"Inter",sans-serif}
+</style>
+</defs>
+<title>APIs por versão do .NET Standard</title>
+<desc>Gráfico de barras horizontais, com o eixo começando em zero, do número de APIs de cada versão do .NET Standard, num total de 37.118 APIs na versão 2.1: versão 1.0, 7.949; versão 1.3, 13.122; versão 1.6, 13.501; versão 2.0, 32.638; versão 2.1, 37.118.</desc>
+<rect width="1000" height="628" fill="#FFFFFF"/>
+<text x="30" y="51" text-anchor="start" font-size="34" font-weight="700" fill="#5B3BB0">Versão</text>
+<text x="170.0" y="557" text-anchor="middle" font-size="34" font-weight="400" fill="#1F1535">0</text>
+<line x1="342.4" y1="76" x2="342.4" y2="510" stroke="#B794F6" stroke-width="2"/>
+<text x="342.4230831402554" y="557" text-anchor="middle" font-size="34" font-weight="400" fill="#1F1535">10.000</text>
+<line x1="514.8" y1="76" x2="514.8" y2="510" stroke="#B794F6" stroke-width="2"/>
+<text x="514.8461662805108" y="557" text-anchor="middle" font-size="34" font-weight="400" fill="#1F1535">20.000</text>
+<line x1="687.3" y1="76" x2="687.3" y2="510" stroke="#B794F6" stroke-width="2"/>
+<text x="687.2692494207662" y="557" text-anchor="middle" font-size="34" font-weight="400" fill="#1F1535">30.000</text>
+<line x1="170" y1="76" x2="170" y2="510" stroke="#5B3BB0" stroke-width="4"/>
+<text x="30" y="139" text-anchor="start" font-size="34" font-weight="700" fill="#1F1535">1.0</text>
+<rect x="170" y="102" width="137.1" height="52" rx="10" fill="#5B3BB0"/>
+<rect x="315.1" y="104" width="135" height="48" fill="#FFFFFF"/>
+<text x="323.059108788189" y="139" text-anchor="start" font-size="34" font-weight="700" fill="#5B3BB0">7.949</text>
+<text x="30" y="223" text-anchor="start" font-size="34" font-weight="700" fill="#1F1535">1.3</text>
+<rect x="170" y="186" width="226.3" height="52" rx="10" fill="#5B3BB0"/>
+<rect x="404.3" y="188" width="156" height="48" fill="#FFFFFF"/>
+<text x="412.2535696966431" y="223" text-anchor="start" font-size="34" font-weight="700" fill="#5B3BB0">13.122</text>
+<text x="30" y="307" text-anchor="start" font-size="34" font-weight="700" fill="#1F1535">1.6</text>
+<rect x="170" y="270" width="232.8" height="52" rx="10" fill="#5B3BB0"/>
+<rect x="410.8" y="272" width="156" height="48" fill="#FFFFFF"/>
+<text x="418.78840454765884" y="307" text-anchor="start" font-size="34" font-weight="700" fill="#5B3BB0">13.501</text>
+<text x="30" y="391" text-anchor="start" font-size="34" font-weight="700" fill="#1F1535">2.0</text>
+<rect x="170" y="354" width="562.8" height="52" rx="10" fill="#5B3BB0"/>
+<rect x="740.8" y="356" width="156" height="48" fill="#FFFFFF"/>
+<text x="748.7544587531656" y="391" text-anchor="start" font-size="34" font-weight="700" fill="#5B3BB0">32.638</text>
+<text x="30" y="475" text-anchor="start" font-size="34" font-weight="700" fill="#1F1535">2.1</text>
+<rect x="170" y="438" width="640.0" height="52" rx="10" fill="#5B3BB0"/>
+<rect x="818.0" y="440" width="156" height="48" fill="#FFFFFF"/>
+<text x="826.0" y="475" text-anchor="start" font-size="34" font-weight="700" fill="#5B3BB0">37.118</text>
+<text x="170" y="609" text-anchor="start" font-size="34" font-weight="400" fill="#1F1535">número de APIs</text>
+</svg>

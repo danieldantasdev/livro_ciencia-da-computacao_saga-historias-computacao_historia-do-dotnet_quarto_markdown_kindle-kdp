@@ -8,6 +8,7 @@ Cada versão corresponde a uma milestone `vX.Y.Z · Tema` e a uma release no Git
 
 ### Adicionado
 
+- Livro: o capítulo 12 ganha um gráfico de barras com o número de APIs de cada versão do .NET Standard, com descrição em texto para leitores de tela; a tabela do capítulo passa a mostrar só quem implementa cada versão.
 - Livro: o capítulo 5 ganha um diagrama das camadas do .NET Framework, com descrição em texto para leitores de tela.
 - Livro: o capítulo 11 ganha um diagrama que põe o .NET Core 3.1 ao lado do .NET Framework 4.8, com descrição em texto para leitores de tela.
 - Livro: o capítulo 12 ganha uma linha do tempo do .NET Standard ao .NET 5, com descrição em texto para leitores de tela.

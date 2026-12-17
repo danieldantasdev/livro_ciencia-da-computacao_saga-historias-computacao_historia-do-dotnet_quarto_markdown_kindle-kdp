@@ -19,8 +19,9 @@ O livro não tinha nenhuma imagem no miolo. O autor quer diagramas e fluxos que 
 - Diagramas e fluxos geométricos, sem personagem (a opção 1).
 - Fundo branco; roxo `#5B3BB0` nos traços, nas datas e nos rótulos de destaque, e `#B794F6` como apoio opcional, só para formas e nunca para texto (não passa em escala de cinza sobre o branco); texto em `#1F1535`; fonte Inter (licença OFL 1.1, a mesma da capa), em 34 px sobre uma figura de 1000 px de largura.
 - Legível em escala de cinza: nada depende só da cor; o destaque usa tamanho, preenchimento e negrito.
-- Cada figura é um SVG em `codigos-fontes/figuras/`, que é a fonte (a fonte Inter só entra na exportação, então o arquivo isolado não deve ser entregue), com o PNG gerado por `gerar-figura.sh` (o dobro da largura, fundo branco). O EPUB usa o PNG, porque o SVG isolado não leva a fonte e cairia numa fonte genérica; o teste no Kindle Previewer confirma a escolha. Cada PNG tem de 80 KB a 370 KB, e os sete somam cerca de 1,5 MB no EPUB.
+- Cada figura é um SVG em `codigos-fontes/figuras/`, que é a fonte (a fonte Inter só entra na exportação, então o arquivo isolado não deve ser entregue), com o PNG gerado por `gerar-figura.sh` (o dobro da largura, fundo branco). O EPUB usa o PNG, porque o SVG isolado não leva a fonte e cairia numa fonte genérica; o teste no Kindle Previewer confirma a escolha. O tamanho dos PNGs pesa no EPUB, e a tarefa de conferência final mede o total.
 - No EPUB, a figura e a legenda saem centralizadas por uma regra de `codigos-fontes/templates/epub.css`, que vale para todas as figuras e não muda as tabelas; no PDF o LaTeX já as centraliza.
+- Gráficos de dados seguem o mesmo estilo e só têm a forma de barras (horizontais ou agrupadas): o eixo começa em zero, o valor vem escrito em cada barra, e duas séries se distinguem por barra preenchida e barra só com contorno, nunca só pela cor. Não há gráfico de pizza nem de dispersão. A legenda diz de onde vêm os números.
 - Cada figura tem legenda com a fonte, texto alternativo em português (`fig-alt`) e referência `@fig-...` no texto, e só redesenha o que o capítulo já afirma.
 
 ## Consequências
