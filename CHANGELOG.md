@@ -8,6 +8,7 @@ Cada versão corresponde a uma milestone `vX.Y.Z · Tema` e a uma release no Git
 
 ### Adicionado
 
+- Livro: o capítulo 5 ganha um diagrama das camadas do .NET Framework, com descrição em texto para leitores de tela.
 - Livro: o capítulo 4 ganha dois diagramas, o ciclo do código-fonte à execução e as gerações do coletor de lixo, com descrição em texto para leitores de tela.
 - Livro: o capítulo 3 ganha o primeiro diagrama, uma linha do tempo de 2000 a 2002 com os marcos da cronologia pública, com descrição em texto para leitores de tela.
 - Livro: o prefácio traz o motivo de o autor ter escrito o livro, uma seção de agradecimentos vem logo depois dele e a seção "Sobre o autor" vem em seguida, antes da Parte I.
