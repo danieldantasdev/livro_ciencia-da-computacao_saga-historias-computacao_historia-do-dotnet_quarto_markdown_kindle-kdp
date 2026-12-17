@@ -17,6 +17,7 @@ book:
   chapters:
     - index.qmd
     - agradecimentos.qmd
+    - sobre-o-autor.qmd
     - part: "Parte I · Antes do .NET"
       chapters:
         - capitulos/01-introducao.qmd
@@ -51,7 +52,6 @@ book:
     - apendices/b-recursos-por-versao.qmd
     - apendices/c-glossario.qmd
     - apendices/d-fontes.qmd
-    - sobre-o-autor.qmd
 
 bibliography: referencias.bib
 

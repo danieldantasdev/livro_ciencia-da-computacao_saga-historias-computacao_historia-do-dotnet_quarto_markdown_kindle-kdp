@@ -8,7 +8,7 @@ Cada versão corresponde a uma milestone `vX.Y.Z · Tema` e a uma release no Git
 
 ### Adicionado
 
-- Livro: o prefácio traz o motivo de o autor ter escrito o livro, uma seção de agradecimentos vem logo depois dele e a seção "Sobre o autor" fecha o livro.
+- Livro: o prefácio traz o motivo de o autor ter escrito o livro, uma seção de agradecimentos vem logo depois dele e a seção "Sobre o autor" vem em seguida, antes da Parte I.
 - Capa do e-book: fundo roxo escuro, título com serifa e uma linha do tempo como forma do volume 2, em JPEG de 1600 x 2560 px. O EPUB passa a levar a capa. A identidade vale para a saga inteira, e o volume 1 poderá reaproveitá-la.
 
 ### Alterado
