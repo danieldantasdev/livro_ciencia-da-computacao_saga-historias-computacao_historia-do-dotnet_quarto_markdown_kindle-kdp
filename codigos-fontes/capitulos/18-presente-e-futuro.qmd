@@ -26,7 +26,7 @@ Previsão sem fonte fica de fora. Quem escreve sobre tecnologia erra mais ao pre
 
 **O que o .NET 11 traz.** Segundo o anúncio, os destaques são [@dotnet-11-2026]:
 
-- C# 15, com tipos de união (*union types*) e hierarquias fechadas, versão padrão da linguagem para `net11.0`; a segurança de memória do C# 15 segue em prévia (a linguagem é tema do volume 1);
+- C# 15, com tipos de união (*union types*) e hierarquias fechadas, versão padrão da linguagem para `net11.0`; a segurança de memória do C# 15 segue em prévia (a linguagem é tema do volume 1, ainda por publicar);
 - no SDK, o executor da `dotnet` CLI em Native AOT, ligado por padrão, e um servidor do MSBuild "quente";
 - o *runtime async*, ainda em prévia;
 - no ASP.NET Core, validação assíncrona e OpenAPI 3.2 por padrão; componentes de IA para o Blazor, ainda experimentais;
@@ -94,7 +94,7 @@ Este livro tentou não repetir o que está nas fontes, e sim organizá-las. Para
 - **Estado atual:** a política de suporte (`dotnet.microsoft.com`), o índice de versões e o roteiro no repositório `dotnet/core` [@ms-politica-dotnet; @dotnet-core-indice-versoes; @dotnet-roadmap], e as postagens de lançamento do Blog do .NET [@dotnet-11-2026].
 - **Documentação:** o Microsoft Learn, com as páginas de novidades de cada versão [@msl-novidades-dotnet-11-runtime].
 - **Governança e comunidade:** as páginas da .NET Foundation e o repositório `dotnet/runtime`, com o guia de contribuição (capítulo 16).
-- **A linguagem:** o volume 1 desta saga trata do C#, do compilador e do processo de design da linguagem, que ficaram fora deste livro.
+- **A linguagem:** o volume 1 desta saga, ainda por publicar, é o lugar previsto para o C#, o compilador e o processo de design da linguagem, que ficaram fora deste livro.
 - **Consulta rápida:** os apêndices deste livro (linha do tempo, recursos por versão, glossário e fontes).
 
 ## Exemplos

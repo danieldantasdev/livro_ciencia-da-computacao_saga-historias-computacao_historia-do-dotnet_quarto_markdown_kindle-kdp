@@ -190,7 +190,7 @@ Reunir os termos do livro, com a grafia adotada. Os termos estão em ordem alfab
 :   O processo do `dotnet/runtime` em que uma proposta de API passa pelo rótulo `api-suggestion` e pela revisão do grupo de design antes de qualquer solicitação de mudança. Grafia: revisão de API, com os rótulos em código.
 
 **Roslyn**
-:   A plataforma de compiladores de código aberto para C# e Visual Basic, que expõe o compilador por meio de APIs. Neste volume aparece como marco da abertura do .NET; o compilador é tema do volume 1. Grafia: Roslyn.
+:   A plataforma de compiladores de código aberto para C# e Visual Basic, que expõe o compilador por meio de APIs. Neste volume aparece como marco da abertura do .NET; o compilador é tema do volume 1, ainda por publicar. Grafia: Roslyn.
 
 **Runtime**
 :   *Runtime* (ambiente de execução): o componente que executa o código da aplicação. No livro, "ambiente de execução" na primeira ocorrência e "runtime" depois, por ser o termo corrente; a implementação do .NET é o CLR. Grafia: runtime, sem itálico depois da primeira ocorrência.
