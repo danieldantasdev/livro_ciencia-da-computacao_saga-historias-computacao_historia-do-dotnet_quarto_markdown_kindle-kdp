@@ -5,7 +5,7 @@ Diagramas do miolo, no estilo do [ADR002](../../documentacoes/registros-de-decis
 ## Arquivos
 
 - `nome.svg`: a fonte da figura, com a marca `@@FONTE_SANS@@` no lugar da fonte (ela só entra na exportação); aberto sozinho, cai numa fonte genérica, então só o PNG vai para o livro
-- `nome.png`: o resultado, o dobro da largura do SVG, com fundo branco; é o que os capítulos usam
+- `nome.png`: o resultado, na mesma largura do SVG (1x) e com fundo branco; é o que os capítulos usam
 - `gerar-figura.sh`: gera o PNG de um SVG
 
 ## Gerar uma figura

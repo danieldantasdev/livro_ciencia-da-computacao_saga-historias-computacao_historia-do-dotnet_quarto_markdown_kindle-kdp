@@ -1,5 +1,5 @@
 #!/bin/sh
-# Gera o PNG (o dobro da largura do SVG, fundo branco) de uma figura do livro a partir do SVG de mesmo nome.
+# Gera o PNG (a mesma largura do SVG, fundo branco) de uma figura do livro a partir do SVG de mesmo nome.
 # Uso: sh gerar-figura.sh linha-do-tempo-2000-2002
 # Exige macOS (qlmanage e sips). A primeira linha do SVG traz o tamanho em viewBox/width/height; a fonte Inter
 # entra no lugar de @@FONTE_SANS@@ só durante a exportação, e o arquivo da pasta não muda.
@@ -52,8 +52,8 @@ dx=$(( (lado - largura) / 2 )); dy=$(( (lado - altura) / 2 ))
   printf '</svg>\n'
 } > "$tmp/quadrado.svg"
 
-qlmanage -t -s $(( lado * 2 )) -o "$tmp" "$tmp/quadrado.svg" >/dev/null 2>&1
+qlmanage -t -s "$lado" -o "$tmp" "$tmp/quadrado.svg" >/dev/null 2>&1
 [ -f "$tmp/quadrado.svg.png" ] || { echo "o Quick Look não gerou a imagem" >&2; exit 1; }
-sips -c $(( altura * 2 )) $(( largura * 2 )) "$tmp/quadrado.svg.png" --out "$tmp/final.png" >/dev/null
+sips -c "$altura" "$largura" "$tmp/quadrado.svg.png" --out "$tmp/final.png" >/dev/null
 mv "$tmp/final.png" "$dir/$nome.png"
 echo "figura gerada em $dir/$nome.png"
