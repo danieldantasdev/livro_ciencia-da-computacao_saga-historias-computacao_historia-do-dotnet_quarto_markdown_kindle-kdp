@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1062" width="1000" height="1062">
+<defs>
+<style>
+@font-face{font-family:"Inter";src:url(data:font/ttf;base64,@@FONTE_SANS@@);font-weight:100 900}
+text{font-family:"Inter",sans-serif}
+</style>
+</defs>
+<title>Do .NET Standard ao .NET 5</title>
+<desc>Linha do tempo com cinco marcos, em ordem e sem escala: 26/09/2016, apresentação do .NET Standard; 14/08/2017, anúncio do .NET Standard 2.0 e do .NET Core 2.0; 06/05/2019, publicação de “O .NET Core é o futuro do .NET” e anúncio do .NET 5; 16/09/2020, publicação de “O futuro do .NET Standard”, segundo a qual o .NET 5 substitui o .NET Standard; 10/11/2020, lançamento do .NET 5.0, em destaque.</desc>
+<rect width="1000" height="1062" fill="#FFFFFF"/>
+<line x1="360" y1="60" x2="360" y2="1012" stroke="#5B3BB0" stroke-width="6"/>
+<rect x="352" y="396" width="16" height="52" fill="#FFFFFF"/>
+<line x1="360" y1="396" x2="360" y2="448" stroke="#5B3BB0" stroke-width="6" stroke-dasharray="10 12"/>
+<rect x="290" y="30" width="140" height="60" rx="30" fill="#5B3BB0"/>
+<text x="360" y="72" text-anchor="middle" font-size="34" font-weight="700" fill="#FFFFFF">2016</text>
+<circle cx="360" cy="138" r="16" fill="#FFFFFF" stroke="#5B3BB0" stroke-width="6"/>
+<text x="320" y="149" text-anchor="end" font-size="34" font-weight="700" fill="#5B3BB0">26/09/2016</text>
+<text x="406" y="149" text-anchor="start" font-size="34" font-weight="400" fill="#1F1535">Apresentação do</text>
+<text x="406" y="193" text-anchor="start" font-size="34" font-weight="400" fill="#1F1535">.NET Standard</text>
+<rect x="290" y="236" width="140" height="60" rx="30" fill="#5B3BB0"/>
+<text x="360" y="278" text-anchor="middle" font-size="34" font-weight="700" fill="#FFFFFF">2017</text>
+<circle cx="360" cy="344" r="16" fill="#FFFFFF" stroke="#5B3BB0" stroke-width="6"/>
+<text x="320" y="355" text-anchor="end" font-size="34" font-weight="700" fill="#5B3BB0">14/08/2017</text>
+<text x="406" y="355" text-anchor="start" font-size="34" font-weight="400" fill="#1F1535">Anúncio do .NET Standard</text>
+<text x="406" y="399" text-anchor="start" font-size="34" font-weight="400" fill="#1F1535">2.0 e do .NET Core 2.0</text>
+<rect x="290" y="442" width="140" height="60" rx="30" fill="#5B3BB0"/>
+<text x="360" y="484" text-anchor="middle" font-size="34" font-weight="700" fill="#FFFFFF">2019</text>
+<circle cx="360" cy="550" r="16" fill="#FFFFFF" stroke="#5B3BB0" stroke-width="6"/>
+<text x="320" y="561" text-anchor="end" font-size="34" font-weight="700" fill="#5B3BB0">06/05/2019</text>
+<text x="406" y="561" text-anchor="start" font-size="34" font-weight="400" fill="#1F1535">“O .NET Core é o futuro</text>
+<text x="406" y="605" text-anchor="start" font-size="34" font-weight="400" fill="#1F1535">do .NET” e anúncio do</text>
+<text x="406" y="649" text-anchor="start" font-size="34" font-weight="400" fill="#1F1535">.NET 5</text>
+<rect x="290" y="692" width="140" height="60" rx="30" fill="#5B3BB0"/>
+<text x="360" y="734" text-anchor="middle" font-size="34" font-weight="700" fill="#FFFFFF">2020</text>
+<circle cx="360" cy="800" r="16" fill="#FFFFFF" stroke="#5B3BB0" stroke-width="6"/>
+<text x="320" y="811" text-anchor="end" font-size="34" font-weight="700" fill="#5B3BB0">16/09/2020</text>
+<text x="406" y="811" text-anchor="start" font-size="34" font-weight="400" fill="#1F1535">Publicação de “O futuro</text>
+<text x="406" y="855" text-anchor="start" font-size="34" font-weight="400" fill="#1F1535">do .NET Standard”: o</text>
+<text x="406" y="899" text-anchor="start" font-size="34" font-weight="400" fill="#1F1535">.NET 5 substitui o</text>
+<text x="406" y="943" text-anchor="start" font-size="34" font-weight="400" fill="#1F1535">.NET Standard</text>
+<circle cx="360" cy="1012" r="30" fill="#FFFFFF" stroke="#5B3BB0" stroke-width="6"/><circle cx="360" cy="1012" r="17" fill="#5B3BB0"/>
+<text x="320" y="1023" text-anchor="end" font-size="34" font-weight="700" fill="#5B3BB0">10/11/2020</text>
+<text x="406" y="1023" text-anchor="start" font-size="34" font-weight="700" fill="#1F1535">Lançamento do .NET 5.0</text>
+</svg>

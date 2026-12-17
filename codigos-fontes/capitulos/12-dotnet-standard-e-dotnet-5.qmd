@@ -72,6 +72,10 @@ O primeiro passo concreto foi a consolidação de repositórios, "incluindo um g
 
 Sobre o .NET Framework, o mesmo anúncio repete o recado: segue como produto suportado e acompanha cada nova versão do Windows; para quem usa Windows Forms e WPF, há suporte no .NET 5; para desenvolvedores de servidor, é preciso adotar o ASP.NET Core; e para os de Web Forms, o Blazor seria o caminho mais parecido [@dotnet-5-0-2020].
 
+Para fixar a ordem dos fatos, a @fig-standard-ao-net5 reúne cinco marcos deste capítulo: a apresentação do .NET Standard, a versão 2.0, o anúncio do .NET 5, o texto que declara o .NET 5 substituto do .NET Standard e o lançamento. O trecho tracejado marca o intervalo entre agosto de 2017 e maio de 2019.
+
+![Do .NET Standard ao .NET 5, sem escala entre os marcos. Fonte: elaborada a partir dos anúncios do Blog do .NET [@dotnet-standard-intro-2016; @dotnet-standard-2-0-2017; @dotnet-core-2-0-2017; @dotnet-core-futuro-2019; @dotnet-5-intro-2019; @dotnet-standard-futuro-2020; @dotnet-5-0-2020].](../figuras/standard-ao-net5.png){#fig-standard-ao-net5 width=70% fig-alt="Linha do tempo vertical com cinco marcos, em ordem, agrupados sob os anos 2016, 2017, 2019 e 2020, com um trecho tracejado entre 2017 e 2019: 26/09/2016, apresentação do .NET Standard; 14/08/2017, anúncio do .NET Standard 2.0 e do .NET Core 2.0; 06/05/2019, publicação de “O .NET Core é o futuro do .NET” e anúncio do .NET 5; 16/09/2020, publicação de “O futuro do .NET Standard”, segundo a qual o .NET 5 substitui o .NET Standard; 10/11/2020, lançamento do .NET 5.0, em destaque."}
+
 ### Escolher o alvo hoje
 
 A orientação atual da documentação, para código novo, cabe numa regra curta [@msl-net-standard; @dotnet-standard-futuro-2020]:
