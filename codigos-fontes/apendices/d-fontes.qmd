@@ -2,7 +2,7 @@
 
 ## Objetivos
 
-Reunir as famílias de fontes em que o livro se apoia, só com o que foi lido e conferido. A lista completa e formatada, com título, endereço e data de acesso de cada fonte, está na seção "Referências" no fim do livro; este apêndice explica de onde vêm as fontes e como conferi-las.
+Reunir as famílias de fontes em que o livro se apoia, só com o que foi lido e conferido. A lista completa e formatada, com título, endereço e data de acesso de cada fonte, está na seção "Referências" antes dos apêndices; este apêndice explica de onde vêm as fontes e como conferi-las.
 
 ## Conteúdo
 
