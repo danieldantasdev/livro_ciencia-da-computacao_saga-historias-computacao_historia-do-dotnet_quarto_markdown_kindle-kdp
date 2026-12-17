@@ -8,7 +8,8 @@ Rascunho dos dados que vão ao painel da KDP (tarefa #28). As regras abaixo fora
 - **Palavras-chave:** até sete, de duas a três palavras cada, segundo a recomendação da KDP ([palavras-chave](https://kdp.amazon.com/en_US/help/topic/G201298500)); não repetir o título, o autor nem o nome de categoria. Podem ser trocadas depois.
 - **Categorias:** até três, conforme o conteúdo e o público; podem ser trocadas depois ([categorias](https://kdp.amazon.com/en_US/help/topic/G200652170), [metadados](https://kdp.amazon.com/en_US/help/topic/G201097560)).
 - **Capa:** JPEG ou TIFF, 1600 x 2560 px, RGB, menos de 50 MB ([critérios da capa](https://kdp.amazon.com/en_US/help/topic/G200645690)).
-- **Royalties:** 35% ou 70% do preço sem impostos; no 70%, desconta-se o custo de entrega (em média US$ 0,06 por unidade, mas varia com o tamanho do arquivo; o EPUB atual tem cerca de 0,65 MB). Nas vendas a clientes do Brasil, do Japão, do México e da Índia, o 70% exige que o livro esteja no KDP Select ([royalties](https://kdp.amazon.com/en_US/help/topic/G200644210), [preços](https://kdp.amazon.com/en_US/help/topic/G200634560)).
+- **Royalties:** 35% ou 70% do preço sem impostos; no 70%, desconta-se o custo de entrega (em média US$ 0,06 por unidade, mas varia com o tamanho do arquivo; o EPUB atual tem cerca de 0,68 MB). Nas vendas a clientes do Brasil, do Japão, do México e da Índia, o 70% exige que o livro esteja no KDP Select ([royalties](https://kdp.amazon.com/en_US/help/topic/G200644210), [preços](https://kdp.amazon.com/en_US/help/topic/G200634560)).
+- **KDP Select:** o livro fica exclusivo na Amazon por períodos de 90 dias; a inscrição renova a cada 90 dias, a menos que se desmarque antes da renovação, e o cancelamento direto vale nos três primeiros dias do período (depois, falar com a KDP); a inscrição inclui o livro no Kindle Unlimited ([KDP Select](https://kdp.amazon.com/en_US/help/topic/G200798990), [inscrição](https://kdp.amazon.com/en_US/help/topic/GD9PMU58BV24QFZ7), [cancelamento](https://kdp.amazon.com/en_US/help/topic/GBJCKVEPSBYVRQBC)).
 - **Preço na Amazon.com.br (reais; [preços](https://kdp.amazon.com/en_US/help/topic/G200634560)):** com 35%, de R$ 1,99 a R$ 400,00 para arquivos de menos de 3 MB e de R$ 3,99 para arquivos de 3 a 10 MB; com 70%, de R$ 5,99 a R$ 31,99.
 - **Conteúdo gerado por IA:** a KDP exige informar texto, imagens (incluindo a capa) e traduções "gerados por IA", isto é, criados por uma ferramenta de IA, mesmo com edição substancial depois. Texto que a pessoa criou e só melhorou com IA é "assistido por IA" e não precisa ser informado ([diretrizes de conteúdo](https://kdp.amazon.com/en_US/help/topic/G200672390)).
 
@@ -25,7 +26,7 @@ Rascunho dos dados que vão ao painel da KDP (tarefa #28). As regras abaixo fora
 | Capa | `codigos-fontes/capa/volume-2/capa.jpg` |
 | Arquivo | EPUB gerado por `quarto render --to epub` |
 
-Título e subtítulo são os da capa ("A História do .NET" e "da Origem ao Presente"), porque a KDP exige que a capa e os metadados coincidam; juntos têm 40 caracteres. O título do `_quarto.yml` ("A História do .NET: da Origem ao Presente") e o subtítulo longo dele ("Origens, versões, decisões de design, ecossistema e pessoas") ficam só no livro; o subtítulo longo pode entrar na descrição.
+Título e subtítulo são os da capa ("A História do .NET" e "da Origem ao Presente"), porque a KDP exige que a capa e os metadados coincidam; juntos têm 39 caracteres. O título do `_quarto.yml` ("A História do .NET: da Origem ao Presente") e o subtítulo longo dele ("Origens, versões, decisões de design, ecossistema e pessoas") ficam só no livro; o subtítulo longo pode entrar na descrição.
 
 ## Descrição da página
 
@@ -39,7 +40,7 @@ Título e subtítulo são os da capa ("A História do .NET" e "da Origem ao Pres
 > - Cada capítulo traz objetivos, resumo e exercícios com gabarito, e o código de exemplo foi executado.
 > - São 18 capítulos e 4 apêndices: linha do tempo, recursos por versão, glossário e fontes.
 >
-> É o volume 2 da saga *Histórias da Computação*; o volume 1 conta a história do C#. O livro conta a história da plataforma; não ensina a programar.
+> É o volume 2 da saga *Histórias da Computação*; o volume 1, sobre a história do C#, está previsto e ainda não foi publicado. O livro conta a história da plataforma; não ensina a programar.
 
 ## Palavras-chave (candidatas)
 
@@ -50,20 +51,20 @@ De duas a três palavras cada, sem repetir o título, o subtítulo nem o autor (
 3. compilação JIT
 4. código aberto Microsoft
 5. Mono Xamarin Unity
-6. suporte de longo prazo
-7. linguagens de programação
+6. ciclo de suporte
+7. plataforma de desenvolvimento
 
 Conferir no painel como a KDP conta as palavras.
 
-## Categorias (candidatas)
+## Categorias (decididas, nomes a confirmar no painel)
 
-Até três, escolhidas no painel da Kindle Store do Brasil ([categorias](https://kdp.amazon.com/en_US/help/topic/G200652170)). Caminhos prováveis, a confirmar lá: computação e informática, programação e desenvolvimento de software, história da tecnologia. Os nomes exatos só aparecem no painel.
+Até três, escolhidas no painel da Kindle Store do Brasil ([categorias](https://kdp.amazon.com/en_US/help/topic/G200652170)): programação, desenvolvimento de software e história da computação. Os nomes exatos só aparecem no painel.
 
 ## Direitos, citações e imagens (conferido em 16/12/2026)
 
 | Item | Resultado |
 | --- | --- |
-| Texto | Do autor; a `LICENSE` do repositório reserva todos os direitos a Daniel Dantas |
+| Texto | Criado com uma ferramenta de IA sob a direção do autor, e declarado como gerado por IA; a `LICENSE` do repositório reserva todos os direitos a Daniel Dantas |
 | Figuras e imagens no miolo | Nenhuma: não há arquivo de imagem em `codigos-fontes/figuras/` nem referência a imagem nos capítulos, nos apêndices e no prefácio |
 | Capa | Criada a partir de um modelo próprio em SVG, sem fotografia, ilustração nem logotipo de terceiros; não usa o logotipo do .NET |
 | Fontes da capa | Source Serif 4 e Inter, licença SIL OFL 1.1, que permite o uso comercial; os arquivos de licença estão em `codigos-fontes/capa/fontes/` |
@@ -74,15 +75,41 @@ Até três, escolhidas no painel da Kindle Store do Brasil ([categorias](https:/
 
 Ficou sem conferir: o código de exemplo contra licenças de terceiros trecho a trecho, e a leitura das 317 citações uma a uma contra as fontes; a leitura final do livro (#85) cobre as duas.
 
+## Página do autor
+
+**Biografia**
+
+Daniel Dantas é analista e desenvolvedor de sistemas, com mais de dez anos de experiência em desenvolvimento de software e foco em back-end com C#, .NET e ASP.NET Core. Atua no Departamento Nacional do Senac (Senac DN). Ao longo da carreira, trabalhou com APIs em ASP.NET Core, interfaces em Angular e TypeScript, bancos de dados relacionais e não relacionais (SQL Server, MySQL e MongoDB), contêineres com Docker e serviços em nuvem (AWS e Azure), em equipes que usavam Scrum e também processos tradicionais.
+
+É graduado em Análise e Desenvolvimento de Sistemas pelo Senac RJ e mestrando em Sistemas e Computação no Instituto Militar de Engenharia (IME), na linha de Engenharia de Software. Tem pós-graduações lato sensu pela XP Educação, em Inteligência Artificial Aplicada e em Arquitetura de Software e Soluções, e pela Anhanguera, em Engenharia de Software, em Docência em Sistemas de Informação e em Matemática Orientada à Computação Aplicada.
+
+Escreve artigos técnicos no Medium sobre desenvolvimento de software, arquitetura e boas práticas. É apaixonado pela família da linguagem C, do C e do C++ ao C#, e estuda estruturas de dados em livros acadêmicos, aplicando os conceitos em C. É o autor da saga *Histórias da Computação*, que conta de onde vêm as linguagens e as plataformas de que a gente depende todo dia. Este livro é o volume 2, sobre o .NET; o volume 1, sobre o C#, está previsto para a saga.
+
+**Por que escrevi este livro**
+
+Escrevi este livro porque amo o .NET e todo o universo que vem do C, do C++ e do C#. Desde que comecei a programar, fiquei fascinado por essa família de linguagens: o C pela clareza com que mostra como o computador funciona, o C++ pelo que acrescentou e o C# pela plataforma que ele ajudou a criar.
+
+Usando o .NET todos os dias, percebi que a maioria das pessoas que programa nele sabe usar a plataforma, mas raramente sabe por que ela é como é: por que existe um ambiente de execução, por que há tantas versões e nomes, por que o código se abriu em 2014. Quis entender isso e contar essa história com fontes, citando as fontes, para que o leitor saiba o que está documentado, o que é lacuna e o que é interpretação.
+
+Também escrevo porque acredito em compartilhar o que aprendo. Já escrevo artigos técnicos, estudo em um mestrado de Engenharia de Software e fiz uma pós em Docência, e este livro junta essas três coisas: pesquisa, ensino e a paixão pela plataforma. Ele é o volume 2 da saga *Histórias da Computação*; o volume 1, sobre o C#, será publicado depois.
+
+**Links:** GitHub (https://github.com/danieldantasdev), Medium (https://danieldantasdev.medium.com) e LinkedIn (https://www.linkedin.com/in/danieldantasdev/), a escolher no painel. Quando o volume 1 for publicado, trocar "previsto" por "disponível" e pôr o link.
+
+**Origem dos fatos:** o currículo de abril de 2025 e o LinkedIn, passados pelo Daniel em 16/12/2026; "mais de dez anos", a Engenharia de Software concluída e o Senac DN foram ditos por ele. **Redação do assistente, aprovada em 16/12/2026:** "Desde que comecei a programar, fiquei fascinado", "o C pela clareza com que mostra como o computador funciona", "o C++ pelo que acrescentou" e "Usando o .NET todos os dias, percebi". **A conferir:** o limite de caracteres da biografia no painel; se passar, cortar a lista de pós-graduações.
+
 ## Decisões do Daniel
 
 | Decisão | Situação |
 | --- | --- |
-| Participação no KDP Select | **Decidido (16/12/2026): sim.** É a condição para o 70% nas vendas no Brasil; custa 90 dias de exclusividade do e-book na Amazon |
+| Participação no KDP Select | **Decidido (16/12/2026): sim.** É a condição para o 70% nas vendas no Brasil; custa 90 dias de exclusividade do e-book na Amazon, renovada a cada 90 dias, e o livro entra no Kindle Unlimited |
 | Royalties | **Decidido (16/12/2026): 70%**, com o livro no KDP Select |
-| Preço | Dentro da faixa de R$ 5,99 a R$ 31,99; valor a definir |
+| Preço | **Decidido (16/12/2026): R$ 24,90** na Amazon.com.br, dentro da faixa do 70% (R$ 5,99 a R$ 31,99) |
 | Declaração de IA | **Decidido (16/12/2026): declarar** texto e capa como gerados por IA, porque as duas foram criadas com uma ferramenta de IA |
 | ISBN | Sem ISBN no e-book; a KDP atribui o ASIN. O ISBN só entra se houver impresso |
-| Pré-venda e data de lançamento | Sem pré-venda; data a definir |
-| Texto da página do autor | A escrever pelo Daniel |
-| Plano de lançamento | Rascunhado em [plano-de-lancamento.md](plano-de-lancamento.md); divulgação e promoções a decidir |
+| Título e subtítulo | **Decidido (16/12/2026):** "A História do .NET" e "da Origem ao Presente" |
+| Volume 1 | **Decidido (16/12/2026):** será publicado depois; hoje "previsto e ainda não publicado" (a troca de frases está no PR do texto) |
+| Canais de divulgação | **Decidido (16/12/2026):** LinkedIn, Medium e GitHub; anúncio pago só como teste opcional |
+| Texto da página do autor | **Decidido (16/12/2026):** texto abaixo, aprovado pelo Daniel |
+| Categorias | **Decidido (16/12/2026):** três caminhos (programação, desenvolvimento de software e história da computação); os nomes exatos, a confirmar no painel |
+| Pré-venda e lançamento | **Decidido (16/12/2026):** sem pré-venda; a data depende do fim da leitura final (#85) e do prazo de revisão da KDP |
+| Plano de lançamento | Rascunhado em [plano-de-lancamento.md](plano-de-lancamento.md); canais e anúncio decididos; promoções depois do lançamento |
