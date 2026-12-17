@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 544" width="1000" height="544">
+<defs>
+<style>
+@font-face{font-family:"Inter";src:url(data:font/ttf;base64,@@FONTE_SANS@@);font-weight:100 900}
+text{font-family:"Inter",sans-serif}
+</style>
+</defs>
+<title>Linguagens que os usuários dizem querer continuar a usar, em 2026</title>
+<desc>Gráfico de barras horizontais, com o eixo começando em zero, da parcela de usuários que dizem querer continuar a usar a linguagem na pesquisa do Stack Overflow de 2026: Rust, 67,4%; C#, 50,0%; Go, 49,5%; Java, 38,5%.</desc>
+<rect width="1000" height="544" fill="#FFFFFF"/>
+<text x="200.0" y="473" text-anchor="middle" font-size="34" font-weight="400" fill="#1F1535">0%</text>
+<line x1="337.5" y1="76" x2="337.5" y2="426" stroke="#B794F6" stroke-width="2"/>
+<text x="337.5" y="473" text-anchor="middle" font-size="34" font-weight="400" fill="#1F1535">20%</text>
+<line x1="475.0" y1="76" x2="475.0" y2="426" stroke="#B794F6" stroke-width="2"/>
+<text x="475.0" y="473" text-anchor="middle" font-size="34" font-weight="400" fill="#1F1535">40%</text>
+<line x1="612.5" y1="76" x2="612.5" y2="426" stroke="#B794F6" stroke-width="2"/>
+<text x="612.5" y="473" text-anchor="middle" font-size="34" font-weight="400" fill="#1F1535">60%</text>
+<line x1="750.0" y1="76" x2="750.0" y2="426" stroke="#B794F6" stroke-width="2"/>
+<text x="750.0" y="473" text-anchor="middle" font-size="34" font-weight="400" fill="#1F1535">80%</text>
+<line x1="200" y1="76" x2="200" y2="426" stroke="#5B3BB0" stroke-width="4"/>
+<text x="184" y="139" text-anchor="end" font-size="34" font-weight="700" fill="#1F1535">Rust</text>
+<rect x="200" y="102" width="463.4" height="52" rx="10" fill="#5B3BB0"/>
+<rect x="671.4" y="104" width="135" height="48" fill="#FFFFFF"/>
+<text x="679.375" y="139" text-anchor="start" font-size="34" font-weight="700" fill="#5B3BB0">67,4%</text>
+<text x="184" y="223" text-anchor="end" font-size="34" font-weight="700" fill="#1F1535">C#</text>
+<rect x="200" y="186" width="343.8" height="52" rx="10" fill="#5B3BB0"/>
+<rect x="551.8" y="188" width="135" height="48" fill="#FFFFFF"/>
+<text x="559.75" y="223" text-anchor="start" font-size="34" font-weight="700" fill="#5B3BB0">50,0%</text>
+<text x="184" y="307" text-anchor="end" font-size="34" font-weight="700" fill="#1F1535">Go</text>
+<rect x="200" y="270" width="340.3" height="52" rx="10" fill="#5B3BB0"/>
+<rect x="548.3" y="272" width="135" height="48" fill="#FFFFFF"/>
+<text x="556.3125" y="307" text-anchor="start" font-size="34" font-weight="700" fill="#5B3BB0">49,5%</text>
+<text x="184" y="391" text-anchor="end" font-size="34" font-weight="700" fill="#1F1535">Java</text>
+<rect x="200" y="354" width="264.7" height="52" rx="10" fill="#5B3BB0"/>
+<rect x="472.7" y="356" width="135" height="48" fill="#FFFFFF"/>
+<text x="480.6875" y="391" text-anchor="start" font-size="34" font-weight="700" fill="#5B3BB0">38,5%</text>
+<text x="200" y="525" text-anchor="start" font-size="34" font-weight="400" fill="#1F1535">% dos usuários da linguagem que querem continuar a usá-la</text>
+</svg>

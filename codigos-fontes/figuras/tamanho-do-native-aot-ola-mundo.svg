@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 802" width="1000" height="802">
+<defs>
+<style>
+@font-face{font-family:"Inter";src:url(data:font/ttf;base64,@@FONTE_SANS@@);font-weight:100 900}
+text{font-family:"Inter",sans-serif}
+</style>
+</defs>
+<title>Tamanho de um “Olá, mundo” com Native AOT, no .NET 7 e no .NET 8</title>
+<desc>Gráfico de barras agrupadas, com o eixo começando em zero, do tamanho de um programa Olá, mundo com Native AOT, em megabytes. Linux x64: 3,76 no .NET 7 e 1,84 no .NET 8. Windows x64: 2,85 no .NET 7 e 1,77 no .NET 8.</desc>
+<rect width="1000" height="802" fill="#FFFFFF"/>
+<text x="290.0" y="611" text-anchor="middle" font-size="34" font-weight="400" fill="#1F1535">0</text>
+<line x1="405.0" y1="76" x2="405.0" y2="564" stroke="#B794F6" stroke-width="2"/>
+<text x="405.0" y="611" text-anchor="middle" font-size="34" font-weight="400" fill="#1F1535">1</text>
+<line x1="520.0" y1="76" x2="520.0" y2="564" stroke="#B794F6" stroke-width="2"/>
+<text x="520.0" y="611" text-anchor="middle" font-size="34" font-weight="400" fill="#1F1535">2</text>
+<line x1="635.0" y1="76" x2="635.0" y2="564" stroke="#B794F6" stroke-width="2"/>
+<text x="635.0" y="611" text-anchor="middle" font-size="34" font-weight="400" fill="#1F1535">3</text>
+<line x1="750.0" y1="76" x2="750.0" y2="564" stroke="#B794F6" stroke-width="2"/>
+<text x="750.0" y="611" text-anchor="middle" font-size="34" font-weight="400" fill="#1F1535">4</text>
+<line x1="290" y1="76" x2="290" y2="564" stroke="#5B3BB0" stroke-width="4"/>
+<text x="30" y="129" text-anchor="start" font-size="34" font-weight="700" fill="#5B3BB0">Linux x64</text>
+<text x="274" y="203" text-anchor="end" font-size="34" font-weight="400" fill="#1F1535">.NET 7</text>
+<rect x="292" y="168" width="428.4" height="48" rx="10" fill="#FFFFFF" stroke="#5B3BB0" stroke-width="5"/>
+<rect x="730.4" y="168" width="177" height="48" fill="#FFFFFF"/>
+<text x="738.4" y="203" text-anchor="start" font-size="34" font-weight="700" fill="#5B3BB0">3,76 MB</text>
+<text x="274" y="287" text-anchor="end" font-size="34" font-weight="700" fill="#1F1535">.NET 8</text>
+<rect x="290" y="250" width="211.6" height="52" rx="10" fill="#5B3BB0"/>
+<rect x="509.6" y="252" width="177" height="48" fill="#FFFFFF"/>
+<text x="517.6" y="287" text-anchor="start" font-size="34" font-weight="700" fill="#5B3BB0">1,84 MB</text>
+<text x="30" y="371" text-anchor="start" font-size="34" font-weight="700" fill="#5B3BB0">Windows x64</text>
+<text x="274" y="445" text-anchor="end" font-size="34" font-weight="400" fill="#1F1535">.NET 7</text>
+<rect x="292" y="410" width="323.8" height="48" rx="10" fill="#FFFFFF" stroke="#5B3BB0" stroke-width="5"/>
+<rect x="625.8" y="410" width="177" height="48" fill="#FFFFFF"/>
+<text x="633.75" y="445" text-anchor="start" font-size="34" font-weight="700" fill="#5B3BB0">2,85 MB</text>
+<text x="274" y="529" text-anchor="end" font-size="34" font-weight="700" fill="#1F1535">.NET 8</text>
+<rect x="290" y="492" width="203.6" height="52" rx="10" fill="#5B3BB0"/>
+<rect x="501.6" y="494" width="177" height="48" fill="#FFFFFF"/>
+<text x="509.55" y="529" text-anchor="start" font-size="34" font-weight="700" fill="#5B3BB0">1,77 MB</text>
+<text x="290" y="663" text-anchor="start" font-size="34" font-weight="400" fill="#1F1535">tamanho do executável, em MB</text>
+<rect x="32" y="692" width="60" height="40" rx="12" fill="#FFFFFF" stroke="#5B3BB0" stroke-width="5"/>
+<text x="114" y="723" text-anchor="start" font-size="34" font-weight="400" fill="#1F1535">no .NET 7</text>
+<rect x="30" y="750" width="64" height="44" rx="12" fill="#5B3BB0"/>
+<text x="114" y="783" text-anchor="start" font-size="34" font-weight="400" fill="#1F1535">no .NET 8</text>
+</svg>

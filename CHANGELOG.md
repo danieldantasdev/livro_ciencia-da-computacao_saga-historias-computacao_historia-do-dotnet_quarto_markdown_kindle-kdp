@@ -8,6 +8,7 @@ Cada versão corresponde a uma milestone `vX.Y.Z · Tema` e a uma release no Git
 
 ### Adicionado
 
+- Livro: quatro gráficos de barras, com descrição em texto para leitores de tela: a parcela de contribuições da comunidade ao .NET Core (capítulo 10), o tamanho de um "Olá, mundo" com Native AOT no .NET 7 e no .NET 8 (capítulo 14), e, no capítulo 17, quem quer continuar a usar cada linguagem na pesquisa do Stack Overflow e o índice TIOBE de dezembro de 2026.
 - Livro: sete linhas do tempo e calendários, com descrição em texto para leitores de tela: os marcos de versão do .NET Framework, do .NET Core e do .NET (capítulo 1), o mundo anterior ao .NET (capítulo 2), as versões do .NET Framework com o CLR de cada uma (capítulo 6), os primeiros marcos do Mono (capítulo 8), o Silverlight, o Windows Phone e a UWP (capítulo 9), a cronologia da abertura do .NET (capítulo 10) e o calendário de suporte do .NET Core 1.0 ao 3.1 (capítulo 11).
 - Livro: o capítulo 17 ganha um gráfico de barras com o uso declarado na pesquisa do Stack Overflow, em 2026 e em 2025, no lugar do quadro, com descrição em texto para leitores de tela.
 - Livro: o capítulo 12 ganha um gráfico de barras com o número de APIs de cada versão do .NET Standard, com descrição em texto para leitores de tela; a tabela do capítulo passa a mostrar só quem implementa cada versão.
