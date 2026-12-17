@@ -19,6 +19,7 @@ Cada versão corresponde a uma milestone `vX.Y.Z · Tema` e a uma release no Git
 
 ### Alterado
 
+- EPUB: as figuras e as legendas passam a sair centralizadas.
 - Livro: nos capítulos 3, 4 e 11, a tabela que repetia o que a figura já mostra sai, e as fontes ficam na legenda da figura; nos capítulos 5 e 13, a tabela deixa de repetir a figura e fica só com o que a figura não traz (a ideia central de cada camada; os marcos de cada versão), e o calendário de suporte do capítulo 13 passa a trazer as datas escritas junto ao nome de cada versão.
 - Referências: quatro endereços passam a apontar para o endereço atual das páginas (três comunicados da Microsoft, de 2000, 2002 e 2013, e o texto da Mozilla sobre a Rust Foundation).
 - Capítulos 15 e 16: as referências do AppHost, do ServiceDefaults e da issue do Moq sobre o SponsorLink apontam agora para páginas que abrem. No capítulo 15, o AppHost deixa de ser descrito como projeto de inicialização, e a solução gerada pelo modelo C# é descrita com dois projetos que se destacam, e não como a única forma de usar o Aspire.
