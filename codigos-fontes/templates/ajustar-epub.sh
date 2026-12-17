@@ -2,7 +2,10 @@
 # Roda depois da geração do livro (post-render do _quarto.yml) e acrescenta ao EPUB o que o Quarto não gera:
 # o marco "começo da leitura" (landmark bodymatter e referência text do guide) e o endereço completo do
 # marco do índice. Sem os dois, o Kindle abre o livro na capa e o Kindle Previewer mostra
-# "Start Reading" e "Table of Contents" como "Not Specified". Só mexe em EPUB; sem EPUB, não faz nada.
+# "Start Reading" e "Table of Contents" como "Not Specified". Também tira o atributo alt que o Quarto
+# copia do fig-alt para a div de cada figura (o EPUB 3 só aceita alt em img; a img já leva o seu);
+# alt não é atributo válido em nenhuma div, então sai de qualquer uma.
+# Só mexe em EPUB; sem EPUB, não faz nada.
 # Pode rodar mais de uma vez sobre o mesmo arquivo. Falha, com mensagem, se a estrutura do EPUB mudar.
 # O começo da leitura é o capítulo que contém o identificador abaixo.
 set -eu
@@ -62,9 +65,15 @@ for epub in "$pasta"/*.epub; do
     mv "$trabalho/opf.novo" "$opf"
   fi
 
+  for pagina in "$pacote"/EPUB/text/*.xhtml; do
+    sed -E 's/(<div [^>]*) alt="[^"]*"/\1/g' "$pagina" > "$trabalho/pagina.nova"
+    mv "$trabalho/pagina.nova" "$pagina"
+  done
+
   grep -q "epub:type=\"bodymatter\">Início da leitura" "$nav" || falha "o landmark bodymatter não entrou"
   grep -q 'href="nav.xhtml#toc" epub:type="toc"' "$nav" || falha "o marco do índice não foi ajustado"
   grep -q '<reference type="text"' "$opf" || falha "a referência text não entrou no guide"
+  ! grep -q -E '<div [^>]* alt=' "$pacote"/EPUB/text/*.xhtml || falha "ainda há div com alt"
 
   novo="$trabalho/novo.epub"
   rm -f "$novo"
