@@ -12,6 +12,7 @@ Cada versão corresponde a uma milestone `vX.Y.Z · Tema` e a uma release no Git
 
 ### Alterado
 
+- Texto: o prefácio, o capítulo 1 e as demais menções ao volume 1 da saga, sobre o C#, agora informam que ele é previsto e ainda não foi publicado.
 - Glossário (apêndice C): ganham verbete ASP.NET Core, Current, Entity Framework, LINQ, Unity, .NET Compact Framework e WinRT. O texto passa a escrever "Ecma" para a organização, com "ECMA" só nos números dos padrões, e os números levam artigo masculino ("o ECMA-335").
 - Texto: os capítulos 11, 13 e 14 passam a chamar a ferramenta de linha de comando de "`dotnet` CLI", e os capítulos 15, 17 e 18 e o apêndice B ganham o termo por extenso na primeira vez que usam LTS ou STS.
 - O autor do livro passa a ser Daniel Dantas nos metadados. O miolo ganha o roxo da saga nos títulos e nos links, no EPUB e no PDF, e nas linhas das tabelas, no EPUB.
