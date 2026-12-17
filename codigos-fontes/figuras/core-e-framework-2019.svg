@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1320" width="1000" height="1320">
+<defs>
+<style>
+@font-face{font-family:"Inter";src:url(data:font/ttf;base64,@@FONTE_SANS@@);font-weight:100 900}
+text{font-family:"Inter",sans-serif}
+</style>
+</defs>
+<title>.NET Framework 4.8 e .NET Core 3.1 em 2019</title>
+<desc>Comparação em duas colunas, em cinco aspectos. Sistemas: o .NET Framework roda no Windows; o .NET Core, no Windows, no macOS e no Linux. Implantação: o .NET Framework é instalado na máquina, atrelado ao Windows; o .NET Core, na máquina ou junto da aplicação. Código: parte aberta (código de referência) contra aberto, com licenças MIT e Apache 2. Web: ASP.NET (Web Forms, MVC 5) contra ASP.NET Core, só no .NET Core desde a 3.0. Desktop: Windows Forms e WPF contra Windows Forms e WPF, só no Windows.</desc>
+<rect width="1000" height="1320" fill="#FFFFFF"/>
+<rect x="30" y="30" width="455" height="64" rx="32" fill="#5B3BB0"/><text x="257" y="73" text-anchor="middle" font-size="34" font-weight="700" fill="#FFFFFF">.NET Framework 4.8</text>
+<rect x="515" y="30" width="455" height="64" rx="32" fill="#5B3BB0"/><text x="742" y="73" text-anchor="middle" font-size="34" font-weight="700" fill="#FFFFFF">.NET Core 3.1</text>
+<text x="30" y="167" text-anchor="start" font-size="34" font-weight="700" fill="#5B3BB0">Sistemas</text>
+<rect x="30" y="182" width="455" height="128" rx="24" fill="#FFFFFF" stroke="#5B3BB0" stroke-width="5"/>
+<text x="60" y="235" text-anchor="start" font-size="34" font-weight="400" fill="#1F1535">Windows</text>
+<rect x="515" y="182" width="455" height="128" rx="24" fill="#FFFFFF" stroke="#5B3BB0" stroke-width="5"/>
+<text x="545" y="235" text-anchor="start" font-size="34" font-weight="400" fill="#1F1535">Windows, macOS</text>
+<text x="545" y="279" text-anchor="start" font-size="34" font-weight="400" fill="#1F1535">e Linux</text>
+<text x="30" y="379" text-anchor="start" font-size="34" font-weight="700" fill="#5B3BB0">Implantação</text>
+<rect x="30" y="394" width="455" height="172" rx="24" fill="#FFFFFF" stroke="#5B3BB0" stroke-width="5"/>
+<text x="60" y="447" text-anchor="start" font-size="34" font-weight="400" fill="#1F1535">Instalado na</text>
+<text x="60" y="491" text-anchor="start" font-size="34" font-weight="400" fill="#1F1535">máquina, atrelado</text>
+<text x="60" y="535" text-anchor="start" font-size="34" font-weight="400" fill="#1F1535">ao Windows</text>
+<rect x="515" y="394" width="455" height="172" rx="24" fill="#FFFFFF" stroke="#5B3BB0" stroke-width="5"/>
+<text x="545" y="447" text-anchor="start" font-size="34" font-weight="400" fill="#1F1535">Na máquina ou junto</text>
+<text x="545" y="491" text-anchor="start" font-size="34" font-weight="400" fill="#1F1535">da aplicação</text>
+<text x="30" y="635" text-anchor="start" font-size="34" font-weight="700" fill="#5B3BB0">Código</text>
+<rect x="30" y="650" width="455" height="172" rx="24" fill="#FFFFFF" stroke="#5B3BB0" stroke-width="5"/>
+<text x="60" y="703" text-anchor="start" font-size="34" font-weight="400" fill="#1F1535">Parte aberta</text>
+<text x="60" y="747" text-anchor="start" font-size="34" font-weight="400" fill="#1F1535">(código de</text>
+<text x="60" y="791" text-anchor="start" font-size="34" font-weight="400" fill="#1F1535">referência)</text>
+<rect x="515" y="650" width="455" height="172" rx="24" fill="#FFFFFF" stroke="#5B3BB0" stroke-width="5"/>
+<text x="545" y="703" text-anchor="start" font-size="34" font-weight="400" fill="#1F1535">Aberto, licenças</text>
+<text x="545" y="747" text-anchor="start" font-size="34" font-weight="400" fill="#1F1535">MIT e Apache 2</text>
+<text x="30" y="891" text-anchor="start" font-size="34" font-weight="700" fill="#5B3BB0">Web</text>
+<rect x="30" y="906" width="455" height="172" rx="24" fill="#FFFFFF" stroke="#5B3BB0" stroke-width="5"/>
+<text x="60" y="959" text-anchor="start" font-size="34" font-weight="400" fill="#1F1535">ASP.NET (Web Forms,</text>
+<text x="60" y="1003" text-anchor="start" font-size="34" font-weight="400" fill="#1F1535">MVC 5)</text>
+<rect x="515" y="906" width="455" height="172" rx="24" fill="#FFFFFF" stroke="#5B3BB0" stroke-width="5"/>
+<text x="545" y="959" text-anchor="start" font-size="34" font-weight="400" fill="#1F1535">ASP.NET Core, só</text>
+<text x="545" y="1003" text-anchor="start" font-size="34" font-weight="400" fill="#1F1535">no .NET Core desde</text>
+<text x="545" y="1047" text-anchor="start" font-size="34" font-weight="400" fill="#1F1535">a 3.0</text>
+<text x="30" y="1147" text-anchor="start" font-size="34" font-weight="700" fill="#5B3BB0">Desktop</text>
+<rect x="30" y="1162" width="455" height="128" rx="24" fill="#FFFFFF" stroke="#5B3BB0" stroke-width="5"/>
+<text x="60" y="1215" text-anchor="start" font-size="34" font-weight="400" fill="#1F1535">Windows Forms e WPF</text>
+<rect x="515" y="1162" width="455" height="128" rx="24" fill="#FFFFFF" stroke="#5B3BB0" stroke-width="5"/>
+<text x="545" y="1215" text-anchor="start" font-size="34" font-weight="400" fill="#1F1535">Windows Forms e</text>
+<text x="545" y="1259" text-anchor="start" font-size="34" font-weight="400" fill="#1F1535">WPF, só no Windows</text>
+</svg>
