@@ -20,14 +20,7 @@ A resposta, adiantamos, tem duas metades. O padrão existiu, foi revisado por mu
 
 Dois documentos formam o núcleo da padronização. A documentação do .NET resume o quadro: a linguagem C# e a *CLI* (*Common Language Infrastructure*, infraestrutura comum de linguagens) são padronizadas pela Ecma International, e as primeiras edições desses padrões foram publicadas pela Ecma em dezembro de 2001 [@msl-padroes-ecma]. As revisões posteriores foram desenvolvidas por dois grupos de trabalho do comitê de linguagens de programação (o TG2, para C#, e o TG3, para a CLI), adotadas pela Assembleia Geral da Ecma e, em seguida, pela ISO/IEC JTC 1 pelo processo *Fast-Track* da ISO [@msl-padroes-ecma].
 
-O @tbl-padroes resume os documentos.
-
-| Assunto | Padrão Ecma | Padrão ISO/IEC |
-| --- | --- | --- |
-| Linguagem C# | ECMA-334 | ISO/IEC 23270 |
-| Infraestrutura comum de linguagens (CLI) | ECMA-335 | ISO/IEC 23271 |
-
-: Os dois padrões da plataforma {#tbl-padroes}
+A linguagem C# é padronizada como ECMA-334 e ISO/IEC 23270, e a CLI como ECMA-335 e ISO/IEC 23271 [@msl-padroes-ecma; @ecma-334-pagina; @ecma-335-pagina].
 
 A página da Ecma sobre o ECMA-335 descreve a CLI como o padrão que define a infraestrutura em que aplicações escritas em várias linguagens de alto nível podem ser executadas em diferentes ambientes de sistema sem precisar ser reescritas para cada um deles [@ecma-335-pagina]. O padrão se organiza em seis partições, que a página descreve em linhas gerais [@ecma-335-pagina]:
 
@@ -68,16 +61,9 @@ A página do ECMA-334 diz o que o padrão do C# descreve e o que ele deliberadam
 
 No lado da CLI, a Partição IV cobre as bibliotecas padronizadas, organizadas em perfis [@ecma-335-pagina]. O comunicado de 2000, por sua vez, descrevia a CLI como um subconjunto do .NET Framework com bibliotecas de classes base [@ms-beta1-ecma-2000]. Nenhuma das fontes conferidas lista, uma a uma, as bibliotecas fora da Partição IV; mas a documentação do .NET Framework, ao descrever as bibliotecas do capítulo 5 (Windows Forms, WPF, ASP.NET, WCF, ADO.NET), as apresenta como parte do .NET Framework e não como parte de um padrão público [@msl-visao-framework]. A conclusão provável (a de que essas camadas ficaram de fora do padrão) é do livro, e não de uma declaração das fontes. O conteúdo exato das bibliotecas e perfis da Partição IV não foi lido, e o livro não lista o que o padrão não inclui.
 
-O @tbl-padrao-implementacao resume a distinção que o capítulo usa.
+A @fig-padrao-e-implementacao resume a distinção entre padrão e implementação e o que o padrão do C# deixa de fora.
 
-| Aspecto | Padrão (ECMA-334 e ECMA-335) | Implementação |
-| --- | --- | --- |
-| O que é | Texto que descreve a linguagem e a infraestrutura | Software que executa programas |
-| Quem o mantém | Comitês da Ecma, com adoção pela ISO/IEC | Cada fornecedor ou projeto |
-| Exemplos citados neste livro | C# e CLI | CLR do .NET Framework, Mono |
-| O que garante | Formato de metadados, CIL, tipos e regras comuns | Comportamento, desempenho e bibliotecas próprias |
-
-: Padrão e implementação {#tbl-padrao-implementacao}
+![O que os padrões cobrem, as implementações que os seguem e o que ficou de fora do padrão do C#. Fonte: elaborada a partir de [@msl-padroes-ecma; @ecma-334-pagina; @ecma-335-pagina] e, para as implementações, de [@mono-sobre; @msl-visao-framework].](../figuras/padrao-e-implementacao.png){#fig-padrao-e-implementacao width=70% fig-alt="Diagrama em três níveis. Padrões, texto que descreve a linguagem e a infraestrutura, mantido por comitês da Ecma com adoção pela ISO/IEC: C#, ECMA-334 e ISO/IEC 23270, e CLI, ECMA-335 e ISO/IEC 23271; garantem formato de metadados, CIL, tipos e regras comuns. Uma seta, implementados por, leva às implementações, software que executa programas: CLR do .NET Framework e Mono. Um bloco tracejado marca o que fica fora do padrão do C#: o mecanismo que transforma e invoca os programas."}
 
 ### Patentes: a base legal para implementar
 
@@ -139,7 +125,7 @@ A saída esperada tem a versão do cabeçalho da CLI (2.5), a versão da raiz do
 
 ### Exemplo 2: padrão ou implementação?
 
-Classifique cada item como padrão ou implementação: (a) o ECMA-335; (b) o Mono; (c) o CLR do .NET Framework; (d) a ISO/IEC 23270. Resposta: (a) padrão; (b) implementação; (c) implementação; (d) padrão [@tbl-padrao-implementacao].
+Classifique cada item como padrão ou implementação: (a) o ECMA-335; (b) o Mono; (c) o CLR do .NET Framework; (d) a ISO/IEC 23270. Resposta: (a) padrão; (b) implementação; (c) implementação; (d) padrão [@msl-padroes-ecma; @mono-sobre]; ver a @fig-padrao-e-implementacao.
 
 ### Exemplo 3: ler o histórico de edições
 
@@ -173,7 +159,7 @@ Quantos anos separam a 1ª edição do ECMA-334 (dezembro de 2001) da 7ª (dezem
 2. Dezembro de 2001; os grupos de trabalho TG2 (C#) e TG3 (CLI) do comitê de linguagens de programação, com adoção pela Assembleia Geral da Ecma e pela ISO/IEC pelo processo Fast-Track [@msl-padroes-ecma].
 3. Partição I: conceitos e arquitetura (CTS, VES e CLS); Partição II: definição e semântica dos metadados; Partição III: conjunto de instruções da CIL [@ecma-335-pagina].
 4. Os mecanismos de transformação e invocação dos programas, o tratamento de dados de entrada e saída, limites de tamanho e complexidade e os requisitos mínimos de um sistema [@ecma-334-pagina].
-5. O padrão é o texto que descreve a linguagem e a infraestrutura (ECMA-334, ECMA-335); a implementação é o software que executa programas (CLR do .NET Framework, Mono) [@tbl-padrao-implementacao].
+5. O padrão é o texto que descreve a linguagem e a infraestrutura (ECMA-334, ECMA-335); a implementação é o software que executa programas (CLR do .NET Framework, Mono) [@msl-padroes-ecma; @mono-sobre]; ver a @fig-padrao-e-implementacao.
 6. Um compromisso da Microsoft sobre patentes para quem implementa as partes obrigatórias das porções obrigatórias de uma especificação coberta; a restrição é que o escopo se limita a essas partes [@msl-promessas-patentes].
 7. Porque as bibliotecas de aplicação provavelmente estavam fora do padrão e a implementação principal era para Windows; a portabilidade ampla veio com uma implementação multiplataforma [@msl-visao-framework; @msl-introducao-dotnet].
 8. Que a implementação .NET do Mono se baseia nos padrões da Ecma para C# e para a CLI [@mono-sobre].

@@ -69,14 +69,9 @@ O **JIT** (*just-in-time*, na hora certa) converte a CIL em código nativo sob d
 
 O mecanismo é por método, não por arquivo. A documentação explica que o JIT leva em conta que parte do código pode nunca ser chamada, então converte a CIL apenas quando necessário e guarda o resultado em memória [@msl-execucao-gerenciada]. Ao carregar um tipo, o carregador anexa um *stub* a cada método; na primeira chamada, o *stub* passa o controle ao JIT, que gera o código nativo e faz o *stub* apontar direto para ele, de modo que as chamadas seguintes vão direto ao código nativo [@msl-execucao-gerenciada]. Daí vem o custo conhecido da primeira chamada (a partida a frio) e a compensação de não pagar por código que nunca roda.
 
-O @tbl-jit mostra a diferença entre a primeira chamada e as seguintes.
+A @fig-primeira-chamada-e-seguintes-do-jit mostra a diferença entre a primeira chamada e as seguintes.
 
-| Chamada | Quem recebe o controle | Resultado |
-| --- | --- | --- |
-| 1ª | O *stub* passa o controle ao JIT | O JIT compila a CIL do método e faz o *stub* apontar para o código nativo |
-| 2ª em diante | O *stub* já aponta para o código nativo | O código nativo executa direto |
-
-: Primeira chamada e chamadas seguintes de um método {#tbl-jit}
+![Primeira chamada e chamadas seguintes de um método. Fonte: elaborada a partir da documentação da Microsoft sobre o processo de execução gerenciada [@msl-execucao-gerenciada].](../figuras/primeira-chamada-e-seguintes-do-jit.png){#fig-primeira-chamada-e-seguintes-do-jit width=70% fig-alt="Dois fluxos lado a lado. Primeira chamada: o stub passa o controle ao JIT; o JIT compila a CIL do método e faz o stub apontar para o código nativo. Chamadas seguintes: o stub já aponta para o código nativo; o código nativo executa direto."}
 
 A alternativa da época era o **Ngen.exe**, que a documentação descreve como compilação antecipada: converte a CIL em código nativo antes da execução, assembly inteiro de cada vez, e guarda o resultado num cache de imagens nativas em disco [@msl-execucao-gerenciada]. A justificativa dada é que o código gerado pelo JIT fica preso ao processo que provocou a compilação e não pode ser compartilhado entre processos, enquanto o modo antecipado permite compartilhar o código gerado [@msl-execucao-gerenciada]. Essa tensão entre compilar na hora e compilar antes reaparece com força no capítulo 14, quando falarmos de compilação AOT e de JIT em camadas no .NET moderno. A documentação consultada não data o surgimento do Ngen.exe, e o livro não o data.
 

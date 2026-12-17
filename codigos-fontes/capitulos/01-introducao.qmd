@@ -128,17 +128,9 @@ Há um ponto de contato histórico que vale registrar desde já. O C# e a *Commo
 
 ### O mapa do livro
 
-O livro tem cinco partes.
+O livro tem cinco partes, que a @fig-mapa-das-cinco-partes mostra em ordem, com o tema e os capítulos de cada uma.
 
-| Parte | Tema | Capítulos |
-| --- | --- | --- |
-| I. Antes do .NET | O mundo anterior, o projeto interno e o lançamento de 2002 | 1 a 3 |
-| II. .NET Framework | Arquitetura, bibliotecas, versões e padronização | 4 a 7 |
-| III. Alternativas e a virada aberta | Mono, Xamarin, Unity, becos sem saída e a abertura | 8 a 10 |
-| IV. .NET moderno | .NET Core, .NET Standard, .NET 5 a 10, runtime e ecossistema | 11 a 15 |
-| V. Pessoas, impacto e futuro | Cultura, comparações e estado atual | 16 a 18 |
-
-: As cinco partes do livro {#tbl-partes}
+![As cinco partes do livro, com o tema e os capítulos de cada uma. Fonte: elaborada a partir da organização deste livro.](../figuras/mapa-das-cinco-partes.png){#fig-mapa-das-cinco-partes width=70% fig-alt="Cinco blocos em sequência, de cima para baixo, ligados por setas: Parte I, Antes do .NET, com o mundo anterior, o projeto interno e o lançamento de 2002, capítulos 1 a 3; Parte II, .NET Framework, com arquitetura, bibliotecas, versões e padronização, capítulos 4 a 7; Parte III, Alternativas e a virada aberta, com Mono, Xamarin, Unity, becos sem saída e a abertura, capítulos 8 a 10; Parte IV, .NET moderno, com .NET Core, .NET Standard, .NET 5 a 10, runtime e ecossistema, capítulos 11 a 15; e Parte V, Pessoas, impacto e futuro, com cultura, comparações e estado atual, capítulos 16 a 18."}
 
 A ordem é, em geral, cronológica, com uma exceção deliberada: a Parte II, sobre o .NET Framework, começa pela arquitetura (capítulo 4) antes de contar as versões (capítulo 6), porque é difícil entender as decisões de cada versão sem conhecer as peças. Atrás das partes há quatro apêndices: a linha do tempo, os recursos por versão, o glossário e as fontes.
 

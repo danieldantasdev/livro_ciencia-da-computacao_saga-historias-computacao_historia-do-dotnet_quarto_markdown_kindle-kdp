@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 758" width="1000" height="758">
+<defs>
+<style>
+@font-face{font-family:"Inter";src:url(data:font/ttf;base64,@@FONTE_SANS@@);font-weight:100 900}
+text{font-family:"Inter",sans-serif}
+</style>
+</defs>
+<title>Os dois runtimes do .NET 5</title>
+<desc>Dois blocos lado a lado convergem para um terceiro, o .NET 5. O .NET Core tem o runtime CoreCLR, com JIT, para alto desempenho e produtividade, e é o padrão para a maior parte das cargas. A Xamarin tem o runtime Mono, com compilador AOT, para início rápido e pegada pequena, necessário no iOS e no Blazor no navegador. O .NET 5 previa os dois como runtimes substitutos diretos um do outro, com a escolha por uma chave de compilação.</desc>
+<rect width="1000" height="758" fill="#FFFFFF"/>
+<rect x="40" y="30" width="440" height="392" rx="24" fill="#FFFFFF" stroke="#5B3BB0" stroke-width="5"/>
+<text x="70" y="83" text-anchor="start" font-size="34" font-weight="700" fill="#1F1535">.NET Core</text>
+<text x="70" y="127" text-anchor="start" font-size="34" font-weight="400" fill="#1F1535">runtime: CoreCLR,</text>
+<text x="70" y="171" text-anchor="start" font-size="34" font-weight="400" fill="#1F1535">com JIT</text>
+<text x="70" y="215" text-anchor="start" font-size="34" font-weight="400" fill="#1F1535">alto desempenho e</text>
+<text x="70" y="259" text-anchor="start" font-size="34" font-weight="400" fill="#1F1535">produtividade;</text>
+<text x="70" y="303" text-anchor="start" font-size="34" font-weight="400" fill="#1F1535">padrão para a maior</text>
+<text x="70" y="347" text-anchor="start" font-size="34" font-weight="400" fill="#1F1535">parte das cargas</text>
+<rect x="520" y="30" width="440" height="392" rx="24" fill="#FFFFFF" stroke="#5B3BB0" stroke-width="5"/>
+<text x="550" y="83" text-anchor="start" font-size="34" font-weight="700" fill="#1F1535">Xamarin</text>
+<text x="550" y="127" text-anchor="start" font-size="34" font-weight="400" fill="#1F1535">runtime: Mono, com</text>
+<text x="550" y="171" text-anchor="start" font-size="34" font-weight="400" fill="#1F1535">compilador AOT</text>
+<text x="550" y="215" text-anchor="start" font-size="34" font-weight="400" fill="#1F1535">início rápido e</text>
+<text x="550" y="259" text-anchor="start" font-size="34" font-weight="400" fill="#1F1535">pegada pequena; iOS</text>
+<text x="550" y="303" text-anchor="start" font-size="34" font-weight="400" fill="#1F1535">e Blazor no</text>
+<text x="550" y="347" text-anchor="start" font-size="34" font-weight="400" fill="#1F1535">navegador</text>
+<text x="550" y="391" text-anchor="start" font-size="34" font-weight="400" fill="#1F1535">(WebAssembly)</text>
+<line x1="260" y1="422" x2="260" y2="490" stroke="#5B3BB0" stroke-width="6"/><polygon points="244,486 276,486 260,512" fill="#5B3BB0"/>
+<line x1="740" y1="422" x2="740" y2="490" stroke="#5B3BB0" stroke-width="6"/><polygon points="724,486 756,486 740,512" fill="#5B3BB0"/>
+<rect x="40" y="512" width="920" height="216" rx="24" fill="#5B3BB0" stroke="#5B3BB0" stroke-width="5"/>
+<text x="70" y="565" text-anchor="start" font-size="34" font-weight="700" fill="#FFFFFF">.NET 5</text>
+<text x="70" y="609" text-anchor="start" font-size="34" font-weight="400" fill="#FFFFFF">previsto: dois runtimes substitutos diretos</text>
+<text x="70" y="653" text-anchor="start" font-size="34" font-weight="400" fill="#FFFFFF">um do outro, com a escolha por uma chave de</text>
+<text x="70" y="697" text-anchor="start" font-size="34" font-weight="400" fill="#FFFFFF">compilação</text>
+</svg>
