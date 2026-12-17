@@ -6,7 +6,7 @@ Ao terminar este capítulo, você será capaz de:
 
 - Distinguir os sentidos da palavra ".NET" (plataforma, ambiente de execução, bibliotecas e ferramentas) ao longo da história
 - Situar o .NET na saga Histórias da Computação e entender a divisão de assuntos com o volume 1 (C#), previsto e ainda não publicado
-- Saber ler as linhas do tempo e os quadros de versões usados no livro
+- Saber ler as linhas do tempo e os calendários de versões usados no livro
 
 ## Conteúdo
 
@@ -104,30 +104,13 @@ A primeira linha da tabela é uma síntese nossa. Ela se apoia no comunicado de 
 
 A frase da documentação sobre o ".NET (Core)" esconde uma mudança de nome que merece um aviso. As versões do .NET Core vão de 1.0 a 3.1; depois vêm as versões chamadas simplesmente ".NET 5", ".NET 6" e assim por diante, como mostra a tabela de ciclo de vida da Microsoft [@ms-politica-dotnet]. A documentação do CLR afirma que as versões do .NET Core e do .NET 5 em diante têm um único número de versão do produto, sem um número separado para o CLR, o que também difere do .NET Framework, cujo número de versão não corresponde necessariamente ao do CLR que o acompanha [@msl-clr]. O anúncio do .NET 5, de 2019, dá a justificativa oficial: pular a versão 4 para não confundir quem conhece a série 4.x do .NET Framework e, havendo um só .NET dali em diante, dispensar o termo "Core" [@dotnet-5-intro-2019]. O que a unificação significou é assunto do capítulo 12.
 
-### Um quadro de versões
+### Uma linha do tempo de versões
 
-O @tbl-versoes reúne, em uma só tabela, as datas que usamos como referência neste capítulo. Ela não pretende ser completa; os capítulos 6, 11 e 13 detalham cada linha do tempo. Todas as datas vêm das páginas de ciclo de vida da Microsoft, exceto a da versão 1.0 do .NET Framework, que é a do evento de lançamento descrito no comunicado de imprensa [@ms-lancamento-vsnet-2002]; as páginas de ciclo de vida consultadas não listam as versões 1.0 e 1.1. Atenção ao que a coluna mede: nessas páginas, a data é o *início do ciclo de vida* da versão, que pode diferir do dia em que ela foi lançada ao público.
+A @fig-versoes-do-dotnet-2002-2026 reúne, em uma só linha do tempo, as datas que usamos como referência neste capítulo. Ela não pretende ser completa; os capítulos 6, 11 e 13 detalham cada trecho. Todas as datas vêm das páginas de ciclo de vida da Microsoft, exceto a da versão 1.0 do .NET Framework, que é a do evento de lançamento descrito no comunicado de imprensa [@ms-lancamento-vsnet-2002]; as páginas de ciclo de vida consultadas não listam as versões 1.0 e 1.1. Atenção ao que a data mede: nessas páginas, ela é o *início do ciclo de vida* da versão, que pode diferir do dia em que ela foi lançada ao público.
 
-| Linha | Versão | Data de referência |
-| --- | --- | --- |
-| .NET Framework | 1.0 | 13/02/2002 (lançamento oficial, não ciclo de vida) |
-| .NET Framework | 2.0 | 17/02/2006 |
-| .NET Framework | 3.0 | 21/11/2006 |
-| .NET Framework | 3.5 SP1 | 19/11/2007 |
-| .NET Framework | 4.0 | 12/04/2010 |
-| .NET Framework | 4.8 | 18/04/2019 |
-| .NET Framework | 4.8.1 | 09/08/2022 |
-| .NET Core | 1.0 | 27/06/2016 |
-| .NET Core | 3.1 | 03/12/2019 |
-| .NET | 5 | 10/11/2020 |
-| .NET | 6 | 08/11/2021 |
-| .NET | 8 | 14/11/2023 |
-| .NET | 10 (LTS) | 11/11/2025 |
-| .NET | 11 (STS) | 10/11/2026 |
+![Marcos de versão do .NET Framework, do .NET Core e do .NET, em ordem de data e sem escala entre os marcos. A data do .NET Framework 1.0 é a do lançamento; as demais são o início do ciclo de vida. Fonte: elaborada a partir de [@ms-ciclo-dotnet-framework; @ms-politica-dotnet] e, para o .NET Framework 1.0, de [@ms-lancamento-vsnet-2002].](../figuras/versoes-do-dotnet-2002-2026.png){#fig-versoes-do-dotnet-2002-2026 width=70% fig-alt="Linha do tempo vertical com 14 marcos de versão, cada um com data à esquerda e nome à direita: .NET Framework 1.0 em 13/02/2002, 2.0 em 17/02/2006, 3.0 em 21/11/2006, 3.5 SP1 em 19/11/2007 e 4.0 em 12/04/2010; .NET Core 1.0 em 27/06/2016; .NET Framework 4.8 em 18/04/2019; .NET Core 3.1 em 03/12/2019; .NET 5 em 10/11/2020, .NET 6 em 08/11/2021, .NET Framework 4.8.1 em 09/08/2022, .NET 8 em 14/11/2023, .NET 10 (LTS) em 11/11/2025 e, em destaque, .NET 11 (STS) em 10/11/2026."}
 
-: Marcos de versão do .NET Framework, do .NET Core e do .NET [@ms-ciclo-dotnet-framework; @ms-politica-dotnet] {#tbl-versoes}
-
-Três observações ajudam a ler a tabela.
+Três observações ajudam a ler a figura.
 
 A primeira: no .NET Framework, os números não avançam de modo regular. Há saltos como o do 2.0 para o 3.0 e uma versão "3.5 SP1" (de *Service Pack 1*, pacote de atualização). A documentação explica que o número do CLR é próprio e que nem sempre avança junto: o .NET Framework 2.0, o 3.0 e o 3.5 incluem o CLR 2.0 (não houve CLR 3), enquanto o 4, o 4.5 e as versões seguintes incluem o CLR 4 [@msl-versoes-dependencias]. O capítulo 6 detalha o que mudou em cada versão.
 
@@ -165,7 +148,7 @@ A ordem é, em geral, cronológica, com uma exceção deliberada: a Parte II, so
 
 **Linhas do tempo.** Cada parte traz marcos com datas. Toda data do livro vem de uma fonte, citada no texto. Quando duas fontes divergem, dizemos qual escolhemos e por quê, como fizemos acima com o lançamento do .NET Framework 1.0. O apêndice A reúne os marcos em uma só linha do tempo.
 
-**Quadros de versões.** São tabelas simples, como o @tbl-versoes, escritas para ler bem em telas pequenas: poucas colunas e texto curto. O apêndice B reúne os recursos e marcos por versão.
+**Linhas do tempo de versões.** São figuras com uma data e um marco por linha, como a @fig-versoes-do-dotnet-2002-2026, escritas para ler bem em telas pequenas: uma data e um marco por linha, com texto curto. O apêndice B reúne os recursos e marcos por versão.
 
 **Código.** Só entra código que foi executado. Cada exemplo indica a versão do SDK e da linguagem com que foi testado, e o código completo fica em `codigos-fontes/codigo/`, organizado por capítulo. Os exemplos são curtos e servem para ilustrar uma ideia, não para ensinar a programar.
 
@@ -175,11 +158,11 @@ A ordem é, em geral, cronológica, com uma exceção deliberada: a Parte II, so
 
 ## Exemplos
 
-### Exemplo 1: ler uma linha do @tbl-versoes
+### Exemplo 1: ler um marco da @fig-versoes-do-dotnet-2002-2026
 
 Pergunta: qual era a versão mais recente do .NET Framework no fim de abril de 2019?
 
-Resposta: a linha ".NET Framework 4.8, 18/04/2019" mostra que o ciclo de vida da 4.8 começou em 18/04/2019; como o da 4.8.1 só começou em 09/08/2022, a 4.8 era a mais recente no fim de abril de 2019 [@ms-ciclo-dotnet-framework].
+Resposta: o marco ".NET Framework 4.8, 18/04/2019" mostra que o ciclo de vida da 4.8 começou em 18/04/2019; como o da 4.8.1 só começou em 09/08/2022, a 4.8 era a mais recente no fim de abril de 2019 [@ms-ciclo-dotnet-framework].
 
 ### Exemplo 2: classificar o sentido de ".NET"
 
@@ -203,7 +186,7 @@ Altere a linha de `TargetFramework` para `net8.0` e execute de novo. Com o SDK 1
 1. Execute o programa da abertura na sua máquina. Que versão de plataforma ele mostrou? Ela é a mesma do exemplo do texto?
 2. Em uma frase, explique a diferença entre o .NET Framework e o .NET (Core), segundo a documentação oficial.
 3. O comunicado de imprensa de 13 de fevereiro de 2002 fala em "serviços web em XML". Por que essa expressão ajuda a entender o que a Microsoft queria destacar em 2002? Responda em até cinco linhas e separe o que o texto diz do que é interpretação sua.
-4. Usando o @tbl-versoes, calcule quantos anos completos separam as datas de referência do .NET Framework 2.0 e do .NET Framework 4.0.
+4. Usando a @fig-versoes-do-dotnet-2002-2026, calcule quantos anos completos separam as datas de referência do .NET Framework 2.0 e do .NET Framework 4.0.
 5. Classifique cada uso de ".NET" como marca, plataforma, implementação ou versão: (a) "O Mono é uma implementação do .NET Framework"; (b) "A estratégia .NET da Microsoft"; (c) "Estamos no .NET 11"; (d) "Esta biblioteca roda em qualquer lugar onde o .NET rode".
 6. Segundo a política de suporte atual, uma versão de numeração par e uma de numeração ímpar do .NET têm prazos de suporte diferentes. Quais são esses prazos, e como isso se relaciona com o ciclo anual de novembro?
 7. O texto diz que o .NET Framework "não acabou". Que duas informações das fontes citadas sustentam essa afirmação?

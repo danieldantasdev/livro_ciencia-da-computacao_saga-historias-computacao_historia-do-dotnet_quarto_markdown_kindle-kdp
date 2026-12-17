@@ -27,7 +27,7 @@ Arquivo: `codigos-fontes/capitulos/01-introducao.qmd`. Escrita de 2027-01-04 a 2
 
 - Distinguir os sentidos da palavra "NET" (plataforma, runtime, bibliotecas e ferramentas) ao longo da história (a verificar)
 - Situar o .NET na saga Histórias da Computação e entender a divisão de assuntos com o volume 1 (C#)
-- Saber ler as linhas do tempo e os quadros de versões usados no livro
+- Saber ler as linhas do tempo e os calendários de versões usados no livro
 
 **Tópicos**
 
@@ -114,7 +114,7 @@ Arquivo: `codigos-fontes/capitulos/06-versoes-1-a-4-8.qmd`. Escrita de 2027-02-1
 
 **Objetivos de aprendizagem**
 
-- Montar um quadro de versões do .NET Framework 1.0 a 4.8 com datas conferidas
+- Montar uma linha do tempo das versões do .NET Framework 1.0 a 4.8 com datas conferidas
 - Explicar as decisões de design mais relevantes de cada versão e seus motivos documentados
 - Reconhecer o modelo de instalação lado a lado e a implantação atrelada ao Windows (a verificar)
 

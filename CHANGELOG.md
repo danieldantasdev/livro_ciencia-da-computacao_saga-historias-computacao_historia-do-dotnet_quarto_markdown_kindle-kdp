@@ -8,6 +8,7 @@ Cada versão corresponde a uma milestone `vX.Y.Z · Tema` e a uma release no Git
 
 ### Adicionado
 
+- Livro: sete linhas do tempo e calendários, com descrição em texto para leitores de tela: os marcos de versão do .NET Framework, do .NET Core e do .NET (capítulo 1), o mundo anterior ao .NET (capítulo 2), as versões do .NET Framework com o CLR de cada uma (capítulo 6), os primeiros marcos do Mono (capítulo 8), o Silverlight, o Windows Phone e a UWP (capítulo 9), a cronologia da abertura do .NET (capítulo 10) e o calendário de suporte do .NET Core 1.0 ao 3.1 (capítulo 11).
 - Livro: o capítulo 17 ganha um gráfico de barras com o uso declarado na pesquisa do Stack Overflow, em 2026 e em 2025, no lugar do quadro, com descrição em texto para leitores de tela.
 - Livro: o capítulo 12 ganha um gráfico de barras com o número de APIs de cada versão do .NET Standard, com descrição em texto para leitores de tela; a tabela do capítulo passa a mostrar só quem implementa cada versão.
 - Livro: o capítulo 5 ganha um diagrama das camadas do .NET Framework, com descrição em texto para leitores de tela.
@@ -21,6 +22,7 @@ Cada versão corresponde a uma milestone `vX.Y.Z · Tema` e a uma release no Git
 
 ### Alterado
 
+- Livro: nos capítulos 1, 2, 8, 9 e 10, a tabela que repetia a linha do tempo sai, e as fontes de cada data ficam na legenda da figura; nos capítulos 6 e 11, a tabela deixa de repetir a figura e fica só com o que ela não traz (o Visual Studio de cada versão do .NET Framework; o marco de cada versão do .NET Core).
 - EPUB: as figuras e as legendas passam a sair centralizadas.
 - Livro: nos capítulos 3, 4 e 11, a tabela que repetia o que a figura já mostra sai, e as fontes ficam na legenda da figura; nos capítulos 5 e 13, a tabela deixa de repetir a figura e fica só com o que a figura não traz (a ideia central de cada camada; os marcos de cada versão), e o calendário de suporte do capítulo 13 passa a trazer as datas escritas junto ao nome de cada versão.
 - Referências: quatro endereços passam a apontar para o endereço atual das páginas (três comunicados da Microsoft, de 2000, 2002 e 2013, e o texto da Mozilla sobre a Rust Foundation).

@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1072" width="1000" height="1072">
+<defs>
+<style>
+@font-face{font-family:"Inter";src:url(data:font/ttf;base64,@@FONTE_SANS@@);font-weight:100 900}
+text{font-family:"Inter",sans-serif}
+</style>
+</defs>
+<title>Calendário de suporte do .NET Core 1.0 ao 3.1</title>
+<desc>Barras horizontais do lançamento ao fim do suporte de cada versão do .NET Core, de 2016 a 2022. LTS, suporte de longo prazo, em barra preenchida; Current, versão de vida curta, em barra só com contorno. .NET Core 1.0 (LTS), de 27/06/2016 a 27/06/2019; .NET Core 1.1 (Current), de 16/11/2016 a 27/06/2019; .NET Core 2.0 (Current), de 14/08/2017 a 01/10/2018; .NET Core 2.1 (LTS), de 30/05/2018 a 21/08/2021; .NET Core 2.2 (Current), de 04/12/2018 a 23/12/2019; .NET Core 3.0 (Current), de 23/09/2019 a 03/03/2020; .NET Core 3.1 (LTS), de 03/12/2019 a 13/12/2022.</desc>
+<rect width="1000" height="1072" fill="#FFFFFF"/>
+<line x1="500" y1="76" x2="500" y2="894" stroke="#B794F6" stroke-width="2"/>
+<line x1="557" y1="76" x2="557" y2="894" stroke="#B794F6" stroke-width="2"/>
+<text x="557" y="45" text-anchor="middle" font-size="34" font-weight="700" fill="#5B3BB0">2017</text>
+<line x1="614" y1="76" x2="614" y2="894" stroke="#B794F6" stroke-width="2"/>
+<line x1="671" y1="76" x2="671" y2="894" stroke="#B794F6" stroke-width="2"/>
+<text x="671" y="45" text-anchor="middle" font-size="34" font-weight="700" fill="#5B3BB0">2019</text>
+<line x1="728" y1="76" x2="728" y2="894" stroke="#B794F6" stroke-width="2"/>
+<line x1="785" y1="76" x2="785" y2="894" stroke="#B794F6" stroke-width="2"/>
+<text x="785" y="45" text-anchor="middle" font-size="34" font-weight="700" fill="#5B3BB0">2021</text>
+<line x1="842" y1="76" x2="842" y2="894" stroke="#B794F6" stroke-width="2"/>
+<line x1="899" y1="76" x2="899" y2="894" stroke="#B794F6" stroke-width="2"/>
+<text x="899" y="45" text-anchor="middle" font-size="34" font-weight="700" fill="#5B3BB0">2023</text>
+<line x1="956" y1="76" x2="956" y2="894" stroke="#B794F6" stroke-width="2"/>
+<text x="30" y="132" text-anchor="start" font-size="34" font-weight="700" fill="#1F1535">.NET Core 1.0 (LTS)</text>
+<text x="30" y="173" text-anchor="start" font-size="34" font-weight="400" fill="#1F1535">27/06/2016 a 27/06/2019</text>
+<rect x="527.7" y="118" width="170.9" height="44" rx="12" fill="#5B3BB0"/>
+<text x="30" y="248" text-anchor="start" font-size="34" font-weight="400" fill="#1F1535">.NET Core 1.1 (Current)</text>
+<text x="30" y="289" text-anchor="start" font-size="34" font-weight="400" fill="#1F1535">16/11/2016 a 27/06/2019</text>
+<rect x="549.8" y="234" width="148.8" height="44" rx="12" fill="#FFFFFF" stroke="#5B3BB0" stroke-width="5"/>
+<text x="30" y="364" text-anchor="start" font-size="34" font-weight="400" fill="#1F1535">.NET Core 2.0 (Current)</text>
+<text x="30" y="405" text-anchor="start" font-size="34" font-weight="400" fill="#1F1535">14/08/2017 a 01/10/2018</text>
+<rect x="592.1" y="350" width="64.5" height="44" rx="12" fill="#FFFFFF" stroke="#5B3BB0" stroke-width="5"/>
+<text x="30" y="480" text-anchor="start" font-size="34" font-weight="700" fill="#1F1535">.NET Core 2.1 (LTS)</text>
+<text x="30" y="521" text-anchor="start" font-size="34" font-weight="400" fill="#1F1535">30/05/2018 a 21/08/2021</text>
+<rect x="637.3" y="466" width="184.0" height="44" rx="12" fill="#5B3BB0"/>
+<text x="30" y="596" text-anchor="start" font-size="34" font-weight="400" fill="#1F1535">.NET Core 2.2 (Current)</text>
+<text x="30" y="637" text-anchor="start" font-size="34" font-weight="400" fill="#1F1535">04/12/2018 a 23/12/2019</text>
+<rect x="666.6" y="582" width="60.0" height="44" rx="12" fill="#FFFFFF" stroke="#5B3BB0" stroke-width="5"/>
+<text x="30" y="712" text-anchor="start" font-size="34" font-weight="400" fill="#1F1535">.NET Core 3.0 (Current)</text>
+<text x="30" y="753" text-anchor="start" font-size="34" font-weight="400" fill="#1F1535">23/09/2019 a 03/03/2020</text>
+<rect x="712.4" y="698" width="25.3" height="44" rx="12" fill="#FFFFFF" stroke="#5B3BB0" stroke-width="5"/>
+<text x="30" y="828" text-anchor="start" font-size="34" font-weight="700" fill="#1F1535">.NET Core 3.1 (LTS)</text>
+<text x="30" y="869" text-anchor="start" font-size="34" font-weight="400" fill="#1F1535">03/12/2019 a 13/12/2022</text>
+<rect x="723.5" y="814" width="172.6" height="44" rx="12" fill="#5B3BB0"/>
+<rect x="30" y="932" width="64" height="44" rx="12" fill="#5B3BB0"/><text x="114" y="965" text-anchor="start" font-size="34" font-weight="400" fill="#1F1535">suporte de longo prazo (LTS)</text>
+<rect x="30" y="998" width="64" height="44" rx="12" fill="#FFFFFF" stroke="#5B3BB0" stroke-width="5"/><text x="114" y="1031" text-anchor="start" font-size="34" font-weight="400" fill="#1F1535">Current, versão de vida curta</text>
+</svg>

@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 920" width="1000" height="920">
+<defs>
+<style>
+@font-face{font-family:"Inter";src:url(data:font/ttf;base64,@@FONTE_SANS@@);font-weight:100 900}
+text{font-family:"Inter",sans-serif}
+</style>
+</defs>
+<title>Marcos de versão do .NET Framework, do .NET Core e do .NET</title>
+<desc>Linha do tempo com 14 marcos de versão, em ordem de data e sem escala: 13/02/2002, .NET Framework 1.0; 17/02/2006, .NET Framework 2.0; 21/11/2006, .NET Framework 3.0; 19/11/2007, .NET Framework 3.5 SP1; 12/04/2010, .NET Framework 4.0; 27/06/2016, .NET Core 1.0; 18/04/2019, .NET Framework 4.8; 03/12/2019, .NET Core 3.1; 10/11/2020, .NET 5; 08/11/2021, .NET 6; 09/08/2022, .NET Framework 4.8.1; 14/11/2023, .NET 8; 11/11/2025, .NET 10 (LTS); 10/11/2026, .NET 11 (STS).</desc>
+<rect width="1000" height="920" fill="#FFFFFF"/>
+<line x1="400" y1="62" x2="400" y2="868" stroke="#5B3BB0" stroke-width="6"/>
+<circle cx="400" cy="62" r="16" fill="#FFFFFF" stroke="#5B3BB0" stroke-width="6"/>
+<text x="360" y="73" text-anchor="end" font-size="34" font-weight="700" fill="#5B3BB0">13/02/2002</text>
+<text x="446" y="73" text-anchor="start" font-size="34" font-weight="400" fill="#1F1535">.NET Framework 1.0</text>
+<circle cx="400" cy="124" r="16" fill="#FFFFFF" stroke="#5B3BB0" stroke-width="6"/>
+<text x="360" y="135" text-anchor="end" font-size="34" font-weight="700" fill="#5B3BB0">17/02/2006</text>
+<text x="446" y="135" text-anchor="start" font-size="34" font-weight="400" fill="#1F1535">.NET Framework 2.0</text>
+<circle cx="400" cy="186" r="16" fill="#FFFFFF" stroke="#5B3BB0" stroke-width="6"/>
+<text x="360" y="197" text-anchor="end" font-size="34" font-weight="700" fill="#5B3BB0">21/11/2006</text>
+<text x="446" y="197" text-anchor="start" font-size="34" font-weight="400" fill="#1F1535">.NET Framework 3.0</text>
+<circle cx="400" cy="248" r="16" fill="#FFFFFF" stroke="#5B3BB0" stroke-width="6"/>
+<text x="360" y="259" text-anchor="end" font-size="34" font-weight="700" fill="#5B3BB0">19/11/2007</text>
+<text x="446" y="259" text-anchor="start" font-size="34" font-weight="400" fill="#1F1535">.NET Framework 3.5 SP1</text>
+<circle cx="400" cy="310" r="16" fill="#FFFFFF" stroke="#5B3BB0" stroke-width="6"/>
+<text x="360" y="321" text-anchor="end" font-size="34" font-weight="700" fill="#5B3BB0">12/04/2010</text>
+<text x="446" y="321" text-anchor="start" font-size="34" font-weight="400" fill="#1F1535">.NET Framework 4.0</text>
+<circle cx="400" cy="372" r="16" fill="#FFFFFF" stroke="#5B3BB0" stroke-width="6"/>
+<text x="360" y="383" text-anchor="end" font-size="34" font-weight="700" fill="#5B3BB0">27/06/2016</text>
+<text x="446" y="383" text-anchor="start" font-size="34" font-weight="400" fill="#1F1535">.NET Core 1.0</text>
+<circle cx="400" cy="434" r="16" fill="#FFFFFF" stroke="#5B3BB0" stroke-width="6"/>
+<text x="360" y="445" text-anchor="end" font-size="34" font-weight="700" fill="#5B3BB0">18/04/2019</text>
+<text x="446" y="445" text-anchor="start" font-size="34" font-weight="400" fill="#1F1535">.NET Framework 4.8</text>
+<circle cx="400" cy="496" r="16" fill="#FFFFFF" stroke="#5B3BB0" stroke-width="6"/>
+<text x="360" y="507" text-anchor="end" font-size="34" font-weight="700" fill="#5B3BB0">03/12/2019</text>
+<text x="446" y="507" text-anchor="start" font-size="34" font-weight="400" fill="#1F1535">.NET Core 3.1</text>
+<circle cx="400" cy="558" r="16" fill="#FFFFFF" stroke="#5B3BB0" stroke-width="6"/>
+<text x="360" y="569" text-anchor="end" font-size="34" font-weight="700" fill="#5B3BB0">10/11/2020</text>
+<text x="446" y="569" text-anchor="start" font-size="34" font-weight="400" fill="#1F1535">.NET 5</text>
+<circle cx="400" cy="620" r="16" fill="#FFFFFF" stroke="#5B3BB0" stroke-width="6"/>
+<text x="360" y="631" text-anchor="end" font-size="34" font-weight="700" fill="#5B3BB0">08/11/2021</text>
+<text x="446" y="631" text-anchor="start" font-size="34" font-weight="400" fill="#1F1535">.NET 6</text>
+<circle cx="400" cy="682" r="16" fill="#FFFFFF" stroke="#5B3BB0" stroke-width="6"/>
+<text x="360" y="693" text-anchor="end" font-size="34" font-weight="700" fill="#5B3BB0">09/08/2022</text>
+<text x="446" y="693" text-anchor="start" font-size="34" font-weight="400" fill="#1F1535">.NET Framework 4.8.1</text>
+<circle cx="400" cy="744" r="16" fill="#FFFFFF" stroke="#5B3BB0" stroke-width="6"/>
+<text x="360" y="755" text-anchor="end" font-size="34" font-weight="700" fill="#5B3BB0">14/11/2023</text>
+<text x="446" y="755" text-anchor="start" font-size="34" font-weight="400" fill="#1F1535">.NET 8</text>
+<circle cx="400" cy="806" r="16" fill="#FFFFFF" stroke="#5B3BB0" stroke-width="6"/>
+<text x="360" y="817" text-anchor="end" font-size="34" font-weight="700" fill="#5B3BB0">11/11/2025</text>
+<text x="446" y="817" text-anchor="start" font-size="34" font-weight="400" fill="#1F1535">.NET 10 (LTS)</text>
+<circle cx="400" cy="868" r="30" fill="#FFFFFF" stroke="#5B3BB0" stroke-width="6"/><circle cx="400" cy="868" r="17" fill="#5B3BB0"/>
+<text x="360" y="879" text-anchor="end" font-size="34" font-weight="700" fill="#5B3BB0">10/11/2026</text>
+<text x="446" y="879" text-anchor="start" font-size="34" font-weight="700" fill="#1F1535">.NET 11 (STS)</text>
+</svg>

@@ -18,23 +18,13 @@ Este cenário é uma ilustração, e não um caso documentado, mas a documentaç
 
 Esse problema é um bom ponto de partida porque atravessa tudo o que vamos ver neste capítulo: o COM, o Visual Basic, o MFC e o ASP clássico conviviam com ele. E, como veremos no fim do capítulo, a documentação atual do .NET Framework apresenta a solução dele como um de seus objetivos.
 
-### O panorama em um quadro
+### O panorama em uma linha do tempo
 
-O @tbl-panorama reúne as datas que usamos neste capítulo. Cada linha vem de uma fonte citada.
+A @fig-marcos-antes-do-dotnet reúne as datas que usamos neste capítulo. Cada marco vem de uma fonte citada na legenda.
 
-| Data | Marco |
-| --- | --- |
-| 20/05/1991 | Bill Gates demonstra o Visual Basic 1.0 na feira Windows World, em Atlanta [@ms-blog-vb-20-anos] |
-| 26/02/1992 | A Microsoft apresenta o C/C++ 7.0, que traz as Microsoft Foundation Classes (MFC) 1.0 [@ms-blog-mfc-25-anos] |
-| março de 1996 | Microsoft e Sun assinam o contrato de licença do Java [@ms-acordo-sun-2001] |
-| outubro de 1997 | A Sun abre processo contra a Microsoft [@ms-acordo-sun-2001] |
-| 17/11/1998 | Decisão preliminar do tribunal no processo, da qual a Microsoft recorreu [@ms-recurso-sun-1998] |
-| 23/01/2001 | Acordo que encerra o processo e a ação da Microsoft contra a Sun [@ms-acordo-sun-2001] |
-| 13/02/2002 | Lançamento do Visual Studio .NET e do .NET Framework [@ms-lancamento-vsnet-2002] |
+![Marcos do mundo anterior ao .NET, em ordem de data e sem escala entre os marcos. Fonte: elaborada a partir de [@ms-blog-vb-20-anos] (20/05/1991), [@ms-blog-mfc-25-anos] (26/02/1992), [@ms-acordo-sun-2001] (março de 1996, outubro de 1997 e 23/01/2001), [@ms-recurso-sun-1998] (17/11/1998) e [@ms-lancamento-vsnet-2002] (13/02/2002).](../figuras/marcos-antes-do-dotnet.png){#fig-marcos-antes-do-dotnet width=70% fig-alt="Linha do tempo vertical com sete marcos, cada um com data à esquerda e descrição à direita: 20/05/1991, Bill Gates demonstra o Visual Basic 1.0, em Atlanta; 26/02/1992, C/C++ 7.0 e as Microsoft Foundation Classes 1.0; março de 1996, Microsoft e Sun assinam o contrato de licença do Java; outubro de 1997, a Sun abre processo contra a Microsoft; 17/11/1998, decisão preliminar do tribunal, da qual a Microsoft recorreu; 23/01/2001, acordo que encerra o processo; e, em destaque, 13/02/2002, lançamento do Visual Studio .NET e do .NET Framework."}
 
-: Marcos do mundo anterior ao .NET {#tbl-panorama}
-
-O COM e o ASP (este com o IIS 3.0 para o Windows NT 4.0 [@msl-asp-classico-iis]) ficam fora da tabela porque nenhuma fonte consultada traz o ano de lançamento de nenhum dos dois.
+O COM e o ASP (este com o IIS 3.0 para o Windows NT 4.0 [@msl-asp-classico-iis]) ficam fora da figura porque nenhuma fonte consultada traz o ano de lançamento de nenhum dos dois.
 
 ### COM: componentes de software em formato binário
 
@@ -112,7 +102,7 @@ O @tbl-problemas resume o paralelo entre o problema e a resposta declarada.
 
 Duas ressalvas são necessárias. A primeira: as duas fontes principais são documentação atual, e não textos de 2000 ou 2001. Elas dizem para que o .NET Framework foi feito, mas não provam que esses eram os motivos que a Microsoft tinha na época. Para isso precisamos dos anúncios do período, e o capítulo 3 os examina. Os anúncios do período dizem o seguinte: o comunicado de junho de 2000 apresenta o .NET como uma plataforma baseada em padrões da internet, em especial o XML, voltada a serviços web e à integração entre empresas [@ms-visao-net-2000]; os comunicados de julho de 2000 e de 2002 acrescentam o ambiente multilíngue e a produtividade [@ms-pdc-2000; @ms-lancamento-vsnet-2002]. Nenhum deles cita os conflitos de DLL como motivo. Depoimentos de engenheiros do projeto sobre os motivos técnicos internos não foram localizados, e o livro não os supõe.
 
-A segunda: o quadro é uma interpretação. Cada linha liga um problema documentado a uma resposta documentada, mas a ligação entre elas é nossa. Foi assim que o livro se comprometeu a separar fato de interpretação.
+A segunda: a correspondência da @tbl-problemas é uma interpretação. Cada linha liga um problema documentado a uma resposta documentada, mas a ligação entre elas é nossa. Foi assim que o livro se comprometeu a separar fato de interpretação.
 
 O comunicado de lançamento de 2002 descreve a mesma ideia em outros termos: a plataforma foi apresentada como o "modelo de programação" para executar serviços web em XML e outras aplicações, com suporte a mais de 20 linguagens [@ms-lancamento-vsnet-2002]. Para quem vinha de DLLs, COM e MFC, a promessa tinha dois lados: menos atrito de versão e de registro, e mais liberdade de linguagem.
 
@@ -170,9 +160,9 @@ A versão e as dependências saem do próprio arquivo, sem consultar o registro 
 
 Pergunta: no ASP clássico, em qual camada ficava a lógica de negócio reutilizável? Resposta, a partir da fonte citada: o ASP combinava HTML, comandos de script e componentes COM [@msl-asp-cenario]. Pela descrição, a parte compartilhável entre páginas era o componente COM, enquanto o *script* e o HTML compunham cada página; essa divisão é leitura nossa da fonte.
 
-### Exemplo 3: ler uma data do quadro
+### Exemplo 3: ler uma data da linha do tempo
 
-Pelo @tbl-panorama, quantos anos separam a demonstração do Visual Basic 1.0 do lançamento do .NET Framework? De 20/05/1991 a 13/02/2002 passam-se 10 anos e cerca de 9 meses; em anos completos, 10.
+Pela @fig-marcos-antes-do-dotnet, quantos anos separam a demonstração do Visual Basic 1.0 do lançamento do .NET Framework? De 20/05/1991 a 13/02/2002 passam-se 10 anos e cerca de 9 meses; em anos completos, 10.
 
 ## Resumo
 

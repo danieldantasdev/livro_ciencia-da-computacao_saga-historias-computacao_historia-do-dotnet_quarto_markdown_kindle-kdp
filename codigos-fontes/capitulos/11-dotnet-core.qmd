@@ -14,23 +14,27 @@ Ao terminar este capítulo, você será capaz de:
 
 O capítulo 10 terminou em 27 de junho de 2016, com o lançamento do .NET Core 1.0. Este capítulo conta o que aconteceu nos três anos e meio seguintes, até o .NET Core 3.1: sete versões, uma reescrita da plataforma web, uma troca de formato de projeto no meio do caminho e, no fim, a chegada dos aplicativos de área de trabalho do Windows. A regra de leitura é a do capítulo anterior: quase todas as fontes são postagens da própria equipe, e o livro as usa para fixar o que foi **dito** em cada data, separando o que é número da Microsoft do que foi medido por terceiros.
 
-### O quadro de versões
+### O calendário de suporte
 
-O @tbl-versoes-core reúne as datas de lançamento e de fim de suporte. As datas de lançamento vêm dos anúncios no Blog do .NET e das notas de versão do projeto; as de fim de suporte, do índice de versões do repositório `dotnet/core` e das páginas de ciclo de vida da Microsoft.
+A @fig-calendario-de-suporte-do-net-core mostra, para cada versão, o período do lançamento ao fim do suporte. As datas de lançamento vêm dos anúncios no Blog do .NET e das notas de versão do projeto; as de fim de suporte, do índice de versões do repositório `dotnet/core` e das páginas de ciclo de vida da Microsoft.
 
-| Versão | Lançamento | Fim do suporte | Marco |
-| --- | --- | --- | --- |
-| 1.0 (LTS) | 27/06/2016 | 27/06/2019 | Primeira versão: runtime, bibliotecas, ASP.NET Core 1.0 e EF Core 1.0 |
-| 1.1 (*Current*, segundo o anúncio) | 16/11/2016 | 27/06/2019 | Mais distribuições Linux e melhorias no Kestrel |
-| 2.0 (*Current*) | 14/08/2017 | 01/10/2018 | .NET Standard 2.0 e `dotnet restore` implícito |
-| 2.1 (LTS) | 30/05/2018 | 21/08/2021 | `Span<T>`, ferramentas globais e suporte a ARM32 e Alpine |
-| 2.2 (*Current*) | 04/12/2018 | 23/12/2019 | Eventos do runtime; ganhos concentrados no ASP.NET Core |
-| 3.0 (*Current*) | 23/09/2019 | 03/03/2020 | Windows Forms e WPF, JSON novo e executáveis por padrão |
-| 3.1 (LTS) | 03/12/2019 | 13/12/2022 | Refinamentos do 3.0, com suporte de longo prazo |
+![Calendário de suporte do .NET Core 1.0 ao 3.1. Barra preenchida: versão de suporte de longo prazo (LTS); barra só com contorno: versão *Current*; o 1.1 segue o anúncio de 2016. Fonte: elaborada a partir de [@dotnet-core-1-0-2016; @dotnet-core-1-1-2016; @dotnet-core-2-0-2017; @dotnet-core-2-1-2018; @dotnet-core-2-2-2018; @dotnet-core-3-0-2019; @dotnet-core-3-1-2019] (lançamentos) e [@dotnet-core-indice-versoes; @msl-fim-suporte-2019; @msl-fim-suporte-2020; @msl-fim-suporte-2022] (fim do suporte).](../figuras/calendario-de-suporte-do-net-core.png){#fig-calendario-de-suporte-do-net-core width=70% fig-alt="Barras horizontais do lançamento ao fim do suporte de cada versão do .NET Core, de 2016 a 2022, numa escala de anos. LTS, suporte de longo prazo, em barra preenchida; Current, versão de vida curta, em barra só com contorno. .NET Core 1.0 (LTS), de 27/06/2016 a 27/06/2019; 1.1 (Current), de 16/11/2016 a 27/06/2019; 2.0 (Current), de 14/08/2017 a 01/10/2018; 2.1 (LTS), de 30/05/2018 a 21/08/2021; 2.2 (Current), de 04/12/2018 a 23/12/2019; 3.0 (Current), de 23/09/2019 a 03/03/2020; 3.1 (LTS), de 03/12/2019 a 13/12/2022."}
 
-: Versões do .NET Core {#tbl-versoes-core}
+A figura distingue as versões de suporte de longo prazo (*Long-term support*, LTS) das versões *Current*, que a política da época tratava como de vida curta; o capítulo 13 retoma a política atual, com o ciclo anual. A @tbl-versoes-core traz o marco de cada versão.
 
-Fontes das datas: [@dotnet-core-1-0-2016; @dotnet-core-1-1-2016; @dotnet-core-2-0-2017; @dotnet-core-2-1-2018; @dotnet-core-2-2-2018; @dotnet-core-3-0-2019; @dotnet-core-3-1-2019; @dotnet-core-indice-versoes; @msl-fim-suporte-2019; @msl-fim-suporte-2020; @msl-fim-suporte-2022]. A coluna "Tipo" distingue as versões de suporte de longo prazo (*Long-term support*, LTS) das versões *Current*, que a política da época tratava como de vida curta; o capítulo 13 retoma a política atual, com o ciclo anual. No índice atual do `dotnet/core`, o 1.1 aparece como LTS, e o anúncio de 2016 chama-o de primeira versão *Current*. A tabela dá ao 1.1 o mesmo fim de suporte do 1.0 (27/06/2019), que é prazo de LTS; o livro registra as duas classificações e não decide entre elas.
+| Versão | Marco |
+| --- | --- |
+| 1.0 | Primeira versão: runtime, bibliotecas, ASP.NET Core 1.0 e EF Core 1.0 |
+| 1.1 | Mais distribuições Linux e melhorias no Kestrel |
+| 2.0 | .NET Standard 2.0 e `dotnet restore` implícito |
+| 2.1 | `Span<T>`, ferramentas globais e suporte a ARM32 e Alpine |
+| 2.2 | Eventos do runtime; ganhos concentrados no ASP.NET Core |
+| 3.0 | Windows Forms e WPF, JSON novo e executáveis por padrão |
+| 3.1 | Refinamentos do 3.0, com suporte de longo prazo |
+
+: Marcos de cada versão do .NET Core {#tbl-versoes-core}
+
+No índice atual do `dotnet/core`, o 1.1 aparece como LTS, e o anúncio de 2016 chama-o de primeira versão *Current*. A figura dá ao 1.1 o mesmo fim de suporte do 1.0 (27/06/2019), que é prazo de LTS; o livro registra as duas classificações e não decide entre elas.
 
 ### 2016: a reescrita e os nomes
 
@@ -134,7 +138,7 @@ Uma biblioteca mira o .NET Standard 1.6 e roda no .NET Core 2.0. Ela precisa mud
 1. 19/01/2016: ASP.NET 5 virou ASP.NET Core 1.0, .NET Core 5 virou .NET Core 1.0 e Entity Framework 7 virou Entity Framework Core 1.0 [@aspnet-5-renomeado-2016].
 2. Na RC1, a aplicação era uma biblioteca de classes com `Startup`, executada pelo DNX; na RC2, passou a ser um aplicativo de console com `Program.cs` e método `Main`, executado pela `dotnet` CLI [@aspnet-core-rc2-2016].
 3. Para unificar as ferramentas de todos os modelos de aplicação .NET (desktop, web, móvel, UWP) sob o mesmo sistema de compilação, em vez de manter dois formatos e pontes entre eles [@project-json-2016].
-4. 1.0 (27/06/2016), 2.1 (30/05/2018) e 3.1 (03/12/2019); o 1.1 aparece como LTS no índice e como *Current* no anúncio, como mostra a tabela [@dotnet-core-indice-versoes; @dotnet-core-2-1-2018; @dotnet-core-3-1-2019].
+4. 1.0 (27/06/2016), 2.1 (30/05/2018) e 3.1 (03/12/2019); o 1.1 aparece como LTS no índice e como *Current* no anúncio, como mostra a @fig-calendario-de-suporte-do-net-core [@dotnet-core-indice-versoes; @dotnet-core-2-1-2018; @dotnet-core-3-1-2019].
 5. A gestão de dependências de plataforma foi resolvida só no 2.1, e a equipe preferiu esperar [@dotnet-core-2-1-2018].
 6. A especificação foi finalizada junto com o .NET Core 2.0, que a implementa e passou a poder referenciar bibliotecas do .NET Framework [@dotnet-core-2-0-2017].
 7. O suporte a Windows Forms e WPF, só no Windows e com código aberto [@dotnet-core-3-0-2019].

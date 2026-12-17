@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1104" width="1000" height="1104">
+<defs>
+<style>
+@font-face{font-family:"Inter";src:url(data:font/ttf;base64,@@FONTE_SANS@@);font-weight:100 900}
+text{font-family:"Inter",sans-serif}
+</style>
+</defs>
+<title>Cronologia da abertura do .NET, de 2014 a 2016</title>
+<desc>Linha do tempo com seis marcos, em ordem de data e sem escala: 03/04/2014, Build: a Microsoft anuncia a .NET Foundation, com 24 projetos, e abre o Roslyn; 12/11/2014, Anúncio de que o .NET Core será código aberto, com o repositório corefx no GitHub, sob a licença MIT; 04/12/2014, Postagem “Introducing .NET Core”; janeiro de 2015, O Roslyn passa do CodePlex para o GitHub, sob a .NET Foundation; 31/03/2016, Build 2016: o Mono vira MIT e entra na .NET Foundation; Red Hat, Unity e JetBrains entram no grupo técnico; 27/06/2016, Lançamento do .NET Core 1.0, do ASP.NET Core 1.0 e do Entity Framework Core 1.0, em destaque.</desc>
+<rect width="1000" height="1104" fill="#FFFFFF"/>
+<line x1="400" y1="62" x2="400" y2="920" stroke="#5B3BB0" stroke-width="6"/>
+<circle cx="400" cy="62" r="16" fill="#FFFFFF" stroke="#5B3BB0" stroke-width="6"/>
+<text x="360" y="73" text-anchor="end" font-size="34" font-weight="700" fill="#5B3BB0">03/04/2014</text>
+<text x="446" y="73" text-anchor="start" font-size="34" font-weight="400" fill="#1F1535">Build: a Microsoft anuncia</text>
+<text x="446" y="117" text-anchor="start" font-size="34" font-weight="400" fill="#1F1535">a .NET Foundation, com 24</text>
+<text x="446" y="161" text-anchor="start" font-size="34" font-weight="400" fill="#1F1535">projetos, e abre o Roslyn</text>
+<circle cx="400" cy="216" r="16" fill="#FFFFFF" stroke="#5B3BB0" stroke-width="6"/>
+<text x="360" y="227" text-anchor="end" font-size="34" font-weight="700" fill="#5B3BB0">12/11/2014</text>
+<text x="446" y="227" text-anchor="start" font-size="34" font-weight="400" fill="#1F1535">Anúncio de que o .NET Core</text>
+<text x="446" y="271" text-anchor="start" font-size="34" font-weight="400" fill="#1F1535">será código aberto, com o</text>
+<text x="446" y="315" text-anchor="start" font-size="34" font-weight="400" fill="#1F1535">repositório corefx no</text>
+<text x="446" y="359" text-anchor="start" font-size="34" font-weight="400" fill="#1F1535">GitHub, sob a licença MIT</text>
+<circle cx="400" cy="414" r="16" fill="#FFFFFF" stroke="#5B3BB0" stroke-width="6"/>
+<text x="360" y="425" text-anchor="end" font-size="34" font-weight="700" fill="#5B3BB0">04/12/2014</text>
+<text x="446" y="425" text-anchor="start" font-size="34" font-weight="400" fill="#1F1535">Postagem “Introducing .NET</text>
+<text x="446" y="469" text-anchor="start" font-size="34" font-weight="400" fill="#1F1535">Core”</text>
+<circle cx="400" cy="524" r="16" fill="#FFFFFF" stroke="#5B3BB0" stroke-width="6"/>
+<text x="360" y="535" text-anchor="end" font-size="34" font-weight="700" fill="#5B3BB0">janeiro de 2015</text>
+<text x="446" y="535" text-anchor="start" font-size="34" font-weight="400" fill="#1F1535">O Roslyn passa do CodePlex</text>
+<text x="446" y="579" text-anchor="start" font-size="34" font-weight="400" fill="#1F1535">para o GitHub, sob a .NET</text>
+<text x="446" y="623" text-anchor="start" font-size="34" font-weight="400" fill="#1F1535">Foundation</text>
+<circle cx="400" cy="678" r="16" fill="#FFFFFF" stroke="#5B3BB0" stroke-width="6"/>
+<text x="360" y="689" text-anchor="end" font-size="34" font-weight="700" fill="#5B3BB0">31/03/2016</text>
+<text x="446" y="689" text-anchor="start" font-size="34" font-weight="400" fill="#1F1535">Build 2016: o Mono vira</text>
+<text x="446" y="733" text-anchor="start" font-size="34" font-weight="400" fill="#1F1535">MIT e entra na .NET</text>
+<text x="446" y="777" text-anchor="start" font-size="34" font-weight="400" fill="#1F1535">Foundation; Red Hat, Unity</text>
+<text x="446" y="821" text-anchor="start" font-size="34" font-weight="400" fill="#1F1535">e JetBrains entram no</text>
+<text x="446" y="865" text-anchor="start" font-size="34" font-weight="400" fill="#1F1535">grupo técnico</text>
+<circle cx="400" cy="920" r="30" fill="#FFFFFF" stroke="#5B3BB0" stroke-width="6"/><circle cx="400" cy="920" r="17" fill="#5B3BB0"/>
+<text x="360" y="931" text-anchor="end" font-size="34" font-weight="700" fill="#5B3BB0">27/06/2016</text>
+<text x="446" y="931" text-anchor="start" font-size="34" font-weight="700" fill="#1F1535">Lançamento do .NET Core</text>
+<text x="446" y="975" text-anchor="start" font-size="34" font-weight="700" fill="#1F1535">1.0, do ASP.NET Core 1.0 e</text>
+<text x="446" y="1019" text-anchor="start" font-size="34" font-weight="700" fill="#1F1535">do Entity Framework Core</text>
+<text x="446" y="1063" text-anchor="start" font-size="34" font-weight="700" fill="#1F1535">1.0</text>
+</svg>

@@ -24,18 +24,9 @@ A mesma fonte reconhece a experiência anterior: a equipe já havia aberto proje
 
 ### Cronologia da abertura
 
-O @tbl-cronologia reúne as datas que as fontes permitem estabelecer.
+A @fig-cronologia-da-abertura reúne as datas que as fontes permitem estabelecer.
 
-| Data | Marco | Fonte |
-| --- | --- | --- |
-| 03/04/2014 | A Microsoft anuncia, no Build, a .NET Foundation (com 24 projetos) e abre o Roslyn, hospedado no CodePlex | [@soma-dotnet-foundation-2014] |
-| 12/11/2014 | Anúncio de que o .NET Core será código aberto, com o repositório `corefx` no GitHub, sob a licença MIT e uma promessa de patentes | [@dotnet-core-open-source-2014; @icaza-open-source-2014] |
-| 04/12/2014 | Postagem "Introducing .NET Core", que explica o que é o .NET Core e como ele se relaciona com o .NET Framework | [@dotnet-introducing-core-2014] |
-| janeiro de 2015 | O Roslyn passa do CodePlex para o GitHub, sob a .NET Foundation | [@csharp-github-2015] |
-| 31/03/2016 | Build 2016: o Mono vira MIT e entra na .NET Foundation; Red Hat, Unity e JetBrains entram no grupo técnico da fundação | [@dotnet-build-2016; @mono-licenca-mit-2016] |
-| 27/06/2016 | Lançamento do .NET Core 1.0, do ASP.NET Core 1.0 e do Entity Framework Core 1.0 | [@dotnet-core-1-0-2016] |
-
-: Cronologia da abertura do .NET {#tbl-cronologia}
+![Cronologia da abertura do .NET, de 2014 a 2016, em ordem de data e sem escala entre os marcos. Fonte: elaborada a partir de [@soma-dotnet-foundation-2014] (03/04/2014), [@dotnet-core-open-source-2014; @icaza-open-source-2014] (12/11/2014), [@dotnet-introducing-core-2014] (04/12/2014), [@csharp-github-2015] (janeiro de 2015), [@dotnet-build-2016; @mono-licenca-mit-2016] (31/03/2016) e [@dotnet-core-1-0-2016] (27/06/2016).](../figuras/cronologia-da-abertura.png){#fig-cronologia-da-abertura width=70% fig-alt="Linha do tempo vertical com seis marcos, cada um com data à esquerda e descrição à direita: 03/04/2014, Build, a Microsoft anuncia a .NET Foundation, com 24 projetos, e abre o Roslyn; 12/11/2014, anúncio de que o .NET Core será código aberto, com o repositório corefx no GitHub, sob a licença MIT; 04/12/2014, postagem Introducing .NET Core; janeiro de 2015, o Roslyn passa do CodePlex para o GitHub, sob a .NET Foundation; 31/03/2016, Build 2016, o Mono vira MIT e entra na .NET Foundation, e Red Hat, Unity e JetBrains entram no grupo técnico; e, em destaque, 27/06/2016, lançamento do .NET Core 1.0, do ASP.NET Core 1.0 e do Entity Framework Core 1.0."}
 
 As datas de abril e de novembro de 2014 vêm de postagens da época; a de abril aparece no endereço da postagem original de Somasegar, e a de novembro, nos metadados do blog do .NET [@soma-dotnet-foundation-2014; @dotnet-core-open-source-2014]. O livro não data a abertura pública do repositório `coreclr`.
 
@@ -108,7 +99,7 @@ A saída esperada tem a classe `Saudacao`, o método `Montar` com um parâmetro 
 
 ### Exemplo 2: ler a cronologia
 
-Quantos dias separam o anúncio do .NET Core aberto (12/11/2014) do lançamento do .NET Core 1.0 (27/06/2016)? Entre 12/11/2014 e 12/11/2015 há 365 dias; de 12/11/2015 a 27/06/2016 há 228; no total, 593 dias, ou cerca de um ano e sete meses [@dotnet-core-open-source-2014; @dotnet-core-1-0-2016].
+Pela @fig-cronologia-da-abertura, quantos dias separam o anúncio do .NET Core aberto (12/11/2014) do lançamento do .NET Core 1.0 (27/06/2016)? Entre 12/11/2014 e 12/11/2015 há 365 dias; de 12/11/2015 a 27/06/2016 há 228; no total, 593 dias, ou cerca de um ano e sete meses [@dotnet-core-open-source-2014; @dotnet-core-1-0-2016].
 
 ### Exemplo 3: promessa ou licença?
 
