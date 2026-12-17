@@ -56,6 +56,10 @@ Cada versão corresponde a uma milestone `vX.Y.Z · Tema` e a uma release no Git
 - Treze entradas novas no `referencias.bib` para o capítulo 18 e notas ampliadas em `ms-ciclo-dotnet-framework` e `msl-agent-framework`.
 - Capítulos 1 a 3 (Parte I): resolvidas as marcas de verificação (as de verificação do volume 1 foram retiradas por conferência com o sumário aprovado em 14/12/2026) e aplicada a revisão de texto. A tabela de marcos do capítulo 1 agora diz que as datas do .NET Framework são o início do ciclo de vida, e não o lançamento; o comportamento sem o runtime 8 foi testado com uma instalação isolada; a reportagem de 2002 foi lida na íntegra e a atribuição de cada afirmação corrigida; o COM e o ASP saem da tabela do capítulo 2 por falta de ano em fonte; objetivos que o texto não cumpria foram reescritos e o texto de processo foi retirado. Notas ampliadas em cinco entradas do `referencias.bib`.
 
+### Corrigido
+
+- EPUB: a capa passa a caber inteira na altura e na largura da tela, na vertical e na horizontal; na horizontal ela aparecia maior que a tela.
+
 ## [0.6.0] · Parte V e revisão geral - 2026-12-15
 
 ### Adicionado
