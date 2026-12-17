@@ -46,21 +46,23 @@ Com o SDK 10.0.202, as duas somas dão 60. A diferença está no que o compilado
 
 ### Um mapa das camadas
 
-Antes de entrar nas camadas, o @tbl-camadas resume o que cada uma é e que problema a documentação associa a ela. Os usos citados vêm da lista de tipos de aplicação que a visão geral do .NET Framework oferece: aplicações de console, aplicações gráficas do Windows (Windows Forms), aplicações WPF, aplicações ASP.NET, serviços do Windows, aplicações orientadas a serviços com WCF e aplicações com fluxo de trabalho do Windows Workflow Foundation [@msl-visao-framework].
+Antes de entrar nas camadas, o @tbl-camadas resume a ideia central de cada uma.
 
-| Camada | Tipo de aplicação | Ideia central |
-| --- | --- | --- |
-| BCL | Todas | Tipos básicos, coleções, entrada e saída |
-| ADO.NET | Acesso a dados | Provedores de dados e `DataSet` desconectado |
-| Windows Forms | Área de trabalho | Formulários, controles e eventos |
-| WPF | Área de trabalho | XAML, vinculação de dados e gráficos vetoriais |
-| ASP.NET Web Forms | Web | Páginas com controles de servidor e eventos |
-| ASP.NET MVC | Web | Modelo, visão e controlador |
-| ASMX e WCF | Serviços | Serviços web e mensagens entre pontos de extremidade |
+| Camada | Ideia central |
+| --- | --- |
+| BCL | Tipos básicos, coleções, entrada e saída |
+| ADO.NET | Provedores de dados e `DataSet` desconectado |
+| Windows Forms | Formulários, controles e eventos |
+| WPF | XAML, vinculação de dados e gráficos vetoriais |
+| ASP.NET Web Forms | Páginas com controles de servidor e eventos |
+| ASP.NET MVC | Modelo, visão e controlador |
+| ASMX e WCF | Serviços web e mensagens entre pontos de extremidade |
 
-: Camadas do .NET Framework e o problema de cada uma {#tbl-camadas}
+: Camadas do .NET Framework e a ideia central de cada uma {#tbl-camadas}
 
-A @fig-camadas-do-framework reúne as mesmas peças: o CLR e a BCL, comuns a todas as aplicações, e, sobre a BCL, o acesso a dados e os modelos de aplicação. As caixas do alto são irmãs: a figura não diz que uma se apoia na outra.
+A @fig-camadas-do-framework mostra como essas peças se agrupam: o CLR e a BCL, comuns a todas as aplicações, e, sobre a BCL, o acesso a dados e os modelos de aplicação, em área de trabalho, web e serviços. As caixas do alto são irmãs: a figura não diz que uma se apoia na outra.
+
+A visão geral do .NET Framework lista, entre os tipos de aplicação, console, Windows Forms, WPF, ASP.NET, serviços do Windows, WCF e fluxo de trabalho com o Windows Workflow Foundation [@msl-visao-framework]; o agrupamento em área de trabalho, web e serviços é do livro.
 
 ![Peças do .NET Framework: o CLR, a BCL e, sobre a BCL, o acesso a dados e os modelos de aplicação. Fonte: elaborada a partir da documentação da Microsoft sobre a visão geral do .NET Framework e o glossário do .NET [@msl-visao-framework; @msl-glossario-dotnet].](../figuras/camadas-do-framework.png){#fig-camadas-do-framework width=70% fig-alt="Diagrama dentro de um quadro chamado .NET Framework. No alto, quatro caixas irmãs, em duas linhas de duas, sem setas: área de trabalho, com Windows Forms e WPF; web, com ASP.NET Web Forms e ASP.NET MVC; serviços, com ASMX e WCF; e ADO.NET, acesso a dados. Abaixo delas, uma caixa larga: BCL, a base comum, com tipos básicos, coleções, entrada e saída. Na base, em caixa preenchida, o CLR, o motor da plataforma."}
 
