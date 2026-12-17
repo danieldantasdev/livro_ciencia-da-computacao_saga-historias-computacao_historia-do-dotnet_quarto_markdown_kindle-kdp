@@ -22,6 +22,8 @@ quarto preview             # pré-visualiza com recarga automática
 
 A capa de cada volume sai de `codigos-fontes/capa/` (modelo em SVG, fontes e dados do volume); para refazê-la, `sh gerar-capa.sh volume-2` dentro dessa pasta (exige macOS). O EPUB usa `capa/volume-2/capa.jpg` por `epub-cover-image` em `_quarto.yml`.
 
+Depois de gerar o EPUB, o `post-render` do `_quarto.yml` roda `codigos-fontes/templates/ajustar-epub.sh`, que acrescenta ao arquivo o marco do começo da leitura (capítulo 1) e o endereço completo do índice; o script exige `zip` e `unzip` e só mexe em EPUB.
+
 Os dados que vão ao painel da KDP (metadados, descrição, palavras-chave, preço e decisões) ficam em [documentacoes/publicacao-kdp.md](documentacoes/publicacao-kdp.md).
 
 Antes de qualquer envio ao KDP, abrir o EPUB gerado em `codigos-fontes/_book/` no Kindle Previewer e corrigir os avisos. O workflow `.github/workflows/livro.yml` constrói o livro em cada PR. O `.github/workflows/publicar.yml` roda depois do merge na `main`: quando o CHANGELOG tem uma versão fechada sem tag, cria a tag e o release e anexa o EPUB e o PDF.

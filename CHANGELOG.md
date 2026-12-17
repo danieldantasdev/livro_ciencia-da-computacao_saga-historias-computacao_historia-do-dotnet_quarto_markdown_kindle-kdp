@@ -25,6 +25,7 @@ Cada versão corresponde a uma milestone `vX.Y.Z · Tema` e a uma release no Git
 
 ### Alterado
 
+- EPUB: o livro passa a marcar o começo da leitura no capítulo 1 e o endereço completo do índice, para o Kindle abrir o livro no capítulo 1 e o Kindle Previewer reconhecer os dois marcos; o ajuste é feito por `codigos-fontes/templates/ajustar-epub.sh`, depois da geração.
 - Livro: figura e tabela deixam de repetir o mesmo conteúdo nos capítulos 5, 12, 13 e 17: no 5 e no 12, a ideia central de cada camada e quem implementa cada versão passam para a figura; no 13, as datas passam para a tabela e o calendário sai; no 17, a cadência de cada plataforma vira uma lista no texto. O livro passa de 29 para 28 figuras, em 16 capítulos.
 - Livro: as figuras passam a ser geradas na largura do SVG (1x) e não mais no dobro, e o EPUB cai de cerca de 7,6 MB para 4,9 MB, o que reduz o custo de entrega na KDP.
 - Publicação: `documentacoes/publicacao-kdp.md` passa a registrar as 28 figuras, o tamanho do EPUB e a declaração de IA para diagramas e gráficos.
