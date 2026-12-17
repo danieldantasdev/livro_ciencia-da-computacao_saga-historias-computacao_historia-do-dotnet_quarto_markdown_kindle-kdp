@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 600" width="1000" height="600">
+<defs>
+<style>
+@font-face{font-family:"Inter";src:url(data:font/ttf;base64,@@FONTE_SANS@@);font-weight:100 900}
+text{font-family:"Inter",sans-serif}
+</style>
+</defs>
+<title>Primeira chamada e chamadas seguintes de um método</title>
+<desc>Dois fluxos lado a lado. Primeira chamada: o stub passa o controle ao JIT; o JIT compila a CIL do método e faz o stub apontar para o código nativo. Chamadas seguintes: o stub já aponta para o código nativo; o código nativo executa direto.</desc>
+<rect width="1000" height="600" fill="#FFFFFF"/>
+<rect x="40" y="30" width="440" height="84" rx="24" fill="#5B3BB0" stroke="#5B3BB0" stroke-width="5"/>
+<text x="70" y="83" text-anchor="start" font-size="34" font-weight="700" fill="#FFFFFF">Primeira chamada</text>
+<line x1="260" y1="114" x2="260" y2="148" stroke="#5B3BB0" stroke-width="6"/><polygon points="244,144 276,144 260,170" fill="#5B3BB0"/>
+<rect x="40" y="170" width="440" height="128" rx="24" fill="#FFFFFF" stroke="#5B3BB0" stroke-width="5"/>
+<text x="70" y="223" text-anchor="start" font-size="34" font-weight="400" fill="#1F1535">O stub passa o</text>
+<text x="70" y="267" text-anchor="start" font-size="34" font-weight="400" fill="#1F1535">controle ao JIT</text>
+<line x1="260" y1="298" x2="260" y2="332" stroke="#5B3BB0" stroke-width="6"/><polygon points="244,328 276,328 260,354" fill="#5B3BB0"/>
+<rect x="40" y="354" width="440" height="216" rx="24" fill="#FFFFFF" stroke="#5B3BB0" stroke-width="5"/>
+<text x="70" y="407" text-anchor="start" font-size="34" font-weight="400" fill="#1F1535">O JIT compila a CIL</text>
+<text x="70" y="451" text-anchor="start" font-size="34" font-weight="400" fill="#1F1535">do método e faz o</text>
+<text x="70" y="495" text-anchor="start" font-size="34" font-weight="400" fill="#1F1535">stub apontar para o</text>
+<text x="70" y="539" text-anchor="start" font-size="34" font-weight="400" fill="#1F1535">código nativo</text>
+<rect x="520" y="30" width="440" height="84" rx="24" fill="#5B3BB0" stroke="#5B3BB0" stroke-width="5"/>
+<text x="550" y="83" text-anchor="start" font-size="34" font-weight="700" fill="#FFFFFF">Chamadas seguintes</text>
+<line x1="740" y1="114" x2="740" y2="148" stroke="#5B3BB0" stroke-width="6"/><polygon points="724,144 756,144 740,170" fill="#5B3BB0"/>
+<rect x="520" y="170" width="440" height="128" rx="24" fill="#FFFFFF" stroke="#5B3BB0" stroke-width="5"/>
+<text x="550" y="223" text-anchor="start" font-size="34" font-weight="400" fill="#1F1535">O stub já aponta</text>
+<text x="550" y="267" text-anchor="start" font-size="34" font-weight="400" fill="#1F1535">para o código nativo</text>
+<line x1="740" y1="298" x2="740" y2="332" stroke="#5B3BB0" stroke-width="6"/><polygon points="724,328 756,328 740,354" fill="#5B3BB0"/>
+<rect x="520" y="354" width="440" height="128" rx="24" fill="#FFFFFF" stroke="#5B3BB0" stroke-width="5"/>
+<text x="550" y="407" text-anchor="start" font-size="34" font-weight="400" fill="#1F1535">O código nativo</text>
+<text x="550" y="451" text-anchor="start" font-size="34" font-weight="400" fill="#1F1535">executa direto</text>
+</svg>

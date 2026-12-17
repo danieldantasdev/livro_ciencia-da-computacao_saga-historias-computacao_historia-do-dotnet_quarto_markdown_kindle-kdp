@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 856" width="1000" height="856">
+<defs>
+<style>
+@font-face{font-family:"Inter";src:url(data:font/ttf;base64,@@FONTE_SANS@@);font-weight:100 900}
+text{font-family:"Inter",sans-serif}
+</style>
+</defs>
+<title>JIT e Native AOT, lado a lado</title>
+<desc>Dois caminhos lado a lado. JIT: código-fonte, CIL no assembly, compilação em tempo de execução, método a método, e código nativo na memória, onde o programa executa. Native AOT: código-fonte, compilação antes da execução, para código nativo, e executável nativo autocontido, sem JIT e sem depender do runtime instalado.</desc>
+<rect width="1000" height="856" fill="#FFFFFF"/>
+<rect x="40" y="30" width="440" height="84" rx="24" fill="#5B3BB0" stroke="#5B3BB0" stroke-width="5"/>
+<text x="70" y="83" text-anchor="start" font-size="34" font-weight="700" fill="#FFFFFF">JIT</text>
+<line x1="260" y1="114" x2="260" y2="142" stroke="#5B3BB0" stroke-width="6"/><polygon points="244,138 276,138 260,164" fill="#5B3BB0"/>
+<rect x="40" y="164" width="440" height="84" rx="24" fill="#FFFFFF" stroke="#5B3BB0" stroke-width="5"/>
+<text x="70" y="217" text-anchor="start" font-size="34" font-weight="400" fill="#1F1535">Código-fonte</text>
+<line x1="260" y1="248" x2="260" y2="276" stroke="#5B3BB0" stroke-width="6"/><polygon points="244,272 276,272 260,298" fill="#5B3BB0"/>
+<rect x="40" y="298" width="440" height="84" rx="24" fill="#FFFFFF" stroke="#5B3BB0" stroke-width="5"/>
+<text x="70" y="351" text-anchor="start" font-size="34" font-weight="400" fill="#1F1535">CIL no assembly</text>
+<line x1="260" y1="382" x2="260" y2="410" stroke="#5B3BB0" stroke-width="6"/><polygon points="244,406 276,406 260,432" fill="#5B3BB0"/>
+<rect x="40" y="432" width="440" height="172" rx="24" fill="#FFFFFF" stroke="#5B3BB0" stroke-width="5"/>
+<text x="70" y="485" text-anchor="start" font-size="34" font-weight="400" fill="#1F1535">Compilação em tempo</text>
+<text x="70" y="529" text-anchor="start" font-size="34" font-weight="400" fill="#1F1535">de execução, método</text>
+<text x="70" y="573" text-anchor="start" font-size="34" font-weight="400" fill="#1F1535">a método</text>
+<line x1="260" y1="604" x2="260" y2="632" stroke="#5B3BB0" stroke-width="6"/><polygon points="244,628 276,628 260,654" fill="#5B3BB0"/>
+<rect x="40" y="654" width="440" height="172" rx="24" fill="#FFFFFF" stroke="#5B3BB0" stroke-width="5"/>
+<text x="70" y="707" text-anchor="start" font-size="34" font-weight="400" fill="#1F1535">Código nativo na</text>
+<text x="70" y="751" text-anchor="start" font-size="34" font-weight="400" fill="#1F1535">memória; o programa</text>
+<text x="70" y="795" text-anchor="start" font-size="34" font-weight="400" fill="#1F1535">executa</text>
+<rect x="520" y="30" width="440" height="84" rx="24" fill="#5B3BB0" stroke="#5B3BB0" stroke-width="5"/>
+<text x="550" y="83" text-anchor="start" font-size="34" font-weight="700" fill="#FFFFFF">Native AOT</text>
+<line x1="740" y1="114" x2="740" y2="142" stroke="#5B3BB0" stroke-width="6"/><polygon points="724,138 756,138 740,164" fill="#5B3BB0"/>
+<rect x="520" y="164" width="440" height="84" rx="24" fill="#FFFFFF" stroke="#5B3BB0" stroke-width="5"/>
+<text x="550" y="217" text-anchor="start" font-size="34" font-weight="400" fill="#1F1535">Código-fonte</text>
+<line x1="740" y1="248" x2="740" y2="276" stroke="#5B3BB0" stroke-width="6"/><polygon points="724,272 756,272 740,298" fill="#5B3BB0"/>
+<rect x="520" y="298" width="440" height="172" rx="24" fill="#FFFFFF" stroke="#5B3BB0" stroke-width="5"/>
+<text x="550" y="351" text-anchor="start" font-size="34" font-weight="400" fill="#1F1535">Compilação antes da</text>
+<text x="550" y="395" text-anchor="start" font-size="34" font-weight="400" fill="#1F1535">execução, para</text>
+<text x="550" y="439" text-anchor="start" font-size="34" font-weight="400" fill="#1F1535">código nativo</text>
+<line x1="740" y1="470" x2="740" y2="498" stroke="#5B3BB0" stroke-width="6"/><polygon points="724,494 756,494 740,520" fill="#5B3BB0"/>
+<rect x="520" y="520" width="440" height="216" rx="24" fill="#FFFFFF" stroke="#5B3BB0" stroke-width="5"/>
+<text x="550" y="573" text-anchor="start" font-size="34" font-weight="400" fill="#1F1535">Executável nativo</text>
+<text x="550" y="617" text-anchor="start" font-size="34" font-weight="400" fill="#1F1535">autocontido, sem JIT</text>
+<text x="550" y="661" text-anchor="start" font-size="34" font-weight="400" fill="#1F1535">e sem depender do</text>
+<text x="550" y="705" text-anchor="start" font-size="34" font-weight="400" fill="#1F1535">runtime instalado</text>
+</svg>
