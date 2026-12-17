@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 600" width="1000" height="600">
+<defs>
+<style>
+@font-face{font-family:"Inter";src:url(data:font/ttf;base64,@@FONTE_SANS@@);font-weight:100 900}
+text{font-family:"Inter",sans-serif}
+</style>
+</defs>
+<title>Tempo de suporte de uma versão em cada plataforma</title>
+<desc>Gráfico de barras horizontais, com o eixo começando em zero, do tempo de suporte de uma versão, em meses: .NET de suporte de longo prazo, 36 meses; .NET de suporte de prazo padrão, 24 meses; Node.js LTS, 30 meses de correções críticas no total; Java, ao menos 48 meses, segundo a Adoptium, em barra só com contorno. Go e Rust não aparecem, porque não têm duração fixa.</desc>
+<rect width="1000" height="600" fill="#FFFFFF"/>
+<text x="340.0" y="473" text-anchor="middle" font-size="34" font-weight="400" fill="#1F1535">0</text>
+<line x1="422.0" y1="76" x2="422.0" y2="426" stroke="#B794F6" stroke-width="2"/>
+<text x="422.0" y="473" text-anchor="middle" font-size="34" font-weight="400" fill="#1F1535">12</text>
+<line x1="504.0" y1="76" x2="504.0" y2="426" stroke="#B794F6" stroke-width="2"/>
+<text x="504.0" y="473" text-anchor="middle" font-size="34" font-weight="400" fill="#1F1535">24</text>
+<line x1="586.0" y1="76" x2="586.0" y2="426" stroke="#B794F6" stroke-width="2"/>
+<text x="586.0" y="473" text-anchor="middle" font-size="34" font-weight="400" fill="#1F1535">36</text>
+<line x1="668.0" y1="76" x2="668.0" y2="426" stroke="#B794F6" stroke-width="2"/>
+<text x="668.0" y="473" text-anchor="middle" font-size="34" font-weight="400" fill="#1F1535">48</text>
+<line x1="750.0" y1="76" x2="750.0" y2="426" stroke="#B794F6" stroke-width="2"/>
+<text x="750.0" y="473" text-anchor="middle" font-size="34" font-weight="400" fill="#1F1535">60</text>
+<line x1="340" y1="76" x2="340" y2="426" stroke="#5B3BB0" stroke-width="4"/>
+<text x="324" y="139" text-anchor="end" font-size="34" font-weight="700" fill="#1F1535">.NET, longo prazo</text>
+<rect x="340" y="102" width="246.0" height="52" rx="10" fill="#5B3BB0"/>
+<rect x="594.0" y="104" width="198" height="48" fill="#FFFFFF"/>
+<text x="602.0" y="139" text-anchor="start" font-size="34" font-weight="700" fill="#5B3BB0">36 meses</text>
+<text x="324" y="223" text-anchor="end" font-size="34" font-weight="700" fill="#1F1535">.NET, prazo padrão</text>
+<rect x="340" y="186" width="164.0" height="52" rx="10" fill="#5B3BB0"/>
+<rect x="512.0" y="188" width="198" height="48" fill="#FFFFFF"/>
+<text x="520.0" y="223" text-anchor="start" font-size="34" font-weight="700" fill="#5B3BB0">24 meses</text>
+<text x="324" y="307" text-anchor="end" font-size="34" font-weight="700" fill="#1F1535">Node.js, LTS</text>
+<rect x="340" y="270" width="205.0" height="52" rx="10" fill="#5B3BB0"/>
+<rect x="553.0" y="272" width="198" height="48" fill="#FFFFFF"/>
+<text x="561.0" y="307" text-anchor="start" font-size="34" font-weight="700" fill="#5B3BB0">30 meses</text>
+<text x="324" y="391" text-anchor="end" font-size="34" font-weight="400" fill="#1F1535">Java (Adoptium)</text>
+<rect x="342" y="356" width="324.0" height="48" rx="10" fill="#FFFFFF" stroke="#5B3BB0" stroke-width="5"/>
+<rect x="676.0" y="356" width="261" height="48" fill="#FFFFFF"/>
+<text x="684.0" y="391" text-anchor="start" font-size="34" font-weight="700" fill="#5B3BB0">ao menos 48</text>
+<text x="340" y="525" text-anchor="start" font-size="34" font-weight="400" fill="#1F1535">meses de suporte</text>
+<text x="30" y="581" text-anchor="start" font-size="34" font-weight="400" fill="#1F1535">Go e Rust ficam fora: sem duração fixa.</text>
+</svg>

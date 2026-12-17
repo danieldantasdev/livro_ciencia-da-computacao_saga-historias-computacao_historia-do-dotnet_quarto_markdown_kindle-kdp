@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1838" width="1000" height="1838">
+<defs>
+<style>
+@font-face{font-family:"Inter";src:url(data:font/ttf;base64,@@FONTE_SANS@@);font-weight:100 900}
+text{font-family:"Inter",sans-serif}
+</style>
+</defs>
+<title>Formas de hospedagem e modos de renderização do Blazor</title>
+<desc>Dois grupos de linhas, cada uma com o nome à esquerda e a descrição à direita. Formas de hospedagem: Blazor Server, componentes no servidor com o .NET Core e atualizações da interface por uma conexão WebSocket em tempo real; Blazor WebAssembly, componente no navegador sobre um runtime do .NET em WebAssembly baixado com a aplicação; Blazor Hybrid, componentes em aplicativos nativos de celular e desktop (.NET MAUI, WPF e Windows Forms), em um controle de visualização web embutido. Modos de renderização, do .NET 8 em diante, escolhidos por componente com a diretiva @rendermode, indicada numa nota: estática no servidor, sem interatividade; interativa no servidor; interativa no cliente, com WebAssembly; e automática, que começa no servidor e passa ao cliente depois que o pacote da aplicação é baixado e guardado.</desc>
+<rect width="1000" height="1838" fill="#FFFFFF"/>
+<text x="40" y="61" text-anchor="start" font-size="34" font-weight="700" fill="#5B3BB0">Formas de hospedagem</text>
+<rect x="40" y="100" width="320" height="260" rx="24" fill="#FFFFFF" stroke="#5B3BB0" stroke-width="5"/>
+<text x="70" y="153" text-anchor="start" font-size="34" font-weight="700" fill="#1F1535">Blazor Server</text>
+<rect x="380" y="100" width="580" height="260" rx="24" fill="#FFFFFF" stroke="#5B3BB0" stroke-width="5"/>
+<text x="410" y="153" text-anchor="start" font-size="34" font-weight="400" fill="#1F1535">Componentes no servidor,</text>
+<text x="410" y="197" text-anchor="start" font-size="34" font-weight="400" fill="#1F1535">com o .NET Core; a</text>
+<text x="410" y="241" text-anchor="start" font-size="34" font-weight="400" fill="#1F1535">interface é atualizada por</text>
+<text x="410" y="285" text-anchor="start" font-size="34" font-weight="400" fill="#1F1535">uma conexão WebSocket em</text>
+<text x="410" y="329" text-anchor="start" font-size="34" font-weight="400" fill="#1F1535">tempo real</text>
+<rect x="40" y="380" width="320" height="216" rx="24" fill="#FFFFFF" stroke="#5B3BB0" stroke-width="5"/>
+<text x="70" y="433" text-anchor="start" font-size="34" font-weight="700" fill="#1F1535">Blazor</text>
+<text x="70" y="477" text-anchor="start" font-size="34" font-weight="700" fill="#1F1535">WebAssembly</text>
+<rect x="380" y="380" width="580" height="216" rx="24" fill="#FFFFFF" stroke="#5B3BB0" stroke-width="5"/>
+<text x="410" y="433" text-anchor="start" font-size="34" font-weight="400" fill="#1F1535">Componente no navegador,</text>
+<text x="410" y="477" text-anchor="start" font-size="34" font-weight="400" fill="#1F1535">sobre um runtime do .NET em</text>
+<text x="410" y="521" text-anchor="start" font-size="34" font-weight="400" fill="#1F1535">WebAssembly baixado junto</text>
+<text x="410" y="565" text-anchor="start" font-size="34" font-weight="400" fill="#1F1535">com a aplicação</text>
+<rect x="40" y="616" width="320" height="304" rx="24" fill="#FFFFFF" stroke="#5B3BB0" stroke-width="5"/>
+<text x="70" y="669" text-anchor="start" font-size="34" font-weight="700" fill="#1F1535">Blazor Hybrid</text>
+<rect x="380" y="616" width="580" height="304" rx="24" fill="#FFFFFF" stroke="#5B3BB0" stroke-width="5"/>
+<text x="410" y="669" text-anchor="start" font-size="34" font-weight="400" fill="#1F1535">Componentes em aplicativos</text>
+<text x="410" y="713" text-anchor="start" font-size="34" font-weight="400" fill="#1F1535">nativos de celular e</text>
+<text x="410" y="757" text-anchor="start" font-size="34" font-weight="400" fill="#1F1535">desktop (.NET MAUI, WPF e</text>
+<text x="410" y="801" text-anchor="start" font-size="34" font-weight="400" fill="#1F1535">Windows Forms), em um</text>
+<text x="410" y="845" text-anchor="start" font-size="34" font-weight="400" fill="#1F1535">controle de visualização</text>
+<text x="410" y="889" text-anchor="start" font-size="34" font-weight="400" fill="#1F1535">web embutido</text>
+<text x="40" y="991" text-anchor="start" font-size="34" font-weight="700" fill="#5B3BB0">Modos de renderização (.NET 8 em diante)</text>
+<rect x="40" y="1030" width="320" height="128" rx="24" fill="#FFFFFF" stroke="#5B3BB0" stroke-width="5"/>
+<text x="70" y="1083" text-anchor="start" font-size="34" font-weight="700" fill="#1F1535">Estática no</text>
+<text x="70" y="1127" text-anchor="start" font-size="34" font-weight="700" fill="#1F1535">servidor</text>
+<rect x="380" y="1030" width="580" height="128" rx="24" fill="#FFFFFF" stroke="#5B3BB0" stroke-width="5"/>
+<text x="410" y="1083" text-anchor="start" font-size="34" font-weight="400" fill="#1F1535">Sem interatividade</text>
+<rect x="40" y="1178" width="320" height="128" rx="24" fill="#FFFFFF" stroke="#5B3BB0" stroke-width="5"/>
+<text x="70" y="1231" text-anchor="start" font-size="34" font-weight="700" fill="#1F1535">Interativa no</text>
+<text x="70" y="1275" text-anchor="start" font-size="34" font-weight="700" fill="#1F1535">servidor</text>
+<rect x="380" y="1178" width="580" height="128" rx="24" fill="#FFFFFF" stroke="#5B3BB0" stroke-width="5"/>
+<text x="410" y="1231" text-anchor="start" font-size="34" font-weight="400" fill="#1F1535">Componente interativo, no</text>
+<text x="410" y="1275" text-anchor="start" font-size="34" font-weight="400" fill="#1F1535">servidor</text>
+<rect x="40" y="1326" width="320" height="128" rx="24" fill="#FFFFFF" stroke="#5B3BB0" stroke-width="5"/>
+<text x="70" y="1379" text-anchor="start" font-size="34" font-weight="700" fill="#1F1535">Interativa no</text>
+<text x="70" y="1423" text-anchor="start" font-size="34" font-weight="700" fill="#1F1535">cliente</text>
+<rect x="380" y="1326" width="580" height="128" rx="24" fill="#FFFFFF" stroke="#5B3BB0" stroke-width="5"/>
+<text x="410" y="1379" text-anchor="start" font-size="34" font-weight="400" fill="#1F1535">Componente interativo, no</text>
+<text x="410" y="1423" text-anchor="start" font-size="34" font-weight="400" fill="#1F1535">cliente, com WebAssembly</text>
+<rect x="40" y="1474" width="320" height="216" rx="24" fill="#FFFFFF" stroke="#5B3BB0" stroke-width="5"/>
+<text x="70" y="1527" text-anchor="start" font-size="34" font-weight="700" fill="#1F1535">Automática</text>
+<rect x="380" y="1474" width="580" height="216" rx="24" fill="#FFFFFF" stroke="#5B3BB0" stroke-width="5"/>
+<text x="410" y="1527" text-anchor="start" font-size="34" font-weight="400" fill="#1F1535">Começa no servidor e passa</text>
+<text x="410" y="1571" text-anchor="start" font-size="34" font-weight="400" fill="#1F1535">ao cliente depois que o</text>
+<text x="410" y="1615" text-anchor="start" font-size="34" font-weight="400" fill="#1F1535">pacote da aplicação é</text>
+<text x="410" y="1659" text-anchor="start" font-size="34" font-weight="400" fill="#1F1535">baixado e guardado</text>
+<rect x="40" y="1710" width="920" height="128" rx="24" fill="#FFFFFF" stroke="#5B3BB0" stroke-width="5" stroke-dasharray="16 12"/>
+<text x="70" y="1763" text-anchor="start" font-size="34" font-weight="400" fill="#1F1535">Escolhido por componente, com a diretiva</text>
+<text x="70" y="1807" text-anchor="start" font-size="34" font-weight="400" fill="#1F1535">@rendermode</text>
+</svg>
