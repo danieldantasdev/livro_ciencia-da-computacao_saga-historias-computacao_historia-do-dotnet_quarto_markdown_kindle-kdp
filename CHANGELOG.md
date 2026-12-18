@@ -25,6 +25,7 @@ Cada versão corresponde a uma milestone `vX.Y.Z · Tema` e a uma release no Git
 
 ### Alterado
 
+- Documentação da publicação: registra as respostas da declaração de conteúdo gerado por IA do painel da KDP (textos, imagens, ferramenta e traduções), dadas em 17/12/2026.
 - Documentação da publicação: as palavras-chave e as categorias escolhidas no painel da KDP substituem as candidatas; as categorias passam a ser Programação da Microsoft, C# e Sistemas de Informação (17/12/2026).
 - Documentação da publicação: a descrição longa do livro substitui a curta, e a configuração e a descrição da série entram no documento da KDP.
 - EPUB: o livro passa a marcar o começo da leitura no capítulo 1 e o endereço completo do índice, para o Kindle abrir o livro no capítulo 1 e o Kindle Previewer reconhecer os dois marcos; o ajuste é feito por `codigos-fontes/templates/ajustar-epub.sh`, depois da geração.

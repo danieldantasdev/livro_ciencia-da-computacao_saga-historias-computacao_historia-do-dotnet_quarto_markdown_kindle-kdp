@@ -132,7 +132,7 @@ Podem ser trocadas depois da publicação.
 | Citações literais | 317 trechos entre aspas, nenhum com mais de 19 palavras; os mais longos trazem a referência (por exemplo `[@msl-novidades-framework]`) |
 | Código de exemplo | Escrito para o livro e guardado em `codigos-fontes/codigo/`; não copia trechos de terceiros |
 | Nomes de produtos e empresas | Citados pelo nome, sem uso de marca, logotipo ou aparência de produto oficial |
-| Declaração de IA | Texto, capa e figuras do miolo (diagramas e gráficos) declarados como gerados por IA (decisão de 16/12/2026, que cobre os diagramas; os gráficos foram incluídos em 17/12/2026) |
+| Declaração de IA | Texto, capa e figuras do miolo (diagramas e gráficos) declarados como gerados por IA (decisão de 16/12/2026, que cobre os diagramas; os gráficos foram incluídos em 17/12/2026; as respostas dadas no painel estão na tabela de decisões) |
 
 Ficou sem conferir: o código de exemplo contra licenças de terceiros trecho a trecho, e a leitura das 317 citações uma a uma contra as fontes; a leitura final do livro (#85) cobre as duas.
 
@@ -172,7 +172,7 @@ Passos que cabem ao Daniel, na ordem; a ordem dos campos no painel não foi veri
 **No painel (Kindle eBook)**
 
 1. Criar a série (seção "Série"), se ainda não existir. Detalhes: título, subtítulo, série e volume (conteúdo principal, número 2), autor, idioma, edição, descrição, direitos de publicação, palavras-chave e as categorias (seções "Palavras-chave" e "Categorias").
-2. Declaração de IA: texto, capa e figuras como gerados por IA.
+2. Declaração de IA: feita em 17/12/2026, com as respostas da tabela de decisões (textos e imagens, ferramenta Claude; traduções, nenhuma). A capa conta como imagem.
 3. Conteúdo: marcar **com DRM** (gestão de direitos digitais, decidido em 17/12/2026; a KDP pergunta no painel, e o Daniel confere na tela se a escolha pode ser desfeita depois da publicação, porque a regra não foi lida); enviar o EPUB, que não leva a capa dentro, e a capa `codigos-fontes/capa/volume-2/capa.jpg` à parte, na etapa de capa; sem ISBN.
 4. Prévia: conferir no visualizador do painel.
 5. Marcar a inscrição no KDP Select. Preço: royalties de 70% e R$ 24,90 na Amazon.com.br; conferir no painel o custo de entrega do EPUB e os preços das outras lojas.
@@ -192,7 +192,7 @@ Passos que cabem ao Daniel, na ordem; a ordem dos campos no painel não foi veri
 | Participação no KDP Select | **Decidido (16/12/2026): sim.** É a condição para o 70% nas vendas no Brasil; custa 90 dias de exclusividade do e-book na Amazon, renovada a cada 90 dias, e o livro entra no Kindle Unlimited |
 | Royalties | **Decidido (16/12/2026): 70%**, com o livro no KDP Select |
 | Preço | **Decidido (16/12/2026): R$ 24,90** na Amazon.com.br, dentro da faixa do 70% (R$ 5,99 a R$ 31,99) |
-| Declaração de IA | **Decidido (16/12/2026): declarar** texto, capa e figuras do miolo (diagramas e gráficos) como gerados por IA, porque o texto, a capa e as figuras foram criados com uma ferramenta de IA |
+| Declaração de IA | **Decidido (16/12/2026): declarar** texto, capa e figuras do miolo (diagramas e gráficos) como gerados por IA, porque o texto, a capa e as figuras foram criados com uma ferramenta de IA. **Respostas dadas no painel (17/12/2026):** usou IA, sim; textos, "Algumas seções, com edição extensa", ferramenta Claude; imagens, "Muitas imagens geradas por IA, com pouca ou nenhuma edição", ferramenta Claude; traduções, nenhuma |
 | DRM | **Decidido (17/12/2026): com DRM** (gestão de direitos digitais), para proteger as vendas do e-book; a escolha é feita no painel ao enviar o arquivo, e o Daniel confere na tela se ela pode ser desfeita depois da publicação, porque a regra da KDP não foi lida |
 | ISBN | Sem ISBN no e-book; a KDP atribui o ASIN. O ISBN só entra se houver impresso |
 | Título e subtítulo | **Decidido (16/12/2026):** "A História do .NET" e "da Origem ao Presente" |
