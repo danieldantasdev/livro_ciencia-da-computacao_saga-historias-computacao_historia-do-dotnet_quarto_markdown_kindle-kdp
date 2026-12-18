@@ -6,6 +6,8 @@ Cada versão corresponde a uma milestone `vX.Y.Z · Tema` e a uma release no Git
 
 ## [Não lançado]
 
+## [1.0.0] · Envio ao KDP - 2026-12-18
+
 ### Adicionado
 
 - Testes: o `livro.yml` roda os testes unitários, de integração e de arquitetura em cada PR, pelo `modelo-testes-livro.yml` do repositório central (SDKs do .NET 8 e 10); o exemplo do capítulo 18, que lê a internet, fica de fora, em `testes/exemplos-sem-teste.txt`.
