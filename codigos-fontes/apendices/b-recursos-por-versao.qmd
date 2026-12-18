@@ -8,7 +8,7 @@ Reunir, em tabelas simples e legíveis em tela pequena, os recursos e marcos de 
 
 ### .NET Framework (capítulo 6)
 
-A coluna CLR mostra a versão do ambiente de execução. A 1.1 fica sem data aqui porque nenhuma das fontes conferidas traz a data (capítulo 6).
+A coluna CLR (*Common Language Runtime*, ambiente comum de execução de linguagens) mostra a versão do ambiente de execução. A 1.1 fica sem data aqui porque nenhuma das fontes conferidas traz a data (capítulo 6).
 
 | Versão | Início do suporte | CLR | Destaques |
 | --- | --- | --- | --- |

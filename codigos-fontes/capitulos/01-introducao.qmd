@@ -39,7 +39,7 @@ Console.WriteLine($"Arquitetura: {RuntimeInformation.ProcessArchitecture}");
 Console.WriteLine($"Tipo base de string vem de: {typeof(string).Assembly.GetName().Name}");
 ```
 
-Testado com o SDK 10.0.202 (C# 14, alvo `net10.0`). Em um Mac com processador Arm, a saída foi:
+Testado com o SDK 10.0.202 (*software development kit*, kit de desenvolvimento de software) (C# 14, alvo `net10.0`). Em um Mac com processador Arm, a saída foi:
 
 ```text
 Plataforma: .NET 10.0.6
@@ -75,7 +75,7 @@ Quando falamos do ambiente de execução, usaremos a sigla CLR, de *Common Langu
 
 Em 13 de fevereiro de 2002, em San Francisco, a Microsoft lançou o Visual Studio .NET e o .NET Framework, em um evento do qual Bill Gates fez a palestra de abertura [@ms-lancamento-vsnet-2002]. O comunicado de imprensa da época é útil porque mostra o vocabulário de então. Ele se refere a uma "era .NET" da empresa, chama o Visual Studio .NET e o .NET Framework de "alicerces" (*cornerstones*) do .NET e descreve o *framework* como o modelo de programação da "plataforma .NET" [@ms-lancamento-vsnet-2002]. O foco do anúncio, por sua vez, estava nos serviços web em XML (*XML Web services*), que o texto apresenta como o que a plataforma viria a possibilitar [@ms-lancamento-vsnet-2002].
 
-Dois detalhes do mesmo comunicado ajudam a medir o tamanho do projeto. O primeiro é que o texto fala de produtos disponíveis desde janeiro para os assinantes do programa de desenvolvedores da empresa (o MSDN), antes do lançamento oficial de fevereiro [@ms-lancamento-vsnet-2002]. Por isso, a literatura às vezes dá janeiro e às vezes fevereiro de 2002 como data do .NET Framework 1.0; neste livro, "lançamento" significa o evento de 13 de fevereiro, e "disponibilidade inicial" significa janeiro. O capítulo 3 detalha a cronologia: a reportagem de 16 de janeiro de 2002 diz que as versões finais foram publicadas no MSDN na noite de terça-feira, o que aponta para 15 de janeiro. É uma dedução do livro a partir do dia da semana, porque nenhuma fonte primária da Microsoft consultada traz o dia exato.
+Dois detalhes do mesmo comunicado ajudam a medir o tamanho do projeto. O primeiro é que o texto fala de produtos disponíveis desde janeiro para os assinantes do programa de desenvolvedores da empresa (a *Microsoft Developer Network*, MSDN), antes do lançamento oficial de fevereiro [@ms-lancamento-vsnet-2002]. Por isso, a literatura às vezes dá janeiro e às vezes fevereiro de 2002 como data do .NET Framework 1.0; neste livro, "lançamento" significa o evento de 13 de fevereiro, e "disponibilidade inicial" significa janeiro. O capítulo 3 detalha a cronologia: a reportagem de 16 de janeiro de 2002 diz que as versões finais foram publicadas no MSDN na noite de terça-feira, o que aponta para 15 de janeiro. É uma dedução do livro a partir do dia da semana, porque nenhuma fonte primária da Microsoft consultada traz o dia exato.
 
 O segundo detalhe é a menção a mais de 20 linguagens de programação com suporte [@ms-lancamento-vsnet-2002], que mostra a ideia central: o .NET não era uma linguagem, e sim um ambiente comum no qual várias linguagens conviviam. A documentação atual do .NET Framework reforça o objetivo de oferecer um ambiente de execução que minimiza conflitos de implantação e de versões e que trata com segurança código de terceiros [@msl-visao-framework].
 

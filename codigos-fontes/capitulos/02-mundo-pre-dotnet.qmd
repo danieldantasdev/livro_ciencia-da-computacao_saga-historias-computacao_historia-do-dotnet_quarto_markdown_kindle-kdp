@@ -4,7 +4,7 @@
 
 Ao terminar este capítulo, você será capaz de:
 
-- Descrever o panorama de desenvolvimento para Windows antes do .NET: COM, Visual Basic, MFC e ASP clássico
+- Descrever o panorama de desenvolvimento para Windows antes do .NET: COM, Visual Basic, MFC (*Microsoft Foundation Classes*, classes de fundação da Microsoft) e ASP clássico
 - Comparar os problemas do mundo anterior com os objetivos declarados do .NET Framework, separando fato de interpretação, com base na documentação oficial e nos comunicados da época
 - Resumir a disputa com a Sun em torno do Java sem atribuir intenções não documentadas
 
@@ -34,7 +34,7 @@ Em termos práticos, o COM permitia que um componente escrito em uma linguagem f
 
 Os componentes viviam, em geral, em arquivos DLL ou semelhantes: a documentação lista os controles ActiveX (arquivos `.ocx`) entre os arquivos implementados como DLL [@msl-o-que-e-dll]. Isso significa que os conflitos de versão da seção anterior também alcançavam os componentes. A documentação sobre a execução de *assemblies* (unidades de implantação e de versão do .NET, definidas na seção seguinte) *lado a lado* (*side-by-side*) descreve o cenário típico: um aplicativo instala uma versão de uma biblioteca, normalmente uma DLL, que não é compatível com a anterior; o aplicativo recém-instalado funciona, mas os que dependiam da versão anterior podem deixar de funcionar [@msl-sxs-compartilhamento].
 
-A documentação do CLR resume outro ponto de atrito: informações de registro e de estado dos componentes ficavam no registro do Windows (*registry*), onde podem ser difíceis de estabelecer e manter, e no modelo do .NET essas informações passam a ser guardadas com o código, como metadados [@msl-clr]. O assunto retorna na seção "Por que uma nova plataforma?".
+A documentação do CLR (*Common Language Runtime*, ambiente comum de execução de linguagens) resume outro ponto de atrito: informações de registro e de estado dos componentes ficavam no registro do Windows (*registry*), onde podem ser difíceis de estabelecer e manter, e no modelo do .NET essas informações passam a ser guardadas com o código, como metadados [@msl-clr]. O assunto retorna na seção "Por que uma nova plataforma?".
 
 ### Visual Basic: o desenvolvimento por arrastar e soltar
 
@@ -46,7 +46,7 @@ Aqui conta lembrar o que o livro faz e não faz. A história do *VB.NET* como li
 
 ### MFC: C++ orientado a objetos para o Windows
 
-Em 26 de fevereiro de 1992, a Microsoft lançou o C/C++ 7.0 para Windows, e com ele a primeira versão das *MFC* (*Microsoft Foundation Classes*, classes de fundação da Microsoft) [@ms-blog-mfc-25-anos]. O comunicado da época, reproduzido em parte em um texto do blog da equipe de C++, diz que as MFC eram mais de 60 classes em C++ que abstraíam a funcionalidade da interface de programação do Windows, com suporte a toda a API, e que incluíam classes para a parte gráfica (o GDI), para o OLE e para menus [@ms-blog-mfc-25-anos]. O código-fonte das classes era distribuído, com mais de 20 mil linhas de exemplos em 18 aplicações [@ms-blog-mfc-25-anos].
+Em 26 de fevereiro de 1992, a Microsoft lançou o C/C++ 7.0 para Windows, e com ele a primeira versão das *MFC* (*Microsoft Foundation Classes*, classes de fundação da Microsoft) [@ms-blog-mfc-25-anos]. O comunicado da época, reproduzido em parte em um texto do blog da equipe de C++, diz que as MFC eram mais de 60 classes em C++ que abstraíam a funcionalidade da interface de programação do Windows, com suporte a toda a API (*application programming interface*, interface de programação de aplicações), e que incluíam classes para a parte gráfica (o GDI), para o OLE e para menus [@ms-blog-mfc-25-anos]. O código-fonte das classes era distribuído, com mais de 20 mil linhas de exemplos em 18 aplicações [@ms-blog-mfc-25-anos].
 
 A mesma fonte conta que o Visual C++ 1.0 sairia um ano depois, com as MFC 2.0 [@ms-blog-mfc-25-anos]. E hoje a documentação descreve as MFC como uma camada orientada a objetos sobre boa parte das APIs Win32 e COM, útil sobretudo para interfaces mais complexas, e informa que a biblioteca continua com suporte, mas sem novos recursos [@msl-mfc].
 
@@ -58,7 +58,7 @@ O ASP (*Active Server Pages*, páginas de servidor ativas) foi introduzido, segu
 
 Por convenção, a este modelo chamamos hoje *ASP clássico*, para distingui-lo do ASP.NET, que veio depois. A fonte indica que, a partir do IIS 6.0, o ASP passou a ser um componente opcional, à medida que as tecnologias .NET e o ASP.NET ganhavam força entre os desenvolvedores [@msl-asp-classico-iis]. O ASP clássico ainda é suportado em todas as versões de IIS com suporte, e o suporte do ASP e do IIS acompanha o ciclo de vida do sistema operacional que os hospeda [@msl-asp-suporte].
 
-O ASP clássico também mostra como as camadas se combinavam: segundo a documentação da Microsoft, ele permitia reunir páginas HTML, comandos de script e componentes COM em páginas web interativas, e a mesma fonte o chama de predecessor do ASP.NET [@msl-asp-cenario].
+O ASP clássico também mostra como as camadas se combinavam: segundo a documentação da Microsoft, ele permitia reunir páginas HTML (*Hypertext Markup Language*, linguagem de marcação de hipertexto), comandos de script e componentes COM em páginas web interativas, e a mesma fonte o chama de predecessor do ASP.NET [@msl-asp-cenario].
 
 ### Java e a disputa com a Sun
 
@@ -73,7 +73,7 @@ Os termos do acordo, segundo a Microsoft: o contrato de licença existente foi e
 
 Quanto ao argumento de cada lado, temos acesso, nas fontes conferidas, apenas à versão da Microsoft. No comunicado em que anuncia o recurso, a empresa sustenta que o contrato lhe permitia melhorar e ampliar a tecnologia Java para a plataforma Windows, que sua implementação era a mais rápida e mais compatível do mercado e que a decisão preliminar não a obrigava a remover as melhorias já feitas [@ms-recurso-sun-1998]. Essas são afirmações de uma das partes, e não conclusões do tribunal. As fontes conferidas não trazem o que a Sun alegou nem o que o tribunal decidiu em cada fase; por isso o livro não afirma nada sobre o conteúdo das decisões.
 
-Um detalhe do comunicado de 2001 interessa a este livro: ele já cita o .NET. O vice-presidente do grupo de estratégia de plataforma da Microsoft é citado dizendo que a plataforma .NET era a melhor maneira de construir, entregar e agregar serviços web, e que a empresa apoiaria desenvolvedores que construíssem esses serviços "com qualquer linguagem" adequada [@ms-acordo-sun-2001]. O comunicado diz isso ao anunciar o fim do processo; ele não afirma, nem nós afirmamos, que o processo tenha causado a criação do .NET. O capítulo 3 trata da cronologia: o processo começou em outubro de 1997, a plataforma foi apresentada em junho de 2000 e, segundo o lançamento de 2002, o projeto tinha mais de quatro anos [@ms-lancamento-vsnet-2002]. As datas se sobrepõem, mas nenhuma fonte conferida liga uma coisa à outra.
+Um detalhe do comunicado de 2001 interessa a este livro: ele já cita o .NET. O vice-presidente do grupo de estratégia de plataforma da Microsoft é citado dizendo que a plataforma .NET era a melhor maneira de construir, entregar e agregar serviços web, e que a empresa apoiaria desenvolvedores que construíssem esses serviços com qualquer linguagem adequada [@ms-acordo-sun-2001]. O comunicado diz isso ao anunciar o fim do processo; ele não afirma, nem nós afirmamos, que o processo tenha causado a criação do .NET. O capítulo 3 trata da cronologia: o processo começou em outubro de 1997, a plataforma foi apresentada em junho de 2000 e, segundo o lançamento de 2002, o projeto tinha mais de quatro anos [@ms-lancamento-vsnet-2002]. As datas se sobrepõem, mas nenhuma fonte conferida liga uma coisa à outra.
 
 ### Por que uma nova plataforma?
 
@@ -100,7 +100,7 @@ O @tbl-problemas resume o paralelo entre o problema e a resposta declarada.
 
 : Problemas do mundo anterior e respostas declaradas do .NET Framework {#tbl-problemas}
 
-Duas ressalvas são necessárias. A primeira: as duas fontes principais são documentação atual, e não textos de 2000 ou 2001. Elas dizem para que o .NET Framework foi feito, mas não provam que esses eram os motivos que a Microsoft tinha na época. Para isso precisamos dos anúncios do período, e o capítulo 3 os examina. Os anúncios do período dizem o seguinte: o comunicado de junho de 2000 apresenta o .NET como uma plataforma baseada em padrões da internet, em especial o XML, voltada a serviços web e à integração entre empresas [@ms-visao-net-2000]; os comunicados de julho de 2000 e de 2002 acrescentam o ambiente multilíngue e a produtividade [@ms-pdc-2000; @ms-lancamento-vsnet-2002]. Nenhum deles cita os conflitos de DLL como motivo. Depoimentos de engenheiros do projeto sobre os motivos técnicos internos não foram localizados, e o livro não os supõe.
+Duas ressalvas são necessárias. A primeira: as duas fontes principais são documentação atual, e não textos de 2000 ou 2001. Elas dizem para que o .NET Framework foi feito, mas não provam que esses eram os motivos que a Microsoft tinha na época. Para isso precisamos dos anúncios do período, e o capítulo 3 os examina. Os anúncios do período dizem o seguinte: o comunicado de junho de 2000 apresenta o .NET como uma plataforma baseada em padrões da internet, em especial o XML (*Extensible Markup Language*, linguagem de marcação extensível), voltada a serviços web e à integração entre empresas [@ms-visao-net-2000]; os comunicados de julho de 2000 e de 2002 acrescentam o ambiente multilíngue e a produtividade [@ms-pdc-2000; @ms-lancamento-vsnet-2002]. Nenhum deles cita os conflitos de DLL como motivo. Depoimentos de engenheiros do projeto sobre os motivos técnicos internos não foram localizados, e o livro não os supõe.
 
 A segunda: a correspondência da @tbl-problemas é uma interpretação. Cada linha liga um problema documentado a uma resposta documentada, mas a ligação entre elas é nossa. Foi assim que o livro se comprometeu a separar fato de interpretação.
 
@@ -145,7 +145,7 @@ foreach (var dependencia in Assembly.GetExecutingAssembly().GetReferencedAssembl
 }
 ```
 
-Testado com o SDK 10.0.202 (C# 14, alvo `net10.0`), a saída foi:
+Testado com o SDK 10.0.202 (*software development kit*, kit de desenvolvimento de software) (C# 14, alvo `net10.0`), a saída foi:
 
 ```text
 Este assembly: IdentidadeDoAssembly, versão 1.2.3.0

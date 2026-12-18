@@ -2,14 +2,14 @@
 
 ## Objetivos
 
-Reunir as famílias de fontes em que o livro se apoia, só com o que foi lido e conferido. A lista completa e formatada, com título, endereço e data de acesso de cada fonte, está na seção "Referências" antes dos apêndices; este apêndice explica de onde vêm as fontes e como conferi-las.
+Reunir as famílias de fontes em que o livro se apoia, só com o que foi consultado e conferido. A lista completa e formatada, com título, endereço e data de acesso de cada fonte, está na seção "Referências" antes dos apêndices; este apêndice explica de onde vêm as fontes e como conferi-las.
 
 ## Conteúdo
 
 ### Regras de uso das fontes
 
-1. **Só entra o que foi lido.** Nenhuma fonte entrou na lista de referências sem ter sido aberta e conferida; o que não pôde ser lido aparece no texto como lacuna, dita em uma frase.
-2. **Cada fonte tem data de acesso.** As páginas da internet mudam; a data de acesso diz quando o livro as leu (as leituras foram feitas de 14 a 16/12/2026).
+1. **Só entra o que foi consultado.** Nenhuma fonte entrou na lista de referências sem ter sido aberta e conferida; o que não pôde ser consultado aparece no texto como lacuna, dita em uma frase.
+2. **Cada fonte tem data de acesso.** As páginas da internet mudam; a data de acesso diz quando o livro as consultou (as leituras foram feitas de 14 a 16/12/2026).
 3. **Fonte primária primeiro.** Anúncios, documentação, páginas de ciclo de vida e repositórios oficiais pesam mais que reportagens; reportagens e análises de terceiros aparecem identificadas como tais.
 4. **Opinião é atribuída.** O que é interpretação de quem escreveu a fonte aparece no texto como interpretação dele.
 5. **Sem citação longa.** O livro parafraseia e cita só trechos curtos, em respeito aos direitos autorais.
@@ -55,10 +55,10 @@ Para reutilizar uma data ou um número do livro, siga o caminho inverso: encontr
 
 ### Lacunas declaradas
 
-Quando um fato não pôde ser confirmado em fonte lida, o capítulo diz isso ao leitor, em uma frase, e não o afirma. As lacunas que o leitor encontra são a data exata de lançamentos antigos (capítulo 6), os cargos de algumas pessoas (capítulo 16), dados de outras plataformas (capítulo 17) e o estado de disponibilidade de componentes recentes (capítulo 18). Se o leitor tiver acesso a uma fonte que preencha uma dessas lacunas, a página dela vale mais que o livro.
+Quando um fato não pôde ser confirmado nas fontes do livro, o capítulo diz isso ao leitor, em uma frase, e não o afirma. As lacunas que o leitor encontra são a data exata de lançamentos antigos (capítulo 6), os cargos de algumas pessoas (capítulo 16), dados de outras plataformas (capítulo 17) e o estado de disponibilidade de componentes recentes (capítulo 18). Se o leitor tiver acesso a uma fonte que preencha uma dessas lacunas, a página dela vale mais que o livro.
 
 ## Resumo
 
-- Só entram fontes lidas e conferidas, cada uma com data de acesso.
+- Só entram fontes conferidas, cada uma com data de acesso.
 - A lista formatada fica nas "Referências"; este apêndice descreve as famílias de fontes e o caminho para conferi-las.
 - O que não pôde ser confirmado é dito como lacuna no próprio capítulo, e não é afirmado.

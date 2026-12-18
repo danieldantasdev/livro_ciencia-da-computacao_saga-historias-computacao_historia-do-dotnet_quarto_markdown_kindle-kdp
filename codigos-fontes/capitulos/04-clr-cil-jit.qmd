@@ -4,15 +4,15 @@
 
 Ao terminar este capítulo, você será capaz de:
 
-- Explicar o papel do CLR, da CIL e do JIT e como eles se encaixam
+- Explicar o papel do CLR (*Common Language Runtime*, ambiente comum de execução de linguagens), da CIL (*Common Intermediate Language*, linguagem intermediária comum) e do JIT (*just-in-time*, sob demanda) e como eles se encaixam
 - Descrever o caminho do código-fonte até a execução e observá-lo no programa do exemplo
-- Relacionar o CTS e o CLS com a interoperabilidade entre linguagens
+- Relacionar o CTS (*Common Type System*, sistema de tipos comum) e o CLS (*Common Language Specification*, especificação comum de linguagens) com a interoperabilidade entre linguagens
 
 ## Conteúdo
 
 ### Por que começar pelo coração da plataforma
 
-A Parte I mostrou o que a palavra ".NET" quis dizer e de que mundo a plataforma saiu. A Parte II abre com o capítulo mais técnico do livro, porque quase tudo o que vem depois (as versões, as bibliotecas, a abertura do código, o .NET moderno) pressupõe que se entenda o que acontece entre escrever um programa e vê-lo rodar. O comunicado da PDC de 2000, que o capítulo 3 citou, chamava o .NET Framework de "o coração" da plataforma, um ambiente de desenvolvimento e execução multilíngue [@ms-pdc-2000]. É esse coração que este capítulo abre.
+A Parte I mostrou o que a palavra ".NET" quis dizer e de que mundo a plataforma saiu. A Parte II abre com o capítulo mais técnico do livro, porque quase tudo o que vem depois (as versões, as bibliotecas, a abertura do código, o .NET moderno) pressupõe que se entenda o que acontece entre escrever um programa e vê-lo rodar. O comunicado da PDC (*Professional Developers Conference*, conferência para desenvolvedores profissionais) de 2000, que o capítulo 3 citou, chamava o .NET Framework de "o coração" da plataforma, um ambiente de desenvolvimento e execução multilíngue [@ms-pdc-2000]. É esse coração que este capítulo abre.
 
 Uma observação de método. A descrição abaixo vem da documentação atual da Microsoft, que fala do .NET de hoje. Ela é boa fonte para a *ideia* da arquitetura, que foi mantida desde 2002, e má fonte para detalhes de implementação de cada época, que mudaram. Onde um detalhe é específico do .NET Framework ou do .NET moderno, o texto avisa.
 
@@ -34,7 +34,7 @@ Outra nota sobre nomes, para não confundir com os capítulos seguintes. A docum
 
 ### A CIL e os metadados: o que o compilador entrega
 
-Quando o código gerenciado é compilado, o compilador o traduz para a CIL, descrita pela documentação como um conjunto de instruções independente da CPU, que pode ser convertido com eficiência em código nativo [@msl-execucao-gerenciada]. A CIL tem instruções para carregar, armazenar, inicializar e chamar métodos de objetos, para operações aritméticas e lógicas, para controle de fluxo, para acesso direto à memória e para tratamento de exceções [@msl-execucao-gerenciada].
+Quando o código gerenciado é compilado, o compilador o traduz para a CIL, descrita pela documentação como um conjunto de instruções independente da CPU (*central processing unit*, unidade central de processamento), que pode ser convertido com eficiência em código nativo [@msl-execucao-gerenciada]. A CIL tem instruções para carregar, armazenar, inicializar e chamar métodos de objetos, para operações aritméticas e lógicas, para controle de fluxo, para acesso direto à memória e para tratamento de exceções [@msl-execucao-gerenciada].
 
 O compilador gera também os **metadados**, que descrevem os tipos do código: a definição de cada tipo, as assinaturas dos membros, os membros que o código referencia e outros dados usados em tempo de execução [@msl-execucao-gerenciada]. A CIL e os metadados ficam num arquivo executável portável (*PE*, *portable executable*), baseado no formato PE/COFF já usado no Windows e estendido para isso [@msl-execucao-gerenciada]. Esse arquivo é o *assembly* que o capítulo 2 apresentou.
 
@@ -44,7 +44,7 @@ Uma nota de grafia. Textos de época e ferramentas antigas chamam essa linguagem
 
 ### Exemplo: ver os metadados e a CIL de verdade
 
-Falar de CIL e metadados é mais convincente quando se vê o resultado. O programa `codigos-fontes/codigo/cap04-da-fonte-a-execucao/` usa a reflexão para ler os metadados de um método e os bytes de CIL que o compilador gravou no assembly:
+Falar de CIL e metadados é mais convincente quando se vê o resultado. O trecho central do programa `codigos-fontes/codigo/cap04-da-fonte-a-execucao/` usa a reflexão para ler os metadados de um método e os bytes de CIL que o compilador gravou no assembly:
 
 ```csharp
 var metodo = typeof(Calculadora).GetMethod(nameof(Calculadora.Somar))!;
@@ -57,7 +57,7 @@ public static class Calculadora
 }
 ```
 
-Com o SDK 10.0.202 e a compilação em modo *Release* (`dotnet run -c Release`), a saída do trecho é `CIL de Somar: 0203582A`. São quatro instruções de um byte cada: `02` carrega o argumento 0 (`ldarg.0`), `03` carrega o argumento 1 (`ldarg.1`), `58` soma (`add`) e `2A` retorna (`ret`). Testamos o mesmo método em *Debug* e em *Release*, com e sem otimização, e a saída foi a mesma; o projeto fixa a otimização ligada por precaução. Os quatro códigos conferem com as páginas de referência dos campos `Ldarg_0`, `Ldarg_1`, `Add` e `Ret` da classe `OpCodes`, que listam `02`, `03`, `58` e `2A` com os formatos `ldarg.0`, `ldarg.1`, `add` e `ret` [@msl-api-opcodes].
+Com o SDK 10.0.202 (*software development kit*, kit de desenvolvimento de software) e a compilação em modo *Release* (`dotnet run -c Release`), a saída do trecho é `CIL de Somar: 0203582A`. São quatro instruções de um byte cada: `02` carrega o argumento 0 (`ldarg.0`), `03` carrega o argumento 1 (`ldarg.1`), `58` soma (`add`) e `2A` retorna (`ret`). Testamos o mesmo método em *Debug* e em *Release*, com e sem otimização, e a saída foi a mesma; o projeto fixa a otimização ligada por precaução. Os quatro códigos conferem com as páginas de referência dos campos `Ldarg_0`, `Ldarg_1`, `Add` e `Ret` da classe `OpCodes`, que listam `02`, `03`, `58` e `2A` com os formatos `ldarg.0`, `ldarg.1`, `add` e `ret` [@msl-api-opcodes].
 
 Perceba o que isso mostra. O mesmo arquivo que traz esses quatro bytes traz também o nome do tipo, o do método, o tipo de retorno e os dos parâmetros, e o programa os lê em tempo de execução sem nenhum arquivo auxiliar.
 
@@ -73,7 +73,7 @@ A @fig-primeira-chamada-e-seguintes-do-jit mostra a diferença entre a primeira 
 
 ![Primeira chamada e chamadas seguintes de um método. Fonte: elaborada a partir da documentação da Microsoft sobre o processo de execução gerenciada [@msl-execucao-gerenciada].](../figuras/primeira-chamada-e-seguintes-do-jit.png){#fig-primeira-chamada-e-seguintes-do-jit width=70% fig-alt="Dois fluxos lado a lado. Primeira chamada: o stub passa o controle ao JIT; o JIT compila a CIL do método e faz o stub apontar para o código nativo. Chamadas seguintes: o stub já aponta para o código nativo; o código nativo executa direto."}
 
-A alternativa da época era o **Ngen.exe**, que a documentação descreve como compilação antecipada: converte a CIL em código nativo antes da execução, assembly inteiro de cada vez, e guarda o resultado num cache de imagens nativas em disco [@msl-execucao-gerenciada]. A justificativa dada é que o código gerado pelo JIT fica preso ao processo que provocou a compilação e não pode ser compartilhado entre processos, enquanto o modo antecipado permite compartilhar o código gerado [@msl-execucao-gerenciada]. Essa tensão entre compilar na hora e compilar antes reaparece com força no capítulo 14, quando falarmos de compilação AOT e de JIT em camadas no .NET moderno. A documentação consultada não data o surgimento do Ngen.exe, e o livro não o data.
+A alternativa da época era o **Ngen.exe**, que a documentação descreve como compilação antecipada: converte a CIL em código nativo antes da execução, assembly inteiro de cada vez, e guarda o resultado num cache de imagens nativas em disco [@msl-execucao-gerenciada]. A justificativa dada é que o código gerado pelo JIT fica preso ao processo que provocou a compilação e não pode ser compartilhado entre processos, enquanto o modo antecipado permite compartilhar o código gerado [@msl-execucao-gerenciada]. Essa tensão entre compilar na hora e compilar antes reaparece com força no capítulo 14, quando falarmos de compilação AOT (*ahead-of-time*, antecipada) e de JIT em camadas no .NET moderno. A documentação consultada não data o surgimento do Ngen.exe, e o livro não o data.
 
 Há um passo a mais, antes do código de máquina: a **verificação**. A documentação diz que, durante a compilação para código nativo, a CIL deve passar por um processo que examina a CIL e os metadados para determinar se o código é seguro quanto a tipos (*type safe*), isto é, se acessa só as posições de memória que pode acessar [@msl-execucao-gerenciada]. A segurança de tipos ajuda a isolar objetos uns dos outros e a proteger contra corrupção acidental ou maliciosa [@msl-execucao-gerenciada]. O texto ressalva que a política de segurança pode dispensar a verificação e que algumas linguagens, por projeto, não produzem código verificável [@msl-execucao-gerenciada]. Essa descrição vale para o modelo documentado do .NET Framework; o livro não afirma que a verificação funcione do mesmo modo no .NET moderno. O livro não trata de como a verificação e a segurança de acesso ao código mudaram no .NET moderno.
 
@@ -87,7 +87,7 @@ O **CLS** (*Common Language Specification*, especificação comum de linguagens)
 
 A relação entre os dois cabe numa frase: o **CTS** diz o que o *runtime* consegue representar; o **CLS** diz o que uma biblioteca deve usar na sua parte pública se quiser ser consumida por qualquer linguagem. Nem tudo que o CTS permite está no CLS. A própria documentação dá o exemplo: inteiros sem sinal, exceto `Byte`, não são compatíveis com o CLS [@msl-independencia-linguagem].
 
-Como o livro promete exemplos que funcionam, testamos o caso. Com o atributo `[assembly: CLSCompliant(true)]`, uma classe pública que exponha uma propriedade `ushort` faz o compilador do C# emitir o aviso `CS3003`, "Type of ... is not CLS-compliant", como a documentação descreve:
+Como o livro promete exemplos que funcionam, testamos o caso no projeto `codigos-fontes/codigo/cap04-aviso-cls/`. Com o atributo `[assembly: CLSCompliant(true)]`, uma classe pública que exponha uma propriedade `ushort` faz o compilador do C# emitir o aviso `CS3003`, "Type of ... is not CLS-compliant", como a documentação descreve:
 
 ```csharp
 using System;
@@ -161,7 +161,7 @@ A saída esperada tem a descrição do método (`Somar`, retorno `Int32`, parâm
 
 ### Exemplo 2: classificar tipos pelo CTS
 
-Classifique, como tipo de valor ou de referência: `int`, `string`, uma enumeração, uma classe qualquer. Resposta: `int` é estrutura (`Int32`), portanto tipo de valor; a enumeração é tipo de valor; a classe e o `string` são tipos de referência [@msl-cts]. A página de referência da API declara `System.String` como `public sealed class`, isto é, uma classe e, portanto, um tipo de referência [@msl-api-string].
+Classifique, como tipo de valor ou de referência: `int`, `string`, uma enumeração, uma classe qualquer. Resposta: `int` é estrutura (`Int32`), portanto tipo de valor; a enumeração é tipo de valor; a classe e o `string` são tipos de referência [@msl-cts]. A página de referência da API (*application programming interface*, interface de programação de aplicações) declara `System.String` como `public sealed class`, isto é, uma classe e, portanto, um tipo de referência [@msl-api-string].
 
 ### Exemplo 3: o que o CLS exige
 
