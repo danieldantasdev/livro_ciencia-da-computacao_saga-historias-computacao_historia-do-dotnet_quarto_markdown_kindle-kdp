@@ -13,7 +13,7 @@ Cada versão corresponde a uma milestone `vX.Y.Z · Tema` e a uma release no Git
 ### Alterado
 
 - Diagrama `milestones-e-versoes`: a linha do tempo passa a mostrar as versões lançadas e planejadas dos dois livros, o .NET e o C#.
-- Versões renumeradas, na mesma sequência de temas do volume 1: a versão dos diagramas passa de 1.2.0 para 1.0.0, a do rascunho na KDP de 1.0.0 para 1.1.0 (Publicação KDP), a verificação de links de 1.3.0 para 1.2.0 e a publicação em produção de 1.1.0 para 1.3.0. Os testes ficam na milestone 0.9.0, sem tag. As tags e os releases v1.0.0 e v1.1.0 foram recriados com o novo conteúdo, e a v1.2.0 antiga deixou de existir.
+- Versões renumeradas, na mesma sequência de temas do volume 1: a versão dos diagramas passa de 1.2.0 para 1.0.0, a do rascunho na KDP de 1.0.0 para 1.1.0 (Publicação KDP), a verificação de links de 1.3.0 para 1.2.0 e a publicação em produção de 1.1.0 para 1.3.0. Os testes (0.9.0), a revisão geral (0.8.0) e os apêndices (0.7.0) ganham versão própria, com tag e release, para a lista ir da 0.1.0 à 1.1.0 sem buraco; a seção 1.1.0 perde os itens que passaram para elas. As tags e os releases v1.0.0 e v1.1.0 foram recriados com o novo conteúdo, e a v1.2.0 antiga deixou de existir.
 
 ## [1.0.0] · Diagramas - 2026-12-18
 
@@ -25,9 +25,6 @@ Cada versão corresponde a uma milestone `vX.Y.Z · Tema` e a uma release no Git
 
 ### Adicionado
 
-- Testes: o `livro.yml` roda os testes unitários, de integração e de arquitetura em cada PR, pelo `modelo-testes-livro.yml` do repositório central (SDKs do .NET 8 e 10); o exemplo do capítulo 18, que lê a internet, fica de fora, em `testes/exemplos-sem-teste.txt`.
-- Testes: os testes dos exemplos de código ficam em `testes/integracoes/`, e não em `testes/unitarios/`, porque rodam o `dotnet` de verdade, usam o NuGet e, no capítulo 11, sobem um servidor.
-- Testes: os exemplos de código dos capítulos 1, 2 e 4 a 17 ganham testes automatizados em `testes/integracoes/ExemplosDoLivro.Testes/` (xUnit), que rodam o `dotnet` de verdade e conferem as linhas de saída que o texto mostra; as regras de teste entram no `PADROES.md`.
 - Publicação: roteiro de envio no painel da KDP em `documentacoes/publicacao-kdp.md`, com o que fazer antes, durante e depois da publicação, e a decisão de usar DRM no e-book (17/12/2026).
 - Livro: três diagramas e um gráfico, com descrição em texto para leitores de tela: a compilação em camadas (capítulo 14), as formas de hospedagem e os modos de renderização do Blazor (capítulo 15), o tempo de suporte das plataformas comparadas (capítulo 17) e o índice do roteiro oficial do .NET (capítulo 18).
 - Livro: cinco diagramas, com descrição em texto para leitores de tela: o mapa das cinco partes (capítulo 1), a primeira chamada e as chamadas seguintes do JIT (capítulo 4), o que os padrões cobrem e o que ficou de fora (capítulo 7), os dois runtimes do .NET 5 (capítulo 12) e o JIT ao lado do Native AOT (capítulo 14).
@@ -64,12 +61,32 @@ Cada versão corresponde a uma milestone `vX.Y.Z · Tema` e a uma release no Git
 - Referências: quatro endereços passam a apontar para o endereço atual das páginas (três comunicados da Microsoft, de 2000, 2002 e 2013, e o texto da Mozilla sobre a Rust Foundation).
 - Capítulos 15 e 16: as referências do AppHost, do ServiceDefaults e da issue do Moq sobre o SponsorLink apontam agora para páginas que abrem. No capítulo 15, o AppHost deixa de ser descrito como projeto de inicialização, e a solução gerada pelo modelo C# é descrita com dois projetos que se destacam, e não como a única forma de usar o Aspire.
 - Texto: o prefácio, o capítulo 1 e as demais menções ao volume 1 da saga, sobre o C#, agora informam que ele é previsto e ainda não foi publicado.
-- Glossário (apêndice C): ganham verbete ASP.NET Core, Current, Entity Framework, LINQ, Unity, .NET Compact Framework e WinRT. O texto passa a escrever "Ecma" para a organização, com "ECMA" só nos números dos padrões, e os números levam artigo masculino ("o ECMA-335").
 - Texto: os capítulos 11, 13 e 14 passam a chamar a ferramenta de linha de comando de "`dotnet` CLI", e os capítulos 15, 17 e 18 e o apêndice B ganham o termo por extenso na primeira vez que usam LTS ou STS.
 - O autor do livro passa a ser Daniel Dantas nos metadados. O miolo ganha o roxo da saga nos títulos e nos links, no EPUB e no PDF, e nas linhas das tabelas, no EPUB.
 - EPUB e PDF: as tabelas de versões dos capítulos 11 e 13 passam a ter quatro colunas, com o tipo de suporte junto da versão; o EPUB usa tabelas de largura total com quebra de palavra; no PDF o código passa a quebrar linha em fonte menor, o cabeçalho de página fica só com o número e as tabelas quebram o texto das células, sem passar da margem.
-- Apêndices, glossário e referências: nenhuma marca de verificação resta no livro. O apêndice B passa a ter tabelas de até quatro colunas, com o tipo de suporte junto da versão e a data de fim de suporte do .NET 10 e do .NET 11 em 14/11/2028 (o capítulo 13 usa a mesma data), o apêndice A corrige a fonte do anúncio do .NET 5 e a descrição da submissão à ECMA, e o apêndice D passa a descrever as lacunas declaradas ao leitor. Trinta e cinco entradas do `referencias.bib` ganham autor e organização.
 - Prefácio: primeiro texto, que apresenta o livro como o volume 2 da saga, a regra de fontes e a forma de ler.
+
+### Corrigido
+
+- Livro: palavras de tempo relativo ("hoje", "atual") passam a trazer a data da leitura (dezembro de 2026) nos capítulos 1 a 18, nos apêndices e no prefácio, e os gabaritos dos capítulos 2 e 4 deixam de citar resultado de teste do autor.
+- Livro: os capítulos 1 a 18 passam a cumprir as regras novas do `PADROES.md`: siglas e termos em inglês expandidos na primeira ocorrência de cada capítulo, parágrafos com mais de três fontes divididos, trechos traduzidos de fontes sem aspas, "fonte lida" trocada por "fonte do capítulo" e remissão do apêndice D conferida com o sumário.
+- Livro: o aviso de compilação do capítulo 4 (`CS3003`) ganha um projeto em `codigos-fontes/codigo/cap04-aviso-cls/`, e os trechos de código dos capítulos 4, 5 e 6 são anunciados como trechos do programa.
+- EPUB: o livro deixa de levar a capa dentro do arquivo, porque com ela a KDP não conseguia convertê-lo para o formato Kindle ("Não foi possível converter seu arquivo HTML") e impedia seguir para a precificação. A capa do e-book continua sendo a enviada à parte, no painel.
+- EPUB: o arquivo deixa de ter 28 erros no validador oficial do formato (EPUBCheck), todos do mesmo tipo: a descrição de cada figura aparecia também no bloco que envolve a imagem, onde o EPUB 3 não a aceita. A descrição na imagem, lida pelos leitores de tela, continua; o ajuste é feito por `codigos-fontes/templates/ajustar-epub.sh`.
+- Referências: os dois links do MassTransit passam a apontar para endereços que respondem sem redirecionar (suporte em `/reference/support` e a página inicial da documentação), depois de o relatório do Kindle Previewer apontá-los como inválidos.
+
+## [0.9.0] · Testes - 2026-12-18
+
+### Adicionado
+
+- Testes: o `livro.yml` roda os testes unitários, de integração e de arquitetura em cada PR, pelo `modelo-testes-livro.yml` do repositório central (SDKs do .NET 8 e 10); o exemplo do capítulo 18, que lê a internet, fica de fora, em `testes/exemplos-sem-teste.txt`.
+- Testes: os testes dos exemplos de código ficam em `testes/integracoes/`, e não em `testes/unitarios/`, porque rodam o `dotnet` de verdade, usam o NuGet e, no capítulo 11, sobem um servidor.
+- Testes: os exemplos de código dos capítulos 1, 2 e 4 a 17 ganham testes automatizados em `testes/integracoes/ExemplosDoLivro.Testes/` (xUnit), que rodam o `dotnet` de verdade e conferem as linhas de saída que o texto mostra; as regras de teste entram no `PADROES.md`.
+
+## [0.8.0] · Revisão geral - 2026-12-16
+
+### Alterado
+
 - Capítulo 16: resolvidos os nove pontos marcados para verificação. Entram os cargos de Guthrie, Hejlsberg, Fowler, Edwards, Lander e Landwerth, a primeira edição do .NET Conf, o início do programa MVP e a INETA, a cobertura de imprensa do Hot Reload, o *Technical Steering Group* de 2016, a diretoria e as atas de 2026 da .NET Foundation, os casos do SponsorLink, do MassTransit e do IdentityServer e os limites do Octoverse 2026. Onde nenhuma fonte pública acessível existe, o texto declara a lacuna.
 - Vinte e oito entradas novas no `referencias.bib` para o capítulo 16.
 - Capítulo 17: resolvidos os nove pontos marcados para verificação. Entram o V8 e o JIT no Node, as *threads* virtuais (JEP 444, JDK 21) e o coletor padrão do Java SE 21, o processo de JEP e os estatutos do OpenJDK (rascunhos de 2011), o modelo de tarefas do .NET, a relação do Go com o Google e o titular do *copyright*, a fundação da Rust Foundation em 08/02/2021, o RedMonk de 2026, o Octoverse de 2025, as pesquisas da JetBrains de 2025 e 2026, as contagens de pacotes do NuGet e do crates.io e o aviso do *Benchmarks Game*. As contagens de pacotes do Maven Central, do npm e dos módulos do Go vêm de um agregador de terceiros, sinalizado no texto; os percentuais por linguagem da pesquisa da JetBrains de 2026 foram calculados pelo livro a partir dos dados brutos publicados, sem ponderação, e o texto avisa que diferem dos números publicados.
@@ -85,16 +102,14 @@ Cada versão corresponde a uma milestone `vX.Y.Z · Tema` e a uma release no Git
 - Treze entradas novas no `referencias.bib` para o capítulo 18 e notas ampliadas em `ms-ciclo-dotnet-framework` e `msl-agent-framework`.
 - Capítulos 1 a 3 (Parte I): resolvidas as marcas de verificação (as de verificação do volume 1 foram retiradas por conferência com o sumário aprovado em 14/12/2026) e aplicada a revisão de texto. A tabela de marcos do capítulo 1 agora diz que as datas do .NET Framework são o início do ciclo de vida, e não o lançamento; o comportamento sem o runtime 8 foi testado com uma instalação isolada; a reportagem de 2002 foi lida na íntegra e a atribuição de cada afirmação corrigida; o COM e o ASP saem da tabela do capítulo 2 por falta de ano em fonte; objetivos que o texto não cumpria foram reescritos e o texto de processo foi retirado. Notas ampliadas em cinco entradas do `referencias.bib`.
 
-### Corrigido
+## [0.7.0] · Apêndices - 2026-12-16
 
-- Livro: palavras de tempo relativo ("hoje", "atual") passam a trazer a data da leitura (dezembro de 2026) nos capítulos 1 a 18, nos apêndices e no prefácio, e os gabaritos dos capítulos 2 e 4 deixam de citar resultado de teste do autor.
-- Livro: os capítulos 1 a 18 passam a cumprir as regras novas do `PADROES.md`: siglas e termos em inglês expandidos na primeira ocorrência de cada capítulo, parágrafos com mais de três fontes divididos, trechos traduzidos de fontes sem aspas, "fonte lida" trocada por "fonte do capítulo" e remissão do apêndice D conferida com o sumário.
-- Livro: o aviso de compilação do capítulo 4 (`CS3003`) ganha um projeto em `codigos-fontes/codigo/cap04-aviso-cls/`, e os trechos de código dos capítulos 4, 5 e 6 são anunciados como trechos do programa.
-- EPUB: o livro deixa de levar a capa dentro do arquivo, porque com ela a KDP não conseguia convertê-lo para o formato Kindle ("Não foi possível converter seu arquivo HTML") e impedia seguir para a precificação. A capa do e-book continua sendo a enviada à parte, no painel.
-- EPUB: o arquivo deixa de ter 28 erros no validador oficial do formato (EPUBCheck), todos do mesmo tipo: a descrição de cada figura aparecia também no bloco que envolve a imagem, onde o EPUB 3 não a aceita. A descrição na imagem, lida pelos leitores de tela, continua; o ajuste é feito por `codigos-fontes/templates/ajustar-epub.sh`.
-- Referências: os dois links do MassTransit passam a apontar para endereços que respondem sem redirecionar (suporte em `/reference/support` e a página inicial da documentação), depois de o relatório do Kindle Previewer apontá-los como inválidos.
+### Alterado
 
-## [0.6.0] · Parte V e revisão geral - 2026-12-15
+- Glossário (apêndice C): ganham verbete ASP.NET Core, Current, Entity Framework, LINQ, Unity, .NET Compact Framework e WinRT. O texto passa a escrever "Ecma" para a organização, com "ECMA" só nos números dos padrões, e os números levam artigo masculino ("o ECMA-335").
+- Apêndices, glossário e referências: nenhuma marca de verificação resta no livro. O apêndice B passa a ter tabelas de até quatro colunas, com o tipo de suporte junto da versão e a data de fim de suporte do .NET 10 e do .NET 11 em 14/11/2028 (o capítulo 13 usa a mesma data), o apêndice A corrige a fonte do anúncio do .NET 5 e a descrição da submissão à ECMA, e o apêndice D passa a descrever as lacunas declaradas ao leitor. Trinta e cinco entradas do `referencias.bib` ganham autor e organização.
+
+## [0.6.0] · Parte V - 2026-12-15
 
 ### Adicionado
 
