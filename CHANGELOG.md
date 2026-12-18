@@ -8,6 +8,7 @@ Cada versão corresponde a uma milestone `vX.Y.Z · Tema` e a uma release no Git
 
 ### Adicionado
 
+- Testes: o `livro.yml` roda os testes unitários, de integração e de arquitetura em cada PR, pelo `modelo-testes-livro.yml` do repositório central (SDKs do .NET 8 e 10); o exemplo do capítulo 18, que lê a internet, fica de fora, em `testes/exemplos-sem-teste.txt`.
 - Testes: os testes dos exemplos de código ficam em `testes/integracoes/`, e não em `testes/unitarios/`, porque rodam o `dotnet` de verdade, usam o NuGet e, no capítulo 11, sobem um servidor.
 - Testes: os exemplos de código dos capítulos 1, 2 e 4 a 17 ganham testes automatizados em `testes/integracoes/ExemplosDoLivro.Testes/` (xUnit), que rodam o `dotnet` de verdade e conferem as linhas de saída que o texto mostra; as regras de teste entram no `PADROES.md`.
 - Publicação: roteiro de envio no painel da KDP em `documentacoes/publicacao-kdp.md`, com o que fazer antes, durante e depois da publicação, e a decisão de usar DRM no e-book (17/12/2026).

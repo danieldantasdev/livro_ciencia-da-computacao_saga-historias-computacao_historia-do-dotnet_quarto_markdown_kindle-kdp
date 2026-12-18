@@ -56,6 +56,8 @@ public static class ExecutorDeExemplos
         }
         info.Environment["DOTNET_NOLOGO"] = "1";
         info.Environment["DOTNET_CLI_TELEMETRY_OPTOUT"] = "1";
+        info.Environment["LANG"] = "pt_BR.UTF-8";
+        info.Environment["LC_ALL"] = "pt_BR.UTF-8";
         info.Environment["MSBUILDDISABLENODEREUSE"] = "1";
         info.Environment["DOTNET_CLI_USE_MSBUILD_SERVER"] = "0";
         info.Environment["UseSharedCompilation"] = "false";
