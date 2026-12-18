@@ -28,6 +28,8 @@ Os exemplos de código do livro ficam em `codigos-fontes/codigo/` e os testes de
 
 Os três tipos de teste (unitários em `testes/unitarios/`, de integração em `testes/integracoes/` e de arquitetura) rodam em cada PR pelo job `testes` do `.github/workflows/livro.yml`, que chama o `modelo-testes-livro.yml` do repositório central. As regras de arquitetura vêm de lá; para rodar tudo na máquina local, de um clone do repositório central: `sh <clone-do-central>/codigos-fontes/testes-de-livro/executar-todos.sh .`.
 
+O `.github/workflows/verificar-links.yml` confere os links do `referencias.bib` toda segunda-feira e à mão (`gh workflow run verificar-links`), pelo `modelo-verificar-links.yml` do repositório central. Cada link quebrado (404, 410 ou falha de DNS) vira uma tarefa `docs: corrige o link quebrado de <chave>`; os inconclusivos (403, 429, 5xx) ficam só no resumo da execução. Nunca roda em PR e não bloqueia nada.
+
 Os dados que vão ao painel da KDP (metadados, descrição, palavras-chave, preço e decisões) ficam em [documentacoes/publicacao-kdp.md](documentacoes/publicacao-kdp.md).
 
 Antes de qualquer envio ao KDP, abrir o EPUB gerado em `codigos-fontes/_book/` no Kindle Previewer e corrigir os avisos. O workflow `.github/workflows/livro.yml` constrói o livro em cada PR. O `.github/workflows/publicar.yml` roda depois do merge na `main`: quando o CHANGELOG tem uma versão fechada sem tag, cria a tag e o release e anexa o EPUB e o PDF.
