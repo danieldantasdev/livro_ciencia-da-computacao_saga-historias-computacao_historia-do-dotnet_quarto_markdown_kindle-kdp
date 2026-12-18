@@ -51,6 +51,17 @@ Cada regra vale para os capítulos, os apêndices e o prefácio, e o `revisor-de
 
 Ficam de fora, por ora, o padrão da data de leitura por capítulo (8 capítulos trazem uma, 10 não trazem) e a citação dentro de célula de tabela: o livro ainda varia nos dois, e padronizar vira tarefa própria.
 
+### Código e testes
+
+| Regra | Como conferir |
+| --- | --- |
+| Todo exemplo de código do livro, em `codigos-fontes/codigo/`, tem teste em `testes/unitarios/ExemplosDoLivro.Testes/`, em xUnit; o teste copia o exemplo para uma pasta temporária, roda o `dotnet` de verdade e confere cada linha de saída que o capítulo mostra | `dotnet test testes/unitarios/ExemplosDoLivro.Testes` passa, e cada pasta de `codigos-fontes/codigo/` aparece em um teste |
+| Quando o capítulo afirma que uma versão da linguagem recusa um recurso, o teste confere o código de erro do compilador (por exemplo, `CS9058` com `LangVersion` 11.0) | Ler o teste do capítulo ao lado da frase |
+| Quando o capítulo diz que um exemplo cabe em uma versão da linguagem, o teste compila o exemplo com essa `LangVersion`; se o exemplo usa sintaxe mais nova, o texto diz isso | Procurar no capítulo "cabe no C#" e "só recursos do" e conferir o teste |
+| O texto sobre um modo de linguagem que recusa recursos diz só o erro que o compilador aponta no teste (código e mensagem); a afirmação mais ampla vira outro teste | Ler a frase ao lado do teste e conferir que cada recurso citado tem o seu código de erro conferido |
+| O teste não confere o que muda de máquina para máquina (sistema operacional, arquitetura, versão de correção do runtime, data de hoje); confere o começo da linha ou só o que o capítulo afirma | Ler o teste e procurar valor que mude em outra máquina |
+| Exemplo que depende de rede ou de ferramenta que o CI não tem (Native AOT, índice oficial na internet) fica fora do teste, e o PR que o deixa de fora diz o motivo | Conferir a lista do PR contra as pastas de `codigos-fontes/codigo/` |
+
 ## Portas sem volta
 
 Mudanças que não se desfazem com um revert pedem revisão atenta e são marcadas no PR, com o rótulo `revisão: porta sem volta` e a seção "Porta sem volta". Os tipos estão na tabela da skill `github-planejar-qa`; aqui ficam só os exemplos deste repositório:

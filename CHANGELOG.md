@@ -8,6 +8,7 @@ Cada versão corresponde a uma milestone `vX.Y.Z · Tema` e a uma release no Git
 
 ### Adicionado
 
+- Testes: os exemplos de código dos capítulos 1, 2 e 4 a 17 ganham testes automatizados em `testes/unitarios/ExemplosDoLivro.Testes/` (xUnit), que rodam o `dotnet` de verdade e conferem as linhas de saída que o texto mostra; as regras de teste entram no `PADROES.md`.
 - Publicação: roteiro de envio no painel da KDP em `documentacoes/publicacao-kdp.md`, com o que fazer antes, durante e depois da publicação, e a decisão de usar DRM no e-book (17/12/2026).
 - Livro: três diagramas e um gráfico, com descrição em texto para leitores de tela: a compilação em camadas (capítulo 14), as formas de hospedagem e os modos de renderização do Blazor (capítulo 15), o tempo de suporte das plataformas comparadas (capítulo 17) e o índice do roteiro oficial do .NET (capítulo 18).
 - Livro: cinco diagramas, com descrição em texto para leitores de tela: o mapa das cinco partes (capítulo 1), a primeira chamada e as chamadas seguintes do JIT (capítulo 4), o que os padrões cobrem e o que ficou de fora (capítulo 7), os dois runtimes do .NET 5 (capítulo 12) e o JIT ao lado do Native AOT (capítulo 14).
