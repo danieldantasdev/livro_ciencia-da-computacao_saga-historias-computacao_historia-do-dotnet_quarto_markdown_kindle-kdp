@@ -24,7 +24,7 @@ A capa de cada volume sai de `codigos-fontes/capa/` (modelo em SVG, fontes e dad
 
 Depois de gerar o EPUB, o `post-render` do `_quarto.yml` roda `codigos-fontes/templates/ajustar-epub.sh`, que acrescenta ao arquivo o marco do começo da leitura (capítulo 1) e o endereço completo do índice e tira o atributo `alt` dos `div` das figuras (o EPUB 3 só o aceita na imagem); o script exige `zip` e `unzip` e só mexe em EPUB.
 
-Os exemplos de código do livro ficam em `codigos-fontes/codigo/` e os testes deles em `testes/unitarios/ExemplosDoLivro.Testes/` (xUnit). Para rodar, da raiz do repositório: `dotnet test testes/unitarios/ExemplosDoLivro.Testes`. Exige o SDK do .NET 10 (o do .NET 8 também, para o exemplo multialvo do capítulo 12) e acesso ao NuGet. Ficam de fora o exemplo do capítulo 14 (publicação com Native AOT) e o do capítulo 18 (lê o índice oficial na internet).
+Os exemplos de código do livro ficam em `codigos-fontes/codigo/` e os testes deles em `testes/integracoes/ExemplosDoLivro.Testes/` (xUnit). Para rodar, da raiz do repositório: `dotnet test testes/integracoes/ExemplosDoLivro.Testes`. Exige o SDK do .NET 10 (o do .NET 8 também, para o exemplo multialvo do capítulo 12) e acesso ao NuGet. Ficam de fora o exemplo do capítulo 14 (publicação com Native AOT) e o do capítulo 18 (lê o índice oficial na internet).
 
 Os dados que vão ao painel da KDP (metadados, descrição, palavras-chave, preço e decisões) ficam em [documentacoes/publicacao-kdp.md](documentacoes/publicacao-kdp.md).
 
