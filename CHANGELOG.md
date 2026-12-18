@@ -25,7 +25,7 @@ Cada versão corresponde a uma milestone `vX.Y.Z · Tema` e a uma release no Git
 
 ### Alterado
 
-- Documentação da publicação: registra a loja principal (Amazon.com.br), os territórios (todos) e o tamanho do arquivo depois da conversão da KDP (3,22 MB), vistos na etapa de preço do painel; o roteiro de envio passa a mandar trocar a loja principal na aba Detalhes antes do preço, e as categorias passam a ser as da Amazon.com.br: Ciência da computação, Internet e Web, e Programação e desenvolvimento de software.
+- Documentação da publicação: registra a loja principal (Amazon.com.br), os territórios (todos) e o tamanho do arquivo depois da conversão da KDP (3,22 MB), vistos na etapa de preço do painel; o roteiro de envio passa a mandar trocar a loja principal na aba Detalhes antes do preço, o preço do e-book passa de R$ 24,90 para R$ 34,90 (17/12/2026), e a faixa de preço da Amazon.com.br passa a ser a que o painel mostra (R$ 3,99 a R$ 400,00, igual nos dois planos de royalties) e as categorias passam a ser as da Amazon.com.br: Ciência da computação, Internet e Web, e Programação e desenvolvimento de software.
 - Documentação da publicação: registra as respostas da declaração de conteúdo gerado por IA do painel da KDP (textos, imagens, ferramenta e traduções), dadas em 17/12/2026.
 - Documentação da publicação: as palavras-chave e as categorias escolhidas no painel da KDP substituem as candidatas; as categorias passam a ser Programação da Microsoft, C# e Sistemas de Informação (17/12/2026).
 - Documentação da publicação: a descrição longa do livro substitui a curta, e a configuração e a descrição da série entram no documento da KDP.
