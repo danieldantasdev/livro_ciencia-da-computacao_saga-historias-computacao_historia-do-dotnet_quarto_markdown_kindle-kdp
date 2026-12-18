@@ -25,6 +25,7 @@ Cada versão corresponde a uma milestone `vX.Y.Z · Tema` e a uma release no Git
 
 ### Alterado
 
+- Documentação da publicação: registra a loja principal (Amazon.com.br), os territórios (todos) e o tamanho do arquivo depois da conversão da KDP (3,22 MB), vistos na etapa de preço do painel; o roteiro de envio passa a mandar trocar a loja principal na aba Detalhes antes do preço.
 - Documentação da publicação: registra as respostas da declaração de conteúdo gerado por IA do painel da KDP (textos, imagens, ferramenta e traduções), dadas em 17/12/2026.
 - Documentação da publicação: as palavras-chave e as categorias escolhidas no painel da KDP substituem as candidatas; as categorias passam a ser Programação da Microsoft, C# e Sistemas de Informação (17/12/2026).
 - Documentação da publicação: a descrição longa do livro substitui a curta, e a configuração e a descrição da série entram no documento da KDP.
