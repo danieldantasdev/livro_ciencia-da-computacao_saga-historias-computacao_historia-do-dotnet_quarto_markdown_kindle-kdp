@@ -16,7 +16,7 @@ Imagine um programa de contabilidade que funciona há anos. Um dia, o usuário i
 
 Este cenário é uma ilustração, e não um caso documentado, mas a documentação da própria Microsoft descreve o mecanismo: quando um programa usa uma *DLL* (*dynamic link library*, biblioteca de vínculo dinâmico), cria-se uma dependência, e o programa pode deixar de funcionar se a biblioteca for atualizada, corrigida, sobrescrita por uma versão anterior ou removida [@msl-o-que-e-dll]. A mesma página dá um nome a esse conjunto de situações: conflitos de DLL (*DLL conflicts*), e se a compatibilidade com versões anteriores não for garantida, o programa pode não executar [@msl-o-que-e-dll]. Uma das ferramentas de diagnóstico listadas ali grava seus resultados em um banco de dados chamado, sem cerimônia, `dllHell` [@msl-o-que-e-dll]. O apelido *DLL Hell* ("inferno das DLLs") circula na área, mas nenhuma fonte consultada o define; o único registro conferido é o nome do banco de dados `dllHell`.
 
-Esse problema é um bom ponto de partida porque atravessa tudo o que vamos ver neste capítulo: o COM, o Visual Basic, o MFC e o ASP clássico conviviam com ele. E, como veremos no fim do capítulo, a documentação atual do .NET Framework apresenta a solução dele como um de seus objetivos.
+Esse problema é um bom ponto de partida porque atravessa tudo o que vamos ver neste capítulo: o COM, o Visual Basic, o MFC e o ASP clássico conviviam com ele. E, como veremos no fim do capítulo, a documentação do .NET Framework, de dezembro de 2026, apresenta a solução dele como um de seus objetivos.
 
 ### O panorama em uma linha do tempo
 
@@ -28,9 +28,9 @@ O COM e o ASP (este com o IIS 3.0 para o Windows NT 4.0 [@msl-asp-classico-iis])
 
 ### COM: componentes de software em formato binário
 
-O *COM* (*Component Object Model*, modelo de objetos componentes) é, segundo a documentação atual, um sistema independente de plataforma, distribuído e orientado a objetos, para criar componentes binários de software capazes de interagir [@msl-com]. A mesma página o descreve como a tecnologia de base do OLE (documentos compostos) e do ActiveX (componentes preparados para a internet) [@msl-com]. Objetos COM podem ser criados em várias linguagens, e podem estar no mesmo processo, em outro processo ou até em outro computador [@msl-com].
+O *COM* (*Component Object Model*, modelo de objetos componentes) é, segundo a documentação de dezembro de 2026, um sistema independente de plataforma, distribuído e orientado a objetos, para criar componentes binários de software capazes de interagir [@msl-com]. A mesma página o descreve como a tecnologia de base do OLE (documentos compostos) e do ActiveX (componentes preparados para a internet) [@msl-com]. Objetos COM podem ser criados em várias linguagens, e podem estar no mesmo processo, em outro processo ou até em outro computador [@msl-com].
 
-Em termos práticos, o COM permitia que um componente escrito em uma linguagem fosse usado por um programa em outra, desde que ambos respeitassem o mesmo contrato binário. O preço aparece em detalhes que a própria documentação atual ainda registra. Em C++, quem usa objetos COM deve contar referências manualmente com as operações `AddRef` e `Release`, e a Microsoft recomenda hoje ponteiros inteligentes (*smart pointers*) para eliminar os erros mais comuns: referências vazadas, liberação dupla e uso após liberação [@msl-com].
+Em termos práticos, o COM permitia que um componente escrito em uma linguagem fosse usado por um programa em outra, desde que ambos respeitassem o mesmo contrato binário. O preço aparece em detalhes que a própria documentação de dezembro de 2026 ainda registra. Em C++, quem usa objetos COM deve contar referências manualmente com as operações `AddRef` e `Release`, e a Microsoft recomenda ponteiros inteligentes (*smart pointers*) para eliminar os erros mais comuns: referências vazadas, liberação dupla e uso após liberação [@msl-com].
 
 Os componentes viviam, em geral, em arquivos DLL ou semelhantes: a documentação lista os controles ActiveX (arquivos `.ocx`) entre os arquivos implementados como DLL [@msl-o-que-e-dll]. Isso significa que os conflitos de versão da seção anterior também alcançavam os componentes. A documentação sobre a execução de *assemblies* (unidades de implantação e de versão do .NET, definidas na seção seguinte) *lado a lado* (*side-by-side*) descreve o cenário típico: um aplicativo instala uma versão de uma biblioteca, normalmente uma DLL, que não é compatível com a anterior; o aplicativo recém-instalado funciona, mas os que dependiam da versão anterior podem deixar de funcionar [@msl-sxs-compartilhamento].
 
@@ -48,7 +48,7 @@ Aqui conta lembrar o que o livro faz e não faz. A história do *VB.NET* como li
 
 Em 26 de fevereiro de 1992, a Microsoft lançou o C/C++ 7.0 para Windows, e com ele a primeira versão das *MFC* (*Microsoft Foundation Classes*, classes de fundação da Microsoft) [@ms-blog-mfc-25-anos]. O comunicado da época, reproduzido em parte em um texto do blog da equipe de C++, diz que as MFC eram mais de 60 classes em C++ que abstraíam a funcionalidade da interface de programação do Windows, com suporte a toda a API (*application programming interface*, interface de programação de aplicações), e que incluíam classes para a parte gráfica (o GDI), para o OLE e para menus [@ms-blog-mfc-25-anos]. O código-fonte das classes era distribuído, com mais de 20 mil linhas de exemplos em 18 aplicações [@ms-blog-mfc-25-anos].
 
-A mesma fonte conta que o Visual C++ 1.0 sairia um ano depois, com as MFC 2.0 [@ms-blog-mfc-25-anos]. E hoje a documentação descreve as MFC como uma camada orientada a objetos sobre boa parte das APIs Win32 e COM, útil sobretudo para interfaces mais complexas, e informa que a biblioteca continua com suporte, mas sem novos recursos [@msl-mfc].
+A mesma fonte conta que o Visual C++ 1.0 sairia um ano depois, com as MFC 2.0 [@ms-blog-mfc-25-anos]. E em dezembro de 2026 a documentação descreve as MFC como uma camada orientada a objetos sobre boa parte das APIs Win32 e COM, útil sobretudo para interfaces mais complexas, e informa que a biblioteca continua com suporte, mas sem novos recursos [@msl-mfc].
 
 Para o assunto deste capítulo, o ponto é que as MFC eram um modelo de desenvolvimento *sobre* o Windows, e não um ambiente de execução próprio: o programa continuava sendo código nativo chamando a API do sistema, e carregando consigo as dependências dessa API.
 
@@ -56,7 +56,7 @@ Para o assunto deste capítulo, o ponto é que as MFC eram um modelo de desenvol
 
 O ASP (*Active Server Pages*, páginas de servidor ativas) foi introduzido, segundo a documentação do IIS, com o *Internet Information Server* 3.0 para o Windows NT 4.0; o modelo permitia escrever *scripts* de servidor em VBScript ou JavaScript e, nas palavras da própria Microsoft, serviu de base para dezenas de milhares de sites e aplicações dinâmicas [@msl-asp-classico-iis]. Nas versões 4.0, 5.0 e 5.1 do IIS o ASP vinha instalado por padrão e se tornou o paradigma de programação preferido de muitos desenvolvedores [@msl-asp-classico-iis].
 
-Por convenção, a este modelo chamamos hoje *ASP clássico*, para distingui-lo do ASP.NET, que veio depois. A fonte indica que, a partir do IIS 6.0, o ASP passou a ser um componente opcional, à medida que as tecnologias .NET e o ASP.NET ganhavam força entre os desenvolvedores [@msl-asp-classico-iis]. O ASP clássico ainda é suportado em todas as versões de IIS com suporte, e o suporte do ASP e do IIS acompanha o ciclo de vida do sistema operacional que os hospeda [@msl-asp-suporte].
+Por convenção, a este modelo chamamos, em dezembro de 2026, *ASP clássico*, para distingui-lo do ASP.NET, que veio depois. A fonte indica que, a partir do IIS 6.0, o ASP passou a ser um componente opcional, à medida que as tecnologias .NET e o ASP.NET ganhavam força entre os desenvolvedores [@msl-asp-classico-iis]. O ASP clássico ainda é suportado em todas as versões de IIS com suporte, e o suporte do ASP e do IIS acompanha o ciclo de vida do sistema operacional que os hospeda [@msl-asp-suporte].
 
 O ASP clássico também mostra como as camadas se combinavam: segundo a documentação da Microsoft, ele permitia reunir páginas HTML (*Hypertext Markup Language*, linguagem de marcação de hipertexto), comandos de script e componentes COM em páginas web interativas, e a mesma fonte o chama de predecessor do ASP.NET [@msl-asp-cenario].
 
@@ -79,7 +79,7 @@ Um detalhe do comunicado de 2001 interessa a este livro: ele já cita o .NET. O 
 
 Reunidos os elementos, podemos perguntar o que a Microsoft procurava ao lançar o .NET Framework. Duas fontes oficiais permitem responder com cuidado, porque descrevem objetivos declarados da plataforma.
 
-A visão geral atual do .NET Framework lista os objetivos para os quais ele foi projetado [@msl-visao-framework]:
+A visão geral do .NET Framework, de dezembro de 2026, lista os objetivos para os quais ele foi projetado [@msl-visao-framework]:
 
 - oferecer um ambiente de programação orientado a objetos consistente, seja o código armazenado e executado localmente, executado localmente mas distribuído pela web ou executado remotamente;
 - oferecer um ambiente de execução que minimize conflitos de implantação e de versões, promova a execução segura de código, inclusive de terceiros pouco confiáveis, e elimine os problemas de desempenho de ambientes interpretados ou de *scripts*;
@@ -100,7 +100,7 @@ O @tbl-problemas resume o paralelo entre o problema e a resposta declarada.
 
 : Problemas do mundo anterior e respostas declaradas do .NET Framework {#tbl-problemas}
 
-Duas ressalvas são necessárias. A primeira: as duas fontes principais são documentação atual, e não textos de 2000 ou 2001. Elas dizem para que o .NET Framework foi feito, mas não provam que esses eram os motivos que a Microsoft tinha na época. Para isso precisamos dos anúncios do período, e o capítulo 3 os examina. Os anúncios do período dizem o seguinte: o comunicado de junho de 2000 apresenta o .NET como uma plataforma baseada em padrões da internet, em especial o XML (*Extensible Markup Language*, linguagem de marcação extensível), voltada a serviços web e à integração entre empresas [@ms-visao-net-2000]; os comunicados de julho de 2000 e de 2002 acrescentam o ambiente multilíngue e a produtividade [@ms-pdc-2000; @ms-lancamento-vsnet-2002]. Nenhum deles cita os conflitos de DLL como motivo. Depoimentos de engenheiros do projeto sobre os motivos técnicos internos não foram localizados, e o livro não os supõe.
+Duas ressalvas são necessárias. A primeira: as duas fontes principais são documentação de dezembro de 2026, e não textos de 2000 ou 2001. Elas dizem para que o .NET Framework foi feito, mas não provam que esses eram os motivos que a Microsoft tinha na época. Para isso precisamos dos anúncios do período, e o capítulo 3 os examina. Os anúncios do período dizem o seguinte: o comunicado de junho de 2000 apresenta o .NET como uma plataforma baseada em padrões da internet, em especial o XML (*Extensible Markup Language*, linguagem de marcação extensível), voltada a serviços web e à integração entre empresas [@ms-visao-net-2000]; os comunicados de julho de 2000 e de 2002 acrescentam o ambiente multilíngue e a produtividade [@ms-pdc-2000; @ms-lancamento-vsnet-2002]. Nenhum deles cita os conflitos de DLL como motivo. Depoimentos de engenheiros do projeto sobre os motivos técnicos internos não foram localizados, e o livro não os supõe.
 
 A segunda: a correspondência da @tbl-problemas é uma interpretação. Cada linha liga um problema documentado a uma resposta documentada, mas a ligação entre elas é nossa. Foi assim que o livro se comprometeu a separar fato de interpretação.
 
@@ -169,7 +169,7 @@ Pela @fig-marcos-antes-do-dotnet, quantos anos separam a demonstração do Visua
 - Antes do .NET, quem desenvolvia para Windows combinava COM, Visual Basic, MFC e ASP clássico, entre outras tecnologias, e convivia com conflitos de versão entre bibliotecas compartilhadas (DLLs).
 - O COM é um modelo de componentes binários; o Visual Basic foi demonstrado em 1991; as MFC chegaram em 1992 com o C/C++ 7.0; o ASP nasceu com o IIS 3.0 para o Windows NT 4.0.
 - A Microsoft licenciou o Java em março de 1996, foi processada pela Sun em outubro de 1997 e fechou um acordo em 23 de janeiro de 2001; a versão dos fatos nas fontes conferidas é a da Microsoft, e as intenções das partes não são atribuídas.
-- A documentação atual do .NET Framework apresenta como objetivos a redução de conflitos de versão e de implantação, a execução segura, a consistência entre tipos de aplicação e a comunicação baseada em padrões.
+- A documentação do .NET Framework, de dezembro de 2026, apresenta como objetivos a redução de conflitos de versão e de implantação, a execução segura, a consistência entre tipos de aplicação e a comunicação baseada em padrões.
 - Ligar esses objetivos aos motivos da Microsoft em 2000 e 2001 exige fontes da época; o capítulo 3 as examina.
 
 ## Exercícios
@@ -182,7 +182,7 @@ Pela @fig-marcos-antes-do-dotnet, quantos anos separam a demonstração do Visua
 6. Qual a diferença entre ASP clássico e ASP.NET, e o que a fonte diz sobre o destino do ASP clássico a partir do IIS 6.0?
 7. Liste, em ordem cronológica, quatro datas do processo entre a Sun e a Microsoft, e diga de quem é a versão dos fatos em cada data.
 8. Escolha duas linhas do @tbl-problemas e explique por que a ligação entre problema e resposta é uma interpretação, e não um fato documentado.
-9. Execute o programa do Exemplo 1 trocando `<Version>1.2.3</Version>` por `<Version>2.0.0-beta</Version>`. O que mudou na saída?
+9. Execute o programa do Exemplo 1. O arquivo de projeto declara a versão `1.2.3`: por que a saída mostra `1.2.3.0`?
 
 ## Gabarito dos exercícios {.unnumbered}
 
@@ -193,5 +193,5 @@ Pela @fig-marcos-antes-do-dotnet, quantos anos separam a demonstração do Visua
 5. Eram classes em C++ que abstraíam a API do Windows (mais de 60 classes), com o código-fonte incluído e classes para o GDI, o OLE e menus [@ms-blog-mfc-25-anos].
 6. O ASP clássico é o modelo anterior, com *scripts* de servidor em VBScript ou JavaScript; o ASP.NET veio depois. A partir do IIS 6.0 o ASP passou a ser um componente opcional [@msl-asp-classico-iis].
 7. Por exemplo: março de 1996 (licença, Microsoft), outubro de 1997 (processo da Sun, Microsoft), 17/11/1998 (decisão preliminar, Microsoft) e 23/01/2001 (acordo, Microsoft) [@ms-acordo-sun-2001; @ms-recurso-sun-1998]. Todas vêm de comunicados da Microsoft.
-8. Resposta livre. Ponto central: as fontes documentam o problema e a resposta separadamente; a relação causal entre eles é uma inferência nossa, que as fontes atuais não atribuem a uma decisão da Microsoft na época.
-9. A linha do assembly passa a mostrar a versão `2.0.0.0`: o sufixo `-beta` não aparece na versão do assembly, que tem só as partes numéricas. Testado com o SDK 10.0.202.
+8. Resposta livre. Ponto central: as fontes documentam o problema e a resposta separadamente; a relação causal entre eles é uma inferência nossa, que as fontes de dezembro de 2026 não atribuem a uma decisão da Microsoft na época.
+9. A versão do assembly tem quatro partes, e o `.csproj` declarou três: o .NET completa com zero a parte que falta, como o capítulo mostra na saída do exemplo (`1.2.3.0`).

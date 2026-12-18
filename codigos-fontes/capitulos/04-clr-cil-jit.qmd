@@ -14,7 +14,7 @@ Ao terminar este capítulo, você será capaz de:
 
 A Parte I mostrou o que a palavra ".NET" quis dizer e de que mundo a plataforma saiu. A Parte II abre com o capítulo mais técnico do livro, porque quase tudo o que vem depois (as versões, as bibliotecas, a abertura do código, o .NET moderno) pressupõe que se entenda o que acontece entre escrever um programa e vê-lo rodar. O comunicado da PDC (*Professional Developers Conference*, conferência para desenvolvedores profissionais) de 2000, que o capítulo 3 citou, chamava o .NET Framework de "o coração" da plataforma, um ambiente de desenvolvimento e execução multilíngue [@ms-pdc-2000]. É esse coração que este capítulo abre.
 
-Uma observação de método. A descrição abaixo vem da documentação atual da Microsoft, que fala do .NET de hoje. Ela é boa fonte para a *ideia* da arquitetura, que foi mantida desde 2002, e má fonte para detalhes de implementação de cada época, que mudaram. Onde um detalhe é específico do .NET Framework ou do .NET moderno, o texto avisa.
+Uma observação de método. A descrição abaixo vem da documentação da Microsoft consultada em dezembro de 2026, que fala do .NET dessa data. Ela é boa fonte para a *ideia* da arquitetura, que foi mantida desde 2002, e má fonte para detalhes de implementação de cada época, que mudaram. Onde um detalhe é específico do .NET Framework ou do .NET moderno, o texto avisa.
 
 ### O ciclo completo, em quatro passos
 
@@ -30,7 +30,7 @@ O *CLR* (*Common Language Runtime*, ambiente comum de execução de linguagens) 
 
 Um ponto da documentação merece destaque para este livro: a nota de que compiladores e ferramentas conseguem produzir saída que o CLR consome porque o sistema de tipos, o formato dos metadados e o ambiente de execução (o "sistema virtual de execução") são definidos por um padrão público, a especificação da *CLI* (*Common Language Infrastructure*, infraestrutura comum de linguagens), da Ecma [@msl-clr]. Esse é o elo com o capítulo 3, que registrou a ratificação da CLI em dezembro de 2001 [@ms-ecma-ratifica-2001], e com o capítulo 7, que trata do padrão. Para o leitor, a consequência é prática: o CLR é uma *implementação*; a CLI é a *especificação* em que ele se apoia.
 
-Outra nota sobre nomes, para não confundir com os capítulos seguintes. A documentação atual diz que o .NET Core e o .NET 5 em diante têm uma única versão de produto, sem uma versão separada do CLR; já no .NET Framework, o número da versão do produto não correspondia necessariamente ao do CLR que ele trazia [@msl-clr]. O capítulo 6 retoma essa correspondência no quadro de versões.
+Outra nota sobre nomes, para não confundir com os capítulos seguintes. A documentação de dezembro de 2026 diz que o .NET Core e o .NET 5 em diante têm uma única versão de produto, sem uma versão separada do CLR; já no .NET Framework, o número da versão do produto não correspondia necessariamente ao do CLR que ele trazia [@msl-clr]. O capítulo 6 retoma essa correspondência no quadro de versões.
 
 ### A CIL e os metadados: o que o compilador entrega
 
@@ -123,7 +123,7 @@ A @fig-geracoes-do-gc mostra o caminho de um objeto pelas gerações e, em quadr
 
 O mesmo programa do exemplo mostra as gerações em ação: um objeto recém-criado informa `GC.GetGeneration(objeto)` igual a 0 e, depois de uma chamada a `GC.Collect()`, igual a 1. Na saída que obtivemos, com o SDK 10.0.202, foram "Geração antes da coleta: 0" e "Geração depois da coleta: 1". A documentação avisa que, em quase todos os casos, não é preciso chamar `GC.Collect`; o uso no exemplo é só para observar a promoção, e o livro não o recomenda em código de produção [@msl-gc-fundamentos].
 
-Detalhes do GC (modos de estação de trabalho e servidor, GC em segundo plano, ajustes de configuração) variam muito entre o .NET Framework e o .NET moderno. O capítulo 14 trata do GC atual; aqui interessa só a ideia de que a plataforma tomou para si uma tarefa que antes era do programador. A documentação registra uma mudança: a coleta de lixo em segundo plano (*background garbage collection*) substitui a coleta concorrente a partir do .NET Framework 4 e, desde o 4.5, vale tanto para a estação de trabalho quanto para o servidor [@msl-gc-segundo-plano].
+Detalhes do GC (modos de estação de trabalho e servidor, GC em segundo plano, ajustes de configuração) variam muito entre o .NET Framework e o .NET moderno. O capítulo 14 trata do GC do .NET moderno; aqui interessa só a ideia de que a plataforma tomou para si uma tarefa que antes era do programador. A documentação registra uma mudança: a coleta de lixo em segundo plano (*background garbage collection*) substitui a coleta concorrente a partir do .NET Framework 4 e, desde o 4.5, vale tanto para a estação de trabalho quanto para o servidor [@msl-gc-segundo-plano].
 
 ### Juntando as peças
 
@@ -205,4 +205,4 @@ Por que a primeira chamada de um método costuma ser mais lenta que as seguintes
 7. Porque o CLS só trata do que é visível aos consumidores do componente, isto é, da interface pública [@msl-independencia-linguagem].
 8. Mostra a promoção de um objeto da geração 0 para a 1 depois de uma coleta. Em código comum o GC já decide o melhor momento da coleta, e a documentação diz que chamar `GC.Collect` raramente é necessário [@msl-gc-fundamentos].
 9. Resposta experimental: com um terceiro parâmetro, o corpo ganha mais uma carga de argumento (`ldarg.2`) e mais uma soma (`add`). Compare os bytes com a saída do programa.
-10. Não: no teste com o SDK 10.0.202, as duas configurações, com e sem otimização, geraram os mesmos bytes, `0203582A`. O método tem uma só expressão e não declara variáveis locais.
+10. Não, neste exemplo: o CIL de `Somar` tem as quatro instruções que o exemplo mostra (`0203582A`). O método tem uma só expressão e não declara variáveis locais, então não há o que a otimização mude.

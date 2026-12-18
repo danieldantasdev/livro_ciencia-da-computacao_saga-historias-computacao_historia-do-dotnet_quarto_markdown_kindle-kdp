@@ -53,7 +53,7 @@ Os valores mudam de máquina para máquina. O que importa é o que o programa mo
 
 Repare também em três nomes que aparecem logo no primeiro exemplo: o *SDK* (*software development kit*, kit de desenvolvimento de software), que traz o comando `dotnet`; o `TargetFramework`, que diz para qual versão da plataforma o programa é construído; e a linguagem C#, na qual o código está escrito. São peças diferentes, e a palavra ".NET" já foi usada para se referir a cada uma delas. Este capítulo organiza essa confusão.
 
-### O que se entende por .NET hoje
+### O que se entende por .NET em dezembro de 2026
 
 A documentação oficial da Microsoft descreve o .NET como uma plataforma de desenvolvimento gratuita, multiplataforma e de código aberto, capaz de executar programas escritos em várias linguagens, com o C# como a mais popular [@msl-introducao-dotnet]. Na mesma página, a plataforma é dividida em componentes:
 
@@ -77,13 +77,13 @@ Em 13 de fevereiro de 2002, em San Francisco, a Microsoft lançou o Visual Studi
 
 Dois detalhes do mesmo comunicado ajudam a medir o tamanho do projeto. O primeiro é que o texto fala de produtos disponíveis desde janeiro para os assinantes do programa de desenvolvedores da empresa (a *Microsoft Developer Network*, MSDN), antes do lançamento oficial de fevereiro [@ms-lancamento-vsnet-2002]. Por isso, a literatura às vezes dá janeiro e às vezes fevereiro de 2002 como data do .NET Framework 1.0; neste livro, "lançamento" significa o evento de 13 de fevereiro, e "disponibilidade inicial" significa janeiro. O capítulo 3 detalha a cronologia: a reportagem de 16 de janeiro de 2002 diz que as versões finais foram publicadas no MSDN na noite de terça-feira, o que aponta para 15 de janeiro. É uma dedução do livro a partir do dia da semana, porque nenhuma fonte primária da Microsoft consultada traz o dia exato.
 
-O segundo detalhe é a menção a mais de 20 linguagens de programação com suporte [@ms-lancamento-vsnet-2002], que mostra a ideia central: o .NET não era uma linguagem, e sim um ambiente comum no qual várias linguagens conviviam. A documentação atual do .NET Framework reforça o objetivo de oferecer um ambiente de execução que minimiza conflitos de implantação e de versões e que trata com segurança código de terceiros [@msl-visao-framework].
+O segundo detalhe é a menção a mais de 20 linguagens de programação com suporte [@ms-lancamento-vsnet-2002], que mostra a ideia central: o .NET não era uma linguagem, e sim um ambiente comum no qual várias linguagens conviviam. A documentação do .NET Framework, de dezembro de 2026, reforça o objetivo de oferecer um ambiente de execução que minimiza conflitos de implantação e de versões e que trata com segurança código de terceiros [@msl-visao-framework].
 
-Em 2002, portanto, ".NET" nomeava ao mesmo tempo a visão de negócio, a plataforma de execução, as bibliotecas e as ferramentas. Esse uso amplo é, aliás, parte da explicação de por que a palavra é ambígua até hoje. E ele já existia antes do lançamento: em junho de 2000, a Microsoft apresentou a "plataforma .NET" como uma família de produtos e serviços que incluía o Windows.NET, o MSN.NET e o Office.NET, e não só ferramentas de desenvolvimento [@ms-visao-net-2000]. O capítulo 3 conta essa história.
+Em 2002, portanto, ".NET" nomeava ao mesmo tempo a visão de negócio, a plataforma de execução, as bibliotecas e as ferramentas. Esse uso amplo é, aliás, parte da explicação de por que a palavra é ambígua até dezembro de 2026. E ele já existia antes do lançamento: em junho de 2000, a Microsoft apresentou a "plataforma .NET" como uma família de produtos e serviços que incluía o Windows.NET, o MSN.NET e o Office.NET, e não só ferramentas de desenvolvimento [@ms-visao-net-2000]. O capítulo 3 conta essa história.
 
 ### Um nome, vários sentidos
 
-Hoje a documentação oficial lista três implementações que convivem [@msl-introducao-dotnet]:
+Em dezembro de 2026, a documentação oficial lista três implementações que convivem [@msl-introducao-dotnet]:
 
 - **.NET (Core)**: o .NET moderno, multiplataforma e de código aberto, descrito como repensado para a era da nuvem e ainda compatível em grande medida com o que veio antes;
 - **.NET Framework**: o ".NET original", que dá acesso às capacidades do Windows e está ativo, porém em manutenção;
@@ -114,7 +114,7 @@ Três observações ajudam a ler a figura.
 
 A primeira: no .NET Framework, os números não avançam de modo regular. Há saltos como o do 2.0 para o 3.0 e uma versão "3.5 SP1" (de *Service Pack 1*, pacote de atualização). A documentação explica que o número do CLR é próprio e que nem sempre avança junto: o .NET Framework 2.0, o 3.0 e o 3.5 incluem o CLR 2.0 (não houve CLR 3), enquanto o 4, o 4.5 e as versões seguintes incluem o CLR 4 [@msl-versoes-dependencias]. O capítulo 6 detalha o que mudou em cada versão.
 
-A segunda: a partir do .NET 5, uma nova versão principal sai todo ano, em novembro, e a política atual da Microsoft distingue dois tipos. As versões de numeração par são LTS (*long-term support*, suporte de longo prazo) e têm três anos de suporte; as de numeração ímpar são STS (*standard-term support*, suporte de prazo padrão) e têm dois anos [@ms-politica-dotnet]. Por essa política, o .NET 10 (LTS) e o .NET 11 (STS) estão ativos em dezembro de 2026, ambos com fim de suporte previsto para 14 de novembro de 2028 [@ms-politica-dotnet]. A página da Microsoft muda com o tempo; os prazos foram conferidos em 16/12/2026. O capítulo 13 trata do assunto com calma.
+A segunda: a partir do .NET 5, uma nova versão principal sai todo ano, em novembro, e a política da Microsoft distingue dois tipos. As versões de numeração par são LTS (*long-term support*, suporte de longo prazo) e têm três anos de suporte; as de numeração ímpar são STS (*standard-term support*, suporte de prazo padrão) e têm dois anos [@ms-politica-dotnet]. Por essa política, o .NET 10 (LTS) e o .NET 11 (STS) estão ativos em dezembro de 2026, ambos com fim de suporte previsto para 14 de novembro de 2028 [@ms-politica-dotnet]. A página da Microsoft muda com o tempo; os prazos foram conferidos em 16/12/2026. O capítulo 13 trata do assunto com calma.
 
 A terceira: o .NET Framework continua existindo. A página de ciclo de vida lista a versão 4.8.1 sem data de fim, e a documentação diz que ele continuará a ser incluído no Windows, sem planos de remoção, embora recomende o .NET para novos desenvolvimentos [@ms-ciclo-dotnet-framework; @msl-visao-framework]. A história que vamos contar, portanto, não é a de uma tecnologia que acabou, e sim a de uma plataforma que se dividiu, se abriu e se reuniu.
 
@@ -130,7 +130,7 @@ Há um ponto de contato histórico que vale registrar desde já. O C# e a *Commo
 
 O livro tem cinco partes, que a @fig-mapa-das-cinco-partes mostra em ordem, com o tema e os capítulos de cada uma.
 
-![As cinco partes do livro, com o tema e os capítulos de cada uma. Fonte: elaborada a partir da organização deste livro.](../figuras/mapa-das-cinco-partes.png){#fig-mapa-das-cinco-partes width=70% fig-alt="Cinco blocos em sequência, de cima para baixo, ligados por setas: Parte I, Antes do .NET, com o mundo anterior, o projeto interno e o lançamento de 2002, capítulos 1 a 3; Parte II, .NET Framework, com arquitetura, bibliotecas, versões e padronização, capítulos 4 a 7; Parte III, Alternativas e a virada aberta, com Mono, Xamarin, Unity, becos sem saída e a abertura, capítulos 8 a 10; Parte IV, .NET moderno, com .NET Core, .NET Standard, .NET 5 a 10, runtime e ecossistema, capítulos 11 a 15; e Parte V, Pessoas, impacto e futuro, com cultura, comparações e estado atual, capítulos 16 a 18."}
+![As cinco partes do livro, com o tema e os capítulos de cada uma. Fonte: elaborada a partir da organização deste livro.](../figuras/mapa-das-cinco-partes.png){#fig-mapa-das-cinco-partes width=70% fig-alt="Cinco blocos em sequência, de cima para baixo, ligados por setas: Parte I, Antes do .NET, com o mundo anterior, o projeto interno e o lançamento de 2002, capítulos 1 a 3; Parte II, .NET Framework, com arquitetura, bibliotecas, versões e padronização, capítulos 4 a 7; Parte III, Alternativas e a virada aberta, com Mono, Xamarin, Unity, becos sem saída e a abertura, capítulos 8 a 10; Parte IV, .NET moderno, com .NET Core, .NET Standard, .NET 5 a 10, runtime e ecossistema, capítulos 11 a 15; e Parte V, Pessoas, impacto e futuro, com cultura, comparações e estado em dezembro de 2026, capítulos 16 a 18."}
 
 A ordem é, em geral, cronológica, com uma exceção deliberada: a Parte II, sobre o .NET Framework, começa pela arquitetura (capítulo 4) antes de contar as versões (capítulo 6), porque é difícil entender as decisões de cada versão sem conhecer as peças. Atrás das partes há quatro apêndices: a linha do tempo, os recursos por versão, o glossário e as fontes.
 
@@ -180,7 +180,7 @@ Altere a linha de `TargetFramework` para `net8.0` e execute de novo. Com o SDK 1
 3. O comunicado de imprensa de 13 de fevereiro de 2002 fala em "serviços web em XML". Por que essa expressão ajuda a entender o que a Microsoft queria destacar em 2002? Responda em até cinco linhas e separe o que o texto diz do que é interpretação sua.
 4. Usando a @fig-versoes-do-dotnet-2002-2026, calcule quantos anos completos separam as datas de referência do .NET Framework 2.0 e do .NET Framework 4.0.
 5. Classifique cada uso de ".NET" como marca, plataforma, implementação ou versão: (a) "O Mono é uma implementação do .NET Framework"; (b) "A estratégia .NET da Microsoft"; (c) "Estamos no .NET 11"; (d) "Esta biblioteca roda em qualquer lugar onde o .NET rode".
-6. Segundo a política de suporte atual, uma versão de numeração par e uma de numeração ímpar do .NET têm prazos de suporte diferentes. Quais são esses prazos, e como isso se relaciona com o ciclo anual de novembro?
+6. Segundo a política de suporte de dezembro de 2026, uma versão de numeração par e uma de numeração ímpar do .NET têm prazos de suporte diferentes. Quais são esses prazos, e como isso se relaciona com o ciclo anual de novembro?
 7. O texto diz que o .NET Framework "não acabou". Que duas informações das fontes citadas sustentam essa afirmação?
 8. Descreva com suas palavras a regra usada neste livro para decidir se um assunto pertence a este volume ou ao volume 1 (previsto).
 

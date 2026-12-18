@@ -41,7 +41,7 @@ Fontes: [@ms-ciclo-dotnet-framework; @msl-versoes-dependencias; @msl-novidades-f
 
 : Versões do .NET Core {#tbl-apx-b2}
 
-*Current* é o nome que a política da época dava ao que hoje se chama suporte de prazo padrão (STS); a 1.1 aparece assim segundo o anúncio (capítulo 11).
+*Current* é o nome que a política da época dava ao que, em dezembro de 2026, se chama suporte de prazo padrão (STS); a 1.1 aparece assim segundo o anúncio (capítulo 11).
 
 Fontes: [@dotnet-core-indice-versoes; @msl-fim-suporte-2022; @dotnet-core-1-1-2016; @dotnet-core-2-0-2017; @dotnet-core-2-1-2018; @dotnet-core-2-2-2018; @dotnet-core-3-0-2019; @dotnet-core-3-1-2019].
 
@@ -73,7 +73,7 @@ Fontes: [@msl-net-standard; @dotnet-standard-2-0-2017; @dotnet-standard-futuro-2
 
 : Versões do .NET 5 ao .NET 11 {#tbl-apx-b4}
 
-Fontes: [@dotnet-5-0-2020; @msl-fim-suporte-2022; @dotnet-6-2021; @dotnet-7-2022; @dotnet-8-2023; @dotnet-9-2024; @dotnet-10-2025; @dotnet-11-2026; @dotnet-core-indice-versoes; @ms-politica-dotnet]. A duração do suporte das versões STS mudou de 18 para 24 meses em 2025 (capítulo 13) [@dotnet-sts-24-meses-2025]. Para a situação de hoje, consulte a política de suporte oficial, e não esta tabela.
+Fontes: [@dotnet-5-0-2020; @msl-fim-suporte-2022; @dotnet-6-2021; @dotnet-7-2022; @dotnet-8-2023; @dotnet-9-2024; @dotnet-10-2025; @dotnet-11-2026; @dotnet-core-indice-versoes; @ms-politica-dotnet]. A duração do suporte das versões STS mudou de 18 para 24 meses em 2025 (capítulo 13) [@dotnet-sts-24-meses-2025]. Para a situação após dezembro de 2026, consulte a política de suporte oficial, e não esta tabela.
 
 ### Marcos do runtime e do SDK por assunto
 
@@ -91,4 +91,4 @@ Fontes: [@dotnet-5-0-2020; @msl-fim-suporte-2022; @dotnet-6-2021; @dotnet-7-2022
 ## Resumo
 
 - O apêndice reúne, em cinco tabelas, as versões do .NET Framework, do .NET Core, do .NET Standard e do .NET 5 ao 11, mais os marcos por assunto.
-- Datas e tipos vêm dos capítulos e das fontes citadas; a política oficial de suporte é a fonte do estado atual.
+- Datas e tipos vêm dos capítulos e das fontes citadas; a política oficial de suporte é a fonte do estado após dezembro de 2026.
