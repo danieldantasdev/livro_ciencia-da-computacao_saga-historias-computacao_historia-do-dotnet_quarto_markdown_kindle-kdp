@@ -51,11 +51,11 @@ Reunir as famílias de fontes em que o livro se apoia, só com o que foi consult
 
 ### Como conferir uma fonte
 
-Para reutilizar uma data ou um número do livro, siga o caminho inverso: encontre a citação na seção "Referências", abra o endereço e compare com a data de acesso. Se a página mudou, a página nova vale mais que o livro; se o endereço sumiu, procure a versão arquivada e registre o fato. Para o estado atual do suporte, não confie em nenhuma tabela impressa: use a política oficial e o índice de versões [@ms-politica-dotnet; @dotnet-core-indice-versoes].
+Para reutilizar uma data ou um número do livro, siga o caminho inverso: encontre a citação na seção "Referências", abra o endereço e compare com a data de acesso. Se a página mudou, a página nova vale mais que o livro; se o endereço sumiu, procure a versão arquivada e registre o fato. Para o estado do suporte após dezembro de 2026, não confie em nenhuma tabela impressa: use a política oficial e o índice de versões [@ms-politica-dotnet; @dotnet-core-indice-versoes].
 
 ### Lacunas declaradas
 
-Quando um fato não pôde ser confirmado nas fontes do livro, o capítulo diz isso ao leitor, em uma frase, e não o afirma. As lacunas que o leitor encontra são a data exata de lançamentos antigos (capítulo 6), os cargos de algumas pessoas (capítulo 16), dados de outras plataformas (capítulo 17) e o estado de disponibilidade de componentes recentes (capítulo 18). Se o leitor tiver acesso a uma fonte que preencha uma dessas lacunas, a página dela vale mais que o livro.
+Quando um fato não pôde ser confirmado nas fontes do livro, o capítulo diz isso ao leitor, em uma frase, e não o afirma. As lacunas que o leitor encontra são a data exata de lançamentos antigos (capítulo 6), os cargos de algumas pessoas (capítulo 16), dados de outras plataformas (capítulo 17) e o estado de disponibilidade de componentes lançados até dezembro de 2026 (capítulo 18). Se o leitor tiver acesso a uma fonte que preencha uma dessas lacunas, a página dela vale mais que o livro.
 
 ## Resumo
 

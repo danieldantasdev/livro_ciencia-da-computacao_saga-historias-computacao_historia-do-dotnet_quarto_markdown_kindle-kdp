@@ -83,7 +83,7 @@ A mesma postagem registra a trajetória do runtime. Por muitos anos, a Unity uso
 
 O IL2CPP merece explicação. Em maio de 2015, a Unity descreveu a tecnologia em duas partes: um compilador antecipado (AOT) que traduz a CIL para código-fonte C++, e uma biblioteca de execução que fornece o coletor de lixo, o acesso independente de plataforma a *threads* e arquivos e as chamadas internas [@unity-il2cpp-2015]. Na ocasião, o primeiro sistema que usava o IL2CPP, o iOS de 64 bits, tinha sido lançado em janeiro de 2015, e o Unity 5 trouxe o WebGL [@unity-il2cpp-2015]. O compilador `il2cpp.exe` é ele mesmo um programa gerenciado, escrito em C#, e recebe assemblies produzidos pelo compilador Mono que acompanha a Unity [@unity-il2cpp-2015].
 
-A documentação atual da Unity, para a versão 6000.7, descreve os *scripting back ends* ("motores de execução de scripts", em tradução livre) disponíveis [@unity-backends]:
+A documentação da Unity consultada em dezembro de 2026 (versão 6000.7), descreve os *scripting back ends* ("motores de execução de scripts", em tradução livre) disponíveis [@unity-backends]:
 
 | Característica | Mono | IL2CPP |
 | --- | --- | --- |
@@ -94,7 +94,7 @@ A documentação atual da Unity, para a versão 6000.7, descreve os *scripting b
 
 : Mono e IL2CPP na documentação da Unity (versão 6000.7) {#tbl-unity-backends}
 
-A documentação acrescenta que, onde há mais de uma opção, o Mono é o padrão [@unity-backends]. Diz também que o Mono da Unity é uma ramificação do projeto de código aberto, que usa o coletor de lixo de Boehm-Demers-Weiser, tem desempenho de execução menor que o do IL2CPP e não acompanha os recursos mais novos do .NET [@unity-mono]. A versão atual do compilador é o Roslyn, com a linguagem C# 9.0, e alguns recursos da versão 9 não são aceitos, entre eles tipos de retorno covariantes, inicializadores de módulo e *init-only setters* [@unity-csharp]. O C# em si é tema do volume 1 desta saga, ainda por publicar.
+A documentação acrescenta que, onde há mais de uma opção, o Mono é o padrão [@unity-backends]. Diz também que o Mono da Unity é uma ramificação do projeto de código aberto, que usa o coletor de lixo de Boehm-Demers-Weiser, tem desempenho de execução menor que o do IL2CPP e não acompanha os recursos mais novos do .NET [@unity-mono]. Em dezembro de 2026, o compilador é o Roslyn, com a linguagem C# 9.0, e alguns recursos da versão 9 não são aceitos, entre eles tipos de retorno covariantes, inicializadores de módulo e *init-only setters* [@unity-csharp]. O C# em si é tema do volume 1 desta saga, ainda por publicar.
 
 A conclusão do livro, a partir das fontes: quem escreve jogos em Unity usa, na prática, um dialeto do .NET que fica atrás da plataforma da Microsoft: a Unity aceita o C# 9.0, e alguns recursos dessa versão ficam de fora [@unity-csharp]. Isso explica perguntas recorrentes de quem migra entre os dois mundos (por que determinada API (*application programming interface*, interface de programação de aplicações) ou determinado recurso de linguagem não existe na Unity?). A Unity reconhece o descompasso: o texto de 2022 diz que o objetivo é migrar do runtime Mono para o CoreCLR e que a tarefa levaria vários anos [@unity-dotnet-2022]. A migração seria feita em fases, a primeira com suporte ao CoreCLR em jogos independentes de área de trabalho [@unity-dotnet-2022]. 
 
@@ -146,7 +146,7 @@ Um estúdio quer publicar o mesmo jogo na Unity para o iOS e para o Windows. Que
 - As bibliotecas de classes do Mono foram relicenciadas para a MIT em 2002; o runtime só passou para a MIT em 31 de março de 2016.
 - Em maio de 2011, depois da demissão das equipes pela Attachmate, Icaza e Nat Friedman criaram a Xamarin, que levou o C# ao iOS (com AOT) e ao Android (com JIT).
 - A Microsoft anunciou a compra da Xamarin em fevereiro de 2016 e, no Build de 31 de março, incluiu o Xamarin no Visual Studio, relicenciou o Mono e o incorporou à .NET Foundation.
-- A Unity usa o Mono desde meados dos anos 2000 (segundo sua própria postagem), criou o IL2CPP para plataformas que exigem AOT e hoje trabalha para migrar ao CoreCLR.
+- A Unity usa o Mono desde meados dos anos 2000 (segundo sua própria postagem), criou o IL2CPP para plataformas que exigem AOT e, em dezembro de 2026, trabalha para migrar ao CoreCLR.
 - O Mono original passou a ser mantido pelo WineHQ; o runtime Mono continua, em ramificação moderna, no `dotnet/runtime`, e o suporte ao Xamarin terminou em 1º de maio de 2024.
 
 ## Exercícios
@@ -158,7 +158,7 @@ Um estúdio quer publicar o mesmo jogo na Unity para o iOS e para o Windows. Que
 5. Descreva a diferença de arquitetura entre o Xamarin.Android e o Xamarin.iOS.
 6. Que anúncios sobre o Xamarin e o Mono foram feitos no Build de 2016?
 7. O que é o IL2CPP e por que a Unity o desenvolveu?
-8. Segundo a documentação atual, em que plataformas da Unity o IL2CPP é obrigatório?
+8. Segundo a documentação de dezembro de 2026, em que plataformas da Unity o IL2CPP é obrigatório?
 9. O que o exemplo do capítulo mostra ao ser publicado com AOT, e por que isso se relaciona com o iOS?
 10. Que barreiras o relicenciamento do runtime para a MIT, em março de 2016, removia?
 

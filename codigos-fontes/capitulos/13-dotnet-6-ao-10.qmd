@@ -54,7 +54,7 @@ O exemplo do capítulo calcula essas janelas a partir das datas do quadro.
 
 **.NET 10 (novembro de 2025).** Versão LTS, descrita como a mais rápida até agora, com melhor *inlining* e devirtualização no JIT (*just-in-time*, sob demanda), o suporte a AVX10.2 e a Arm64 SVE e melhorias no Native AOT, além do C# 14 [@dotnet-10-2025]. O anúncio informa mais de 478 mil pacotes no NuGet, baixados mais de 800 bilhões de vezes [@dotnet-10-2025]. É a versão em suporte de longo prazo no fim da escrita deste livro.
 
-**.NET 11 (novembro de 2026).** Versão STS, com o C# 15 (tipos de união), um *host* de interface de linha de comando em Native AOT e o .NET MAUI usando o CoreCLR como runtime por padrão, o que fecha o arco da unificação dos runtimes iniciada no capítulo 12 [@dotnet-11-2026]. O capítulo 18 trata do estado atual.
+**.NET 11 (novembro de 2026).** Versão STS, com o C# 15 (tipos de união), um *host* de interface de linha de comando em Native AOT e o .NET MAUI usando o CoreCLR como runtime por padrão, o que fecha o arco da unificação dos runtimes iniciada no capítulo 12 [@dotnet-11-2026]. O capítulo 18 trata do estado em dezembro de 2026.
 
 ### O papel das postagens de desempenho
 
@@ -77,7 +77,7 @@ Os números são da própria Microsoft. O livro os usa para mostrar **o que a eq
 Do ponto de vista de quem escreve aplicações, três mudanças práticas decorrem do ciclo.
 
 1. **Previsibilidade.** Quem planeja uma migração sabe que há uma versão por novembro e que, a cada dois anos, uma delas é de suporte de longo prazo. O quadro permite calcular o tempo disponível de cada uma.
-2. **Escolha de trilha.** A documentação orienta: quem constrói um serviço e o atualiza com regularidade deve usar a versão mais recente, LTS ou STS; quem distribui aplicações a consumidores e precisa de estabilidade deve preferir uma LTS (a recomendação atual cita o .NET 10) [@msl-lancamentos-e-suporte].
+2. **Escolha de trilha.** A documentação orienta: quem constrói um serviço e o atualiza com regularidade deve usar a versão mais recente, LTS ou STS; quem distribui aplicações a consumidores e precisa de estabilidade deve preferir uma LTS (a recomendação de dezembro de 2026 cita o .NET 10) [@msl-lancamentos-e-suporte].
 3. **SDK (*software development kit*, kit de desenvolvimento de software) sempre novo.** A mesma documentação recomenda atualizar para o SDK mais recente, mesmo que seja de uma versão STS, porque ele consegue mirar todos os runtimes disponíveis [@msl-lancamentos-e-suporte].
 
 ### O que fica deste capítulo
@@ -118,7 +118,7 @@ Um serviço interno é atualizado todos os meses e a equipe não se incomoda de 
 
 1. Qual foi a promessa de calendário feita em maio de 2019 e quando ela se cumpriu pela primeira vez?
 2. Que versões do .NET entre o 6 e o 11 são LTS e quais são STS?
-3. Quanto tempo de suporte têm as versões LTS e STS segundo a política atual?
+3. Quanto tempo de suporte têm as versões LTS e STS segundo a política de dezembro de 2026?
 4. O que mudou na política de suporte de prazo padrão em setembro de 2025 e qual versão foi a primeira afetada?
 5. Por que o .NET 8 e o .NET 9 terminaram o suporte no mesmo dia?
 6. Qual foi o ganho que a Microsoft atribuiu ao PGO dinâmico no .NET 8?

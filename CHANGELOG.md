@@ -28,6 +28,7 @@ Cada versão corresponde a uma milestone `vX.Y.Z · Tema` e a uma release no Git
 
 ### Alterado
 
+- Regras de texto: o `PADROES.md` adota as regras da retrospectiva da v0.5.0 do volume 1: exercício não pergunta código de erro nem `LangVersion` e o gabarito não traz resultado de teste do autor, palavra de tempo relativo traz a data da leitura, o texto diz "compila no modo de linguagem" e cada objetivo corresponde a uma seção ou a um exemplo.
 - Padrões do livro: o `PADROES.md` ganha as regras de texto que o volume 1 adotou nas retrospectivas, como citação literal só na língua original, uma chave por ideia, fonte sem relato de processo, sigla expandida na primeira ocorrência de cada capítulo e bloco de código igual ao arquivo executado.
 - Documentação da publicação: registra a loja principal (Amazon.com.br), os territórios (todos) e o tamanho do arquivo depois da conversão da KDP (3,22 MB), vistos na etapa de preço do painel; o roteiro de envio passa a mandar trocar a loja principal na aba Detalhes antes do preço, o preço do e-book passa de R$ 24,90 para R$ 34,90 (17/12/2026), e a faixa de preço da Amazon.com.br passa a ser a que o painel mostra (R$ 3,99 a R$ 400,00, igual nos dois planos de royalties) e as categorias passam a ser as da Amazon.com.br: Ciência da computação, Internet e Web, e Programação e desenvolvimento de software.
 - Documentação da publicação: registra as respostas da declaração de conteúdo gerado por IA do painel da KDP (textos, imagens, ferramenta e traduções), dadas em 17/12/2026.
@@ -67,6 +68,7 @@ Cada versão corresponde a uma milestone `vX.Y.Z · Tema` e a uma release no Git
 
 ### Corrigido
 
+- Livro: palavras de tempo relativo ("hoje", "atual") passam a trazer a data da leitura (dezembro de 2026) nos capítulos 1 a 18, nos apêndices e no prefácio, e os gabaritos dos capítulos 2 e 4 deixam de citar resultado de teste do autor.
 - Livro: os capítulos 1 a 18 passam a cumprir as regras novas do `PADROES.md`: siglas e termos em inglês expandidos na primeira ocorrência de cada capítulo, parágrafos com mais de três fontes divididos, trechos traduzidos de fontes sem aspas, "fonte lida" trocada por "fonte do capítulo" e remissão do apêndice D conferida com o sumário.
 - Livro: o aviso de compilação do capítulo 4 (`CS3003`) ganha um projeto em `codigos-fontes/codigo/cap04-aviso-cls/`, e os trechos de código dos capítulos 4, 5 e 6 são anunciados como trechos do programa.
 - EPUB: o livro deixa de levar a capa dentro do arquivo, porque com ela a KDP não conseguia convertê-lo para o formato Kindle ("Não foi possível converter seu arquivo HTML") e impedia seguir para a precificação. A capa do e-book continua sendo a enviada à parte, no painel.
