@@ -8,9 +8,9 @@ Rascunho dos dados que vão ao painel da KDP (tarefa #28). As regras abaixo fora
 - **Palavras-chave:** até sete, de duas a três palavras cada, segundo a recomendação da KDP ([palavras-chave](https://kdp.amazon.com/en_US/help/topic/G201298500)); as sete do painel passam disso (seção "Palavras-chave"); não repetir o título, o autor nem o nome de categoria. Podem ser trocadas depois.
 - **Categorias:** até três, conforme o conteúdo e o público; podem ser trocadas depois ([categorias](https://kdp.amazon.com/en_US/help/topic/G200652170), [metadados](https://kdp.amazon.com/en_US/help/topic/G201097560)).
 - **Capa:** JPEG ou TIFF, 1600 x 2560 px, RGB, menos de 50 MB ([critérios da capa](https://kdp.amazon.com/en_US/help/topic/G200645690)).
-- **Royalties:** 35% ou 70% do preço sem impostos; no 70%, desconta-se o custo de entrega (em média US$ 0,06 por unidade, mas varia com o tamanho do arquivo; o EPUB de 17/12/2026, com as 28 figuras em PNG na largura do SVG (1x), tem cerca de 4,9 MB; com o dobro da largura (2x) tinha 7,6 MB, e antes das figuras, 0,68 MB; o custo de entrega sobe com o tamanho e deve ser conferido no painel). Nas vendas a clientes do Brasil, do Japão, do México e da Índia, o 70% exige que o livro esteja no KDP Select ([royalties](https://kdp.amazon.com/en_US/help/topic/G200644210), [preços](https://kdp.amazon.com/en_US/help/topic/G200634560)).
+- **Royalties:** 35% ou 70% do preço sem impostos; no 70%, desconta-se o custo de entrega (em média US$ 0,06 por unidade, mas varia com o tamanho do arquivo; o EPUB de 17/12/2026, com as 28 figuras em PNG na largura do SVG (1x), tem cerca de 4,9 MB, e o painel mostra 3,22 MB depois da conversão da KDP (17/12/2026); com o dobro da largura (2x) tinha 7,6 MB, e antes das figuras, 0,68 MB; o custo de entrega sobe com o tamanho e deve ser conferido no painel). Nas vendas a clientes do Brasil, do Japão, do México e da Índia, o 70% exige que o livro esteja no KDP Select ([royalties](https://kdp.amazon.com/en_US/help/topic/G200644210), [preços](https://kdp.amazon.com/en_US/help/topic/G200634560)).
 - **KDP Select:** o livro fica exclusivo na Amazon por períodos de 90 dias; a inscrição renova a cada 90 dias, a menos que se desmarque antes da renovação, e o cancelamento direto vale nos três primeiros dias do período (depois, falar com a KDP); a inscrição inclui o livro no Kindle Unlimited ([KDP Select](https://kdp.amazon.com/en_US/help/topic/G200798990), [inscrição](https://kdp.amazon.com/en_US/help/topic/GD9PMU58BV24QFZ7), [cancelamento](https://kdp.amazon.com/en_US/help/topic/GBJCKVEPSBYVRQBC)).
-- **Preço na Amazon.com.br (reais; [preços](https://kdp.amazon.com/en_US/help/topic/G200634560)):** com 35%, de R$ 1,99 a R$ 400,00 para arquivos de menos de 3 MB e de R$ 3,99 para arquivos de 3 a 10 MB (o EPUB de 4,9 MB está nessa segunda faixa); com 70%, de R$ 5,99 a R$ 31,99.
+- **Preço na Amazon.com.br (reais; [preços](https://kdp.amazon.com/en_US/help/topic/G200634560)):** com 35%, de R$ 1,99 a R$ 400,00 para arquivos de menos de 3 MB e de R$ 3,99 para arquivos de 3 a 10 MB (o EPUB convertido, de 3,22 MB no painel, está nessa segunda faixa); com 70%, a ajuda da KDP dá de R$ 5,99 a R$ 31,99, mas o painel mostra a mesma faixa dos dois planos, de R$ 3,99 a R$ 400,00 (17/12/2026); vale o que o painel mostra.
 - **Conteúdo gerado por IA:** a KDP exige informar texto, imagens (incluindo a capa) e traduções "gerados por IA", isto é, criados por uma ferramenta de IA, mesmo com edição substancial depois. Texto que a pessoa criou e só melhorou com IA é "assistido por IA" e não precisa ser informado ([diretrizes de conteúdo](https://kdp.amazon.com/en_US/help/topic/G200672390)).
 
 ## Metadados
@@ -113,11 +113,11 @@ Várias passam de três palavras, acima da recomendação da KDP; o painel as ac
 
 ## Categorias (decididas no painel, 17/12/2026)
 
-Os três caminhos escolhidos no painel da Kindle Store do Brasil ([categorias](https://kdp.amazon.com/en_US/help/topic/G200652170)):
+Os três caminhos do painel, depois de a loja principal passar a ser a Amazon.com.br ([categorias](https://kdp.amazon.com/en_US/help/topic/G200652170)). Os que o painel tinha com a Amazon.com (Programação da Microsoft; Idiomas e Ferramentas › C#; Ciência da computação › Engenharia de Software › Sistemas de Informação) não existem na Amazon.com.br, e o painel passou o livro para estes:
 
-1. Livros Kindle › Computação, Informática e Mídias Digitais › Programação e desenvolvimento de software › Programação da Microsoft
-2. Livros Kindle › Computação, Informática e Mídias Digitais › Programação e desenvolvimento de software › Idiomas e Ferramentas › C#
-3. Livros Kindle › Computação, Informática e Mídias Digitais › Ciência da computação › Engenharia de Software › Sistemas de Informação
+1. Livros Kindle › Computação, Informática e Mídias Digitais › Ciência da computação
+2. Livros Kindle › Computação, Informática e Mídias Digitais › Internet e Web
+3. Livros Kindle › Computação, Informática e Mídias Digitais › Programação e desenvolvimento de software
 
 Podem ser trocadas depois da publicação.
 
@@ -175,7 +175,7 @@ Passos que cabem ao Daniel, na ordem; a ordem dos campos no painel não foi veri
 2. Declaração de IA: feita em 17/12/2026, com as respostas da tabela de decisões (textos e imagens, ferramenta Claude; traduções, nenhuma). A capa conta como imagem.
 3. Conteúdo: marcar **com DRM** (gestão de direitos digitais, decidido em 17/12/2026; a KDP pergunta no painel, e o Daniel confere na tela se a escolha pode ser desfeita depois da publicação, porque a regra não foi lida); enviar o EPUB, que não leva a capa dentro, e a capa `codigos-fontes/capa/volume-2/capa.jpg` à parte, na etapa de capa; sem ISBN.
 4. Prévia: conferir no visualizador do painel.
-5. Marcar a inscrição no KDP Select. Preço: royalties de 70% e R$ 24,90 na Amazon.com.br; conferir no painel o custo de entrega do EPUB e os preços das outras lojas.
+5. Na aba Detalhes, pôr a loja principal na Amazon.com.br (o painel vem com a Amazon.com, em dólar, o preço das outras lojas parte da principal, e trocar a principal pede confirmar de novo o preço sugerido). Na aba de preço: territórios "Todos os territórios (direitos globais)", inscrição no KDP Select marcada, royalties de 70% e R$ 34,90 na Amazon.com.br; conferir no painel o custo de entrega do EPUB (3,22 MB depois da conversão) e os preços das outras lojas.
 6. Sem pré-venda: a publicação é imediata depois da revisão da KDP. Enviar para revisão.
 
 **Depois da publicação**
@@ -189,9 +189,11 @@ Passos que cabem ao Daniel, na ordem; a ordem dos campos no painel não foi veri
 
 | Decisão | Situação |
 | --- | --- |
+| Loja principal | **Decidido (17/12/2026): Amazon.com.br.** O painel vinha com a Amazon.com (dólar, faixa de US$ 2,99 a US$ 12,99); o preço sugerido parte da loja principal, e com a Amazon.com.br o R$ 34,90 entra direto em reais. As outras lojas partem do preço da principal, e trocar a principal pede confirmar de novo o preço sugerido |
+| Territórios | **Decidido (17/12/2026): todos os territórios (direitos globais)**; os direitos de publicação estão no quadro "Direitos, citações e imagens" |
 | Participação no KDP Select | **Decidido (16/12/2026): sim.** É a condição para o 70% nas vendas no Brasil; custa 90 dias de exclusividade do e-book na Amazon, renovada a cada 90 dias, e o livro entra no Kindle Unlimited |
 | Royalties | **Decidido (16/12/2026): 70%**, com o livro no KDP Select |
-| Preço | **Decidido (16/12/2026): R$ 24,90** na Amazon.com.br, dentro da faixa do 70% (R$ 5,99 a R$ 31,99) |
+| Preço | **Decidido (17/12/2026): R$ 34,90** na Amazon.com.br (era R$ 24,90, decidido em 16/12/2026; subiu por ser um livro denso, de nicho, e porque o preço pode ser trocado depois no painel), dentro da faixa que o painel mostra para a Amazon.com.br, de R$ 3,99 a R$ 400,00, igual nos planos de 35% e de 70% (17/12/2026) |
 | Declaração de IA | **Decidido (16/12/2026): declarar** texto, capa e figuras do miolo (diagramas e gráficos) como gerados por IA, porque o texto, a capa e as figuras foram criados com uma ferramenta de IA. **Respostas dadas no painel (17/12/2026):** usou IA, sim; textos, "Algumas seções, com edição extensa", ferramenta Claude; imagens, "Muitas imagens geradas por IA, com pouca ou nenhuma edição", ferramenta Claude; traduções, nenhuma |
 | DRM | **Decidido (17/12/2026): com DRM** (gestão de direitos digitais), para proteger as vendas do e-book; a escolha é feita no painel ao enviar o arquivo, e o Daniel confere na tela se ela pode ser desfeita depois da publicação, porque a regra da KDP não foi lida |
 | ISBN | Sem ISBN no e-book; a KDP atribui o ASIN. O ISBN só entra se houver impresso |
@@ -200,7 +202,7 @@ Passos que cabem ao Daniel, na ordem; a ordem dos campos no painel não foi veri
 | Canais de divulgação | **Decidido (16/12/2026):** LinkedIn, Medium e GitHub; anúncio pago só como teste opcional |
 | Série | **Decidido (17/12/2026):** "Histórias da Computação", ordenada, o volume 2 como conteúdo principal e número 2, com descrição própria (seção "Série") |
 | Texto da página do autor | **Decidido (16/12/2026):** texto abaixo, aprovado pelo Daniel |
-| Categorias | **Decidido (17/12/2026):** os três caminhos da seção "Categorias", escolhidos no painel (Programação da Microsoft, C# e Sistemas de Informação); substituem os três temas decididos em 16/12/2026 (programação, desenvolvimento de software e história da computação) |
+| Categorias | **Decidido (17/12/2026):** os três caminhos da seção "Categorias" (Ciência da computação, Internet e Web, e Programação e desenvolvimento de software), que o painel passou a mostrar com a loja principal na Amazon.com.br; substituem os três temas decididos em 16/12/2026 (programação, desenvolvimento de software e história da computação) |
 | Capa no EPUB | **Decidido (17/12/2026, tarefa #173):** o EPUB sai sem a capa dentro (`epub-cover-image` fora do `_quarto.yml`), porque a KDP não converte o arquivo com ela e converte o mesmo arquivo sem ela; a capa do e-book é o `capa.jpg` enviado à parte no painel. Isolado enviando ao painel o EPUB de cada commit: o de `d1c7a42` (sem capa) converte, o de `1befc0d` (com capa) e todos os seguintes falham |
 | Pré-venda e lançamento | **Decidido (16/12/2026):** sem pré-venda; a data depende do fim da leitura final (#85) e do prazo de revisão da KDP |
 | Plano de lançamento | Rascunhado em [plano-de-lancamento.md](plano-de-lancamento.md); canais e anúncio decididos; promoções depois do lançamento |
