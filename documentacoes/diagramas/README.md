@@ -12,4 +12,4 @@ Os diagramas de arquitetura do repositório do livro, em Mermaid, por tipo de pa
 | Fluxo de trabalho | Estados | [status-da-tarefa](estados/status-da-tarefa.md) | Por que estados uma tarefa deste livro passa no Project, e qual skill move cada um? | 2026-12-18 |
 | Publicação | Processo | [do-epub-ao-painel-da-kdp](processos/do-epub-ao-painel-da-kdp.md) | Que passos levam o EPUB do repositório até o livro à venda na Amazon KDP, e quais são do Daniel? | 2026-12-18 |
 | Publicação | Sequência | [publicar-depois-do-merge](sequencias/publicar-depois-do-merge.md) | O que acontece, e em que ordem, depois de um merge na `main` do livro? | 2026-12-18 |
-| Publicação | Linha do tempo | [milestones-e-versoes](linhas-do-tempo/milestones-e-versoes.md) | Que versões do livro já saíram, e quais milestones vêm depois? | 2026-12-18 |
+| Publicação | Linha do tempo | [milestones-e-versoes](linhas-do-tempo/milestones-e-versoes.md) | Que versões de cada livro da saga já saíram, e quais milestones vêm depois? | 2026-12-18 |

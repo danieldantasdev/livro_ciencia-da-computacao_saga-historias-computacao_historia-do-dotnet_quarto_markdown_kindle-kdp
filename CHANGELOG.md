@@ -12,6 +12,7 @@ Cada versão corresponde a uma milestone `vX.Y.Z · Tema` e a uma release no Git
 
 ### Alterado
 
+- Diagrama `milestones-e-versoes`: a linha do tempo passa a mostrar as versões lançadas e planejadas dos dois livros, o .NET e o C#.
 - Versões renumeradas, na mesma sequência de temas do volume 1: a versão dos diagramas passa de 1.2.0 para 1.0.0, a do rascunho na KDP de 1.0.0 para 1.1.0 (Publicação KDP), a verificação de links de 1.3.0 para 1.2.0 e a publicação em produção de 1.1.0 para 1.3.0. Os testes ficam na milestone 0.9.0, sem tag. As tags e os releases v1.0.0 e v1.1.0 foram recriados com o novo conteúdo, e a v1.2.0 antiga deixou de existir.
 
 ## [1.0.0] · Diagramas - 2026-12-18
