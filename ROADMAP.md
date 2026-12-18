@@ -4,7 +4,7 @@ O planejamento vivo fica no GitHub Project do repositório (visualizações Tabe
 
 ## Agora
 
-- v1.0.0 · Envio ao KDP (julho de 2027): revisão técnica, didática e de português do livro inteiro, capa, metadados, validação do EPUB no Kindle Previewer e publicação.
+- v1.1.0 · Publicação (agosto de 2027): validações finais do rascunho e publicação em produção na Amazon KDP.
 
 ## Fora do escopo
 
