@@ -113,11 +113,11 @@ Várias passam de três palavras, acima da recomendação da KDP; o painel as ac
 
 ## Categorias (decididas no painel, 17/12/2026)
 
-Os três caminhos escolhidos no painel da Kindle Store do Brasil ([categorias](https://kdp.amazon.com/en_US/help/topic/G200652170)):
+Os três caminhos do painel, depois de a loja principal passar a ser a Amazon.com.br ([categorias](https://kdp.amazon.com/en_US/help/topic/G200652170)). Os que o painel tinha com a Amazon.com (Programação da Microsoft; Idiomas e Ferramentas › C#; Ciência da computação › Engenharia de Software › Sistemas de Informação) não existem na Amazon.com.br, e o painel passou o livro para estes:
 
-1. Livros Kindle › Computação, Informática e Mídias Digitais › Programação e desenvolvimento de software › Programação da Microsoft
-2. Livros Kindle › Computação, Informática e Mídias Digitais › Programação e desenvolvimento de software › Idiomas e Ferramentas › C#
-3. Livros Kindle › Computação, Informática e Mídias Digitais › Ciência da computação › Engenharia de Software › Sistemas de Informação
+1. Livros Kindle › Computação, Informática e Mídias Digitais › Ciência da computação
+2. Livros Kindle › Computação, Informática e Mídias Digitais › Internet e Web
+3. Livros Kindle › Computação, Informática e Mídias Digitais › Programação e desenvolvimento de software
 
 Podem ser trocadas depois da publicação.
 
@@ -202,7 +202,7 @@ Passos que cabem ao Daniel, na ordem; a ordem dos campos no painel não foi veri
 | Canais de divulgação | **Decidido (16/12/2026):** LinkedIn, Medium e GitHub; anúncio pago só como teste opcional |
 | Série | **Decidido (17/12/2026):** "Histórias da Computação", ordenada, o volume 2 como conteúdo principal e número 2, com descrição própria (seção "Série") |
 | Texto da página do autor | **Decidido (16/12/2026):** texto abaixo, aprovado pelo Daniel |
-| Categorias | **Decidido (17/12/2026):** os três caminhos da seção "Categorias", escolhidos no painel (Programação da Microsoft, C# e Sistemas de Informação); substituem os três temas decididos em 16/12/2026 (programação, desenvolvimento de software e história da computação) |
+| Categorias | **Decidido (17/12/2026):** os três caminhos da seção "Categorias" (Ciência da computação, Internet e Web, e Programação e desenvolvimento de software), que o painel passou a mostrar com a loja principal na Amazon.com.br; substituem os três temas decididos em 16/12/2026 (programação, desenvolvimento de software e história da computação) |
 | Capa no EPUB | **Decidido (17/12/2026, tarefa #173):** o EPUB sai sem a capa dentro (`epub-cover-image` fora do `_quarto.yml`), porque a KDP não converte o arquivo com ela e converte o mesmo arquivo sem ela; a capa do e-book é o `capa.jpg` enviado à parte no painel. Isolado enviando ao painel o EPUB de cada commit: o de `d1c7a42` (sem capa) converte, o de `1befc0d` (com capa) e todos os seguintes falham |
 | Pré-venda e lançamento | **Decidido (16/12/2026):** sem pré-venda; a data depende do fim da leitura final (#85) e do prazo de revisão da KDP |
 | Plano de lançamento | Rascunhado em [plano-de-lancamento.md](plano-de-lancamento.md); canais e anúncio decididos; promoções depois do lançamento |
