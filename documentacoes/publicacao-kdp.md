@@ -1,6 +1,6 @@
 # Publicação na Amazon KDP
 
-Dados que vão ao painel da KDP. A versão 1.0.0 (tarefa #28) deixa o livro como **rascunho** no painel, sem enviá-lo para a revisão da Amazon; a publicação em produção é a tarefa #188, na versão 1.1.0. As regras abaixo foram lidas nas páginas de ajuda da KDP em 16/12/2026; antes de enviar, conferir de novo no painel, porque a KDP muda as regras.
+Dados que vão ao painel da KDP. A versão 1.1.0 (tarefa #28) deixa o livro como **rascunho** no painel, sem enviá-lo para a revisão da Amazon; a publicação em produção é a tarefa #188, na versão 1.3.0. As regras abaixo foram lidas nas páginas de ajuda da KDP em 16/12/2026; antes de enviar, conferir de novo no painel, porque a KDP muda as regras.
 
 ## Regras vigentes lidas
 
@@ -176,18 +176,18 @@ Passos que cabem ao Daniel, na ordem; a ordem dos campos no painel não foi veri
 3. Conteúdo: marcar **com DRM** (gestão de direitos digitais, decidido em 17/12/2026; a KDP pergunta no painel, e o Daniel confere na tela se a escolha pode ser desfeita depois da publicação, porque a regra não foi lida); enviar o EPUB, que não leva a capa dentro, e a capa `codigos-fontes/capa/volume-2/capa.jpg` à parte, na etapa de capa; sem ISBN.
 4. Prévia: conferir no visualizador do painel.
 5. Na aba Detalhes, pôr a loja principal na Amazon.com.br (o painel vem com a Amazon.com, em dólar, o preço das outras lojas parte da principal, e trocar a principal pede confirmar de novo o preço sugerido). Na aba de preço: territórios "Todos os territórios (direitos globais)", inscrição no KDP Select marcada, royalties de 70% e R$ 31,99 na Amazon.com.br (acima disso a taxa da loja cai para 35%); conferir no painel o custo de entrega do EPUB (3,22 MB depois da conversão) e os preços das outras lojas.
-6. Salvar como rascunho e **não enviar** para revisão: a v1.0.0 termina com o rascunho completo (decidido em 18/12/2026). Sem pré-venda: a publicação, quando vier (tarefa #188), é imediata depois da revisão da KDP.
+6. Salvar como rascunho e **não enviar** para revisão: a v1.1.0 termina com o rascunho completo (decidido em 18/12/2026). Sem pré-venda: a publicação, quando vier (tarefa #188), é imediata depois da revisão da KDP.
 
-**Fechar a versão 1.0.0 (rascunho)**
+**Fechar a versão 1.1.0 (rascunho)**
 
 1. Conferir no painel que o rascunho está completo e que nada foi enviado para revisão.
-2. Abrir o PR que fecha a #28 (`Closes #28`; a branch nasce de `gh issue develop`, porque a tarefa é só o rascunho). Ao mesclá-lo, a skill `github-mesclar-pr` fecha a versão com `changelog-versao --fechar v1.0.0 --tema "Envio ao KDP"`, e o workflow `publicar` cria a tag, o release e anexa o EPUB e o PDF. O release da v1.0.0 não significa livro à venda.
+2. Abrir o PR que fecha a #28 (`Closes #28`; a branch nasce de `gh issue develop`, porque a tarefa é só o rascunho). Ao mesclá-lo, a skill `github-mesclar-pr` fecha a versão com `changelog-versao --fechar v1.1.0 --tema "Publicação KDP"`, e o workflow `publicar` cria a tag, o release e anexa o EPUB e o PDF. O release da v1.1.0 não significa livro à venda.
 
-**Depois da publicação (v1.1.0, tarefa #188)**
+**Depois da publicação (v1.3.0, tarefa #188)**
 
 1. Conferir a página no ar e anotar o link e o ASIN.
 2. Anotar o link e o ASIN no `README.md` e no `CHANGELOG.md`, no mesmo PR que fecha a #188, para não precisar de outro depois do merge.
-3. Ao mesclar o PR que fecha a #188, a skill `github-mesclar-pr` fecha a versão com `changelog-versao --fechar v1.1.0 --tema "Publicação"`; depois do merge, o workflow `publicar` cria a tag e o release.
+3. Ao mesclar o PR que fecha a #188, a skill `github-mesclar-pr` fecha a versão com `changelog-versao --fechar v1.3.0 --tema "Publicação em produção"`; depois do merge, o workflow `publicar` cria a tag e o release.
 4. Seguir o [plano de lançamento](plano-de-lancamento.md): LinkedIn, Medium e GitHub.
 
 ## Decisões do Daniel
@@ -208,7 +208,7 @@ Passos que cabem ao Daniel, na ordem; a ordem dos campos no painel não foi veri
 | Série | **Decidido (17/12/2026):** "Histórias da Computação", ordenada, o volume 2 como conteúdo principal e número 2, com descrição própria (seção "Série"). **No rascunho de 18/12/2026 o painel mostra o número 1**, porque o volume 1 ainda não foi criado lá; ao criar o rascunho do C#, reordenar a série para o C# ficar como volume 1 e o .NET como volume 2 |
 | Texto da página do autor | **Decidido (16/12/2026):** texto abaixo, aprovado pelo Daniel |
 | Categorias | **Decidido (17/12/2026):** os três caminhos da seção "Categorias" (Ciência da computação, Internet e Web, e Programação e desenvolvimento de software), que o painel passou a mostrar com a loja principal na Amazon.com.br; substituem os três temas decididos em 16/12/2026 (programação, desenvolvimento de software e história da computação) |
-| Rascunho na v1.0.0 | **Decidido (18/12/2026):** a v1.0.0 (tarefa #28) termina com o livro completo como rascunho no painel da KDP, sem enviar para revisão, porque o autor quer fechar pendências e fazer validações antes de publicar. A publicação em produção é a tarefa #188, na milestone `v1.1.0 · Publicação`. O ASIN do rascunho pode mudar, então só o da publicação vai para o `README.md` |
+| Rascunho na v1.1.0 | **Decidido (18/12/2026):** a v1.1.0 (tarefa #28) termina com o livro completo como rascunho no painel da KDP, sem enviar para revisão, porque o autor quer fechar pendências e fazer validações antes de publicar. A publicação em produção é a tarefa #188, na milestone `v1.3.0 · Publicação em produção`. O ASIN do rascunho pode mudar, então só o da publicação vai para o `README.md` |
 | Capa no EPUB | **Decidido (17/12/2026, tarefa #173):** o EPUB sai sem a capa dentro (`epub-cover-image` fora do `_quarto.yml`), porque a KDP não converte o arquivo com ela e converte o mesmo arquivo sem ela; a capa do e-book é o `capa.jpg` enviado à parte no painel. Isolado enviando ao painel o EPUB de cada commit: o de `d1c7a42` (sem capa) converte, o de `1befc0d` (com capa) e todos os seguintes falham |
 | Pré-venda e lançamento | **Decidido (16/12/2026):** sem pré-venda; a data depende do fim da leitura final (#85) e do prazo de revisão da KDP |
 | Plano de lançamento | Rascunhado em [plano-de-lancamento.md](plano-de-lancamento.md); canais e anúncio decididos; promoções depois do lançamento |

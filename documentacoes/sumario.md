@@ -15,7 +15,7 @@ Estimativa total: 440 páginas de capítulos (a estimativa original de ~480 pág
 | v0.4.0 · Parte III | III. Alternativas e a virada aberta | março de 2027 | ~90 |
 | v0.5.0 · Parte IV | IV. .NET moderno | abril e maio de 2027 | ~120 |
 | v0.6.0 · Parte V e revisão geral | V. Pessoas, impacto e futuro | junho de 2027 | ~70 |
-| v1.0.0 | Envio ao KDP | julho de 2027 | |
+| v1.1.0 · Publicação KDP | Rascunho completo no painel da KDP | julho de 2027 | |
 
 ## Parte I: Antes do .NET (~60 páginas)
 
