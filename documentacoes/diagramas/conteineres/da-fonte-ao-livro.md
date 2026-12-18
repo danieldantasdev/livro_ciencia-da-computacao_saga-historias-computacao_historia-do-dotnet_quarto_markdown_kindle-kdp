@@ -1,0 +1,41 @@
+# Da fonte ao livro
+
+- **Pergunta que responde:** que peças de `codigos-fontes/` viram o EPUB e o PDF, e quais ficam de fora do livro?
+- **Tipo:** contêineres
+- **Assunto:** geração do livro
+- **Descreve:** `codigos-fontes/_quarto.yml`, `codigos-fontes/capitulos/`, `codigos-fontes/apendices/`, `codigos-fontes/figuras/`, `codigos-fontes/codigo/`, `codigos-fontes/referencias.bib`, `codigos-fontes/templates/`, `codigos-fontes/capa/`
+- **Última conferência:** 2026-12-18
+
+```mermaid
+---
+config:
+  c4:
+    c4ShapeMargin: 100
+    diagramMarginX: 40
+    wrap: true
+---
+C4Container
+    title Da fonte ao livro
+
+    Container_Boundary(fonte, "codigos-fontes") {
+        Container(exemplos, "Exemplos de código", "codigo/", "18 pastas de projetos .NET; o texto as cita, e o EPUB não as inclui")
+        Container(texto, "Texto", "capitulos/ e apendices/, em .qmd", "18 capítulos, 4 apêndices e as páginas de abertura")
+        Container(figuras, "Figuras", "figuras/", "SVG, que é a fonte, e PNG, que o texto usa")
+        Container(refs, "Referências", "referencias.bib", "321 entradas, citadas no texto com [@chave]")
+        Container(quarto, "Quarto", "_quarto.yml", "Ordem dos capítulos e os formatos EPUB e PDF")
+        Container(capa, "Capa", "capa/", "O capa.jpg sai do modelo em SVG; não entra no EPUB")
+        Container(livro, "Livro gerado", "_book/", "O EPUB, já ajustado, e o PDF, que o Quarto gera direto")
+        Container(ajuste, "Ajuste do EPUB", "templates/, em sh e CSS", "Marca o começo da leitura e acerta o índice; só mexe em EPUB")
+    }
+
+    Rel_R(exemplos, texto, "Citados no texto")
+    Rel_L(figuras, texto, "Entram pelo PNG")
+    Rel_D(texto, quarto, "Lê na ordem do _quarto.yml")
+    Rel_R(refs, quarto, "Bibliografia")
+    Rel_D(quarto, ajuste, "Depois de gerar")
+    Rel_L(ajuste, livro, "Entrega o EPUB ajustado")
+
+    UpdateLayoutConfig($c4ShapeInRow="3", $c4BoundaryInRow="1")
+```
+
+**Legenda:** padrão do C4 nível 2: cada caixa é uma pasta ou um arquivo de `codigos-fontes/`. Toda seta é horizontal ou vertical, porque o Mermaid curva as diagonais. Por isso o PDF, que o Quarto gera direto em `_book/`, e a capa, que o Daniel envia à parte ao painel da KDP, ficam sem seta: a primeira é dita na caixa do "Livro gerado" e a segunda na caixa da "Capa". O "Ajuste do EPUB" roda como `post-render` do `_quarto.yml`. Fica de fora quem testa os exemplos (`testes/integracoes/`, em `conteineres/testes.md`) e quem roda a geração no CI (em `sequencias/publicar-depois-do-merge.md`).

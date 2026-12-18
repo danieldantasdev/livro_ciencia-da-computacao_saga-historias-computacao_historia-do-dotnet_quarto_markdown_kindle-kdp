@@ -10,6 +10,12 @@ Cada versão corresponde a uma milestone `vX.Y.Z · Tema` e a uma release no Git
 
 - Verificação de links: o `verificar-links.yml` confere os links do `referencias.bib` toda semana e à mão, e abre uma tarefa por link quebrado; os que não dá para julgar ficam só no resumo da execução. Não roda em PR e não bloqueia nada.
 
+## [1.2.0] · Diagramas - 2026-12-18
+
+### Adicionado
+
+- Diagramas de arquitetura do projeto: nove diagramas em Mermaid em `documentacoes/diagramas/` (contexto, contêineres, processos, sequências, estados e linha do tempo), com índice e a data da última conferência de cada um, a regra de diagramas no `PADROES.md` e os termos no glossário. As figuras do miolo seguem como estavam.
+
 ## [1.0.0] · Envio ao KDP - 2026-12-18
 
 ### Adicionado
