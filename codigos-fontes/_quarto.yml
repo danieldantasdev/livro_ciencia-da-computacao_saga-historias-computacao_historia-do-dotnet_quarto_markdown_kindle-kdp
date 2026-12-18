@@ -59,7 +59,6 @@ bibliography: referencias.bib
 format:
   epub:
     css: templates/epub.css
-    epub-cover-image: capa/volume-2/capa.jpg
     toc: true
   pdf:
     documentclass: scrbook

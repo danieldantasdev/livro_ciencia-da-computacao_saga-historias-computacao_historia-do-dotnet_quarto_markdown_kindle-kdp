@@ -15,7 +15,7 @@ cd codigos-fontes/capa
 sh gerar-capa.sh volume-2
 ```
 
-O script embute as fontes no SVG e exporta pelo Quick Look do macOS (`qlmanage` e `sips`); em outro sistema, troque essa etapa por outra ferramenta de rasterização. O EPUB usa o resultado por `epub-cover-image` em `_quarto.yml`.
+O script embute as fontes no SVG e exporta pelo Quick Look do macOS (`qlmanage` e `sips`); em outro sistema, troque essa etapa por outra ferramenta de rasterização. O EPUB não leva a capa dentro (a KDP não converte o arquivo com ela); o JPEG é enviado à parte, na etapa de capa do painel.
 
 ## Novo volume
 
