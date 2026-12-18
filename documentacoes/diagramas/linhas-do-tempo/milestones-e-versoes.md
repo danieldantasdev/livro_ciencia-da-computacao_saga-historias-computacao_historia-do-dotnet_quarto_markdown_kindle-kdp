@@ -12,11 +12,10 @@ timeline
     section Lançadas, com tag e release
         14 de dezembro de 2026 : v0.1.0 Estrutura inicial : v0.2.0 Parte I
         15 de dezembro de 2026 : v0.3.0 Parte II : v0.4.0 Parte III : v0.5.0 Parte IV : v0.6.0 Parte V e revisão geral
-        18 de dezembro de 2026 : v1.0.0 Envio ao KDP
+        18 de dezembro de 2026 : v1.0.0 Diagramas : v1.1.0 Publicação KDP
     section Planejadas, com a data de entrega
-        31 de agosto de 2027 : v1.1.0 Publicação
-        30 de setembro de 2027 : v1.2.0 Diagramas
-        31 de outubro de 2027 : v1.3.0 Verificação de links
+        31 de agosto de 2027 : v1.2.0 Verificação de links
+        30 de setembro de 2027 : v1.3.0 Publicação em produção
 ```
 
-**Legenda:** cada coluna é uma data; na seção "Lançadas" é o dia em que o `CHANGELOG.md` fechou a versão e o `publicar.yml` criou a tag, e na seção "Planejadas" é a data de entrega da milestone no GitHub. As versões saíram bem antes das datas de entrega que as milestones tinham (a v0.2.0, por exemplo, tinha entrega em 31 de janeiro de 2027). A v1.0.0 é o rascunho completo no painel da KDP: o release dela não significa livro à venda, e a publicação em produção é a v1.1.0 (tarefa #188). A milestone v1.1.0 · Testes foi fechada sem versão: não há tag nem seção no `CHANGELOG.md` com esse número, e o 1.1.0 ficou para a Publicação. A v1.3.0 já não tem tarefa aberta, mas a versão ainda não foi fechada. Fica de fora o calendário do .NET, que é o apêndice A do livro, e não este diagrama.
+**Legenda:** cada coluna é uma data; na seção "Lançadas" é o dia em que o `CHANGELOG.md` fechou a versão e o `publicar.yml` criou a tag, e na seção "Planejadas" é a data de entrega da milestone no GitHub. As versões saíram bem antes das datas de entrega que as milestones tinham (a v0.2.0, por exemplo, tinha entrega em 31 de janeiro de 2027). A v1.1.0 é o rascunho completo no painel da KDP: o release dela não significa livro à venda, e a publicação em produção é a v1.3.0 (tarefa #188). A milestone v0.9.0 · Testes foi fechada sem versão: não há tag nem seção no `CHANGELOG.md` com esse número. A v1.2.0 já não tem tarefa aberta, mas a versão ainda não foi fechada. Fica de fora o calendário do .NET, que é o apêndice A do livro, e não este diagrama.

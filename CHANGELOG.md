@@ -10,13 +10,17 @@ Cada versão corresponde a uma milestone `vX.Y.Z · Tema` e a uma release no Git
 
 - Verificação de links: o `verificar-links.yml` confere os links do `referencias.bib` toda semana e à mão, e abre uma tarefa por link quebrado; os que não dá para julgar ficam só no resumo da execução. Não roda em PR e não bloqueia nada.
 
-## [1.2.0] · Diagramas - 2026-12-18
+### Alterado
+
+- Versões renumeradas, na mesma sequência de temas do volume 1: a versão dos diagramas passa de 1.2.0 para 1.0.0, a do rascunho na KDP de 1.0.0 para 1.1.0 (Publicação KDP), a verificação de links de 1.3.0 para 1.2.0 e a publicação em produção de 1.1.0 para 1.3.0. Os testes ficam na milestone 0.9.0, sem tag. As tags e os releases v1.0.0 e v1.1.0 foram recriados com o novo conteúdo, e a v1.2.0 antiga deixou de existir.
+
+## [1.0.0] · Diagramas - 2026-12-18
 
 ### Adicionado
 
 - Diagramas de arquitetura do projeto: nove diagramas em Mermaid em `documentacoes/diagramas/` (contexto, contêineres, processos, sequências, estados e linha do tempo), com índice e a data da última conferência de cada um, a regra de diagramas no `PADROES.md` e os termos no glossário. As figuras do miolo seguem como estavam.
 
-## [1.0.0] · Envio ao KDP - 2026-12-18
+## [1.1.0] · Publicação KDP - 2026-12-18
 
 ### Adicionado
 
@@ -41,7 +45,7 @@ Cada versão corresponde a uma milestone `vX.Y.Z · Tema` e a uma release no Git
 ### Alterado
 
 - Publicação: o preço do e-book passa de R$ 34,90 para R$ 31,99 na Amazon.com.br, porque acima de R$ 31,99 a loja pagava só 35% de royalty (R$ 12,22 por venda) em vez dos 70% decididos (18/12/2026).
-- Publicação: a versão 1.0.0 passa a ser o livro completo como rascunho no painel da KDP, sem envio para revisão da Amazon (decidido em 18/12/2026); a publicação em produção vai para a versão 1.1.0 · Publicação. O release da 1.0.0 não significa livro à venda.
+- Publicação: a versão 1.1.0 passa a ser o livro completo como rascunho no painel da KDP, sem envio para revisão da Amazon (decidido em 18/12/2026); a publicação em produção vai para a versão 1.3.0 · Publicação em produção. O release da 1.1.0 não significa livro à venda.
 - Regras de texto: o `PADROES.md` adota as regras da retrospectiva da v0.5.0 do volume 1: exercício não pergunta código de erro nem `LangVersion` e o gabarito não traz resultado de teste do autor, palavra de tempo relativo traz a data da leitura, o texto diz "compila no modo de linguagem" e cada objetivo corresponde a uma seção ou a um exemplo.
 - Padrões do livro: o `PADROES.md` ganha as regras de texto que o volume 1 adotou nas retrospectivas, como citação literal só na língua original, uma chave por ideia, fonte sem relato de processo, sigla expandida na primeira ocorrência de cada capítulo e bloco de código igual ao arquivo executado.
 - Documentação da publicação: registra a loja principal (Amazon.com.br), os territórios (todos) e o tamanho do arquivo depois da conversão da KDP (3,22 MB), vistos na etapa de preço do painel; o roteiro de envio passa a mandar trocar a loja principal na aba Detalhes antes do preço, o preço do e-book passa de R$ 24,90 para R$ 34,90 (17/12/2026), e a faixa de preço da Amazon.com.br passa a ser a que o painel mostra (R$ 3,99 a R$ 400,00, igual nos dois planos de royalties) e as categorias passam a ser as da Amazon.com.br: Ciência da computação, Internet e Web, e Programação e desenvolvimento de software.
