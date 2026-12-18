@@ -60,7 +60,7 @@ Ficam de fora, por ora, o padrão da data de leitura por capítulo (8 capítulos
 | Quando o capítulo diz que um exemplo cabe em uma versão da linguagem, o teste compila o exemplo com essa `LangVersion`; se o exemplo usa sintaxe mais nova, o texto diz isso | Procurar no capítulo "cabe no C#" e "só recursos do" e conferir o teste |
 | O texto sobre um modo de linguagem que recusa recursos diz só o erro que o compilador aponta no teste (código e mensagem); a afirmação mais ampla vira outro teste | Ler a frase ao lado do teste e conferir que cada recurso citado tem o seu código de erro conferido |
 | O teste não confere o que muda de máquina para máquina (sistema operacional, arquitetura, versão de correção do runtime, data de hoje); confere o começo da linha ou só o que o capítulo afirma | Ler o teste e procurar valor que mude em outra máquina |
-| Exemplo que depende de rede ou de ferramenta que o CI não tem (Native AOT, índice oficial na internet) fica fora do teste, e o PR que o deixa de fora diz o motivo | Conferir a lista do PR contra as pastas de `codigos-fontes/codigo/` |
+| Exemplo que depende de rede ou de ferramenta que o CI não tem (Native AOT, índice oficial na internet) fica fora do teste e entra em `testes/exemplos-sem-teste.txt`, uma linha `nome-da-pasta: motivo`; a regra de arquitetura 4 do modelo central recusa linha sem motivo | Conferir a lista do PR contra as pastas de `codigos-fontes/codigo/` |
 
 ## Portas sem volta
 

@@ -1,4 +1,4 @@
-# Gera o EPUB e o PDF em cada PR, para conferir o livro antes do merge. A publicação no
+# Gera o EPUB e o PDF e roda os testes em cada PR, para conferir o livro antes do merge. A publicação no
 # release é feita pelo publicar.yml, depois do merge.
 name: livro
 
@@ -14,3 +14,13 @@ jobs:
     uses: danieldantasdev/claude-code-vertical_marketplace-skills-agents-hooks_personal-toolkit_github-actions_posix-sh-2024/.github/workflows/modelo-livro-quarto.yml@v2
     with:
       pasta: codigos-fontes
+
+  # Unitários (testes/unitarios/), integração (testes/integracoes/, com os SDKs do .NET 8 e 10: o
+  # exemplo multialvo do capítulo 12 roda nos dois) e arquitetura (regras do repositório central).
+  testes:
+    uses: danieldantasdev/claude-code-vertical_marketplace-skills-agents-hooks_personal-toolkit_github-actions_posix-sh-2024/.github/workflows/modelo-testes-livro.yml@v2
+    with:
+      pasta: codigos-fontes
+      dotnet-versoes: |
+        8.0.x
+        10.0.x

@@ -1,0 +1,1 @@
+cap18-suporte-pelo-indice-oficial: lê o índice oficial do .NET na internet, e a saída muda com o tempo; o teste ficaria instável

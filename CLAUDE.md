@@ -24,7 +24,9 @@ A capa de cada volume sai de `codigos-fontes/capa/` (modelo em SVG, fontes e dad
 
 Depois de gerar o EPUB, o `post-render` do `_quarto.yml` roda `codigos-fontes/templates/ajustar-epub.sh`, que acrescenta ao arquivo o marco do começo da leitura (capítulo 1) e o endereço completo do índice e tira o atributo `alt` dos `div` das figuras (o EPUB 3 só o aceita na imagem); o script exige `zip` e `unzip` e só mexe em EPUB.
 
-Os exemplos de código do livro ficam em `codigos-fontes/codigo/` e os testes deles em `testes/integracoes/ExemplosDoLivro.Testes/` (xUnit). Para rodar, da raiz do repositório: `dotnet test testes/integracoes/ExemplosDoLivro.Testes`. Exige o SDK do .NET 10 (o do .NET 8 também, para o exemplo multialvo do capítulo 12) e acesso ao NuGet. Ficam de fora o exemplo do capítulo 14 (publicação com Native AOT) e o do capítulo 18 (lê o índice oficial na internet).
+Os exemplos de código do livro ficam em `codigos-fontes/codigo/` e os testes deles em `testes/integracoes/ExemplosDoLivro.Testes/` (xUnit). Para rodar, da raiz do repositório: `dotnet test testes/integracoes/ExemplosDoLivro.Testes`. Exige o SDK do .NET 10 (o do .NET 8 também, para o exemplo multialvo do capítulo 12) e acesso ao NuGet. O exemplo do capítulo 18 (lê o índice oficial na internet) fica de fora e está em `testes/exemplos-sem-teste.txt`, com o motivo; do capítulo 14 só o programa é testado, não a publicação com Native AOT.
+
+Os três tipos de teste (unitários em `testes/unitarios/`, de integração em `testes/integracoes/` e de arquitetura) rodam em cada PR pelo job `testes` do `.github/workflows/livro.yml`, que chama o `modelo-testes-livro.yml` do repositório central. As regras de arquitetura vêm de lá; para rodar tudo na máquina local, de um clone do repositório central: `sh <clone-do-central>/codigos-fontes/testes-de-livro/executar-todos.sh .`.
 
 Os dados que vão ao painel da KDP (metadados, descrição, palavras-chave, preço e decisões) ficam em [documentacoes/publicacao-kdp.md](documentacoes/publicacao-kdp.md).
 
