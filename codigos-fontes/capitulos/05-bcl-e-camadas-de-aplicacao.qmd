@@ -4,15 +4,15 @@
 
 Ao terminar este capítulo, você será capaz de:
 
-- Descrever o papel da BCL e dos principais conjuntos de bibliotecas do .NET Framework
-- Comparar os modelos de aplicação WinForms, ASP.NET, WPF e WCF quanto ao problema que cada um resolvia
+- Descrever o papel da BCL (*Base Class Library*, biblioteca de classes base) e dos principais conjuntos de bibliotecas do .NET Framework
+- Comparar os modelos de aplicação WinForms, ASP.NET, WPF (*Windows Presentation Foundation*) e WCF (*Windows Communication Foundation*) quanto ao problema que cada um resolvia
 - Explicar o papel do ADO.NET no acesso a dados e como ele se relaciona com o que veio depois
 
 ## Conteúdo
 
 ### Do motor ao carro inteiro
 
-O capítulo 4 descreveu o motor: o CLR, a CIL e o JIT. Ninguém, porém, escreve um programa chamando o motor diretamente. Escreve-se sobre bibliotecas, e é nelas que a promessa de produtividade de 2000 e 2002 foi cumprida ou não. A documentação do .NET Framework resume a estrutura em duas partes: o CLR e a biblioteca de classes do .NET Framework, que ela descreve como uma coleção abrangente e orientada a objetos de tipos reutilizáveis, usada para construir desde aplicações de linha de comando até as baseadas em ASP.NET [@msl-visao-framework]. Já o comunicado de ratificação da Ecma, que o capítulo 3 citou, tinha dito algo muito parecido em 2001: o .NET Framework tem duas partes, o *common language runtime* e um conjunto hierárquico de bibliotecas, entre elas o ASP.NET, o ADO.NET e o Windows Forms [@ms-ecma-ratifica-2001].
+O capítulo 4 descreveu o motor: o CLR (*Common Language Runtime*, ambiente comum de execução de linguagens), a CIL (*Common Intermediate Language*, linguagem intermediária comum) e o JIT (*just-in-time*, sob demanda). Ninguém, porém, escreve um programa chamando o motor diretamente. Escreve-se sobre bibliotecas, e é nelas que a promessa de produtividade de 2000 e 2002 foi cumprida ou não. A documentação do .NET Framework resume a estrutura em duas partes: o CLR e a biblioteca de classes do .NET Framework, que ela descreve como uma coleção abrangente e orientada a objetos de tipos reutilizáveis, usada para construir desde aplicações de linha de comando até as baseadas em ASP.NET [@msl-visao-framework]. Já o comunicado de ratificação da Ecma, que o capítulo 3 citou, tinha dito algo muito parecido em 2001: o .NET Framework tem duas partes, o *common language runtime* e um conjunto hierárquico de bibliotecas, entre elas o ASP.NET, o ADO.NET e o Windows Forms [@ms-ecma-ratifica-2001].
 
 Este capítulo percorre essas bibliotecas em camadas, de baixo para cima: primeiro a base, a BCL; depois o acesso a dados, o ADO.NET; depois os modelos de aplicação para a área de trabalho (Windows Forms e WPF), para a web (ASP.NET) e para serviços (ASMX e WCF). A pergunta que guia a leitura é "que problema cada camada resolvia, na época, e o que veio depois dela?".
 
@@ -28,7 +28,7 @@ A visão geral das bibliotecas principais lista o que esses tipos fazem: represe
 
 As coleções mostram bem como a BCL cresceu. Os tipos de `System.Collections` guardam os elementos como `Object`, e a documentação orienta a preferir, sempre que possível, as coleções genéricas de `System.Collections.Generic` ou de `System.Collections.Concurrent`, tratando as primeiras como tipos legados [@msl-colecoes-vb]. Segundo essa mesma documentação, as coleções de `System.Collections.Concurrent` surgiram no .NET Framework 4 [@msl-colecoes-vb]. As coleções genéricas, por sua vez, garantem a segurança de tipos: acrescentar a um `List<Int32>` um elemento que não seja `Int32` provoca erro de compilação [@msl-tipos-colecoes].
 
-O programa `codigos-fontes/codigo/cap05-colecoes-e-dados/` coloca as duas gerações lado a lado:
+O trecho do programa `codigos-fontes/codigo/cap05-colecoes-e-dados/` que coloca as duas gerações lado a lado:
 
 ```csharp
 var antiga = new ArrayList { 10, 20, 30 };
@@ -42,7 +42,7 @@ var generica = new List<int> { 10, 20, 30 };
 Console.WriteLine($"List<int>: soma = {generica.Sum()}");
 ```
 
-Com o SDK 10.0.202, as duas somas dão 60. A diferença está no que o compilador pode conferir: na versão antiga, o `(int)` é uma promessa do programador que só será verificada em tempo de execução; na genérica, o tipo já está na declaração. Essa mudança, de "tudo é objeto" para "o tipo faz parte da declaração", foi uma das mais importantes da BCL, e o capítulo 6 situa em qual versão do .NET Framework ela chegou. Os genéricos chegaram com o .NET Framework 2.0, como mostra o quadro de versões do capítulo 6.
+Com o SDK 10.0.202 (*software development kit*, kit de desenvolvimento de software), as duas somas dão 60. A diferença está no que o compilador pode conferir: na versão antiga, o `(int)` é uma promessa do programador que só será verificada em tempo de execução; na genérica, o tipo já está na declaração. Essa mudança, de "tudo é objeto" para "o tipo faz parte da declaração", foi uma das mais importantes da BCL, e o capítulo 6 situa em qual versão do .NET Framework ela chegou. Os genéricos chegaram com o .NET Framework 2.0, como mostra o quadro de versões do capítulo 6.
 
 ### Um mapa das camadas
 
@@ -56,11 +56,11 @@ A visão geral do .NET Framework lista, entre os tipos de aplicação, console, 
 
 ### ADO.NET: o acesso a dados
 
-O *ADO.NET* (o nome vem de *ActiveX Data Objects*, a tecnologia de dados da era COM) fornece acesso consistente a fontes de dados como o SQL Server e o XML, e a fontes expostas por OLE DB e ODBC [@msl-visao-adonet]. A documentação diz que o ADO.NET oferece, a quem escreve código gerenciado, funcionalidade semelhante à que o ADO oferecia aos desenvolvedores COM nativos [@msl-visao-adonet]. É, de novo, a plataforma nova traduzindo para o mundo gerenciado um conceito do mundo anterior, tema do capítulo 2.
+O *ADO.NET* (o nome vem de *ActiveX Data Objects*, a tecnologia de dados da era COM) fornece acesso consistente a fontes de dados como o SQL Server e o XML (*Extensible Markup Language*, linguagem de marcação extensível), e a fontes expostas por OLE DB e ODBC [@msl-visao-adonet]. A documentação diz que o ADO.NET oferece, a quem escreve código gerenciado, funcionalidade semelhante à que o ADO oferecia aos desenvolvedores COM nativos [@msl-visao-adonet]. É, de novo, a plataforma nova traduzindo para o mundo gerenciado um conceito do mundo anterior, tema do capítulo 2.
 
 A ideia de projeto mais característica é a separação entre acesso e manipulação de dados em componentes distintos [@msl-visao-adonet]. De um lado, os provedores de dados do .NET Framework, responsáveis por conectar-se a um banco, executar comandos e recuperar resultados; do outro, o objeto `DataSet`, que guarda dados na memória da aplicação, pode combinar dados de várias fontes, ser repassado entre camadas e funcionar mesmo sem provedor, para gerenciar dados locais ou vindos de XML [@msl-visao-adonet]. O resultado de uma consulta, diz a documentação, pode ser processado direto ou colocado num `DataSet` [@msl-visao-adonet]. O livro chama isso de modelo **conectado** (o leitor lê enquanto a conexão está aberta) e modelo **desconectado** (o `DataSet` carrega os dados e a conexão pode ser fechada). "Conectado" e "desconectado" são rótulos do livro: a documentação consultada não usa essas palavras.
 
-O exemplo do capítulo usa só a parte desconectada, que não exige banco de dados: cria-se um `DataTable` com duas colunas e três linhas e filtra-se com um `DataView`:
+No mesmo programa, o trecho seguinte usa só a parte desconectada, que não exige banco de dados: cria-se um `DataTable` com duas colunas e três linhas e filtra-se com um `DataView`:
 
 ```csharp
 var tabela = new DataTable("Livros");
@@ -81,7 +81,7 @@ O que veio depois? A documentação atual faz duas indicações. Para novos apli
 
 O *Windows Forms* (WinForms) é descrito como uma estrutura de interface para construir aplicações de área de trabalho para o Windows, com um designer visual de arrastar e soltar no Visual Studio [@msl-visao-winforms]. O modelo é simples de explicar. Um **formulário** (*form*) é uma superfície visual onde se mostra informação ao usuário; **controles** são os elementos de interface que mostram ou recebem dados; quando o usuário age, o controle gera um **evento**, e o código da aplicação reage a ele [@msl-visao-winforms]. A documentação cita controles como caixas de texto, botões, listas suspensas e botões de opção, e a possibilidade de criar controles próprios a partir de `UserControl` [@msl-visao-winforms].
 
-Para dados, o WinForms traz o `DataGridView`, que exibe dados tabulares em linhas e colunas, e o componente `BindingSource`, que representa a conexão com uma fonte de dados e expõe métodos de vinculação, navegação e gravação de volta na origem [@msl-visao-winforms]. Há, portanto, um encaixe direto com o ADO.NET da seção anterior. A pergunta histórica "que problema isso resolvia?" tem resposta na própria documentação: facilitar a construção de aplicações com interface gráfica, com produtividade apoiada no designer [@msl-visao-winforms]. O comparativo com o MFC, do capítulo 2, é natural: a API do Windows continua por baixo, mas o programador lida com formulários, controles e eventos gerenciados.
+Para dados, o WinForms traz o `DataGridView`, que exibe dados tabulares em linhas e colunas, e o componente `BindingSource`, que representa a conexão com uma fonte de dados e expõe métodos de vinculação, navegação e gravação de volta na origem [@msl-visao-winforms]. Há, portanto, um encaixe direto com o ADO.NET da seção anterior. A pergunta histórica "que problema isso resolvia?" tem resposta na própria documentação: facilitar a construção de aplicações com interface gráfica, com produtividade apoiada no designer [@msl-visao-winforms]. O comparativo com o MFC (*Microsoft Foundation Classes*, classes de fundação da Microsoft), do capítulo 2, é natural: a API (*application programming interface*, interface de programação de aplicações) do Windows continua por baixo, mas o programador lida com formulários, controles e eventos gerenciados.
 
 O WinForms hoje tem duas implementações: a de código aberto, hospedada no GitHub e executada no .NET, e a do .NET Framework 4, que acompanha o .NET Framework e é tratada como componente do sistema operacional [@msl-visao-winforms]. O anúncio do .NET Core 3.0, de 2018, prometia levar aplicativos de desktop do Windows, entre eles Windows Forms e WPF, ao .NET Core [@dotnet-core-3-desktop-2018]; o capítulo 10 trata da abertura do código.
 
@@ -91,13 +91,13 @@ O *Windows Presentation Foundation* (WPF) é descrito como uma estrutura de inte
 
 Outros pilares do WPF segundo a mesma documentação: controles e um sistema de layout com posicionamento relativo, que se adapta a mudanças de tamanho de janela e de configurações de tela; um motor de **vinculação de dados** (*data binding*) que copia dados dos objetos gerenciados para os controles e devolve as alterações; gráficos 2D e 3D e animação; texto e tipografia de alta qualidade; e estilos, modelos (*templates*) e recursos para personalizar a experiência [@msl-visao-wpf]. A unidade de medida é o pixel independente de dispositivo, de 1/96 de polegada [@msl-visao-wpf]. Comparado ao WinForms, o WPF muda o modelo de desenho (vetorial e acelerado por *hardware*) e o modelo de construção (marcação mais código por trás). Como o WinForms desenha seus controles não é descrito nas fontes conferidas, e o livro não faz essa comparação.
 
-Há um fato atual relevante: o WPF também tem duas implementações, a de código aberto que roda no .NET e a do .NET Framework 4; e, embora o .NET seja multiplataforma, o WPF só funciona no Windows [@msl-visao-wpf]. O capítulo 9 volta ao tema quando falar da UWP.
+Há um fato atual relevante: o WPF também tem duas implementações, a de código aberto que roda no .NET e a do .NET Framework 4; e, embora o .NET seja multiplataforma, o WPF só funciona no Windows [@msl-visao-wpf]. O capítulo 9 volta ao tema quando falar da UWP (*Universal Windows Platform*).
 
 ### Aplicações web: ASP.NET Web Forms
 
 O ASP.NET é a camada web do .NET Framework. A visão geral do .NET Framework diz que o ASP.NET hospeda o *runtime* para oferecer um ambiente de servidor escalável para código gerenciado, trabalhando diretamente com o runtime para viabilizar aplicações ASP.NET e serviços web em XML [@msl-visao-framework]. Aqui aparece o elo do capítulo 3: o comunicado de 2000 apresentava a plataforma como evolução do COM e do ASP [@ms-pdc-2000].
 
-O primeiro modelo do ASP.NET é o ***Web Forms***. A documentação de arquitetura o descreve como uma arquitetura centrada em páginas: cada requisição HTTP a um endereço do aplicativo é uma página distinta, e o conteúdo do navegador é substituído pelo resultado da página pedida [@msl-arquitetura-webforms]. As páginas se compõem de marcação HTML, de código C# ou Visual Basic, de uma classe de código por trás com a lógica e o tratamento de eventos, e de **controles**, unidades reutilizáveis de interface web que podem ser colocadas e manipuladas por programa [@msl-arquitetura-webforms]. As páginas ficam em arquivos `.aspx`, e o servidor interpreta e compila esses arquivos sempre que mudam [@msl-arquitetura-webforms].
+O primeiro modelo do ASP.NET é o ***Web Forms***. A documentação de arquitetura o descreve como uma arquitetura centrada em páginas: cada requisição HTTP (*Hypertext Transfer Protocol*, protocolo de transferência de hipertexto) a um endereço do aplicativo é uma página distinta, e o conteúdo do navegador é substituído pelo resultado da página pedida [@msl-arquitetura-webforms]. As páginas se compõem de marcação HTML (*Hypertext Markup Language*, linguagem de marcação de hipertexto), de código C# ou Visual Basic, de uma classe de código por trás com a lógica e o tratamento de eventos, e de **controles**, unidades reutilizáveis de interface web que podem ser colocadas e manipuladas por programa [@msl-arquitetura-webforms]. As páginas ficam em arquivos `.aspx`, e o servidor interpreta e compila esses arquivos sempre que mudam [@msl-arquitetura-webforms].
 
 O que distingue o Web Forms é o **ciclo de eventos**. Cada página levanta eventos de inicialização, carga, pré-renderização e descarregamento a cada requisição; os controles "postam de volta" (*postback*) para a mesma página, levando consigo um campo oculto chamado `ViewState`, que guarda informações sobre o estado dos controles no momento da renderização [@msl-arquitetura-webforms]. A documentação de comparação com o Blazor resume o efeito: o ASP.NET reconstitui a página, executa o código (por exemplo, o tratamento do clique de um botão) e envia a nova página ao navegador, e a cada clique há uma ida e volta ao servidor [@msl-primeira-pagina-webforms].
 

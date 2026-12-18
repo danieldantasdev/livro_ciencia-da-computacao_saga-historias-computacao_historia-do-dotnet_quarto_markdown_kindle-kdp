@@ -25,6 +25,7 @@ Cada versão corresponde a uma milestone `vX.Y.Z · Tema` e a uma release no Git
 
 ### Alterado
 
+- Padrões do livro: o `PADROES.md` ganha as regras de texto que o volume 1 adotou nas retrospectivas, como citação literal só na língua original, uma chave por ideia, fonte sem relato de processo, sigla expandida na primeira ocorrência de cada capítulo e bloco de código igual ao arquivo executado.
 - Documentação da publicação: registra a loja principal (Amazon.com.br), os territórios (todos) e o tamanho do arquivo depois da conversão da KDP (3,22 MB), vistos na etapa de preço do painel; o roteiro de envio passa a mandar trocar a loja principal na aba Detalhes antes do preço, o preço do e-book passa de R$ 24,90 para R$ 34,90 (17/12/2026), e a faixa de preço da Amazon.com.br passa a ser a que o painel mostra (R$ 3,99 a R$ 400,00, igual nos dois planos de royalties) e as categorias passam a ser as da Amazon.com.br: Ciência da computação, Internet e Web, e Programação e desenvolvimento de software.
 - Documentação da publicação: registra as respostas da declaração de conteúdo gerado por IA do painel da KDP (textos, imagens, ferramenta e traduções), dadas em 17/12/2026.
 - Documentação da publicação: as palavras-chave e as categorias escolhidas no painel da KDP substituem as candidatas; as categorias passam a ser Programação da Microsoft, C# e Sistemas de Informação (17/12/2026).
@@ -63,6 +64,8 @@ Cada versão corresponde a uma milestone `vX.Y.Z · Tema` e a uma release no Git
 
 ### Corrigido
 
+- Livro: os capítulos 1 a 18 passam a cumprir as regras novas do `PADROES.md`: siglas e termos em inglês expandidos na primeira ocorrência de cada capítulo, parágrafos com mais de três fontes divididos, trechos traduzidos de fontes sem aspas, "fonte lida" trocada por "fonte do capítulo" e remissão do apêndice D conferida com o sumário.
+- Livro: o aviso de compilação do capítulo 4 (`CS3003`) ganha um projeto em `codigos-fontes/codigo/cap04-aviso-cls/`, e os trechos de código dos capítulos 4, 5 e 6 são anunciados como trechos do programa.
 - EPUB: o livro deixa de levar a capa dentro do arquivo, porque com ela a KDP não conseguia convertê-lo para o formato Kindle ("Não foi possível converter seu arquivo HTML") e impedia seguir para a precificação. A capa do e-book continua sendo a enviada à parte, no painel.
 - EPUB: o arquivo deixa de ter 28 erros no validador oficial do formato (EPUBCheck), todos do mesmo tipo: a descrição de cada figura aparecia também no bloco que envolve a imagem, onde o EPUB 3 não a aceita. A descrição na imagem, lida pelos leitores de tela, continua; o ajuste é feito por `codigos-fontes/templates/ajustar-epub.sh`.
 - Referências: os dois links do MassTransit passam a apontar para endereços que respondem sem redirecionar (suporte em `/reference/support` e a página inicial da documentação), depois de o relatório do Kindle Previewer apontá-los como inválidos.
