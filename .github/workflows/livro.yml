@@ -17,8 +17,9 @@ jobs:
       referencia-nao-resolvida-reprova: true
       citacao-nao-resolvida-reprova: true
 
-  # Unitários (testes/unitarios/), integração (testes/integracoes/, com os SDKs do .NET 8 e 10: o
-  # exemplo multialvo do capítulo 12 roda nos dois) e arquitetura (regras do repositório central).
+  # Unitários (testes/unitarios/, os testar.sh dos scripts de conferência e do ajustar-epub), integração
+  # (testes/integracoes/, com os SDKs do .NET 8 e 10: o exemplo multialvo do capítulo 12 roda nos dois) e
+  # arquitetura (regras do repositório central).
   testes:
     uses: danieldantasdev/claude-code-vertical_marketplace-skills-agents-hooks_personal-toolkit_github-actions_posix-sh-2024/.github/workflows/modelo-testes-livro.yml@v2
     with:
@@ -26,3 +27,26 @@ jobs:
       dotnet-versoes: |
         8.0.x
         10.0.x
+
+  # O job testes roda o teste de cada script; este job roda os próprios scripts nos capítulos e no
+  # .bib, que o modelo central não conhece, e por isso ele fica ao lado do modelo.
+  termos:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - name: Conferir os termos que o glossário manda evitar
+        run: sh codigos-fontes/scripts/conferir-termos.sh
+      - name: Conferir as aspas em prosa
+        run: sh codigos-fontes/scripts/conferir-aspas.sh
+      - name: Conferir tempo relativo, "só usa recursos" e código de erro em exercício
+        run: sh codigos-fontes/scripts/conferir-versoes.sh
+      - name: Conferir que o apêndice C traz os termos do glossário
+        run: sh codigos-fontes/scripts/conferir-glossario.sh
+      - name: Conferir as URLs, os autores e as datas de acesso do referencias.bib
+        run: sh codigos-fontes/scripts/conferir-fontes.sh
+      - name: Conferir as chaves de citação
+        run: sh codigos-fontes/scripts/conferir-citacoes.sh
+      - name: Conferir a expansão das siglas
+        run: sh codigos-fontes/scripts/conferir-siglas.sh
+      - name: Conferir os números e as chaves dos apêndices A e D
+        run: sh codigos-fontes/scripts/conferir-apendices.sh
