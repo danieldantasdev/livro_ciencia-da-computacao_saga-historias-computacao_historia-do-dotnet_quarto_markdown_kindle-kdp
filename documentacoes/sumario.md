@@ -19,7 +19,7 @@ Estimativa total: 440 páginas de capítulos (a estimativa original de ~480 pág
 | v0.8.0 · Revisão geral | Revisão técnica, didática e de português | julho de 2027 | |
 | v0.9.0 · Testes | Testes automatizados dos exemplos de código | julho de 2027 | |
 | v1.0.0 · Diagramas | Diagramas de arquitetura do projeto | julho de 2027 | |
-| v1.1.0 · Publicação KDP | Rascunho completo no painel da KDP | julho de 2027 | |
+| v1.1.0 · Rascunho na KDP | Rascunho completo no painel da KDP | julho de 2027 | |
 
 ## Parte I: Antes do .NET (~60 páginas)
 

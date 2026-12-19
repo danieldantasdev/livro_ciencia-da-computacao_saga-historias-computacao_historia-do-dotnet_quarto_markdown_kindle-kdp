@@ -8,6 +8,7 @@ Cada versão corresponde a uma milestone `vX.Y.Z · Tema` e a uma release no Git
 
 ### Alterado
 
+- Versão 1.1.0 renomeada de "Publicação KDP" para "Rascunho na KDP": ela deixou o livro como rascunho no painel, e a publicação de fato é a da 1.3.0 · Publicação em produção. A milestone e o título do release acompanham o nome novo; a tag `v1.1.0` não muda.
 - Livro: o capítulo 4 passa a apresentar o DLR (*Dynamic Language Runtime*), o capítulo 5 a TPL (*Task Parallel Library*) e o capítulo 6 o que os genéricos mudaram no CLR, assuntos que o volume 1 manda para este livro; o glossário e o apêndice C ganham os verbetes DLR e TPL, e o `referencias.bib`, cinco fontes.
 
 ## [1.2.0] · Verificação de links - 2026-12-18
@@ -19,9 +20,9 @@ Cada versão corresponde a uma milestone `vX.Y.Z · Tema` e a uma release no Git
 ### Alterado
 
 - Diagrama `milestones-e-versoes`: a linha do tempo passa a mostrar as versões lançadas e planejadas dos dois livros, o .NET e o C#.
-- Versões renumeradas, na mesma sequência de temas do volume 1: a versão dos diagramas passa de 1.2.0 para 1.0.0, a do rascunho na KDP de 1.0.0 para 1.1.0 (Publicação KDP), a verificação de links de 1.3.0 para 1.2.0 e a publicação em produção de 1.1.0 para 1.3.0. Os testes (0.9.0), a revisão geral (0.8.0) e os apêndices (0.7.0) ganham versão própria, com tag e release, para a lista ir da 0.1.0 à 1.1.0 sem buraco; a seção 1.1.0 perde os itens que passaram para elas. As tags e os releases v1.0.0 e v1.1.0 foram recriados com o novo conteúdo, e a v1.2.0 antiga deixou de existir.
+- Versões renumeradas, na mesma sequência de temas do volume 1: a versão dos diagramas passa de 1.2.0 para 1.0.0, a do rascunho na KDP de 1.0.0 para 1.1.0 (Rascunho na KDP), a verificação de links de 1.3.0 para 1.2.0 e a publicação em produção de 1.1.0 para 1.3.0. Os testes (0.9.0), a revisão geral (0.8.0) e os apêndices (0.7.0) ganham versão própria, com tag e release, para a lista ir da 0.1.0 à 1.1.0 sem buraco; a seção 1.1.0 perde os itens que passaram para elas. As tags e os releases v1.0.0 e v1.1.0 foram recriados com o novo conteúdo, e a v1.2.0 antiga deixou de existir.
 
-## [1.1.0] · Publicação KDP - 2026-12-18
+## [1.1.0] · Rascunho na KDP - 2026-12-18
 
 ### Adicionado
 
