@@ -4,7 +4,7 @@
 - **Tipo:** processo
 - **Assunto:** publicação
 - **Descreve:** `documentacoes/publicacao-kdp.md`, `codigos-fontes/_quarto.yml`, `codigos-fontes/capa/volume-2/capa.jpg`
-- **Última conferência:** 2026-12-18
+- **Última conferência:** 2026-12-19
 
 ```mermaid
 flowchart TD
@@ -24,8 +24,8 @@ flowchart TD
         conteudo["Conteúdo: com DRM, sem ISBN<br/>EPUB e capa.jpg, enviados à parte"]
         previa["Prévia no visualizador do painel"]
         preco["Loja principal Amazon.com.br<br/>KDP Select, royalty de 70% e R$ 31,99"]
-        rascunho["Salva como rascunho<br/>fim da v1.1.0"]
-        revisao["Envia para revisão<br/>v1.3.0, tarefa #188"]
+        rascunho["Salva como rascunho<br/>fim da v1.3.0"]
+        revisao["Envia para revisão<br/>v1.4.0, tarefa #188"]
         noar(["Página no ar<br/>anota o link e o ASIN"])
     end
 

@@ -6,28 +6,6 @@ Cada versão corresponde a uma milestone `vX.Y.Z · Tema` e a uma release no Git
 
 ## [Não lançado]
 
-### Alterado
-
-- Construção do livro nos PRs: uma citação `[@chave]` que não está no `referencias.bib` passa a reprovar o job `construir`, em vez de aparecer só como aviso no log.
-- Construção do livro nos PRs: uma referência cruzada que o Quarto não consegue resolver (capítulo, figura ou tabela) passa a reprovar o job `construir`, em vez de aparecer só como aviso no log.
-- Diagrama `milestones-e-versoes`: a linha do tempo passa a mostrar a numeração nova do C# (a Parte VI e os apêndices em versões separadas, e as versões seguintes um número acima) e a v1.2.0 do .NET como lançada.
-- Diagrama `milestones-e-versoes`: a v1.1.0 do C# aparece como "Rascunho na KDP", o nome que ela tem no volume 1.
-- Versão 1.1.0 renomeada de "Publicação KDP" para "Rascunho na KDP": ela deixou o livro como rascunho no painel, e a publicação de fato é a da 1.3.0 · Publicação em produção. A milestone e o título do release acompanham o nome novo; a tag `v1.1.0` não muda.
-- Livro: o capítulo 4 passa a apresentar o DLR (*Dynamic Language Runtime*), o capítulo 5 a TPL (*Task Parallel Library*) e o capítulo 6 o que os genéricos mudaram no CLR, assuntos que o volume 1 manda para este livro; o glossário e o apêndice C ganham os verbetes DLR e TPL, e o `referencias.bib`, cinco fontes.
-
-## [1.2.0] · Verificação de links - 2026-12-18
-
-### Adicionado
-
-- Verificação de links: o `verificar-links.yml` confere os links do `referencias.bib` toda semana e à mão, e abre uma tarefa por link quebrado; os que não dá para julgar ficam só no resumo da execução. Não roda em PR e não bloqueia nada.
-
-### Alterado
-
-- Diagrama `milestones-e-versoes`: a linha do tempo passa a mostrar as versões lançadas e planejadas dos dois livros, o .NET e o C#.
-- Versões renumeradas, na mesma sequência de temas do volume 1: a versão dos diagramas passa de 1.2.0 para 1.0.0, a do rascunho na KDP de 1.0.0 para 1.1.0 (Rascunho na KDP), a verificação de links de 1.3.0 para 1.2.0 e a publicação em produção de 1.1.0 para 1.3.0. Os testes (0.9.0), a revisão geral (0.8.0) e os apêndices (0.7.0) ganham versão própria, com tag e release, para a lista ir da 0.1.0 à 1.1.0 sem buraco; a seção 1.1.0 perde os itens que passaram para elas. As tags e os releases v1.0.0 e v1.1.0 foram recriados com o novo conteúdo, e a v1.2.0 antiga deixou de existir.
-
-## [1.1.0] · Rascunho na KDP - 2026-12-18
-
 ### Adicionado
 
 - Publicação: roteiro de envio no painel da KDP em `documentacoes/publicacao-kdp.md`, com o que fazer antes, durante e depois da publicação, e a decisão de usar DRM no e-book (17/12/2026).
@@ -47,8 +25,12 @@ Cada versão corresponde a uma milestone `vX.Y.Z · Tema` e a uma release no Git
 
 ### Alterado
 
+- Construção do livro nos PRs: uma citação `[@chave]` que não está no `referencias.bib` passa a reprovar o job `construir`, em vez de aparecer só como aviso no log.
+- Construção do livro nos PRs: uma referência cruzada que o Quarto não consegue resolver (capítulo, figura ou tabela) passa a reprovar o job `construir`, em vez de aparecer só como aviso no log.
+- Livro: o capítulo 4 passa a apresentar o DLR (*Dynamic Language Runtime*), o capítulo 5 a TPL (*Task Parallel Library*) e o capítulo 6 o que os genéricos mudaram no CLR, assuntos que o volume 1 manda para este livro; o glossário e o apêndice C ganham os verbetes DLR e TPL, e o `referencias.bib`, cinco fontes.
+- Versões reordenadas, para o rascunho e a publicação na KDP ficarem por último e na mesma ordem do volume 1: a Verificação de links passa a ser a 1.1.0, nasce a 1.2.0 · Alinhamento com o C#, o Rascunho na KDP passa a ser a 1.3.0 (aberta, depois do alinhamento) e a Publicação em produção, a 1.4.0. A tag e o release v1.1.0, que eram do Rascunho e apontavam para o mesmo commit da v1.0.0, passam a ser da Verificação de links, e a v1.2.0 antiga deixa de existir. As datas de entrega das milestones seguem a ordem das versões. A linha do tempo mostra também a numeração nova do C#, que fica um número acima do .NET da Parte VI em diante.
 - Publicação: o preço do e-book passa de R$ 34,90 para R$ 31,99 na Amazon.com.br, porque acima de R$ 31,99 a loja pagava só 35% de royalty (R$ 12,22 por venda) em vez dos 70% decididos (18/12/2026).
-- Publicação: a versão 1.1.0 passa a ser o livro completo como rascunho no painel da KDP, sem envio para revisão da Amazon (decidido em 18/12/2026); a publicação em produção vai para a versão 1.3.0 · Publicação em produção. O release da 1.1.0 não significa livro à venda.
+- Publicação: a versão 1.3.0 passa a ser o livro completo como rascunho no painel da KDP, sem envio para revisão da Amazon (decidido em 18/12/2026); a publicação em produção vai para a versão 1.4.0 · Publicação em produção. O release da 1.3.0 não significa livro à venda.
 - Regras de texto: o `PADROES.md` adota as regras da retrospectiva da v0.5.0 do volume 1: exercício não pergunta código de erro nem `LangVersion` e o gabarito não traz resultado de teste do autor, palavra de tempo relativo traz a data da leitura, o texto diz "compila no modo de linguagem" e cada objetivo corresponde a uma seção ou a um exemplo.
 - Padrões do livro: o `PADROES.md` ganha as regras de texto que o volume 1 adotou nas retrospectivas, como citação literal só na língua original, uma chave por ideia, fonte sem relato de processo, sigla expandida na primeira ocorrência de cada capítulo e bloco de código igual ao arquivo executado.
 - Documentação da publicação: registra a loja principal (Amazon.com.br), os territórios (todos) e o tamanho do arquivo depois da conversão da KDP (3,22 MB), vistos na etapa de preço do painel; o roteiro de envio passa a mandar trocar a loja principal na aba Detalhes antes do preço, o preço do e-book passa de R$ 24,90 para R$ 34,90 (17/12/2026), e a faixa de preço da Amazon.com.br passa a ser a que o painel mostra (R$ 3,99 a R$ 400,00, igual nos dois planos de royalties) e as categorias passam a ser as da Amazon.com.br: Ciência da computação, Internet e Web, e Programação e desenvolvimento de software.
@@ -79,6 +61,17 @@ Cada versão corresponde a uma milestone `vX.Y.Z · Tema` e a uma release no Git
 - EPUB: o livro deixa de levar a capa dentro do arquivo, porque com ela a KDP não conseguia convertê-lo para o formato Kindle ("Não foi possível converter seu arquivo HTML") e impedia seguir para a precificação. A capa do e-book continua sendo a enviada à parte, no painel.
 - EPUB: o arquivo deixa de ter 28 erros no validador oficial do formato (EPUBCheck), todos do mesmo tipo: a descrição de cada figura aparecia também no bloco que envolve a imagem, onde o EPUB 3 não a aceita. A descrição na imagem, lida pelos leitores de tela, continua; o ajuste é feito por `codigos-fontes/templates/ajustar-epub.sh`.
 - Referências: os dois links do MassTransit passam a apontar para endereços que respondem sem redirecionar (suporte em `/reference/support` e a página inicial da documentação), depois de o relatório do Kindle Previewer apontá-los como inválidos.
+
+## [1.1.0] · Verificação de links - 2026-12-18
+
+### Adicionado
+
+- Verificação de links: o `verificar-links.yml` confere os links do `referencias.bib` toda semana e à mão, e abre uma tarefa por link quebrado; os que não dá para julgar ficam só no resumo da execução. Não roda em PR e não bloqueia nada.
+
+### Alterado
+
+- Diagrama `milestones-e-versoes`: a linha do tempo passa a mostrar as versões lançadas e planejadas dos dois livros, o .NET e o C#.
+- Versões renumeradas, na mesma sequência de temas do volume 1: a versão dos diagramas passa de 1.2.0 para 1.0.0, a do rascunho na KDP de 1.0.0 para 1.1.0 (Rascunho na KDP), a verificação de links de 1.3.0 para 1.2.0 (hoje 1.1.0) e a publicação em produção de 1.1.0 para 1.3.0. Os testes (0.9.0), a revisão geral (0.8.0) e os apêndices (0.7.0) ganham versão própria, com tag e release, para a lista ir da 0.1.0 à 1.1.0 sem buraco; a seção 1.1.0 perde os itens que passaram para elas. As tags e os releases v1.0.0 e v1.1.0 foram recriados com o novo conteúdo, e a v1.2.0 antiga deixou de existir.
 
 ## [1.0.0] · Diagramas - 2026-12-18
 
