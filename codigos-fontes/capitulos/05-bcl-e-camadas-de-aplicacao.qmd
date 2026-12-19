@@ -127,7 +127,7 @@ A última camada trata de comunicação entre programas. Os **serviços web ASMX
 
 O ***WCF*** (*Windows Communication Foundation*) é descrito como uma estrutura para construir aplicações orientadas a serviços, em que se enviam dados como mensagens assíncronas de um ponto de extremidade (*endpoint*) a outro [@msl-que-e-wcf]. A documentação lista recursos: orientação a serviços, interoperabilidade com padrões da indústria, vários padrões de troca de mensagens (requisição e resposta, mão única e duplex), metadados de serviço em WSDL, contratos de dados, segurança, vários transportes e codificações (HTTP, TCP, canais nomeados, MSMQ), mensagens confiáveis e em fila, transações, suporte a AJAX e REST, e pontos de extensão [@msl-que-e-wcf]. A documentação de Visual Studio resume a motivação histórica numa frase: o WCF é uma estrutura unificada que **substitui** tecnologias mais antigas de comunicação entre processos, como os serviços web ASMX, o .NET Remoting, os Enterprise Services (DCOM) e o MSMQ, reunindo-as num só modelo de programação [@msl-wcf-visual-studio]. Em vez de várias tecnologias, uma só.
 
-O @tbl-asmx-wcf compara os dois, a partir da documentação de comparação entre eles [@msl-asmx-wcf].
+A @tbl-asmx-wcf compara os dois, a partir da documentação de comparação entre eles [@msl-asmx-wcf].
 
 | Aspecto | ASMX | WCF |
 | --- | --- | --- |

@@ -16,7 +16,7 @@ O capítulo 12 terminou com uma promessa feita em maio de 2019: depois do .NET 5
 
 ### O quadro de versões
 
-O @tbl-versoes-dotnet reúne as datas de lançamento e de fim de suporte e os marcos de destaque de cada versão, com o tipo de suporte (suporte de longo prazo, LTS, ou de prazo padrão, STS) do .NET 6 ao .NET 10, com o .NET 11 por ser a versão em vigor ao fim da escrita deste livro. As datas de lançamento vêm dos anúncios no Blog do .NET; as de fim de suporte, do índice de versões do repositório `dotnet/core`.
+A @tbl-versoes-dotnet reúne as datas de lançamento e de fim de suporte e os marcos de destaque de cada versão, com o tipo de suporte (suporte de longo prazo, LTS, ou de prazo padrão, STS) do .NET 6 ao .NET 10, com o .NET 11 por ser a versão em vigor ao fim da escrita deste livro. As datas de lançamento vêm dos anúncios no Blog do .NET; as de fim de suporte, do índice de versões do repositório `dotnet/core`.
 
 | Versão | Lançamento | Fim do suporte | Marcos de destaque |
 | --- | --- | --- | --- |
@@ -58,7 +58,7 @@ O exemplo do capítulo calcula essas janelas a partir das datas do quadro.
 
 ### O papel das postagens de desempenho
 
-Desde 2017, uma pessoa escreve, quase todo verão, uma análise da versão que se aproxima: Stephen Toub, engenheiro da Microsoft, publica a série "Performance Improvements in .NET"; na postagem do .NET 8, ele conta que é uma tradição que começou para si em 2017 [@dotnet-8-desempenho-2023]. Esses textos são longos (o próprio autor brinca com isso) e têm um papel de gênero: documentam, com trechos de código e tabelas de medidas, o que mudou no runtime e nas bibliotecas, e funcionam como o argumento técnico de cada atualização. O @tbl-desempenho lista as postagens, e o que se pode dizer, com base nelas e nos anúncios, sobre cada versão.
+Desde 2017, uma pessoa escreve, quase todo verão, uma análise da versão que se aproxima: Stephen Toub, engenheiro da Microsoft, publica a série "Performance Improvements in .NET"; na postagem do .NET 8, ele conta que é uma tradição que começou para si em 2017 [@dotnet-8-desempenho-2023]. Esses textos são longos (o próprio autor brinca com isso) e têm um papel de gênero: documentam, com trechos de código e tabelas de medidas, o que mudou no runtime e nas bibliotecas, e funcionam como o argumento técnico de cada atualização. A @tbl-desempenho lista as postagens, e o que se pode dizer, com base nelas e nos anúncios, sobre cada versão.
 
 | Versão | Postagem de desempenho | Resumo do que a equipe afirma |
 | --- | --- | --- |

@@ -37,7 +37,7 @@ O livro descreve os padrões e remete às páginas da Ecma, sem reproduzir o tex
 
 ### As edições ao longo do tempo
 
-A Ecma mantém as edições dos dois padrões, e as páginas oficiais permitem montar o histórico do @tbl-edicoes [@ecma-334-pagina; @ecma-335-pagina].
+A Ecma mantém as edições dos dois padrões, e as páginas oficiais permitem montar o histórico da @tbl-edicoes [@ecma-334-pagina; @ecma-335-pagina].
 
 | Edição | ECMA-334 (C#) | ECMA-335 (CLI) |
 | --- | --- | --- |

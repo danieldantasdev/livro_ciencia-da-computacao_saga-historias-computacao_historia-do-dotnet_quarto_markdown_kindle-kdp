@@ -26,6 +26,7 @@ Cada versão corresponde a uma milestone `vX.Y.Z · Tema` e a uma release no Git
 
 ### Alterado
 
+- Regras do projeto: o `PADROES.md` passa a ter as regras por assunto (Código e testes, Fontes e afirmações, Figuras, Estrutura do capítulo, Termos e língua, Versões e milestones), com o script que confere cada uma; ganha as regras do volume 1 que faltavam (fonte da própria empresa, texto jurídico em cópia de terceiros, data de acervo, intervalo de versões, título de seção sem nexo causal, correção de um fato em todos os lugares e testes dos scripts). O `CLAUDE.md` traz um parágrafo por script, com o que ele não lê, não vê ou não confere, e o `README.md` lista o sumário, as fontes a pesquisar, a publicação na KDP e o plano de lançamento.
 - Construção do livro nos PRs: o novo job `termos` do `livro.yml` roda os oito scripts de conferência nos capítulos, nos apêndices e no `referencias.bib`, e reprova o PR quando um capítulo fora de `capitulos-com-aviso.txt` descumpre uma regra de termos, aspas, versões, glossário, fontes, citações, siglas ou apêndices.
 - Livro: o apêndice C passa a trazer o verbete "Heap" (o resumo diz 79 termos), que o glossário de trabalho já tinha e o apêndice não.
 - Fontes: as entradas repetidas do `referencias.bib` viram uma só (`msl-publicacao-visao-geral` e `dotnet-core-indice-versoes`, com a data de leitura de 16/12/2026 e a nota do índice), e os capítulos 1, 15 e 18 passam a citar a chave que ficou.
@@ -59,6 +60,7 @@ Cada versão corresponde a uma milestone `vX.Y.Z · Tema` e a uma release no Git
 
 ### Corrigido
 
+- Livro: a remissão a tabela passa a levar artigo feminino ("A @tbl-versoes-dotnet reúne", "da @tbl-problemas") nos capítulos 2, 3, 4, 5, 6, 7, 13 e 16, porque o Quarto escreve "Tabela N".
 - Diagramas: a linha do tempo das versões dos dois livros passa a mostrar a v1.2.0 · Verificação de links do volume 1 entre as lançadas, em 19 de dezembro de 2026.
 - Livro: palavras de tempo relativo ("hoje", "atual") passam a trazer a data da leitura (dezembro de 2026) nos capítulos 1 a 18, nos apêndices e no prefácio, e os gabaritos dos capítulos 2 e 4 deixam de citar resultado de teste do autor.
 - Livro: os capítulos 1 a 18 passam a cumprir as regras novas do `PADROES.md`: siglas e termos em inglês expandidos na primeira ocorrência de cada capítulo, parágrafos com mais de três fontes divididos, trechos traduzidos de fontes sem aspas, "fonte lida" trocada por "fonte do capítulo" e remissão do apêndice D conferida com o sumário.

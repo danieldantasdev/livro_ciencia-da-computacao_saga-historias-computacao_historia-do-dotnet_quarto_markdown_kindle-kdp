@@ -78,7 +78,7 @@ Como todos esses dados vêm do próprio anunciante, devem ser lidos como alegaç
 
 ### As promessas do lançamento
 
-A partir dos comunicados de 2000 a 2002, podemos listar o que a plataforma prometeu. O @tbl-promessas relaciona cada promessa à fonte e ao capítulo em que veremos como ela se saiu.
+A partir dos comunicados de 2000 a 2002, podemos listar o que a plataforma prometeu. A @tbl-promessas relaciona cada promessa à fonte e ao capítulo em que veremos como ela se saiu.
 
 | Promessa | Fonte | Capítulo |
 | --- | --- | --- |
@@ -141,7 +141,7 @@ Em 2000, ".NET" é uma visão e uma família de produtos para a internet [@ms-vi
 5. Por que o livro marca como divergência a data da submissão do C# e da CLI à Ecma?
 6. Segundo a revista *MSDN Magazine*, o que mudou entre os betas e a versão final, e que efeito isso teve nos leitores?
 7. Explique por que os números do lançamento de 2002 devem ser lidos como alegações de marketing.
-8. Escolha uma promessa do @tbl-promessas e diga em que capítulo do livro vamos conferir se ela foi cumprida.
+8. Escolha uma promessa da @tbl-promessas e diga em que capítulo do livro vamos conferir se ela foi cumprida.
 9. Cite duas informações que este capítulo não conseguiu documentar e diga que tipo de fonte seria necessário.
 
 ## Gabarito dos exercícios {.unnumbered}
