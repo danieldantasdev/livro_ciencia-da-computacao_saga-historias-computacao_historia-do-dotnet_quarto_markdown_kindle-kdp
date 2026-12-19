@@ -181,7 +181,7 @@ Passos que cabem ao Daniel, na ordem; a ordem dos campos no painel não foi veri
 **Fechar a versão 1.1.0 (rascunho)**
 
 1. Conferir no painel que o rascunho está completo e que nada foi enviado para revisão.
-2. Abrir o PR que fecha a #28 (`Closes #28`; a branch nasce de `gh issue develop`, porque a tarefa é só o rascunho). Ao mesclá-lo, a skill `github-mesclar-pr` fecha a versão com `changelog-versao --fechar v1.1.0 --tema "Publicação KDP"`, e o workflow `publicar` cria a tag, o release e anexa o EPUB e o PDF. O release da v1.1.0 não significa livro à venda.
+2. Abrir o PR que fecha a #28 (`Closes #28`; a branch nasce de `gh issue develop`, porque a tarefa é só o rascunho). Ao mesclá-lo, a skill `github-mesclar-pr` fecha a versão com `changelog-versao --fechar v1.1.0 --tema "Rascunho na KDP"`, e o workflow `publicar` cria a tag, o release e anexa o EPUB e o PDF. O release da v1.1.0 não significa livro à venda.
 
 **Depois da publicação (v1.3.0, tarefa #188)**
 
