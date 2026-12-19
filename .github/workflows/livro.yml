@@ -14,6 +14,7 @@ jobs:
     uses: danieldantasdev/claude-code-vertical_marketplace-skills-agents-hooks_personal-toolkit_github-actions_posix-sh-2024/.github/workflows/modelo-livro-quarto.yml@v2
     with:
       pasta: codigos-fontes
+      referencia-nao-resolvida-reprova: true
 
   # Unitários (testes/unitarios/), integração (testes/integracoes/, com os SDKs do .NET 8 e 10: o
   # exemplo multialvo do capítulo 12 roda nos dois) e arquitetura (regras do repositório central).
