@@ -20,7 +20,7 @@ A página de autor de Guthrie no blog oficial da Microsoft exibe o cargo de *Exe
 
 ### Quem aparece nas fontes, e com qual papel
 
-O @tbl-pessoas reúne as pessoas que as fontes deste livro permitem situar, com o papel que a **própria fonte** indica. Os cargos mudam; valem na data de leitura.
+A @tbl-pessoas reúne as pessoas que as fontes deste livro permitem situar, com o papel que a **própria fonte** indica. Os cargos mudam; valem na data de leitura.
 
 | Pessoa | Papel documentado | Fonte |
 | --- | --- | --- |
@@ -56,7 +56,7 @@ A comunidade aparece nas fontes em três formas: eventos, grupos locais e contri
 
 O capítulo 10 mostrou o que a Microsoft **prometeu** em 2014: repositório público como sistema principal, revisões públicas, documentos de design compartilhados e contribuições por *pull request* [@dotnet-core-open-source-2014]. Cultura, porém, se vê quando uma decisão colide com a promessa. Um caso bem documentado, de outubro de 2021, mostra o novo hábito em ação e os seus limites.
 
-**O caso do Hot Reload.** O *Hot Reload* aplica mudanças de código a um programa em execução, sem reiniciá-lo; o comando `dotnet watch` é a forma de usá-lo pela linha de comando. O @tbl-hot-reload reconstrói a sequência pelas postagens e pelas páginas do GitHub.
+**O caso do Hot Reload.** O *Hot Reload* aplica mudanças de código a um programa em execução, sem reiniciá-lo; o comando `dotnet watch` é a forma de usá-lo pela linha de comando. A @tbl-hot-reload reconstrói a sequência pelas postagens e pelas páginas do GitHub.
 
 | Data | Fato | Fonte |
 | --- | --- | --- |
@@ -97,7 +97,7 @@ Os estatutos mandam a diretoria adotar uma política de governança de projetos,
 
 ### Sustentabilidade: quando a comunidade é mantida por poucos
 
-Código aberto não paga, sozinho, quem o mantém. Entre 2025 e 2026, vários mantenedores de bibliotecas muito usadas no ecossistema trocaram o modelo de licença ou de cobrança, e as razões que eles dão são a parte documentada do assunto. O @tbl-sustentabilidade resume os casos conferidos em fonte primária.
+Código aberto não paga, sozinho, quem o mantém. Entre 2025 e 2026, vários mantenedores de bibliotecas muito usadas no ecossistema trocaram o modelo de licença ou de cobrança, e as razões que eles dão são a parte documentada do assunto. A @tbl-sustentabilidade resume os casos conferidos em fonte primária.
 
 | Biblioteca | O que mudou | Razão dada | Fonte |
 | --- | --- | --- | --- |
@@ -129,7 +129,7 @@ Em 2014, a Microsoft prometeu uma plataforma construída em público. As fontes 
 
 ### Exemplo 1: o Hot Reload em dias
 
-O código completo está em `codigos-fontes/codigo/cap16-hot-reload-em-dias/`. O programa guarda as quatro datas do @tbl-hot-reload e imprime quantos dias cada uma ficou do anúncio. Com o SDK do .NET 10:
+O código completo está em `codigos-fontes/codigo/cap16-hot-reload-em-dias/`. O programa guarda as quatro datas da @tbl-hot-reload e imprime quantos dias cada uma ficou do anúncio. Com o SDK do .NET 10:
 
 ```sh
 cd codigos-fontes/codigo/cap16-hot-reload-em-dias

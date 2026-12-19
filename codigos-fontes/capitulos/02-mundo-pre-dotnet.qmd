@@ -88,7 +88,7 @@ A visão geral do .NET Framework, de dezembro de 2026, lista os objetivos para o
 
 Um *assembly* é a unidade de implantação e de versão do .NET: o arquivo que reúne o código compilado e um *manifesto* com o nome, a versão e as dependências. A página sobre DLLs compara os dois mundos. No modelo de assemblies, a informação de versão fica registrada no manifesto e é aplicada pelo CLR, enquanto nas DLLs do Win32 o sistema operacional não consegue impor a versão e cabe ao desenvolvedor garantir a compatibilidade [@msl-o-que-e-dll]. O manifesto também traz a lista de dependências, de modo que o CLR pode manter um conjunto consistente de assemblies, o que, nas DLLs compartilhadas, não é possível [@msl-o-que-e-dll]. E o CLR, como vimos, guarda as dependências e os tipos como metadados junto do código, em vez de no registro do sistema [@msl-clr].
 
-O @tbl-problemas resume o paralelo entre o problema e a resposta declarada.
+A @tbl-problemas resume o paralelo entre o problema e a resposta declarada.
 
 | Problema do mundo anterior | Resposta declarada no .NET Framework |
 | --- | --- |
@@ -181,7 +181,7 @@ Pela @fig-marcos-antes-do-dotnet, quantos anos separam a demonstração do Visua
 5. O que eram as MFC e o que, segundo o comunicado de 1992, elas incluíam?
 6. Qual a diferença entre ASP clássico e ASP.NET, e o que a fonte diz sobre o destino do ASP clássico a partir do IIS 6.0?
 7. Liste, em ordem cronológica, quatro datas do processo entre a Sun e a Microsoft, e diga de quem é a versão dos fatos em cada data.
-8. Escolha duas linhas do @tbl-problemas e explique por que a ligação entre problema e resposta é uma interpretação, e não um fato documentado.
+8. Escolha duas linhas da @tbl-problemas e explique por que a ligação entre problema e resposta é uma interpretação, e não um fato documentado.
 9. Execute o programa do Exemplo 1. O arquivo de projeto declara a versão `1.2.3`: por que a saída mostra `1.2.3.0`?
 
 ## Gabarito dos exercícios {.unnumbered}

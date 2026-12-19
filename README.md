@@ -48,6 +48,10 @@ Detalhes em [CONTRIBUTING.md](CONTRIBUTING.md).
 | [ROADMAP.md](ROADMAP.md) | Direção do projeto |
 | [CHANGELOG.md](CHANGELOG.md) | Histórico de mudanças por versão |
 | [documentacoes/registros-de-decisao-de-arquitetura](documentacoes/registros-de-decisao-de-arquitetura/README.md) | Registros de decisão de arquitetura |
+| [documentacoes/sumario.md](documentacoes/sumario.md) | Sumário, objetivos por capítulo, páginas e cronograma |
+| [documentacoes/fontes-a-pesquisar.md](documentacoes/fontes-a-pesquisar.md) | Onde procurar as fontes do livro |
+| [documentacoes/publicacao-kdp.md](documentacoes/publicacao-kdp.md) | Os dados que vão ao painel da Amazon KDP e as decisões de publicação |
+| [documentacoes/plano-de-lancamento.md](documentacoes/plano-de-lancamento.md) | O plano de lançamento do livro |
 | [documentacoes/glossario.md](documentacoes/glossario.md) | Os termos do projeto, uma palavra por ideia |
 | [documentacoes/diagramas](documentacoes/diagramas/README.md) | Os diagramas de arquitetura do projeto, em Mermaid |
 | [PADROES.md](PADROES.md) | A régua de qualidade e as regras de código ou de texto |

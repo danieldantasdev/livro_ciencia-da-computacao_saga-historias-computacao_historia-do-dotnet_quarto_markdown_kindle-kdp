@@ -135,7 +135,7 @@ Uma leitura do livro, e não da documentação: o DLR prolonga a promessa multil
 
 ### Juntando as peças
 
-Retomando o ciclo da @fig-ciclo-do-codigo com os nomes certos: o compilador (de C#, de Visual Basic ou de outra linguagem) segue o CTS e, se o componente for público, o CLS, e grava um assembly com CIL e metadados; o CLR carrega o assembly, usa os metadados para localizar tipos e resolver chamadas, verifica o código, compila cada método por JIT na primeira chamada e fornece serviços durante a execução, entre eles a coleta de lixo [@msl-execucao-gerenciada; @msl-clr]. O @tbl-papeis resume o papel de cada peça.
+Retomando o ciclo da @fig-ciclo-do-codigo com os nomes certos: o compilador (de C#, de Visual Basic ou de outra linguagem) segue o CTS e, se o componente for público, o CLS, e grava um assembly com CIL e metadados; o CLR carrega o assembly, usa os metadados para localizar tipos e resolver chamadas, verifica o código, compila cada método por JIT na primeira chamada e fornece serviços durante a execução, entre eles a coleta de lixo [@msl-execucao-gerenciada; @msl-clr]. A @tbl-papeis resume o papel de cada peça.
 
 | Peça | O que faz | Onde aparece |
 | --- | --- | --- |

@@ -65,7 +65,7 @@ A página de versões lista os recursos principais das primeiras versões, e é 
 
 **Versões 4.7 a 4.8.** As páginas de novidades dão ênfase a acessibilidade, a melhorias de criptografia (no 4.8, menor impacto do modo FIPS, de *Federal Information Processing Standards*, padrões federais de processamento de informação dos Estados Unidos) e do WPF (suporte a DPI, de *dots per inch* (pontos por polegada), alto, no 4.8), entre outras [@msl-novidades-framework]. A 4.8.1 acrescenta suporte nativo a Arm64 e melhorias de acessibilidade em dicas de ferramenta [@msl-novidades-framework]. O tom dessas versões, descrito pela própria documentação, é o de uma plataforma estável: a 4.8 e a 4.8.1 constroem sobre as versões anteriores da série 4.x, adicionando correções e alguns recursos novos, mantendo-se um produto muito estável [@msl-novidades-framework].
 
-O @tbl-recursos resume esse percurso.
+A @tbl-recursos resume esse percurso.
 
 | Versão | Destaques documentados |
 | --- | --- |
