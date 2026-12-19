@@ -125,6 +125,14 @@ O mesmo programa do exemplo mostra as gerações em ação: um objeto recém-cri
 
 Detalhes do GC (modos de estação de trabalho e servidor, GC em segundo plano, ajustes de configuração) variam muito entre o .NET Framework e o .NET moderno. O capítulo 14 trata do GC do .NET moderno; aqui interessa só a ideia de que a plataforma tomou para si uma tarefa que antes era do programador. A documentação registra uma mudança: a coleta de lixo em segundo plano (*background garbage collection*) substitui a coleta concorrente a partir do .NET Framework 4 e, desde o 4.5, vale tanto para a estação de trabalho quanto para o servidor [@msl-gc-segundo-plano].
 
+### O DLR: serviços para linguagens dinâmicas
+
+O CLR recebeu, ao lado dos serviços já descritos, uma camada para outra família de linguagens. O *DLR* (*Dynamic Language Runtime*, ambiente de execução de linguagens dinâmicas) é descrito pela documentação como um ambiente de execução que acrescenta ao CLR um conjunto de serviços para linguagens dinâmicas [@msl-dlr]. Na seção sobre a arquitetura do DLR, a página lista três serviços: as árvores de expressão, com as quais ele representa a semântica das linguagens; o *cache* de sítios de chamada (*call site caching*), em que um sítio de chamada dinâmica é o ponto do código onde se faz uma operação como `a + b` ou `a.b()` sobre objetos dinâmicos; e a interoperabilidade de objetos dinâmicos, um conjunto de classes e interfaces que representam objetos e operações dinâmicos [@msl-dlr].
+
+A página cita o IronPython como exemplo de linguagem desenvolvida com o DLR e diz que o DLR leva objetos dinâmicos ao C# e ao Visual Basic, para dar suporte a comportamento dinâmico nessas linguagens e permitir que elas interoperem com as dinâmicas [@msl-dlr]. Como o CLR, o DLR é parte do .NET [@msl-dlr]. A documentação consultada não diz em que versão do .NET Framework o DLR entrou; por isso o livro não o atribui a uma versão. O capítulo 9 o reencontra entre os componentes do Silverlight 2. O volume 1 da saga, previsto e ainda não publicado, trata do lado da linguagem C#.
+
+Uma leitura do livro, e não da documentação: o DLR prolonga a promessa multilíngue do começo do capítulo. A CIL, o CTS e o CLS sustentam linguagens compiladas diferentes sobre o mesmo ambiente; o DLR acrescenta serviços para as dinâmicas, sem trocar essa base.
+
 ### Juntando as peças
 
 Retomando o ciclo da @fig-ciclo-do-codigo com os nomes certos: o compilador (de C#, de Visual Basic ou de outra linguagem) segue o CTS e, se o componente for público, o CLS, e grava um assembly com CIL e metadados; o CLR carrega o assembly, usa os metadados para localizar tipos e resolver chamadas, verifica o código, compila cada método por JIT na primeira chamada e fornece serviços durante a execução, entre eles a coleta de lixo [@msl-execucao-gerenciada; @msl-clr]. O @tbl-papeis resume o papel de cada peça.
@@ -179,6 +187,7 @@ Por que a primeira chamada de um método costuma ser mais lenta que as seguintes
 - O JIT compila a CIL por método, na primeira chamada, e o Ngen.exe oferecia a compilação antecipada no .NET Framework.
 - O CTS define os tipos comuns (valor e referência, em cinco categorias); o CLS define o subconjunto público que qualquer linguagem consegue consumir.
 - O GC libera memória automaticamente, com *heap* gerenciado, raízes, grafo de alcançabilidade e três gerações.
+- O DLR acrescenta ao CLR serviços para linguagens dinâmicas (árvores de expressão, *cache* de sítios de chamada e interoperabilidade de objetos dinâmicos); a documentação não diz em que versão do .NET Framework ele entrou.
 - Os detalhes do .NET Framework (Ngen, verificação, GC) diferem do .NET moderno e voltam nos capítulos 6 e 14.
 
 ## Exercícios
