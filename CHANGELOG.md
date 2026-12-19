@@ -6,6 +6,12 @@ Cada versão corresponde a uma milestone `vX.Y.Z · Tema` e a uma release no Git
 
 ## [Não lançado]
 
+## [1.3.0] · Rascunho na KDP - 2026-12-19
+
+### Alterado
+
+- Publicação: o rascunho do livro no painel da Amazon KDP foi atualizado em 19/12/2026 com o EPUB depois do alinhamento com o volume 1 (4,7 MB, validado no Kindle Previewer sem erros), sem envio para a revisão da Amazon; `documentacoes/publicacao-kdp.md` registra o resultado e o que mudou no livro desde 18/12/2026.
+
 ## [1.2.0] · Alinhamento com o C# - 2026-12-19
 
 ### Adicionado

@@ -158,13 +158,27 @@ Também escrevo porque acredito em compartilhar o que aprendo. Já escrevo artig
 
 **No livro:** o prefácio traz o motivo e a seção "Sobre o autor" traz uma versão curta desta biografia (sem a lista de tecnologias e sem a frase sobre estruturas de dados); o texto do livro é o vigente. **Origem dos fatos:** o currículo de abril de 2025 e o LinkedIn, passados pelo Daniel em 16/12/2026; "mais de dez anos", a Engenharia de Software concluída e o Senac DN foram ditos por ele. **Redação do assistente, aprovada em 16/12/2026:** "Desde que comecei a programar, fiquei fascinado", "o C pela clareza com que mostra como o computador funciona", "o C++ pelo que acrescentou" e "Usando o .NET todos os dias, percebi". **A conferir:** o limite de caracteres da biografia no painel; se passar, cortar a lista de pós-graduações.
 
+## Rascunho da v1.3.0 (19/12/2026)
+
+Segundo rascunho no painel, tarefa #217, com o livro depois do alinhamento com o volume 1. O EPUB foi gerado de `chore/atualiza-rascunho-na-kdp/217` (4,7 MB, sem a capa dentro) e validado no Kindle Previewer 4.0.6, na linha de comando: 0 erros e 0 problemas de qualidade, com o aviso esperado "Cover not specified", porque a capa vai à parte.
+
+| Item | Resultado |
+| --- | --- |
+| Conversão da KDP | Converteu o EPUB sem erro (informado pelo Daniel em 19/12/2026) |
+| Tamanho depois da conversão | Informado como adequado pelo Daniel, sem o valor anotado; o de 17/12/2026 era 3,22 MB |
+| Prévia e capa | Conferidas no painel, sem problema |
+| Metadados, descrição, palavras-chave, categorias, preço, KDP Select, DRM e declaração de IA | Conferidos contra este documento, sem diferença |
+| Envio para revisão | Não enviado; o livro segue como rascunho |
+
+Mudanças no livro desde o rascunho de 18/12/2026: o conteúdo de TPL, DLR e do CLR dos genéricos nos capítulos 4, 5 e 6 (tarefa #200), o verbete "Heap" no apêndice C, as entradas repetidas do `referencias.bib` unificadas (324 entradas), e, nos capítulos, siglas expandidas, frases de tempo relativo com ano, traduções sem aspas e parágrafos com no máximo três chaves de citação, sem mudar o que o texto afirma. As 28 figuras e a descrição da página não mudaram.
+
 ## Roteiro de envio no painel da KDP
 
 Passos que cabem ao Daniel, na ordem; a ordem dos campos no painel não foi verificada. Os valores a colar estão nas seções acima; o que depende do painel fica marcado.
 
 **Antes de abrir o painel**
 
-1. Gerar o EPUB final (`cd codigos-fontes && quarto render --to epub`); o arquivo sai em `codigos-fontes/_book/`. Em 17/12/2026 ele tem cerca de 4,9 MB. O PDF não vai para o painel; o workflow `publicar` o gera e o anexa ao release.
+1. Gerar o EPUB final (`cd codigos-fontes && quarto render --to epub`); o arquivo sai em `codigos-fontes/_book/`. Em 17/12/2026 ele tem cerca de 4,9 MB, e em 19/12/2026, 4,7 MB (4.722.491 bytes). O PDF não vai para o painel; o workflow `publicar` o gera e o anexa ao release.
 2. Abrir o EPUB no Kindle Previewer e corrigir os avisos. Olhar o texto das figuras mais densas (`mapa-das-cinco-partes` e as figuras `linha-do-tempo-*`), porque os PNGs estão em 1x; se ficarem borrados, uma hipótese é 1,5x, que ainda precisa ser medida (tamanho do EPUB e custo de entrega).
 3. Terminar a leitura final do livro (#85) e conferir a grafia do nome "Evellyn de Oliveira" nos agradecimentos.
 4. Reconfirmar, contra as fontes `so-2026-metodologia` e `so-2026-linguagens` do `referencias.bib`, os números do Stack Overflow no capítulo 17.
@@ -181,7 +195,7 @@ Passos que cabem ao Daniel, na ordem; a ordem dos campos no painel não foi veri
 **Fechar a versão 1.3.0 (rascunho)**
 
 1. Conferir no painel que o rascunho está completo e que nada foi enviado para revisão.
-2. Abrir o PR que fecha a #28 (`Closes #28`; a branch nasce de `gh issue develop`, porque a tarefa é só o rascunho). Ao mesclá-lo, a skill `github-mesclar-pr` fecha a versão com `changelog-versao --fechar v1.3.0 --tema "Rascunho na KDP"`, e o workflow `publicar` cria a tag, o release e anexa o EPUB e o PDF. O release da v1.3.0 não significa livro à venda.
+2. Abrir o PR que fecha a #217 (`Closes #217`; a #28 já foi fechada e a branch nasce de `gh issue develop`). Antes de mesclá-lo, a skill `github-mesclar-pr` fecha a versão na branch com `changelog-versao --fechar v1.3.0 --tema "Rascunho na KDP"`; ao mesclá-lo, a skill `github-mesclar-pr` fecha a versão com `changelog-versao --fechar v1.3.0 --tema "Rascunho na KDP"`, o workflow `publicar` cria a tag, o release e anexa o EPUB e o PDF. O release da v1.3.0 não significa livro à venda.
 
 **Depois da publicação (v1.4.0, tarefa #188)**
 
