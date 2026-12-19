@@ -23,7 +23,7 @@ timeline
         18 de dezembro de 2026 : v0.6.0 Parte V : v0.7.0 Parte VI e apêndices : v1.0.0 Diagramas
     section C#, planejadas
         5 de setembro de 2027 : v0.8.0 Revisão geral
-        30 de setembro de 2027 : v1.1.0 Publicação KDP
+        30 de setembro de 2027 : v1.1.0 Rascunho na KDP
         31 de outubro de 2027 : v1.2.0 Verificação de links
         30 de novembro de 2027 : v1.3.0 Publicação em produção
 ```
