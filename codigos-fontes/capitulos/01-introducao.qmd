@@ -39,7 +39,7 @@ Console.WriteLine($"Arquitetura: {RuntimeInformation.ProcessArchitecture}");
 Console.WriteLine($"Tipo base de string vem de: {typeof(string).Assembly.GetName().Name}");
 ```
 
-Testado com o SDK 10.0.202 (*software development kit*, kit de desenvolvimento de software) (C# 14, alvo `net10.0`). Em um Mac com processador Arm, a saída foi:
+Testado com o SDK (*software development kit*, kit de desenvolvimento de software) 10.0.202 (C# 14, alvo `net10.0`). Em um Mac com processador Arm, a saída foi:
 
 ```text
 Plataforma: .NET 10.0.6
@@ -69,7 +69,7 @@ A documentação oficial da Microsoft descreve o .NET como uma plataforma de des
 
 A própria documentação chama de "pilares" o ambiente de execução, as bibliotecas e as linguagens, e coloca as ferramentas e as pilhas de aplicação acima deles [@msl-introducao-dotnet]. É uma boa maneira de ler o resto do livro: quase toda a história do .NET é a história de como esses pilares mudaram, quem os mantém e onde eles rodam.
 
-Quando falamos do ambiente de execução, usaremos a sigla CLR, de *Common Language Runtime* (ambiente comum de execução de linguagens). A documentação o descreve como o componente que executa o código e oferece serviços como coleta de lixo, tratamento de exceções e integração entre linguagens [@msl-clr]. A tradução do código-fonte passa pela CIL, de *Common Intermediate Language* (linguagem intermediária comum), e pela compilação JIT, de *just-in-time* (sob demanda). Esses termos voltam em detalhe no capítulo 4; por ora, basta saber que existem. Os termos do livro estão reunidos no glossário, no fim.
+Quando falamos do ambiente de execução, usaremos a sigla CLR (*Common Language Runtime*, ambiente comum de execução de linguagens). A documentação o descreve como o componente que executa o código e oferece serviços como coleta de lixo, tratamento de exceções e integração entre linguagens [@msl-clr]. A tradução do código-fonte passa pela CIL (*Common Intermediate Language*, linguagem intermediária comum), e pela compilação JIT (*just-in-time*, sob demanda). Esses termos voltam em detalhe no capítulo 4; por ora, basta saber que existem. Os termos do livro estão reunidos no glossário, no fim.
 
 ### O que se entendia em 2002
 
