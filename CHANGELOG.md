@@ -8,6 +8,7 @@ Cada versão corresponde a uma milestone `vX.Y.Z · Tema` e a uma release no Git
 
 ### Alterado
 
+- Construção do livro nos PRs: uma citação `[@chave]` que não está no `referencias.bib` passa a reprovar o job `construir`, em vez de aparecer só como aviso no log.
 - Construção do livro nos PRs: uma referência cruzada que o Quarto não consegue resolver (capítulo, figura ou tabela) passa a reprovar o job `construir`, em vez de aparecer só como aviso no log.
 - Diagrama `milestones-e-versoes`: a linha do tempo passa a mostrar a numeração nova do C# (a Parte VI e os apêndices em versões separadas, e as versões seguintes um número acima) e a v1.2.0 do .NET como lançada.
 - Diagrama `milestones-e-versoes`: a v1.1.0 do C# aparece como "Rascunho na KDP", o nome que ela tem no volume 1.
