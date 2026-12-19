@@ -6,8 +6,11 @@ Cada versão corresponde a uma milestone `vX.Y.Z · Tema` e a uma release no Git
 
 ## [Não lançado]
 
+## [1.2.0] · Alinhamento com o C# - 2026-12-19
+
 ### Adicionado
 
+- Conferência dos textos: o `conferir-siglas.sh` passa a aceitar a sigla em negrito seguida de parênteses com a expansão (`**GC** (*garbage collector*, coletor de lixo)`), forma que o livro já usava nos verbetes de lista, e o `conferir-citacoes.sh` deixa de contar as chaves da legenda de figura, cuja linha "Fonte" lista a chave de cada marco; os dois têm caso de teste que falha sem a mudança.
 - Conferência dos textos: oito scripts em `codigos-fontes/scripts/` (`conferir-termos`, `-aspas`, `-versoes`, `-glossario`, `-fontes`, `-citacoes`, `-siglas` e `-apendices`), adotados do volume 1, que conferem os capítulos, os apêndices e o prefácio contra o `PADROES.md` e o glossário, e o `renderizar-diagramas.sh`, que gera os diagramas Mermaid. As listas `capitulos-com-aviso.txt`, `siglas-dispensadas.txt`, `termos-ignorados.txt` e `glossario-so-do-projeto.txt` guardam o que é escolha do livro. Cada script tem o seu teste em `testes/unitarios/<script>/testar.sh`, e o teste do `ajustar-epub.sh` passa para `testes/unitarios/ajustar-epub/`. Os capítulos listados em `capitulos-com-aviso.txt` só avisam até serem corrigidos.
 - Publicação: roteiro de envio no painel da KDP em `documentacoes/publicacao-kdp.md`, com o que fazer antes, durante e depois da publicação, e a decisão de usar DRM no e-book (17/12/2026).
 - Livro: três diagramas e um gráfico, com descrição em texto para leitores de tela: a compilação em camadas (capítulo 14), as formas de hospedagem e os modos de renderização do Blazor (capítulo 15), o tempo de suporte das plataformas comparadas (capítulo 17) e o índice do roteiro oficial do .NET (capítulo 18).
@@ -26,6 +29,7 @@ Cada versão corresponde a uma milestone `vX.Y.Z · Tema` e a uma release no Git
 
 ### Alterado
 
+- Livro: os capítulos 1 a 18 e os apêndices B e C passam a cumprir as conferências automáticas e saem da lista de aviso, que fica vazia: toda sigla é expandida na primeira ocorrência de cada capítulo (a lista de siglas dispensadas ganha os nomes de produto, empresa, evento e licença que o livro não expande), as frases de tempo relativo ganham ano ou trocam "mais recente" por "de versão mais alta", as traduções entre aspas perdem as aspas e os parágrafos com mais de três chaves de citação são divididos, sem mudar o que o texto afirma nem as fontes.
 - Regras do projeto: o `PADROES.md` passa a ter as regras por assunto (Código e testes, Fontes e afirmações, Figuras, Estrutura do capítulo, Termos e língua, Versões e milestones), com o script que confere cada uma; ganha as regras do volume 1 que faltavam (fonte da própria empresa, texto jurídico em cópia de terceiros, data de acervo, intervalo de versões, título de seção sem nexo causal, correção de um fato em todos os lugares e testes dos scripts). O `CLAUDE.md` traz um parágrafo por script, com o que ele não lê, não vê ou não confere, e o `README.md` lista o sumário, as fontes a pesquisar, a publicação na KDP e o plano de lançamento.
 - Construção do livro nos PRs: o novo job `termos` do `livro.yml` roda os oito scripts de conferência nos capítulos, nos apêndices e no `referencias.bib`, e reprova o PR quando um capítulo fora de `capitulos-com-aviso.txt` descumpre uma regra de termos, aspas, versões, glossário, fontes, citações, siglas ou apêndices.
 - Livro: o apêndice C passa a trazer o verbete "Heap" (o resumo diz 79 termos), que o glossário de trabalho já tinha e o apêndice não.
