@@ -72,6 +72,9 @@ Reunir os termos do livro, com a grafia adotada. Os termos estão em ordem alfab
 **DLL**
 :   *Dynamic link library* (biblioteca de vínculo dinâmico): arquivo de código compartilhado entre programas no Windows. Grafia: DLL. Um assembly do .NET pode ter a extensão `.dll`, mas não é uma DLL do Win32 (o capítulo 2 explica a diferença).
 
+**DLR**
+:   *Dynamic Language Runtime* (ambiente de execução de linguagens dinâmicas): o conjunto de serviços que se soma ao CLR para as linguagens dinâmicas e leva objetos dinâmicos ao C# e ao Visual Basic. Grafia: DLR, com a expansão em itálico na primeira ocorrência.
+
 **Ecma**
 :   A organização internacional de padrões (*Ecma International*) que ratificou os padrões de C# (ECMA-334) e da CLI (ECMA-335). Grafia: Ecma, em todo texto do livro; ECMA só nos números dos padrões (ECMA-334, ECMA-335) e no título de documento citado, e os números levam artigo masculino ("o ECMA-335").
 
@@ -203,6 +206,9 @@ Reunir os termos do livro, com a grafia adotada. Os termos estão em ordem alfab
 
 **STS**
 :   *Standard-term support* (suporte de prazo padrão): categoria das versões de numeração ímpar do .NET, com dois anos de suporte na política de dezembro de 2026; antes chamada de *Current*. Grafia: STS.
+
+**TPL**
+:   *Task Parallel Library* (biblioteca de tarefas): o conjunto de tipos e APIs dos espaços de nomes `System.Threading` e `System.Threading.Tasks` para programação paralela e assíncrona, que a documentação apresenta como o novo modelo a partir do .NET Framework 4. Grafia: TPL, com a expansão em itálico na primeira ocorrência.
 
 **Unity**
 :   A engine de jogos cuja documentação descreve os *scripting back ends* ("motores de execução de scripts"): o JIT está disponível só em parte das plataformas, e a compilação AOT é exigida no iOS e na maioria dos consoles (capítulo 8). Entrou em 2016 no grupo técnico (*Technical Steering Group*) da .NET Foundation, com a Red Hat e a JetBrains (capítulo 10). Grafia: Unity.

@@ -44,6 +44,14 @@ Console.WriteLine($"List<int>: soma = {generica.Sum()}");
 
 Com o SDK 10.0.202 (*software development kit*, kit de desenvolvimento de software), as duas somas dão 60. A diferença está no que o compilador pode conferir: na versão antiga, o `(int)` é uma promessa do programador que só será verificada em tempo de execução; na genérica, o tipo já está na declaração. Essa mudança, de "tudo é objeto" para "o tipo faz parte da declaração", foi uma das mais importantes da BCL, e o capítulo 6 situa em qual versão do .NET Framework ela chegou. Os genéricos chegaram com o .NET Framework 2.0, como mostra o quadro de versões do capítulo 6.
 
+### Tarefas e paralelismo: a TPL
+
+Outra parte da BCL mudou o modo de escrever programas com várias linhas de execução: a *TPL* (*Task Parallel Library*, biblioteca de tarefas). A documentação a define como um conjunto de tipos e APIs públicos nos espaços de nomes `System.Threading` e `System.Threading.Tasks` [@msl-tpl]. Ela ajusta o grau de concorrência para usar da forma mais eficiente todos os processadores disponíveis e cuida do particionamento do trabalho, do agendamento de *threads* no `ThreadPool`, do suporte a cancelamento e do gerenciamento de estado [@msl-tpl].
+
+A TPL tem um marco de versão documentado. A página sobre o modelo assíncrono anterior (APM, *Asynchronous Programming Model*, modelo de programação assíncrona), feito de pares de métodos `Begin...` e `End...` e do tipo `IAsyncResult`, diz que, a partir do .NET Framework 4, a TPL oferece um novo modelo de programação assíncrona e paralela [@msl-apm]. A página da própria TPL acrescenta que, no .NET Framework 4, ela é a forma preferida de escrever código com várias *threads* e código paralelo [@msl-tpl]. Nenhuma das duas páginas diz que a TPL foi introduzida nessa versão; o que está documentado é a recomendação.
+
+A documentação traz também um aviso de custo: se um laço faz pouco trabalho em cada iteração, ou não roda muitas iterações, a sobrecarga do paralelismo pode deixar o código mais lento [@msl-tpl]. O volume 1 da saga, previsto e ainda não publicado, trata de `async` e `await` do ponto de vista da linguagem C#; aqui interessa que a biblioteca de tarefas faz parte da BCL do .NET Framework 4, e o capítulo 6 a situa no quadro de versões.
+
 ### Um mapa das camadas
 
 Antes de entrar nas camadas, a @fig-camadas-do-framework resume a ideia central de cada uma.
@@ -162,6 +170,7 @@ O tipo `System.Collections.Generic.List<T>` pertence a qual espaço de nomes, e 
 
 - O .NET Framework é o CLR mais uma biblioteca de classes; a BCL é a base de uso geral sobre a qual as camadas de aplicação são construídas.
 - As coleções mostram a evolução da BCL: de `System.Collections`, com `Object`, para as coleções genéricas, com tipo conferido na compilação.
+- A TPL, nos espaços de nomes `System.Threading` e `System.Threading.Tasks`, cuida de particionar o trabalho, agendar *threads* e cancelar; a documentação a apresenta como o novo modelo assíncrono e paralelo a partir do .NET Framework 4.
 - O ADO.NET separa o acesso a dados (provedores) da manipulação (`DataSet`), e, em dezembro de 2026, é complementado por pacotes como o `Microsoft.Data.SqlClient` e pelo Entity Framework.
 - O Windows Forms é o modelo de formulários, controles e eventos para a área de trabalho; o WPF acrescenta XAML, vinculação de dados e gráficos vetoriais.
 - O ASP.NET Web Forms é centrado em páginas, eventos e `ViewState`; o ASP.NET MVC separa modelo, visão e controlador e é mais fácil de testar; um não substitui o outro.

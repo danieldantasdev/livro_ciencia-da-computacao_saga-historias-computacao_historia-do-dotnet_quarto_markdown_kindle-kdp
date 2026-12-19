@@ -92,6 +92,7 @@ Arquivo: `codigos-fontes/capitulos/04-clr-cil-jit.qmd`. Escrita de 2027-02-01 a 
 - Compilação JIT e metadados de assemblies
 - CTS e CLS: tipos e regras comuns
 - Gerenciamento de memória e coleta de lixo em visão geral
+- O DLR: serviços para linguagens dinâmicas sobre o CLR
 - Exemplo curto de código com a versão do SDK indicada
 
 ### Capítulo 5: A BCL e as camadas de aplicação: WinForms, ASP.NET, ADO.NET, WCF, WPF (~30 páginas)
@@ -107,6 +108,7 @@ Arquivo: `codigos-fontes/capitulos/05-bcl-e-camadas-de-aplicacao.qmd`. Escrita d
 **Tópicos**
 
 - A BCL e seu crescimento ao longo das versões (a verificar)
+- Tarefas e paralelismo: a TPL
 - Aplicações de área de trabalho: WinForms e WPF
 - Aplicações web: ASP.NET Web Forms e MVC
 - Serviços: ASMX e WCF
@@ -126,6 +128,7 @@ Arquivo: `codigos-fontes/capitulos/06-versoes-1-a-4-8.qmd`. Escrita de 2027-02-1
 
 - Quadro de versões e marcos (datas a verificar)
 - Mudanças de runtime e de bibliotecas por versão
+- O que os genéricos mudaram no CLR
 - Compatibilidade, instalação lado a lado e GAC (a verificar)
 - Fim do desenvolvimento ativo do .NET Framework
 
