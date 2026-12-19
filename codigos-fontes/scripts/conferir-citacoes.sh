@@ -6,7 +6,7 @@
 #    dentro de um mesmo colchete;
 #  - chave citada que não é entrada do referencias.bib (vale em qualquer texto fora de bloco de código e de código em linha,
 #    inclusive em tabela, lista, exemplos, exercícios e gabarito).
-# A contagem por parágrafo não vê tabela, lista nem as seções Exemplos, Exercícios e Gabarito (parágrafo = linhas seguidas
+# A contagem por parágrafo não vê tabela, lista, legenda de figura (a linha que começa por "![", cuja fonte lista as chaves de cada item, como o PADROES.md manda) nem as seções Exemplos, Exercícios e Gabarito (parágrafo = linhas seguidas
 # sem linha em branco, título, cerca de código ou linha de bloco ":::").
 # Sem a pasta como argumento, lê os capítulos, os apêndices e o prefácio (index.qmd).
 # Entram na contagem, como prosa, a legenda de tabela (": legenda") e a nota de rodapé ("[^1]: ..."); a cerca de código só
@@ -66,7 +66,7 @@ for arquivo in "$@"; do
     /^[ \t]*$/ { fechar(); next }
     {
       linha = $0; gsub(/`[^`]*`/, "", linha)
-      if (texto == "") { inicio = FNR; contar = !(secao || linha ~ /^\|/ || linha ~ /^[ \t]*([-*+]|[0-9]+[.)])[ \t]/) }
+      if (texto == "") { inicio = FNR; contar = !(secao || linha ~ /^\|/ || linha ~ /^!\[/ || linha ~ /^[ \t]*([-*+]|[0-9]+[.)])[ \t]/) }
       texto = texto " " linha
     }
     END { fechar() }

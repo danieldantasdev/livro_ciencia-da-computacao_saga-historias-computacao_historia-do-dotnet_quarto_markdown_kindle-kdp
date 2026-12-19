@@ -4,11 +4,10 @@ O planejamento vivo fica no GitHub Project do repositório (visualizações Tabe
 
 ## Agora
 
-- v1.2.0 · Alinhamento com o C# (agosto de 2027): conferências automáticas dos textos, regras do `PADROES.md` e documentação por assunto, no mesmo núcleo do volume 1.
+- v1.3.0 · Rascunho na KDP (setembro de 2027): salvar de novo o rascunho completo no painel da KDP, com o livro depois do alinhamento (o rascunho de 18/12/2026 já existe).
 
 ## Próximo
 
-- v1.3.0 · Rascunho na KDP (setembro de 2027): salvar de novo o rascunho completo no painel da KDP, com o livro depois do alinhamento (o rascunho de 18/12/2026 já existe).
 - v1.4.0 · Publicação em produção (setembro de 2027): validações finais do rascunho e publicação em produção na Amazon KDP.
 
 ## Fora do escopo

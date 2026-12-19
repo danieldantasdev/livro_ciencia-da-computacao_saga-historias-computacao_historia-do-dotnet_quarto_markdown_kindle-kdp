@@ -1,15 +1,64 @@
-# Siglas que o livro dispensa de expansão: nome próprio de produto, empresa, evento ou sistema, numeral romano,
-# código de versão ou de aviso. É escolha do livro, não do glossário. Uma por linha; linha com # é comentário.
+# Siglas que o livro dispensa de expansão: nome próprio de produto, empresa, evento, licença, linguagem, formato ou sistema,
+# arquitetura de processador, unidade de medida, numeral romano e código de grupo de padronização ou de versão.
+# É escolha do livro, não do glossário. Uma por linha; linha com # é comentário.
+ADO
+AI
+ARM
+ARM32
+ARM64
+ASMX
+ASP
+AVX
+AVX10
+AWS
+BASIC
+BSD
+CE
+COBOL
+CODE
 COMDEX
+DB
+ECMA
+EDMX
+FXDC
+GB
 GHSA
 GNOME
+HP
+HTML5
 IBM
+II
+III
+IIS
+IL2CPP
 INETA
 IV
+JDK
+JTC
+LSE
+MB
+MIT
+ML
 MSN
+MVC
+MVP
+NBC
+NT
 NU1903
+OLE
+OS
+PHP
 RC1
 RC2
+SE
 SP1
+SQL
+SVE
+TC39
+TC49
+TG2
+TG3
 TIOBE
+UI
 VI
+ZIP

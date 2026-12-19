@@ -27,7 +27,8 @@ printf '%s\n' '# Capítulo' '' \
   'A visão (*Community Technology Preview*, visão prévia, CTP) fecha o parêntese.' \
   'A ISO/IEC (*International Organization for Standardization*) usa o par com barra.' \
   'O *Async CTP* (*Community Technology Preview*, visão prévia) tem a sigla no nome.' \
-  'Os literais UTF-8 (*Unicode Transformation Format*) levam a versão.' >"$tmp/cap/01.qmd"
+  'Os literais UTF-8 (*Unicode Transformation Format*) levam a versão.' \
+  'O **GC** (*garbage collector*, coletor de lixo) vem em negrito com parênteses.' >"$tmp/cap/01.qmd"
 sh "$script" "$tmp/cap" "$tmp/vazio.txt" "$tmp/vazio.txt" >/dev/null; status=$?
 verificar "as formas de expansão aceitas passam" 0 "$status"
 

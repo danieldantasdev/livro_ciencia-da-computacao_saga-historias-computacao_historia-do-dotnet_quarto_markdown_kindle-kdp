@@ -43,7 +43,11 @@ Fontes: [@ms-ciclo-dotnet-framework; @msl-versoes-dependencias; @msl-novidades-f
 
 *Current* é o nome que a política da época dava ao que, em dezembro de 2026, se chama suporte de prazo padrão (STS); a 1.1 aparece assim segundo o anúncio (capítulo 11).
 
-Fontes: [@dotnet-core-indice-versoes; @msl-fim-suporte-2022; @dotnet-core-1-1-2016; @dotnet-core-2-0-2017; @dotnet-core-2-1-2018; @dotnet-core-2-2-2018; @dotnet-core-3-0-2019; @dotnet-core-3-1-2019].
+Fontes:
+
+- índice de versões do `dotnet/core` e fim do suporte em 2022: [@dotnet-core-indice-versoes; @msl-fim-suporte-2022];
+- .NET Core 1.1 a 2.1: [@dotnet-core-1-1-2016; @dotnet-core-2-0-2017; @dotnet-core-2-1-2018];
+- .NET Core 2.2 a 3.1: [@dotnet-core-2-2-2018; @dotnet-core-3-0-2019; @dotnet-core-3-1-2019].
 
 ### .NET Standard (capítulo 12)
 
@@ -73,7 +77,13 @@ Fontes: [@msl-net-standard; @dotnet-standard-2-0-2017; @dotnet-standard-futuro-2
 
 : Versões do .NET 5 ao .NET 11 {#tbl-apx-b4}
 
-Fontes: [@dotnet-5-0-2020; @msl-fim-suporte-2022; @dotnet-6-2021; @dotnet-7-2022; @dotnet-8-2023; @dotnet-9-2024; @dotnet-10-2025; @dotnet-11-2026; @dotnet-core-indice-versoes; @ms-politica-dotnet]. A duração do suporte das versões STS mudou de 18 para 24 meses em 2025 (capítulo 13) [@dotnet-sts-24-meses-2025]. Para a situação após dezembro de 2026, consulte a política de suporte oficial, e não esta tabela.
+Fontes:
+
+- índice de versões, política de suporte e fim do suporte em 2022: [@dotnet-core-indice-versoes; @ms-politica-dotnet; @msl-fim-suporte-2022];
+- .NET 5 a 8: [@dotnet-5-0-2020; @dotnet-6-2021; @dotnet-7-2022; @dotnet-8-2023];
+- .NET 9 a 11: [@dotnet-9-2024; @dotnet-10-2025; @dotnet-11-2026].
+
+A duração do suporte das versões STS mudou de 18 para 24 meses em 2025 (capítulo 13) [@dotnet-sts-24-meses-2025]. Para a situação após dezembro de 2026, consulte a política de suporte oficial, e não esta tabela.
 
 ### Marcos do runtime e do SDK por assunto
 

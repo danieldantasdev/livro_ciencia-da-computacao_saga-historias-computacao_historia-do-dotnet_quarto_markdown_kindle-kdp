@@ -4,7 +4,7 @@
 
 Ao terminar este capítulo, você será capaz de:
 
-- Descrever o panorama de desenvolvimento para Windows antes do .NET: COM, Visual Basic, MFC (*Microsoft Foundation Classes*, classes de fundação da Microsoft) e ASP clássico
+- Descrever o panorama de desenvolvimento para Windows antes do .NET: COM (*Component Object Model*, modelo de objetos componentes), Visual Basic, MFC (*Microsoft Foundation Classes*, classes de fundação da Microsoft) e ASP clássico
 - Comparar os problemas do mundo anterior com os objetivos declarados do .NET Framework, separando fato de interpretação, com base na documentação oficial e nos comunicados da época
 - Resumir a disputa com a Sun em torno do Java sem atribuir intenções não documentadas
 
@@ -14,7 +14,7 @@ Ao terminar este capítulo, você será capaz de:
 
 Imagine um programa de contabilidade que funciona há anos. Um dia, o usuário instala outro programa, e o primeiro deixa de abrir. Nenhuma linha de código foi alterada. O que mudou foi um arquivo compartilhado, uma biblioteca de funções, que o segundo programa trouxe em uma versão diferente.
 
-Este cenário é uma ilustração, e não um caso documentado, mas a documentação da própria Microsoft descreve o mecanismo: quando um programa usa uma *DLL* (*dynamic link library*, biblioteca de vínculo dinâmico), cria-se uma dependência, e o programa pode deixar de funcionar se a biblioteca for atualizada, corrigida, sobrescrita por uma versão anterior ou removida [@msl-o-que-e-dll]. A mesma página dá um nome a esse conjunto de situações: conflitos de DLL (*DLL conflicts*), e se a compatibilidade com versões anteriores não for garantida, o programa pode não executar [@msl-o-que-e-dll]. Uma das ferramentas de diagnóstico listadas ali grava seus resultados em um banco de dados chamado, sem cerimônia, `dllHell` [@msl-o-que-e-dll]. O apelido *DLL Hell* ("inferno das DLLs") circula na área, mas nenhuma fonte consultada o define; o único registro conferido é o nome do banco de dados `dllHell`.
+Este cenário é uma ilustração, e não um caso documentado, mas a documentação da própria Microsoft descreve o mecanismo: quando um programa usa uma *DLL* (*dynamic link library*, biblioteca de vínculo dinâmico), cria-se uma dependência, e o programa pode deixar de funcionar se a biblioteca for atualizada, corrigida, sobrescrita por uma versão anterior ou removida [@msl-o-que-e-dll]. A mesma página dá um nome a esse conjunto de situações: conflitos de DLL (*DLL conflicts*), e se a compatibilidade com versões anteriores não for garantida, o programa pode não executar [@msl-o-que-e-dll]. Uma das ferramentas de diagnóstico listadas ali grava seus resultados em um banco de dados chamado, sem cerimônia, `dllHell` [@msl-o-que-e-dll]. O apelido *DLL Hell* (inferno das DLLs) circula na área, mas nenhuma fonte consultada o define; o único registro conferido é o nome do banco de dados `dllHell`.
 
 Esse problema é um bom ponto de partida porque atravessa tudo o que vamos ver neste capítulo: o COM, o Visual Basic, o MFC e o ASP clássico conviviam com ele. E, como veremos no fim do capítulo, a documentação do .NET Framework, de dezembro de 2026, apresenta a solução dele como um de seus objetivos.
 
@@ -38,7 +38,7 @@ A documentação do CLR (*Common Language Runtime*, ambiente comum de execução
 
 ### Visual Basic: o desenvolvimento por arrastar e soltar
 
-O Visual Basic foi demonstrado por Bill Gates em 20 de maio de 1991, na feira Windows World, em Atlanta [@ms-blog-vb-20-anos]. Um texto de uma equipe da própria Microsoft, escrito no vigésimo aniversário, descreve a linguagem como a mais recente de uma linha ininterrupta de linguagens BASIC da empresa, que remonta à sua fundação [@ms-blog-vb-20-anos].
+O Visual Basic foi demonstrado por Bill Gates em 20 de maio de 1991, na feira Windows World, em Atlanta [@ms-blog-vb-20-anos]. Um texto de uma equipe da própria Microsoft, escrito em 2011, no vigésimo aniversário, descreve a linguagem como a mais recente de uma linha ininterrupta de linguagens BASIC da empresa, que remonta à sua fundação [@ms-blog-vb-20-anos].
 
 O que o Visual Basic representava para quem desenvolvia para Windows? A documentação do CLR dá uma pista indireta e documentada: ao tratar do que o runtime traz para cada tipo de desenvolvedor, observa que quem programa em Visual Basic perceberá que, com o CLR, a linguagem passa a ter mais recursos de orientação a objetos do que antes [@msl-clr]. Isso sugere, sem afirmar, que a linguagem anterior ao .NET tinha menos desses recursos. A documentação consultada não diz quais, e o livro não os lista.
 
@@ -46,7 +46,7 @@ Aqui conta lembrar o que o livro faz e não faz. A história do *VB.NET* como li
 
 ### MFC: C++ orientado a objetos para o Windows
 
-Em 26 de fevereiro de 1992, a Microsoft lançou o C/C++ 7.0 para Windows, e com ele a primeira versão das *MFC* (*Microsoft Foundation Classes*, classes de fundação da Microsoft) [@ms-blog-mfc-25-anos]. O comunicado da época, reproduzido em parte em um texto do blog da equipe de C++, diz que as MFC eram mais de 60 classes em C++ que abstraíam a funcionalidade da interface de programação do Windows, com suporte a toda a API (*application programming interface*, interface de programação de aplicações), e que incluíam classes para a parte gráfica (o GDI), para o OLE e para menus [@ms-blog-mfc-25-anos]. O código-fonte das classes era distribuído, com mais de 20 mil linhas de exemplos em 18 aplicações [@ms-blog-mfc-25-anos].
+Em 26 de fevereiro de 1992, a Microsoft lançou o C/C++ 7.0 para Windows, e com ele a primeira versão das *MFC* (*Microsoft Foundation Classes*, classes de fundação da Microsoft) [@ms-blog-mfc-25-anos]. O comunicado da época, reproduzido em parte em um texto do blog da equipe de C++, diz que as MFC eram mais de 60 classes em C++ que abstraíam a funcionalidade da interface de programação do Windows, com suporte a toda a API (*application programming interface*, interface de programação de aplicações), e que incluíam classes para a parte gráfica (o *Graphics Device Interface*, interface de dispositivo gráfico, GDI), para o OLE e para menus [@ms-blog-mfc-25-anos]. O código-fonte das classes era distribuído, com mais de 20 mil linhas de exemplos em 18 aplicações [@ms-blog-mfc-25-anos].
 
 A mesma fonte conta que o Visual C++ 1.0 sairia um ano depois, com as MFC 2.0 [@ms-blog-mfc-25-anos]. E em dezembro de 2026 a documentação descreve as MFC como uma camada orientada a objetos sobre boa parte das APIs Win32 e COM, útil sobretudo para interfaces mais complexas, e informa que a biblioteca continua com suporte, mas sem novos recursos [@msl-mfc].
 
@@ -145,7 +145,7 @@ foreach (var dependencia in Assembly.GetExecutingAssembly().GetReferencedAssembl
 }
 ```
 
-Testado com o SDK 10.0.202 (*software development kit*, kit de desenvolvimento de software) (C# 14, alvo `net10.0`), a saída foi:
+Testado com o SDK (*software development kit*, kit de desenvolvimento de software) 10.0.202 (C# 14, alvo `net10.0`), a saída foi:
 
 ```text
 Este assembly: IdentidadeDoAssembly, versão 1.2.3.0
