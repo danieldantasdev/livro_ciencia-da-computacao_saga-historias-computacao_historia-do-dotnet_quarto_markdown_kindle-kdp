@@ -1,0 +1,15 @@
+# Siglas que o livro dispensa de expansão: nome próprio de produto, empresa, evento ou sistema, numeral romano,
+# código de versão ou de aviso. É escolha do livro, não do glossário. Uma por linha; linha com # é comentário.
+COMDEX
+GHSA
+GNOME
+IBM
+INETA
+IV
+MSN
+NU1903
+RC1
+RC2
+SP1
+TIOBE
+VI

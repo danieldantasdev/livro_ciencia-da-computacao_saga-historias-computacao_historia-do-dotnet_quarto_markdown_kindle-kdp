@@ -1,9 +1,9 @@
 #!/bin/sh
 # Testes do ajustar-epub.sh com um EPUB mínimo: o marco do começo da leitura entra e o alt sai da div da figura.
-# Uso: sh testes/unitarios/testar-ajustar-epub.sh
+# Uso: sh testes/unitarios/ajustar-epub/testar.sh
 set -u
 
-raiz=$(CDPATH='' cd -- "$(dirname -- "$0")/../.." && pwd)
+raiz=$(CDPATH='' cd -- "$(dirname -- "$0")/../../.." && pwd)
 script="$raiz/codigos-fontes/templates/ajustar-epub.sh"
 tmp=$(mktemp -d)
 trap 'rm -rf "$tmp"' EXIT

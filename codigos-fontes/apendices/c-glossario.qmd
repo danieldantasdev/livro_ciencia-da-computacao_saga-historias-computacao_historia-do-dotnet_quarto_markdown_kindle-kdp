@@ -96,6 +96,9 @@ Reunir os termos do livro, com a grafia adotada. Os termos estão em ordem alfab
 **GC**
 :   *Garbage collector* (coletor de lixo): o componente que libera automaticamente a memória gerenciada que não é mais usada. Grafia: GC, com "coletor de lixo" no texto corrido.
 
+**Heap**
+:   *Heap*: a região de memória em que o *runtime* aloca os objetos. No .NET, o *heap* gerenciado é a região contígua de espaço de endereços que o *runtime* reserva e o coletor de lixo administra (o GC de servidor tem um *heap* por processador lógico); o *heap* de objetos grandes (*large object heap*, LOH) guarda objetos de 85.000 bytes ou mais e faz parte dele. Grafia: *heap*, em itálico no texto corrido; "*heap* gerenciado" e "*heap* de objetos grandes", com a sigla LOH, no feminino ("a LOH"), só depois da expansão; sem itálico no texto dentro da figura e no texto alternativo (`fig-alt`), e com itálico na legenda, que é texto corrido.
+
 **Hipótese de mundo fechado**
 :   *Closed world assumption*: a condição da compilação antecipada de que todo o código chamável em execução seja conhecido na compilação; limita reflexão e código dinâmico no GraalVM Native Image e no Native AOT. Grafia: hipótese de mundo fechado, com o original em itálico na primeira ocorrência.
 
@@ -242,5 +245,5 @@ Reunir os termos do livro, com a grafia adotada. Os termos estão em ordem alfab
 
 ## Resumo
 
-- São 69 termos, na grafia que o livro adotou.
+- São 79 termos, na grafia que o livro adotou.
 - O livro usa cada termo com a grafia indicada no verbete.
