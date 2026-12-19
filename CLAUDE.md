@@ -30,6 +30,8 @@ Os três tipos de teste (unitários em `testes/unitarios/`, de integração em `
 
 O `.github/workflows/verificar-links.yml` confere os links do `referencias.bib` toda segunda-feira e à mão (`gh workflow run verificar-links`), pelo `modelo-verificar-links.yml` do repositório central. Cada link quebrado (404, 410 ou falha de DNS) vira uma tarefa `docs: corrige o link quebrado de <chave>`; os inconclusivos (403, 429, 5xx) ficam só no resumo da execução. Nunca roda em PR e não bloqueia nada.
 
+Os textos são conferidos por oito scripts em `codigos-fontes/scripts/` (`conferir-termos.sh`, `-aspas`, `-versoes`, `-glossario`, `-fontes`, `-citacoes`, `-siglas` e `-apendices`), que rodam da raiz do repositório sem argumento (`sh codigos-fontes/scripts/conferir-siglas.sh`). Capítulo que ainda não cumpre uma regra fica em `codigos-fontes/scripts/capitulos-com-aviso.txt` e só avisa; a sigla que o livro não expande está em `siglas-dispensadas.txt`. Cada script tem o seu teste em `testes/unitarios/<script>/testar.sh`. `sh codigos-fontes/scripts/renderizar-diagramas.sh` gera os diagramas Mermaid em imagem (exige o Quarto e o python3).
+
 Os dados que vão ao painel da KDP (metadados, descrição, palavras-chave, preço e decisões) ficam em [documentacoes/publicacao-kdp.md](documentacoes/publicacao-kdp.md).
 
 Antes de qualquer envio ao KDP, abrir o EPUB gerado em `codigos-fontes/_book/` no Kindle Previewer e corrigir os avisos. O workflow `.github/workflows/livro.yml` constrói o livro em cada PR. O `.github/workflows/publicar.yml` roda depois do merge na `main`: quando o CHANGELOG tem uma versão fechada sem tag, cria a tag e o release e anexa o EPUB e o PDF.

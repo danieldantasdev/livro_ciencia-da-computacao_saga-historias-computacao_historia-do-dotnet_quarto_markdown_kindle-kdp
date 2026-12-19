@@ -36,7 +36,7 @@ Previsão sem fonte fica de fora. Quem escreve sobre tecnologia erra mais ao pre
 
 Na documentação do runtime, atualizada em 10/12/2026, há uma mudança que afeta quem implanta: o requisito mínimo de CPU (*central processing unit*, unidade central de processamento) sobe para x86-64-v2, e no Windows Arm64 passa a exigir a extensão LSE [@msl-novidades-dotnet-11-runtime]. É o tipo de detalhe que não aparece nos títulos de lançamento e que decide se uma atualização é segura.
 
-**O ciclo.** A regra continua a do capítulo 13: lançamento anual em novembro, LTS por três anos, STS por dois [@ms-politica-dotnet]. Há uma consequência prática que o calendário de dezembro de 2026 mostra: duas versões com suporte ao mesmo tempo, e a LTS e a STS terminam no mesmo dia, 14/11/2028 [@ms-politica-dotnet]. O índice oficial de versões do `dotnet/core` lista como ativas só a 11.0 (STS) e a 10.0 (LTS), ambas com fim de suporte em 14/11/2028, e não traz o .NET 12 [@dotnet-releases-index]. O padrão anual sugere novembro de 2027, mas é uma inferência do livro: nenhuma fonte do capítulo anuncia data para o .NET 12.
+**O ciclo.** A regra continua a do capítulo 13: lançamento anual em novembro, LTS por três anos, STS por dois [@ms-politica-dotnet]. Há uma consequência prática que o calendário de dezembro de 2026 mostra: duas versões com suporte ao mesmo tempo, e a LTS e a STS terminam no mesmo dia, 14/11/2028 [@ms-politica-dotnet]. O índice oficial de versões do `dotnet/core` lista como ativas só a 11.0 (STS) e a 10.0 (LTS), ambas com fim de suporte em 14/11/2028, e não traz o .NET 12 [@dotnet-core-indice-versoes]. O padrão anual sugere novembro de 2027, mas é uma inferência do livro: nenhuma fonte do capítulo anuncia data para o .NET 12.
 
 ### O roteiro oficial
 

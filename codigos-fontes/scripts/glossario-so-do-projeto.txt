@@ -1,0 +1,14 @@
+# Termos do documentacoes/glossario.md que são do processo do projeto e não do livro: não entram no apêndice C.
+# Um termo por linha, como está na primeira coluna do glossário; linha com # é comentário.
+Cor do volume
+Diagrama de arquitetura
+Diagrama de contexto
+Diagrama de contêineres
+Diagrama de dados
+Diagrama de estados
+Diagrama de processo
+Diagrama de sequência
+Faixa da saga
+Figura
+Linha do tempo
+Última conferência
