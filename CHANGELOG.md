@@ -8,6 +8,7 @@ Cada versão corresponde a uma milestone `vX.Y.Z · Tema` e a uma release no Git
 
 ### Alterado
 
+- Construção do livro nos PRs: uma referência cruzada que o Quarto não consegue resolver (capítulo, figura, tabela ou citação) passa a reprovar o job `construir`, em vez de aparecer só como aviso no log.
 - Diagrama `milestones-e-versoes`: a linha do tempo passa a mostrar a numeração nova do C# (a Parte VI e os apêndices em versões separadas, e as versões seguintes um número acima) e a v1.2.0 do .NET como lançada.
 - Diagrama `milestones-e-versoes`: a v1.1.0 do C# aparece como "Rascunho na KDP", o nome que ela tem no volume 1.
 - Versão 1.1.0 renomeada de "Publicação KDP" para "Rascunho na KDP": ela deixou o livro como rascunho no painel, e a publicação de fato é a da 1.3.0 · Publicação em produção. A milestone e o título do release acompanham o nome novo; a tag `v1.1.0` não muda.
