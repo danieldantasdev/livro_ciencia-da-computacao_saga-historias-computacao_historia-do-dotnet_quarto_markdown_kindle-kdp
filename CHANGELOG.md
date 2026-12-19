@@ -8,6 +8,7 @@ Cada versão corresponde a uma milestone `vX.Y.Z · Tema` e a uma release no Git
 
 ### Alterado
 
+- Diagrama `milestones-e-versoes`: a v1.1.0 do C# aparece como "Rascunho na KDP", o nome que ela tem no volume 1.
 - Versão 1.1.0 renomeada de "Publicação KDP" para "Rascunho na KDP": ela deixou o livro como rascunho no painel, e a publicação de fato é a da 1.3.0 · Publicação em produção. A milestone e o título do release acompanham o nome novo; a tag `v1.1.0` não muda.
 - Livro: o capítulo 4 passa a apresentar o DLR (*Dynamic Language Runtime*), o capítulo 5 a TPL (*Task Parallel Library*) e o capítulo 6 o que os genéricos mudaram no CLR, assuntos que o volume 1 manda para este livro; o glossário e o apêndice C ganham os verbetes DLR e TPL, e o `referencias.bib`, cinco fontes.
 
