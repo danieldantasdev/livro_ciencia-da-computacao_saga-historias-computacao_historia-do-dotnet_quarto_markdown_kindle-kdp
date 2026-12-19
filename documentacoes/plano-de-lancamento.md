@@ -18,7 +18,7 @@ A KDP leva um tempo para revisar o livro antes de publicá-lo; conferir no paine
 1. Abrir a página do livro na loja e conferir título, subtítulo, capa, descrição, preço e categorias, comparando com [publicacao-kdp.md](publicacao-kdp.md).
 2. Baixar a amostra pelo aplicativo Kindle e olhar a capa em tela pequena.
 3. Anotar o link e o ASIN no `README.md` e no `CHANGELOG.md`.
-4. Fechar a versão `v1.3.0` no último PR da milestone (skill `github-mesclar-pr`), o que dispara a tag e o release com o EPUB e o PDF.
+4. Fechar a versão `v1.4.0` no último PR da milestone (skill `github-mesclar-pr`), o que dispara a tag e o release com o EPUB e o PDF.
 5. Começar a divulgação.
 
 ## Divulgação
