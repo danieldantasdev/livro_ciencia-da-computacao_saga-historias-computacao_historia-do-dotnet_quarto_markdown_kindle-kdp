@@ -59,6 +59,7 @@ Cada versão corresponde a uma milestone `vX.Y.Z · Tema` e a uma release no Git
 
 ### Corrigido
 
+- Diagramas: a linha do tempo das versões dos dois livros passa a mostrar a v1.2.0 · Verificação de links do volume 1 entre as lançadas, em 19 de dezembro de 2026.
 - Livro: palavras de tempo relativo ("hoje", "atual") passam a trazer a data da leitura (dezembro de 2026) nos capítulos 1 a 18, nos apêndices e no prefácio, e os gabaritos dos capítulos 2 e 4 deixam de citar resultado de teste do autor.
 - Livro: os capítulos 1 a 18 passam a cumprir as regras novas do `PADROES.md`: siglas e termos em inglês expandidos na primeira ocorrência de cada capítulo, parágrafos com mais de três fontes divididos, trechos traduzidos de fontes sem aspas, "fonte lida" trocada por "fonte do capítulo" e remissão do apêndice D conferida com o sumário.
 - Livro: o aviso de compilação do capítulo 4 (`CS3003`) ganha um projeto em `codigos-fontes/codigo/cap04-aviso-cls/`, e os trechos de código dos capítulos 4, 5 e 6 são anunciados como trechos do programa.
