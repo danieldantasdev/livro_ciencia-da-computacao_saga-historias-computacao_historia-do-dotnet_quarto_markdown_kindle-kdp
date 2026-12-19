@@ -93,6 +93,15 @@ printf '%s\n' '# Capítulo' '' \
 sh "$script" "$tmp/cap" "$tmp/vazio.txt" "$tmp/ref.bib" >/dev/null; status=$?
 verificar "tabela, lista, código e exercícios ficam fora da contagem" 0 "$status"
 
+# Legenda de figura lista as chaves de cada item e não entra na contagem; o parágrafo de prosa ao lado continua contando.
+printf '%s\n' '# Capítulo' '' \
+  '![Marcos. Fonte: [@a] (1), [@b] (2), [@c] (3) e [@a] (4).](figuras/x.png){#fig-x fig-alt="Texto."}' >"$tmp/cap/01.qmd"
+sh "$script" "$tmp/cap" "$tmp/vazio.txt" "$tmp/ref.bib" >/dev/null; status=$?
+verificar "legenda de figura com mais de três chaves fica fora da contagem" 0 "$status"
+printf '%s\n' '# Capítulo' '' 'Texto [@a] [@b] [@c] [@a].' >"$tmp/cap/01.qmd"
+sh "$script" "$tmp/cap" "$tmp/vazio.txt" "$tmp/ref.bib" >/dev/null; status=$?
+verificar "o mesmo texto fora da legenda continua falhando" 1 "$status"
+
 # Capítulo na lista de aviso só avisa.
 printf '%s\n' '# Capítulo' '' 'Um [@a] [@b] [@c] [@a].' >"$tmp/cap/01.qmd"
 printf '%s\n' '01.qmd' >"$tmp/aviso.txt"

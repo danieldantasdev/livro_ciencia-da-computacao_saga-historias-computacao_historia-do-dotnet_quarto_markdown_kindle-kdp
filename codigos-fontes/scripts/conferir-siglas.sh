@@ -5,6 +5,7 @@
 # A primeira ocorrência da sigla no arquivo, em texto corrido, tem de trazer a expansão ou a marca de que é termo
 # definido ali; vale uma destas formas:
 #  - em itálico (*LINQ*);
+#  - em negrito, seguida de parênteses que trazem a expansão (**GC** (*garbage collector*, coletor de lixo));
 #  - seguida de parênteses, que trazem a expansão (SDK (kit de desenvolvimento));
 #  - dentro de parênteses, depois da expansão ((WFC, classes de fundação), (*Common Language Runtime*, CLR), (ISO, ...));
 #  - dentro do nome em itálico, com os parênteses depois (*Visual Studio Async CTP* (*Community ...*)) ou com a versão (UTF-8 (...));
@@ -61,7 +62,7 @@ for arquivo in "$@"; do
         visto[sigla] = 1
         if (verbete) continue
         anterior = substr(l, 1, deslocamento - length(sigla))
-        if ((antes == "*" && anterior !~ /\*\*$/) || (antes == "(" && (depois == "," || anterior ~ /\*[ ]\($/ || (depois == ")" && anterior ~ /[a-z\200-\377] \($/))) || (depois == ")" && anterior ~ /,[ ]$/) || apos ~ /^\*[ ]?\(/ || apos ~ /^-[0-9]+[ ]?\(/ || apos ~ /^[ ]?\([*a-z0-9\200-\377]/ || apos ~ /^\/[A-Z][A-Z0-9]*[ ]?\(/) continue
+        if ((antes == "*" && anterior !~ /\*\*$/) || (antes == "(" && (depois == "," || anterior ~ /\*[ ]\($/ || (depois == ")" && anterior ~ /[a-z\200-\377] \($/))) || (depois == ")" && anterior ~ /,[ ]$/) || apos ~ /^\*[ ]?\(/ || apos ~ /^\*\*[ ]?\([*a-z0-9\200-\377]/ || apos ~ /^-[0-9]+[ ]?\(/ || apos ~ /^[ ]?\([*a-z0-9\200-\377]/ || apos ~ /^\/[A-Z][A-Z0-9]*[ ]?\(/) continue
         print nome ":" FNR ": sigla sem expansão na primeira ocorrência: " sigla " [" nivel "]"
       }
     }
