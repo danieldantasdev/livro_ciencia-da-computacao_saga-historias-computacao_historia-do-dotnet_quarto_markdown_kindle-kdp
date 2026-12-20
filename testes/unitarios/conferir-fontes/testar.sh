@@ -259,4 +259,114 @@ verificar "pasta de textos ausente dá status 2" 2 "$status"
 sh "$script" "$tmp/nao-existe.bib" >/dev/null 2>&1; status=$?
 verificar "bibliografia ausente dá status 2" 2 "$status"
 
+# Nota que cita a cópia do Internet Archive: o url tem de ser o da cópia.
+cat >"$tmp/arquivo-bom.bib" <<'BIB'
+@online{copia,
+  author = {X},
+  urldate = {2026-12-19},
+  url   = {http://web.archive.org/web/20030810221120/http://exemplo.org/artigo.html},
+  note  = {Artigo, consultado em cópia de 2003 do Internet Archive}
+}
+@online{terceiro,
+  author = {X},
+  urldate = {2026-12-19},
+  url   = {https://exemplo.org/outro},
+  note  = {Consultado em cópia do texto num site de terceiros}
+}
+@online{sem-nota,
+  author = {X},
+  urldate = {2026-12-19},
+  url   = {https://exemplo.org/terceiro}
+}
+BIB
+sh "$script" "$tmp/arquivo-bom.bib" >/dev/null; status=$?
+verificar "url da cópia, cópia de terceiros e entrada sem nota passam" 0 "$status"
+
+cat >"$tmp/arquivo-ruim.bib" <<'BIB'
+@online{quebra,
+  author = {X},
+  urldate = {2026-12-19},
+  url   = {http://exemplo.org/artigo.html},
+  note  = {Artigo, consultado em cópia de 2003 do Internet Archive}
+}
+BIB
+saida=$(sh "$script" "$tmp/arquivo-ruim.bib"); status=$?
+verificar "nota com Internet Archive e url do site original falha" 1 "$status"
+contem "nomeia a chave" "$saida" "o url não é do web.archive.org: quebra"
+
+cat >"$tmp/arquivo-maiuscula.bib" <<'BIB'
+@online{maiuscula,
+  author = {X},
+  urldate = {2026-12-19},
+  url   = {http://exemplo.org/artigo.html},
+  note  = {Cópia do Internet Archive}
+}
+BIB
+saida=$(sh "$script" "$tmp/arquivo-maiuscula.bib"); status=$?
+verificar "Cópia com maiúscula também falha" 1 "$status"
+
+cat >"$tmp/arquivo-ordem.bib" <<'BIB'
+@online{ordem,
+  author = {X},
+  urldate = {2026-12-19},
+  note  = {Consultado por cópia do Internet Archive},
+  url   = {http://exemplo.org/artigo.html}
+}
+@online{outra,
+  author = {X},
+  urldate = {2026-12-19},
+  url   = {https://exemplo.org/b}
+}
+BIB
+saida=$(sh "$script" "$tmp/arquivo-ordem.bib"); status=$?
+verificar "nota antes do url falha, e o achado não passa para a entrada seguinte" 1 "$status"
+contem "só a primeira entrada é acusada" "$saida" "ordem"
+case "$saida" in *outra*) echo "FALHOU: a entrada seguinte não deveria ser acusada"; falhas=$((falhas + 1)) ;; *) echo "ok: a entrada seguinte não é acusada" ;; esac
+
+cat >"$tmp/arquivo-sem-url.bib" <<'BIB'
+@online{com-copia,
+  author = {X},
+  urldate = {2026-12-19},
+  url   = {http://web.archive.org/web/20030810221120/http://exemplo.org/a.html},
+  note  = {Consultado em cópia do Internet Archive}
+}
+@online{sem-url,
+  author = {X},
+  urldate = {2026-12-19},
+  note  = {Consultado em cópia do Internet Archive}
+}
+BIB
+saida=$(sh "$script" "$tmp/arquivo-sem-url.bib"); status=$?
+verificar "nota do Archive sem url não herda o url da entrada anterior" 1 "$status"
+contem "acusa a entrada sem url" "$saida" "o url não é do web.archive.org: sem-url"
+
+cat >"$tmp/arquivo-outros.bib" <<'BIB'
+@online{sem-copia,
+  author = {X},
+  urldate = {2026-12-19},
+  url   = {https://exemplo.org/a},
+  note  = {Fonte localizada pelo Internet Archive}
+}
+@online{outro-campo,
+  author = {X},
+  title = {Cópia do Internet Archive},
+  urldate = {2026-12-19},
+  url   = {https://exemplo.org/b},
+  note  = {Artigo da Sun}
+}
+BIB
+sh "$script" "$tmp/arquivo-outros.bib" >/dev/null; status=$?
+verificar "Internet Archive sem a palavra cópia, ou cópia fora da nota, passa" 0 "$status"
+
+cat >"$tmp/arquivo-parametro.bib" <<'BIB'
+@online{parametro,
+  author = {X},
+  urldate = {2026-12-19},
+  url   = {https://exemplo.org/?r=web.archive.org},
+  note  = {Consultado em cópia do Internet Archive}
+}
+BIB
+saida=$(sh "$script" "$tmp/arquivo-parametro.bib"); status=$?
+verificar "web.archive.org fora do começo do url não vale" 1 "$status"
+
 [ "$falhas" -eq 0 ] && echo "todos os testes passaram" || { echo "$falhas falha(s)"; exit 1; }

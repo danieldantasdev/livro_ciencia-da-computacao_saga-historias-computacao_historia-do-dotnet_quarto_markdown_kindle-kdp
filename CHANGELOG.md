@@ -24,6 +24,8 @@ Cada versão corresponde a uma milestone `vX.Y.Z · Tema` e a uma release no Git
 
 - Conferência da tabela de status do `README.md`: o `conferir-status.sh` reprova a versão "lançada" sem seção no `CHANGELOG.md`, a versão fechada que o README ainda dá como em andamento ou a fazer, a seção do CHANGELOG sem linha no README e a versão em andamento que o `ROADMAP.md` não lista em "Agora" (tarefa #229). É o mesmo script do livro do C#.
 
+- Conferência do `url` das fontes lidas por cópia: o `conferir-fontes.sh` reprova a entrada cuja nota diz que a leitura foi numa cópia do Internet Archive e cujo `url` não é o da cópia (`web.archive.org`). O `referencias.bib` ainda não tem nenhuma entrada assim, e a conferência vale como prevenção (tarefa #235).
+
 ### Alterado
 
 - README: a tabela de status ganha a segunda tabela, com as versões v0.7.0 a v1.4.0 e a situação de cada uma, para o script ter o que conferir.
