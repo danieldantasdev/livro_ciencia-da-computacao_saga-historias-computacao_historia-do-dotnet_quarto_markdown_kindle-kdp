@@ -1,6 +1,6 @@
 # ADR003: capa de código real
 
-- **Situação:** Proposto
+- **Situação:** Aceito
 - **Data:** 2026-12-20
 - **Tarefa:** #245
 
@@ -31,7 +31,8 @@ As variantes foram construídas e comparadas em 20/12/2026 (tarefa #243), e toda
 ## Consequências
 
 - Substitui o ADR001 no que toca à capa (forma, degradê e paleta); o que ele fixou para o miolo continua valendo, e o [ADR002](ADR002-estilo-dos-diagramas-da-saga.md), que se apoia nele, não muda.
-- O volume 1 reaproveita o modelo: basta uma pasta `volume-1` com os dados, o `codigo.svg` (o programa em C#) e `sh gerar-capa.sh volume-1`.
+- O volume 1 reaproveitou o modelo: bastou uma pasta `volume-1` com os dados, o `codigo.svg` (o programa em C#) e `sh gerar-capa.sh volume-1`. Cada livro guarda a sua cópia do `modelo.svg`, do `gerar-capa.sh` e das fontes, porque são repositórios separados; em 20/12/2026 o `modelo.svg` e as fontes (os TTF e as licenças) são idênticos nos dois (mesmo md5), e o `gerar-capa.sh` só difere nos comentários e na mensagem de uso (o nome do volume e o da alternativa de exemplo). A tarefa #259 daqui endurece o `gerar-capa.sh` (teste e leitura do `dados.env` sem executá-lo); quando entrar, o script do volume 1 passa a divergir no código, até a mesma mudança ser levada para lá.
+- Risco de divergência: uma mudança no modelo, no script ou nas fontes feita num livro não chega ao outro sozinha, e as duas capas deixam de ser da mesma família. Por isso a mudança é feita num livro, levada ao outro por uma tarefa própria (pedido à sessão do outro repositório) e conferida pelo md5 do `modelo.svg` e das fontes (`md5 codigos-fontes/capa/modelo.svg codigos-fontes/capa/fontes/*` nos dois clones) e por `diff` do `gerar-capa.sh`; as cores, os textos e o `codigo.svg` são de cada volume e não entram nessa conferência.
 - O PDF segue abrindo com a capa em página inteira sobre o índigo `#1A0F3D`, que é o fundo dela; nada muda no `_quarto.yml`.
 - A miniatura da capa na loja da Amazon não foi vista; o contraste do lilás sobre índigo em tamanho pequeno deve ser conferido no painel da KDP antes do envio (na #188), e a versão clara é a troca à mão.
 - Porta sem volta: trocar uma capa já enviada à KDP depois da publicação do volume 1. Enquanto o livro está em rascunho, a troca é livre.
