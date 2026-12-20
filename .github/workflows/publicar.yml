@@ -1,6 +1,7 @@
 # Publica a versão do livro depois de cada merge na main (CD): quando o CHANGELOG.md tem uma
-# versão fechada sem tag, cria a tag vX.Y.Z e o release, gera o EPUB e o PDF e anexa os dois ao
-# release. O conteúdo fica no repositório central e chega aqui pela tag v2.
+# versão fechada sem tag, cria a tag vX.Y.Z e o release, gera o EPUB, o PDF e o EPUB com a capa
+# dentro (-com-capa no nome, só para ler) e anexa os três ao release. O conteúdo
+# fica no repositório central e chega aqui pela tag v2.
 name: publicar
 
 on:
@@ -26,4 +27,5 @@ jobs:
     with:
       pasta: codigos-fontes
       publicar-release: true
+      capa-do-epub: capa/volume-2/capa.jpg
       tag: ${{ needs.publicar.outputs.tag }}
