@@ -6,7 +6,7 @@ Padrão por capítulo: objetivos, conteúdo, exemplos, resumo, exercícios. O li
 
 Estimativa total: 440 páginas de capítulos (a estimativa original de ~480 páginas incluía elementos pré e pós-textuais, a confirmar).
 
-## Cronograma
+## Milestones
 
 | Milestone | Parte | Mês | Páginas |
 | --- | --- | --- | --- |

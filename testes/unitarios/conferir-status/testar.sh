@@ -74,4 +74,68 @@ cria lançada "em andamento" "a fazer"
 # Arquivo ausente sai com 2.
 sh "$script" "$tmp/README.md" "$tmp/nao-existe.md" "$tmp/ROADMAP.md" >/dev/null 2>&1; verificar "arquivo ausente sai com 2" 2 $?
 
+# Sumário: a tabela da seção Milestones confere com a do README em presença, tema e ordem.
+cria lançada "em andamento" "a fazer"
+sumario() { # linhas da seção Milestones
+  { printf '%s\n' '# Sumário' '' '## Visão geral' '' '| Cap. | Milestone |' '| --- | --- |' '| 1 | v9.9.9 · Fora da seção |' '' '## Milestones' '' '| Milestone | Descrição | Entrega |' '| --- | --- | --- |'
+    printf '%s\n' "$@"; printf '%s\n' '' '## Parte I' '' '| v9.9.9 · Fora da seção | Texto. | 01/01/2027 |'; } >"$tmp/sumario.md"
+}
+conferir_com() { sh "$script" "$tmp/README.md" "$tmp/CHANGELOG.md" "$tmp/ROADMAP.md" "$tmp/sumario.md"; }
+sumario '| v0.2.0 · Parte I | Texto. | 31/01/2027 |' '| v1.0.0 · Testes | Texto. | 15/09/2027 |' '| v1.1.0 · Diagramas | Texto. | 20/09/2027 |' '| v1.2.0 · Links | Texto. | 30/09/2027 |'
+conferir_com >/dev/null; verificar "sumário coerente passa, e a milestone da Visão geral não conta" 0 $?
+conferir >/dev/null; verificar "sem o quarto argumento, o sumário não é lido" 0 $?
+
+sumario '| v0.2.0 · Parte I | Texto. | 31/01/2027 |' '| v1.0.0 · Testes | Texto. | 15/09/2027 |' '| v1.1.0 · Diagramas | Texto. | 20/09/2027 |' '| v1.2.0 · Links | Texto. | 30/09/2027 |' '| v1.3.0 · Outra | Texto. | 30/10/2027 |'
+saida=$(conferir_com); verificar "versão do sumário que o README não lista falha" 1 $?
+contem "aponta a versão sem linha no README" "$saida" 'SUMÁRIO: v1.3.0 não tem linha no README'
+
+sumario '| v0.2.0 · Parte I | Texto. | 31/01/2027 |' '| v1.0.0 · Testes | Texto. | 15/09/2027 |' '| v1.1.0 · Diagramas | Texto. | 20/09/2027 |'
+saida=$(conferir_com); verificar "versão do README que o sumário não lista falha" 1 $?
+contem "aponta a versão fora do sumário" "$saida" 'README: v1.2.0 não está nas milestones do sumário'
+
+sumario '| v0.2.0 · Parte I | Texto. | 31/01/2027 |' '| v1.0.0 · Testes | Texto. | 15/09/2027 |' '| v1.1.0 · Gráficos | Texto. | 20/09/2027 |' '| v1.2.0 · Links | Texto. | 30/09/2027 |'
+saida=$(conferir_com); verificar "tema diferente falha" 1 $?
+contem "mostra os dois temas" "$saida" 'v1.1.0 tem o tema "Gráficos", e o README tem "Diagramas"'
+
+sumario '| v0.2.0 · Outro nome | Texto. | 31/01/2027 |' '| v1.0.0 · Testes | Texto. | 15/09/2027 |' '| v1.1.0 · Diagramas | Texto. | 20/09/2027 |' '| v1.2.0 · Links | Texto. | 30/09/2027 |'
+conferir_com >/dev/null; verificar "a linha da parte, sem tema no README, não confere o tema" 0 $?
+
+sumario '| v0.2.0 · Parte I | Texto. | 31/01/2027 |' '| v1.1.0 · Diagramas | Texto. | 20/09/2027 |' '| v1.0.0 · Testes | Texto. | 15/09/2027 |' '| v1.2.0 · Links | Texto. | 30/09/2027 |'
+saida=$(conferir_com); verificar "ordem diferente falha" 1 $?
+contem "aponta a ordem" "$saida" 'a ordem ou a repetição das versões difere da ordem do README'
+
+sumario '| v0.2.0 · Parte I | Texto. | 31/01/2027 |' '| v1.0.0 · Testes | Texto. | 15/09/2027 |' '| v1.0.0 · Testes | Texto. | 15/09/2027 |' '| v1.1.0 · Diagramas | Texto. | 20/09/2027 |' '| v1.2.0 · Links | Texto. | 30/09/2027 |'
+saida=$(conferir_com); verificar "versão repetida no sumário falha" 1 $?
+
+sumario '|  v0.2.0 · Parte I  | Texto. | 31/01/2027 |' '|   v1.0.0 · Testes   | Texto. | 15/09/2027 |' '| v1.1.0 · Diagramas  | Texto. | 20/09/2027 |' '| v1.2.0 · Links | Texto. | 30/09/2027 |'
+conferir_com >/dev/null; verificar "espaços em volta da célula do sumário não atrapalham" 0 $?
+
+# Versão sem o separador " · " não é linha de milestone.
+sumario '| v0.2.0 · Parte I | Texto. | 31/01/2027 |' '| v1.0.0 · Testes | Texto. | 15/09/2027 |' '| v1.1.0 · Diagramas | Texto. | 20/09/2027 |' '| v1.2.0 · Links | Texto. | 30/09/2027 |' '| v1.5.0 Sem separador | Texto. | 30/11/2027 |'
+conferir_com >/dev/null; verificar "linha sem o separador depois da versão é ignorada" 0 $?
+
+# Mesma versão em duas linhas do README, com temas diferentes: vale o tema da primeira; e a repetição no README sem a do sumário falha.
+cria lançada "em andamento" "a fazer"
+printf '%s\n' '| v1.2.0 | Outro tema | a fazer |' >>"$tmp/README.md"
+sumario '| v0.2.0 · Parte I | Texto. | 31/01/2027 |' '| v1.0.0 · Testes | Texto. | 15/09/2027 |' '| v1.1.0 · Diagramas | Texto. | 20/09/2027 |' '| v1.2.0 · Links | Texto. | 30/09/2027 |' '| v1.2.0 · Links | Texto. | 30/09/2027 |'
+conferir_com >/dev/null; verificar "repetição igual nos dois e tema da primeira ocorrência passam" 0 $?
+sumario '| v0.2.0 · Parte I | Texto. | 31/01/2027 |' '| v1.0.0 · Testes | Texto. | 15/09/2027 |' '| v1.1.0 · Diagramas | Texto. | 20/09/2027 |' '| v1.2.0 · Links | Texto. | 30/09/2027 |'
+saida=$(conferir_com); verificar "versão repetida só no README falha" 1 $?
+contem "aponta a repetição" "$saida" 'a ordem ou a repetição das versões difere da ordem do README'
+
+cria lançada "em andamento" "a fazer"
+sed 's/| v1.1.0 | Diagramas |/| v1.1.0 |   Diagramas   |/' "$tmp/README.md" >"$tmp/R2" && mv "$tmp/R2" "$tmp/README.md"
+sumario '| v0.2.0 · Parte I | Texto. | 31/01/2027 |' '| v1.0.0 · Testes | Texto. | 15/09/2027 |' '| v1.1.0 · Diagramas | Texto. | 20/09/2027 |' '| v1.2.0 · Links | Texto. | 30/09/2027 |'
+conferir_com >/dev/null; verificar "espaços em volta do tema do README não atrapalham" 0 $?
+cria lançada "em andamento" "a fazer"
+
+printf '%s\n' '# Sumário' '' '## Milestones' '' '| Milestone | Descrição | Entrega |' '| --- | --- | --- |' >"$tmp/sumario.md"
+saida=$(conferir_com); verificar "sumário sem nenhuma linha de versão falha" 1 $?
+contem "aponta o sumário vazio" "$saida" 'SUMÁRIO: nenhuma linha'
+
+sh "$script" "$tmp/README.md" "$tmp/CHANGELOG.md" "$tmp/ROADMAP.md" "$tmp/nao-existe.md" >/dev/null 2>&1; verificar "sumário informado e ausente sai com 2" 2 $?
+mkdir "$tmp/com espaço"; cp "$tmp/sumario.md" "$tmp/com espaço/sumario.md"
+sh "$script" "$tmp/README.md" "$tmp/CHANGELOG.md" "$tmp/ROADMAP.md" "$tmp/com espaço/sumario.md" >/dev/null 2>&1; status=$?
+[ "$status" != 2 ] && echo "ok: caminho do sumário com espaço é lido" || { echo "FALHOU: caminho do sumário com espaço não foi lido"; falhas=$((falhas + 1)); }
+
 [ "$falhas" -eq 0 ] && echo "todos os testes passaram" || { echo "$falhas teste(s) falharam"; exit 1; }
