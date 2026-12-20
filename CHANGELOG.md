@@ -17,6 +17,7 @@ Cada versão corresponde a uma milestone `vX.Y.Z · Tema` e a uma release no Git
 
 ### Alterado
 
+- Conferência dos termos a evitar: o `conferir-termos.sh` passa a ler também os `.md`, `.env` e `.svg` de `documentacoes/` (menos o glossário) e de `codigos-fontes/capa/`, e não só os capítulos, os apêndices e o prefácio; a `main` já cumpre, sem achado novo (tarefa #261).
 - Glossário: os termos "capa alternativa" e "modelo da capa" ganham verbete (só do processo, fora do apêndice C), e o ADR003, que já é a capa em uso, passa de "Proposto" para "Aceito", com a sincronização do modelo entre os dois livros e o risco de divergência registrados (tarefa #260)
 - Capa do volume 2: o comentário do código passa de "em IL" para "em CIL", o termo que o livro usa, e o `capa.jpg` é regerado (1600 x 2560 px, idêntico à prévia da alternativa A3); as alternativas A, A2 e A3 passam a desligar as ligaduras da JetBrains Mono como o modelo, a B troca "IL" por "CIL" na faixa, e a regra de que a cor do volume vale para "o filete da faixa da saga" fica no ADR003 e no glossário (tarefa #257).
 - Capa do volume 2: o código da capa passa a desligar as ligaduras da JetBrains Mono, e o `::` do CIL deixa de sair afastado pela ligadura; o `capa.jpg` é regerado e só esse detalhe muda. O README da capa ganha a regra para os volumes novos (tarefa #251).

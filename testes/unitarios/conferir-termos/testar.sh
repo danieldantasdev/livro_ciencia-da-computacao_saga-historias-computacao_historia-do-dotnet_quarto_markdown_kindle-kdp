@@ -99,6 +99,54 @@ mkdir "$tmp/apx"; printf '%s\n' '**C Sharp**' >"$tmp/apx/c-glossario.qmd"
 sh "$script" "$raiz/documentacoes/glossario.md" "$tmp/apx" >/dev/null 2>&1; status=$?
 verificar "o apêndice C fica de fora também por argumento" 2 "$status"
 
+# Sem argumento, lê também documentacoes/ e codigos-fontes/capa/ (o glossário de trabalho, que lista os termos, fica de fora).
+mkdir -p "$raiz/documentacoes/diagramas" "$raiz/codigos-fontes/capa/volume-t" "$raiz/codigos-fontes/capa/alternativas"
+(cd "$raiz" && sh "$raizscript" >/dev/null 2>&1); status=$?
+verificar "o glossário em documentacoes/ não é lido" 0 "$status"
+printf '%s\n' '# Guia' 'Aqui diz C Sharp.' >"$raiz/documentacoes/guia.md"
+saida=$(cd "$raiz" && sh "$raizscript" 2>&1); status=$?
+verificar "termo a evitar em documentacoes/ falha" 1 "$status"
+contem "aponta o caminho e a linha em documentacoes/" "$saida" 'documentacoes/guia.md:2: termo a evitar "C Sharp" [erro]'
+rm "$raiz/documentacoes/guia.md"
+printf '%s\n' 'Diz C Sharp.' >"$raiz/documentacoes/diagramas/d.md"
+saida=$(cd "$raiz" && sh "$raizscript" 2>&1); status=$?
+verificar "termo a evitar em subpasta de documentacoes/ falha" 1 "$status"
+contem "aponta o arquivo da subpasta" "$saida" 'documentacoes/diagramas/d.md:1'
+rm "$raiz/documentacoes/diagramas/d.md"
+printf '%s\n' '# Capa' 'Use C Sharp no exemplo.' >"$raiz/codigos-fontes/capa/README.md"
+saida=$(cd "$raiz" && sh "$raizscript" 2>&1); status=$?
+verificar "termo a evitar no README da capa falha" 1 "$status"
+contem "aponta o README da capa" "$saida" 'codigos-fontes/capa/README.md:2'
+rm "$raiz/codigos-fontes/capa/README.md"
+printf '%s\n' 'APOIO="C Sharp"' >"$raiz/codigos-fontes/capa/volume-t/dados.env"
+saida=$(cd "$raiz" && sh "$raizscript" 2>&1); status=$?
+verificar "termo a evitar no dados.env falha" 1 "$status"
+contem "aponta o dados.env" "$saida" 'codigos-fontes/capa/volume-t/dados.env:1'
+rm "$raiz/codigos-fontes/capa/volume-t/dados.env"
+printf '%s\n' '<svg><text>C Sharp</text></svg>' >"$raiz/codigos-fontes/capa/alternativas/a.svg"
+saida=$(cd "$raiz" && sh "$raizscript" 2>&1); status=$?
+verificar "termo a evitar no SVG da capa falha" 1 "$status"
+contem "aponta o SVG" "$saida" 'codigos-fontes/capa/alternativas/a.svg:1'
+# Linha de mais de 2000 caracteres em SVG (a gravura em base64) não é lida; a mesma linha em .md é.
+longa=$(awk 'BEGIN { printf "x/C Sharp/"; for (i = 0; i < 2100; i++) printf "A"; printf "\n" }')
+printf '%s\n' "$longa" >"$raiz/codigos-fontes/capa/alternativas/a.svg"
+(cd "$raiz" && sh "$raizscript" >/dev/null 2>&1); status=$?
+verificar "linha longa de SVG (base64) fica de fora" 0 "$status"
+rm "$raiz/codigos-fontes/capa/alternativas/a.svg"
+printf '%s\n' "$longa" >"$raiz/documentacoes/longa.md"; sed -i.bak 's#x/C Sharp/#x C Sharp #' "$raiz/documentacoes/longa.md"; rm -f "$raiz/documentacoes/longa.md.bak"
+(cd "$raiz" && sh "$raizscript" >/dev/null 2>&1); status=$?
+verificar "linha longa em .md continua sendo lida" 1 "$status"
+rm "$raiz/documentacoes/longa.md"
+printf '%s\n' 'Texto com `C Sharp` em código em linha.' >"$raiz/documentacoes/codigo.md"
+(cd "$raiz" && sh "$raizscript" >/dev/null 2>&1); status=$?
+verificar "código em linha em documentacoes/ fica de fora" 0 "$status"
+rm "$raiz/documentacoes/codigo.md"
+# Com a pasta como argumento, documentacoes/ não é lida.
+printf '%s\n' 'Aqui diz C Sharp.' >"$raiz/documentacoes/guia.md"
+sh "$script" "$raiz/documentacoes/glossario.md" "$raiz/codigos-fontes/capitulos" "$tmp/vazio.txt" "$tmp/vazio.txt" >/dev/null 2>&1; status=$?
+verificar "com a pasta como argumento, documentacoes/ fica de fora" 0 "$status"
+rm "$raiz/documentacoes/guia.md"
+
 # Pasta sem arquivo .qmd e apêndices ausentes sem argumento saem com 2, e não passam em silêncio.
 mkdir "$tmp/vazia"
 sh "$script" "$raiz/documentacoes/glossario.md" "$tmp/vazia" >/dev/null 2>&1; status=$?
