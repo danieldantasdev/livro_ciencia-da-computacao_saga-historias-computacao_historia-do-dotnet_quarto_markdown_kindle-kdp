@@ -35,3 +35,7 @@ Copie `volume-2/` para `volume-N/`, mude os textos e as cores (`FUNDO`, `TINTA`,
 | Números de linha (`NUMERO`) | #6F5FA3 |
 | Realce da linha de código (`REALCE`, opacidade do destaque) | 0,16 |
 | Roxo do miolo | #5B3BB0 |
+
+## EPUB com a capa dentro
+
+O EPUB que vai à KDP não leva a capa (decisão "Capa no EPUB", em `documentacoes/publicacao-kdp.md`). Para ler com a capa, `quarto render --to epub -M epub-cover-image:capa/volume-2/capa.jpg --output-dir _book/com-capa`, dentro de `codigos-fontes/`, gera o mesmo EPUB com o `volume-2/capa.jpg` dentro, em `_book/com-capa/`. Na release e no CI de cada PR, a entrada `capa-do-epub: capa/volume-2/capa.jpg` do modelo central faz isso e dá ao arquivo o sufixo `-com-capa`; troque o caminho dessa entrada, no `publicar.yml` e no `livro.yml`, se a capa mudar de lugar.
