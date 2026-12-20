@@ -6,7 +6,11 @@
 #      sh gerar-capa.sh alternativas/b-desenho-tecnico
 # Exige macOS (qlmanage e sips); as fontes (e a gravura da alternativa que a usa) são embutidas no
 # SVG antes da exportação.
-# dados.env é lido como script de shell: use aspas nos valores e não ponha $ nem crases neles.
+# dados.env não é executado: o script lê uma linha CHAVE="valor" por vez (o valor fica entre aspas
+# duplas) e recusa a linha fora desse formato, a chave que não conhece e o valor com aspas duplas,
+# barra invertida ou @@ (o awk trata a barra como escape, e @@ é o delimitador das marcas).
+# O modelo.svg só pode ter as marcas @@NOME@@ que o script troca; marca nova ou com erro de
+# digitação para o script, em vez de sair na capa.
 set -eu
 
 [ $# -eq 1 ] || { echo "uso: sh gerar-capa.sh volume-2 | sh gerar-capa.sh alternativas/NOME" >&2; exit 1; }
@@ -20,10 +24,10 @@ case $nome in
 esac
 
 dir=$(cd "$(dirname "$0")" && pwd)
-command -v qlmanage >/dev/null 2>&1 || { echo "qlmanage não encontrado (exige macOS)" >&2; exit 1; }
+variaveis="LINHA_TOPO SAGA VOLUME TITULO_1 TITULO_2 APOIO AUTOR FUNDO TINTA DESTAQUE FILETE REALCE COMENTARIO NUMERO"
 
 tmp=$(mktemp -d)
-trap 'rm -rf "$tmp"' EXIT
+trap 'rm -rf "$tmp"' EXIT HUP INT TERM
 
 if [ "$modo" = alternativa ]; then
   svg="$dir/alternativas/$nome.svg"
@@ -35,10 +39,32 @@ else
   [ -f "$dir/$volume/codigo.svg" ] || { echo "sem $volume/codigo.svg" >&2; exit 1; }
   saida="$dir/$volume/capa.jpg"
 
-  # shellcheck disable=SC1090
-  . "$dir/$volume/dados.env"
+  for variavel in $variaveis; do eval "$variavel="; done
+  while IFS= read -r linha || [ -n "$linha" ]; do
+    case $linha in
+      ''|'#'*) continue ;;
+      [A-Z]*=\"*\") ;;
+      *) echo "$volume/dados.env: linha fora do formato CHAVE=\"valor\": $linha" >&2; exit 1 ;;
+    esac
+    chave=${linha%%=*}
+    case $chave in
+      *[!A-Z0-9_]*) echo "$volume/dados.env: variável desconhecida: $chave" >&2; exit 1 ;;
+    esac
+    case " $variaveis " in
+      *" $chave "*) ;;
+      *) echo "$volume/dados.env: variável desconhecida: $chave" >&2; exit 1 ;;
+    esac
+    valor=${linha#*=\"}
+    valor=${valor%\"}
+    case $valor in
+      *\"*) echo "$volume/dados.env: $chave tem aspas duplas dentro do valor" >&2; exit 1 ;;
+      *\\*) echo "$volume/dados.env: $chave tem barra invertida (o awk a trataria como escape)" >&2; exit 1 ;;
+      *@@*) echo "$volume/dados.env: $chave tem @@, que é o delimitador das marcas do modelo" >&2; exit 1 ;;
+    esac
+    eval "$chave=\$valor"
+  done < "$dir/$volume/dados.env"
 
-  for variavel in LINHA_TOPO SAGA VOLUME TITULO_1 TITULO_2 APOIO AUTOR FUNDO TINTA DESTAQUE FILETE REALCE COMENTARIO NUMERO; do
+  for variavel in $variaveis; do
     eval "valor=\${$variavel:-}"
     [ -n "$valor" ] || { echo "$volume/dados.env não define $variavel" >&2; exit 1; }
   done
@@ -47,6 +73,17 @@ fi
 linha_raiz='<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 2560" width="1600" height="2560">'
 [ "$modo" = volume ] && svg="$dir/modelo.svg" || true
 [ "$(head -n 1 "$svg")" = "$linha_raiz" ] || { echo "a primeira linha de $(basename "$svg") mudou; ajuste o script" >&2; exit 1; }
+
+if [ "$modo" = volume ]; then
+  for marca in $(grep -o '@@[A-Z0-9_]*@@' "$svg" | sort -u); do
+    nome_marca=${marca#@@}
+    nome_marca=${nome_marca%@@}
+    case " CODIGO FONTE_SERIF FONTE_SANS FONTE_MONO $variaveis " in
+      *" $nome_marca "*) ;;
+      *) echo "$(basename "$svg") tem a marca $marca, que o script não troca" >&2; exit 1 ;;
+    esac
+  done
+fi
 
 base64 < "$dir/fontes/SourceSerif4.ttf" | tr -d '\n' > "$tmp/serif.b64"
 base64 < "$dir/fontes/Inter.ttf" | tr -d '\n' > "$tmp/sans.b64"
@@ -57,8 +94,10 @@ if [ "$modo" = alternativa ]; then
 # relativo no SVG e, como o Quick Look não carrega arquivo externo, viram dados embutidos aqui.
 awk -v serif="$tmp/serif.b64" -v sans="$tmp/sans.b64" -v mono="$tmp/mono.b64" '
 function ler(arquivo,   linha, s) { s = ""; while ((getline linha < arquivo) > 0) s = s linha; close(arquivo); return s }
-function trocar(marca, valor,   i) {
-  while ((i = index($0, marca)) > 0) $0 = substr($0, 1, i - 1) valor substr($0, i + length(marca))
+function trocar(marca, valor,   r, resto, i) {
+  r = ""; resto = $0
+  while ((i = index(resto, marca)) > 0) { r = r substr(resto, 1, i - 1) valor; resto = substr(resto, i + length(marca)) }
+  $0 = r resto
 }
 BEGIN { a = ler(serif); b = ler(sans); m = ler(mono) }
 {
@@ -80,8 +119,10 @@ else
     -v serif="$tmp/serif.b64" -v sans="$tmp/sans.b64" -v mono="$tmp/mono.b64" -v codigo="$dir/$volume/codigo.svg" '
   function ler(arquivo,   linha, s) { s = ""; while ((getline linha < arquivo) > 0) s = s linha "\n"; close(arquivo); return s }
   function xml(s) { gsub(/&/, "\\&amp;", s); gsub(/</, "\\&lt;", s); gsub(/>/, "\\&gt;", s); return s }
-  function trocar(marca, valor,   i) {
-    while ((i = index($0, marca)) > 0) $0 = substr($0, 1, i - 1) valor substr($0, i + length(marca))
+  function trocar(marca, valor,   r, resto, i) {
+    r = ""; resto = $0
+    while ((i = index(resto, marca)) > 0) { r = r substr(resto, 1, i - 1) valor; resto = substr(resto, i + length(marca)) }
+    $0 = r resto
   }
   BEGIN { c = ler(codigo); a = ler(serif); b = ler(sans); m = ler(mono); gsub(/\n/, "", a); gsub(/\n/, "", b); gsub(/\n/, "", m) }
   $0 == "@@CODIGO@@" { printf "%s", c; next }
@@ -96,9 +137,13 @@ else
   }' "$dir/modelo.svg" > "$tmp/completo.svg"
 fi
 
-# O Quick Look escala o SVG pela largura: a capa vai no centro de um quadrado de 2560 px, que depois é cortado.
+command -v qlmanage >/dev/null 2>&1 || { echo "qlmanage não encontrado (exige macOS)" >&2; exit 1; }
+command -v sips >/dev/null 2>&1 || { echo "sips não encontrado (exige macOS)" >&2; exit 1; }
+
+# O Quick Look escala o SVG pela largura: a capa vai no centro de um quadrado de 2560 px, que depois é cortado
+# (as faixas do quadrado não aparecem na capa; ficam na cor do fundo do volume).
 {
-  printf '%s\n' '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2560 2560" width="2560" height="2560"><rect width="2560" height="2560" fill="#0F0826"/>'
+  printf '%s\n' '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2560 2560" width="2560" height="2560"><rect width="2560" height="2560" fill="'"${FUNDO:-#000000}"'"/>'
   printf '%s\n' '<svg x="480" y="0" width="1600" height="2560" viewBox="0 0 1600 2560">'
   tail -n +2 "$tmp/completo.svg"
   printf '%s\n' '</svg>'
