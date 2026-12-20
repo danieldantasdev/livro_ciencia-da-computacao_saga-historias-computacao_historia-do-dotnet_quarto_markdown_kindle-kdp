@@ -6,36 +6,25 @@ Cada versão corresponde a uma milestone `vX.Y.Z · Tema` e a uma release no Git
 
 ## [Não lançado]
 
-### Alterado
-
-- Capa do volume 2: o código da capa passa a desligar as ligaduras da JetBrains Mono, e o `::` do IL deixa de sair afastado pela ligadura; o `capa.jpg` é regerado e só esse detalhe muda. O README da capa ganha a regra para os volumes novos (tarefa #251).
-- Capa do volume 2: troca o degradê índigo com a linha do tempo pelo código real em índigo e lilás (o programa "Olá, .NET" em IL, com números de linha e o `dotnet run`), com a JetBrains Mono; a versão clara fica nas alternativas. O `modelo.svg` ganha o esqueleto novo e o volume passa a ter `codigo.svg` no lugar de `forma.svg`; o `dados.env` troca as duas cores de destaque por `FUNDO`, `TINTA`, `DESTAQUE`, `FILETE`, `REALCE`, `COMENTARIO` e `NUMERO`. O ADR003 substitui o ADR001 no que toca à capa e o glossário acerta "faixa da saga" e "cor do volume" (tarefa #245).
-- `PADROES.md`: nova regra para a tarefa que vai em mais de um PR: o PR parcial sai de uma branch sem ligação com a tarefa (ou com a ligação desfeita) e diz `Refs #N`, e só o PR que a conclui leva `Closes #N`. Provado em 19/12/2026 num repositório de teste: a branch ligada fecha a tarefa no merge mesmo com `Refs`; a branch desligada ou nunca ligada deixa a tarefa aberta; o `Closes` fecha (tarefa #233).
-
-- Conferência da tabela de status do `README.md`: o `conferir-status.sh` passa a ler também as milestones do `documentacoes/sumario.md` e reprova a versão que um dos dois não lista, o tema diferente e a ordem ou a repetição diferente; a seção do sumário que traz a tabela passa de "Cronograma" a "Milestones", o nome que o script lê (tarefa #236).
-
-### Alterado
-
-- CI: um push novo num PR cancela a execução anterior do `livro.yml` do mesmo PR, para gastar menos minutos de GitHub Actions; o `publicar.yml` segue sem cancelar (tarefa #234).
-
-### Alterado
-
-- `PADROES.md`: a seção de figuras ganha duas regras, que o nome do arquivo de uma figura (e o `{#fig-...}` e a `@fig-...`) não leva termo da coluna "Evitar" do glossário, porque o `conferir-termos.sh` o acusa, e que o `fig-alt` descreve só o que o SVG desenha (tarefa #231; as regras vêm da retrospectiva da v1.3.0 do livro do C#).
-
 ### Adicionado
 
 - EPUB com a capa dentro, só para ler em qualquer leitor: `quarto render --to epub -M epub-cover-image:capa/volume-2/capa.jpg --output-dir _book/com-capa` gera o EPUB em `_book/com-capa/`, sem arquivo de configuração a mais. O EPUB que vai à KDP continua sem a capa dentro, e o `publicacao-kdp.md` diz qual dos dois enviar. Na release, o EPUB com capa é gerado e anexado sozinho, com `-com-capa` no nome, pela entrada `capa-do-epub` do modelo do repositório central (tarefas #253, #255 e #262).
 - Alternativa D em `codigos-fontes/capa/alternativas/`: a capa que estava em uso antes da troca (degradê índigo com a linha do tempo), com o SVG e a prévia idêntica à capa de então (tarefa #247).
 - Capas alternativas do volume 2 em `codigos-fontes/capa/alternativas/`: o código real em índigo e lilás (a em uso) e em fundo claro, a versão com foco na linha `ldstr`, o desenho técnico e a gravura do Magot, cada uma com a prévia em JPEG. O `gerar-capa.sh` passa a aceitar `alternativas/NOME` (por exemplo `sh gerar-capa.sh alternativas/b-desenho-tecnico`), e a fonte JetBrains Mono (OFL 1.1) entra em `capa/fontes/`. A gravura é CC BY 4.0 (Wellcome Collection) e os créditos ficam em `alternativas/CREDITOS.md` (tarefa #243).
 - Conferência da tabela de status do `README.md`: o `conferir-status.sh` reprova a versão "lançada" sem seção no `CHANGELOG.md`, a versão fechada que o README ainda dá como em andamento ou a fazer, a seção do CHANGELOG sem linha no README e a versão em andamento que o `ROADMAP.md` não lista em "Agora" (tarefa #229). É o mesmo script do livro do C#.
-
 - PDF: o arquivo passa a abrir com a capa do volume em página inteira, antes da folha de rosto, e fica com uma página a mais; as demais páginas, a numeração e o sumário não mudam, e o EPUB continua sem a capa dentro (tarefa #241).
-
 - Conferência do `url` das fontes lidas por cópia: o `conferir-fontes.sh` reprova a entrada cuja nota diz que a leitura foi numa cópia do Internet Archive e cujo `url` não é o da cópia (`web.archive.org`). O `referencias.bib` ainda não tem nenhuma entrada assim, e a conferência vale como prevenção (tarefa #235).
 
 ### Alterado
 
+- Capa do volume 2: o código da capa passa a desligar as ligaduras da JetBrains Mono, e o `::` do IL deixa de sair afastado pela ligadura; o `capa.jpg` é regerado e só esse detalhe muda. O README da capa ganha a regra para os volumes novos (tarefa #251).
+- Capa do volume 2: troca o degradê índigo com a linha do tempo pelo código real em índigo e lilás (o programa "Olá, .NET" em IL, com números de linha e o `dotnet run`), com a JetBrains Mono; a versão clara fica nas alternativas. O `modelo.svg` ganha o esqueleto novo e o volume passa a ter `codigo.svg` no lugar de `forma.svg`; o `dados.env` troca as duas cores de destaque por `FUNDO`, `TINTA`, `DESTAQUE`, `FILETE`, `REALCE`, `COMENTARIO` e `NUMERO`. O ADR003 substitui o ADR001 no que toca à capa e o glossário acerta "faixa da saga" e "cor do volume" (tarefa #245).
+- `PADROES.md`: nova regra para a tarefa que vai em mais de um PR: o PR parcial sai de uma branch sem ligação com a tarefa (ou com a ligação desfeita) e diz `Refs #N`, e só o PR que a conclui leva `Closes #N`. Provado em 19/12/2026 num repositório de teste: a branch ligada fecha a tarefa no merge mesmo com `Refs`; a branch desligada ou nunca ligada deixa a tarefa aberta; o `Closes` fecha (tarefa #233).
+- Conferência da tabela de status do `README.md`: o `conferir-status.sh` passa a ler também as milestones do `documentacoes/sumario.md` e reprova a versão que um dos dois não lista, o tema diferente e a ordem ou a repetição diferente; a seção do sumário que traz a tabela passa de "Cronograma" a "Milestones", o nome que o script lê (tarefa #236).
+- CI: um push novo num PR cancela a execução anterior do `livro.yml` do mesmo PR, para gastar menos minutos de GitHub Actions; o `publicar.yml` segue sem cancelar (tarefa #234).
+- `PADROES.md`: a seção de figuras ganha duas regras, que o nome do arquivo de uma figura (e o `{#fig-...}` e a `@fig-...`) não leva termo da coluna "Evitar" do glossário, porque o `conferir-termos.sh` o acusa, e que o `fig-alt` descreve só o que o SVG desenha (tarefa #231; as regras vêm da retrospectiva da v1.3.0 do livro do C#).
 - README: a tabela de status ganha a segunda tabela, com as versões v0.7.0 a v1.4.0 e a situação de cada uma, para o script ter o que conferir.
+- Documentos da capa e do EPUB: acerta o que ficou contradizendo o estado atual (o diagrama `da-fonte-ao-livro`, a linha "Prévia e capa" da KDP, o link do ADR003 e a regra de qual EPUB vai ao painel) e junta as seções repetidas do "Não lançado" (tarefa #258).
 
 ## [1.3.0] · Rascunho na KDP - 2026-12-19
 
