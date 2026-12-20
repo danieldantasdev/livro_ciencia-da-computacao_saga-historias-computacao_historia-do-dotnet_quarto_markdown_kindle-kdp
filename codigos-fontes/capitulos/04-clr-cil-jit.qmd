@@ -40,7 +40,7 @@ O compilador gera também os **metadados**, que descrevem os tipos do código: a
 
 A consequência mais importante é a que a documentação resume numa frase: a presença dos metadados junto da CIL permite que o código descreva a si mesmo, sem necessidade de bibliotecas de tipos nem de IDL (*Interface Definition Language*, linguagem de definição de interfaces) [@msl-execucao-gerenciada]. Compare com o capítulo 2: no mundo do *Component Object Model* (COM), a descrição dos componentes ficava fora do binário, no registro e em arquivos separados, e era uma fonte conhecida de conflitos. No .NET, a descrição viaja dentro do arquivo.
 
-Uma nota de grafia. Textos de época e ferramentas antigas chamam essa linguagem de MSIL (*Microsoft Intermediate Language*, linguagem intermediária da Microsoft) ou apenas IL (*intermediate language*, linguagem intermediária); o livro usa CIL, a grafia da especificação e do glossário, e mantém MSIL só ao citar fontes antigas. As fontes conferidas não dizem quando nem por que o nome MSIL deu lugar a CIL na documentação.
+Uma nota de grafia. Textos de época e ferramentas antigas chamam essa linguagem de *MSIL* (*Microsoft Intermediate Language*, linguagem intermediária da Microsoft) ou apenas *IL* (*intermediate language*, linguagem intermediária); o livro usa CIL, a grafia da especificação e do glossário, e mantém *MSIL* só ao citar fontes antigas. As fontes conferidas não dizem quando nem por que o nome *MSIL* deu lugar a CIL na documentação.
 
 ### Exemplo: ver os metadados e a CIL de verdade
 

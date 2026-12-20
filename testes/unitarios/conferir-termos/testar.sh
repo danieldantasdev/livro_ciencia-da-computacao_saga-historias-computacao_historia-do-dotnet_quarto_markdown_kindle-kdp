@@ -73,6 +73,20 @@ contem "aponta o negrito" "$saida" '01.qmd:2: termo a evitar "union type"'
 contem "aponta o item de lista" "$saida" '01.qmd:3: termo a evitar "union type"'
 contem "aponta a multiplicação" "$saida" '01.qmd:4: termo a evitar "union type"'
 
+# Sigla curta da coluna Evitar (MSIL, IL): acusada solta, aceita em itálico e não casa dentro de outra palavra.
+cat >"$tmp/glossario-cil.md" <<'GLO'
+| Termo | O que é | Evitar |
+| --- | --- | --- |
+| CIL | Linguagem intermediária. MSIL e IL são nomes anteriores. | MSIL, IL |
+GLO
+mkdir "$tmp/cap-cil"
+printf '%s\n' '# Capítulo' 'O programa em IL solto.' 'O nome MSIL solto.' 'O nome *IL* em itálico, o *MSIL* também.' 'A CIL, o IL2CPP e o Ilasm.exe não casam.' 'Um il minúsculo também não.' >"$tmp/cap-cil/01.qmd"
+saida=$(sh "$script" "$tmp/glossario-cil.md" "$tmp/cap-cil" "$tmp/vazio.txt" "$tmp/vazio.txt"); status=$?
+verificar "IL e MSIL soltos falham" 1 "$status"
+contem "acusa o IL solto" "$saida" '01.qmd:2: termo a evitar "IL" [erro]'
+contem "acusa o MSIL solto" "$saida" '01.qmd:3: termo a evitar "MSIL" [erro]'
+case "$saida" in *01.qmd:4*|*01.qmd:5*|*01.qmd:6*) echo "FALHOU: aceita o itálico e não casa dentro de outra palavra"; falhas=$((falhas + 1)) ;; *) echo "ok: aceita o itálico e não casa dentro de outra palavra" ;; esac
+
 # Sem argumento, o script lê os capítulos, os apêndices e o prefácio do repositório em que roda.
 raiz="$tmp/raiz"; mkdir -p "$raiz/codigos-fontes/capitulos" "$raiz/codigos-fontes/apendices" "$raiz/documentacoes" "$raiz/codigos-fontes/scripts"
 printf '%s\n' '| Termo | O que é | Evitar |' '| --- | --- | --- |' '| C# | A linguagem | C Sharp |' >"$raiz/documentacoes/glossario.md"

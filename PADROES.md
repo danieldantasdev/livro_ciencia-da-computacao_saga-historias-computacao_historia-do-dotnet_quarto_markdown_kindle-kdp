@@ -96,6 +96,7 @@ Cada regra vale para os capítulos, os apêndices e o prefácio, e o `revisor-de
 | Remissão a tabela leva artigo feminino ("A @tbl-versoes-dotnet reúne"), porque o Quarto escreve "Tabela N"; o mês de maio não se abrevia ("20 maio 2018") | `grep -rnE "(^\|[^A-Za-z])(O\|o\|um\|do\|no\|ao\|pelo) @tbl-" codigos-fontes --include='*.qmd'` e `grep -rn "mai\." codigos-fontes/capitulos codigos-fontes/apendices` voltam vazios |
 | Tabela com remissão `@tbl-` tem uma linha em branco entre a frase que a apresenta e a tabela, porque sem ela o Quarto não resolve a remissão | O job `construir` do CI passa: com `referencia-nao-resolvida-reprova: true` no `livro.yml`, ele falha se o `quarto render` acusar `Unable to resolve crossref`; na máquina, `cd codigos-fontes && quarto render --to epub 2>&1 \| grep -c "Unable to resolve crossref"` dá 0 |
 | Português do Brasil, norma culta, sem anglicismo desnecessário; termo em inglês vai em itálico com a tradução na primeira vez, salvo nome próprio e termo do glossário (Hot Reload, Native AOT) | Leitura do capítulo |
+| Nome antigo de um termo do glossário (como `MSIL` e `IL`, para a CIL), citado de propósito, vai em itálico (`*MSIL*`); solto no texto ele é termo a evitar | `sh codigos-fontes/scripts/conferir-termos.sh` |
 | Tabela de capítulo tem até quatro colunas (o `sumario.md` é exceção) | Contar as colunas da linha separadora (`\| --- \|`) |
 
 ### Versões e milestones

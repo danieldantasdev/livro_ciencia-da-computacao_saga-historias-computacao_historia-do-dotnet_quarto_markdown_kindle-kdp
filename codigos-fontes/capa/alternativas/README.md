@@ -28,4 +28,4 @@ Uma alternativa vira a capa de verdade passando o conteúdo dela para o `modelo.
 
 ## O trecho de CIL
 
-O programa das variantes A segue a forma do exemplo da página "Ilasm.exe (IL Assembler)" da documentação da Microsoft (`.entrypoint` dentro do método, `ldstr` e `call void [assembly]System.Console::WriteLine(string)`); a quebra da chamada em duas linhas é só espaço em branco, que o CIL aceita. É um recorte: faltam as diretivas `.assembly` para montá-lo com o `ilasm`. Isso não foi montado nem executado.
+O programa das variantes A segue a forma do exemplo da página "*Ilasm.exe (IL Assembler)*" da documentação da Microsoft (`.entrypoint` dentro do método, `ldstr` e `call void [assembly]System.Console::WriteLine(string)`); a quebra da chamada em duas linhas é só espaço em branco, que o CIL aceita. É um recorte: faltam as diretivas `.assembly` para montá-lo com o `ilasm`. Isso não foi montado nem executado.
