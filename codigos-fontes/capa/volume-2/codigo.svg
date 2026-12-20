@@ -10,7 +10,7 @@
 <text class="num" x="196" y="1714">7</text>
 <text class="num" x="196" y="1818">8</text>
 <text class="num" x="196" y="1922">9</text>
-<text class="mono com" xml:space="preserve" x="250" y="1090">// o primeiro programa, em IL</text>
+<text class="mono com" xml:space="preserve" x="250" y="1090">// o primeiro programa, em CIL</text>
 <text class="mono" xml:space="preserve" x="250" y="1194"><tspan class="dest">.method</tspan> static void Main() cil managed</text>
 <text class="mono" xml:space="preserve" x="250" y="1298">{</text>
 <text class="mono" xml:space="preserve" x="250" y="1402">  <tspan class="dest">.entrypoint</tspan></text>

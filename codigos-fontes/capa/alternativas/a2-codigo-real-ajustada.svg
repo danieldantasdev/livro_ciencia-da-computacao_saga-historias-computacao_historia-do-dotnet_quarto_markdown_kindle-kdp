@@ -20,6 +20,7 @@
 <text x="150" y="720" class="serif" style="font-size:270px">do .NET</text>
 <text x="150" y="840" class="sans" style="font-size:80px;font-weight:400">da Origem ao Presente</text>
 
+<g style="font-variant-ligatures:none;font-feature-settings:'liga' 0,'calt' 0">
 <line x1="168" y1="1000" x2="168" y2="1760" stroke="#5B3BB0" stroke-width="8"/>
 <text class="mono" xml:space="preserve" x="210" y="1050">.method static void Main() cil managed</text>
 <text class="mono" xml:space="preserve" x="210" y="1134">{</text>
@@ -33,6 +34,7 @@
 <line x1="150" y1="1850" x2="1450" y2="1850" stroke="#1A0F3D" stroke-width="3" stroke-dasharray="4 14" stroke-linecap="round"/>
 <text class="cmd" xml:space="preserve" x="150" y="1980" style="fill:#5B3BB0;font-weight:700">$ dotnet run</text>
 <text class="cmd" xml:space="preserve" x="150" y="2100" style="fill:#1A0F3D">Olá, .NET</text>
+</g>
 
 <line x1="150" y1="2290" x2="1450" y2="2290" stroke="#5B3BB0" stroke-width="3"/>
 <text x="150" y="2362" class="sans" style="font-size:42px;font-weight:600;letter-spacing:8px;fill:#5B3BB0">HISTÓRIAS DA COMPUTAÇÃO</text>
