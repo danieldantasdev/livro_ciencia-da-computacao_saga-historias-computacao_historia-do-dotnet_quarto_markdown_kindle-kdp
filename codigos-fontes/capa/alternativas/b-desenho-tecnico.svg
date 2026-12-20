@@ -35,7 +35,7 @@
 
 <text class="faixa" x="715" y="1122">SEU CÓDIGO · C#</text>
 <text class="faixa" x="715" y="1362">ROSLYN · COMPILADOR</text>
-<text class="faixa" x="715" y="1602">IL · ASSEMBLY</text>
+<text class="faixa" x="715" y="1602">CIL · ASSEMBLY</text>
 <text class="faixa" x="715" y="1842">CLR · JIT · GC</text>
 <text class="faixa" x="715" y="2082">SISTEMA OPERACIONAL</text>
 
