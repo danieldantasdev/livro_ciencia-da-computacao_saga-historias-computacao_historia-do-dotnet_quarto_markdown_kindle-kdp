@@ -1,6 +1,6 @@
 # ADR001: identidade visual da saga Histórias da Computação
 
-- **Situação:** Proposto
+- **Situação:** Substituído por ADR003 (a capa; o que o ADR fixou para o miolo continua valendo)
 - **Data:** 2026-12-16
 - **Tarefa:** #80
 

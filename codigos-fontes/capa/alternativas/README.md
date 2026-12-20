@@ -1,11 +1,11 @@
 # Capas alternativas do volume 2
 
-Na reformulação da capa, o Daniel pediu as variantes lado a lado para escolher. A escolhida é a **A, código real**; as outras ficam aqui, versionadas, para uma troca futura sem refazer o trabalho. Todas seguem o mesmo esqueleto (título no alto, imagem grande embaixo, faixa da saga fina e autor no pé) e têm 1600 x 2560 px.
+Na reformulação da capa, o Daniel pediu as variantes lado a lado para escolher. A escolhida é a **A, código real**, na versão em índigo e lilás (**A3**), que virou a capa do volume 2 (ADR003) e é gerada pelo `modelo.svg`, "por enquanto"; as outras, inclusive a versão clara da A, ficam aqui, versionadas, para uma troca futura sem refazer o trabalho. Todas seguem o mesmo esqueleto (título no alto, imagem grande embaixo, faixa da saga fina e autor no pé) e têm 1600 x 2560 px.
 
 | Arquivo | O que mostra | Fundo | Situação |
 | --- | --- | --- | --- |
-| `a-codigo-real` | Programa "Olá, .NET" em IL, com números de linha, `.entrypoint` em destaque e o `dotnet run` com a saída | off-white `#F7F4EC` | Escolhida |
-| `a3-codigo-real-roxa` | A mesma capa, em índigo e lilás, com as cores da saga | índigo `#1A0F3D` | Alternativa |
+| `a-codigo-real` | Programa "Olá, .NET" em IL, com números de linha, `.entrypoint` em destaque e o `dotnet run` com a saída | off-white `#F7F4EC` | Alternativa: a versão clara, pronta para uma troca |
+| `a3-codigo-real-roxa` | A mesma capa, em índigo e lilás, com as cores da saga | índigo `#1A0F3D` | Escolhida (é a capa em uso; o modelo gera a mesma imagem) |
 | `a2-codigo-real-ajustada` | A mesma ideia com foco na linha `ldstr "Olá, .NET"`, em fonte grande, e o resto do código discreto | off-white `#F7F4EC` | Descartada: sem o foco, a primeira lê melhor |
 | `b-desenho-tecnico` | Cinco faixas empilhadas (C#, Roslyn, IL, CLR/JIT/GC, sistema operacional) com as chaves de compilação e execução | índigo liso `#1A0F3D` | Alternativa |
 | `c-gravura` | Gravura do Magot (*Macaca sylvanus*), em vinheta | creme `#EDE3CC` | Alternativa; exige crédito, veja [CREDITOS.md](CREDITOS.md) |
@@ -23,7 +23,7 @@ O script exige macOS (`qlmanage` e `sips`). A `c-gravura.svg` leva a gravura emb
 
 ## Para trocar a capa em uso
 
-Uma alternativa vira a capa de verdade passando o conteúdo dela para o `modelo.svg` e os textos para o `dados.env` do volume (hoje o modelo é o do degradê com a linha do tempo), por uma tarefa própria e um ADR que substitua o [ADR001](../../../documentacoes/registros-de-decisao-de-arquitetura/ADR001-identidade-visual-da-saga.md). Trocar a capa já enviada à KDP é porta sem volta (veja `documentacoes/publicacao-kdp.md`). A `c-gravura` ainda muda a regra "sem fotografia, ilustração nem imagem de terceiros" da tabela de decisões da KDP.
+Uma alternativa vira a capa de verdade passando o conteúdo dela para o `modelo.svg` e os textos para o `dados.env` e o `codigo.svg` do volume, por uma tarefa própria e um ADR que substitua o [ADR003](../../../documentacoes/registros-de-decisao-de-arquitetura/ADR003-capa-de-codigo-real-em-fundo-claro.md). Trocar a capa já enviada à KDP é porta sem volta (veja `documentacoes/publicacao-kdp.md`). A `c-gravura` ainda muda a regra "sem fotografia, ilustração nem imagem de terceiros" da tabela de decisões da KDP.
 
 ## O trecho de IL
 

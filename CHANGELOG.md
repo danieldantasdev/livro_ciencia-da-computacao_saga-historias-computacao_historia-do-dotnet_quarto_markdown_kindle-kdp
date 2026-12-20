@@ -8,6 +8,7 @@ Cada versão corresponde a uma milestone `vX.Y.Z · Tema` e a uma release no Git
 
 ### Alterado
 
+- Capa do volume 2: troca o degradê índigo com a linha do tempo pelo código real em índigo e lilás (o programa "Olá, .NET" em IL, com números de linha e o `dotnet run`), com a JetBrains Mono; a versão clara fica nas alternativas. O `modelo.svg` ganha o esqueleto novo e o volume passa a ter `codigo.svg` no lugar de `forma.svg`; o `dados.env` troca as duas cores de destaque por `FUNDO`, `TINTA`, `DESTAQUE`, `FILETE`, `REALCE`, `COMENTARIO` e `NUMERO`. O ADR003 substitui o ADR001 no que toca à capa e o glossário acerta "faixa da saga" e "cor do volume" (tarefa #245).
 - `PADROES.md`: nova regra para a tarefa que vai em mais de um PR: o PR parcial sai de uma branch sem ligação com a tarefa (ou com a ligação desfeita) e diz `Refs #N`, e só o PR que a conclui leva `Closes #N`. Provado em 19/12/2026 num repositório de teste: a branch ligada fecha a tarefa no merge mesmo com `Refs`; a branch desligada ou nunca ligada deixa a tarefa aberta; o `Closes` fecha (tarefa #233).
 
 - Conferência da tabela de status do `README.md`: o `conferir-status.sh` passa a ler também as milestones do `documentacoes/sumario.md` e reprova a versão que um dos dois não lista, o tema diferente e a ordem ou a repetição diferente; a seção do sumário que traz a tabela passa de "Cronograma" a "Milestones", o nome que o script lê (tarefa #236).
@@ -22,7 +23,7 @@ Cada versão corresponde a uma milestone `vX.Y.Z · Tema` e a uma release no Git
 
 ### Adicionado
 
-- Capas alternativas do volume 2 em `codigos-fontes/capa/alternativas/`: o código real em fundo claro (a escolhida) e em índigo, a versão com foco na linha `ldstr`, o desenho técnico e a gravura do Magot, cada uma com a prévia em JPEG. O `gerar-capa.sh` passa a aceitar `alternativas/NOME` (por exemplo `sh gerar-capa.sh alternativas/b-desenho-tecnico`), e a fonte JetBrains Mono (OFL 1.1) entra em `capa/fontes/`. A gravura é CC BY 4.0 (Wellcome Collection) e os créditos ficam em `alternativas/CREDITOS.md` (tarefa #243).
+- Capas alternativas do volume 2 em `codigos-fontes/capa/alternativas/`: o código real em índigo e lilás (a em uso) e em fundo claro, a versão com foco na linha `ldstr`, o desenho técnico e a gravura do Magot, cada uma com a prévia em JPEG. O `gerar-capa.sh` passa a aceitar `alternativas/NOME` (por exemplo `sh gerar-capa.sh alternativas/b-desenho-tecnico`), e a fonte JetBrains Mono (OFL 1.1) entra em `capa/fontes/`. A gravura é CC BY 4.0 (Wellcome Collection) e os créditos ficam em `alternativas/CREDITOS.md` (tarefa #243).
 - Conferência da tabela de status do `README.md`: o `conferir-status.sh` reprova a versão "lançada" sem seção no `CHANGELOG.md`, a versão fechada que o README ainda dá como em andamento ou a fazer, a seção do CHANGELOG sem linha no README e a versão em andamento que o `ROADMAP.md` não lista em "Agora" (tarefa #229). É o mesmo script do livro do C#.
 
 - PDF: o arquivo passa a abrir com a capa do volume em página inteira, antes da folha de rosto, e fica com uma página a mais; as demais páginas, a numeração e o sumário não mudam, e o EPUB continua sem a capa dentro (tarefa #241).
