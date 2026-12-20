@@ -6,6 +6,14 @@ Cada versão corresponde a uma milestone `vX.Y.Z · Tema` e a uma release no Git
 
 ## [Não lançado]
 
+### Adicionado
+
+- Conferência da tabela de status do `README.md`: o `conferir-status.sh` reprova a versão "lançada" sem seção no `CHANGELOG.md`, a versão fechada que o README ainda dá como em andamento ou a fazer, a seção do CHANGELOG sem linha no README e a versão em andamento que o `ROADMAP.md` não lista em "Agora" (tarefa #229). É o mesmo script do livro do C#.
+
+### Alterado
+
+- README: a tabela de status ganha a segunda tabela, com as versões v0.7.0 a v1.4.0 e a situação de cada uma, para o script ter o que conferir.
+
 ## [1.3.0] · Rascunho na KDP - 2026-12-19
 
 ### Alterado
