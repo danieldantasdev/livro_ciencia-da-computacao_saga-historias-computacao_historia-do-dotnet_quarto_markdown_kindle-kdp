@@ -1,5 +1,6 @@
 # Termos do documentacoes/glossario.md que são do processo do projeto e não do livro: não entram no apêndice C.
 # Um termo por linha, como está na primeira coluna do glossário; linha com # é comentário.
+Capa alternativa
 Cor do volume
 Diagrama de arquitetura
 Diagrama de contexto
@@ -11,4 +12,5 @@ Diagrama de sequência
 Faixa da saga
 Figura
 Linha do tempo
+Modelo da capa
 Última conferência
