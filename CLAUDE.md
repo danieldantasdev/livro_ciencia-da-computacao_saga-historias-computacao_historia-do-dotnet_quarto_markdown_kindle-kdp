@@ -52,6 +52,6 @@ O `.github/workflows/verificar-links.yml` confere os links do `referencias.bib` 
 
 Os dados que vão ao painel da KDP (metadados, descrição, palavras-chave, preço e decisões) ficam em [documentacoes/publicacao-kdp.md](documentacoes/publicacao-kdp.md).
 
-Antes de qualquer envio ao KDP, abrir o EPUB gerado em `codigos-fontes/_book/` no Kindle Previewer e corrigir os avisos. O workflow `.github/workflows/livro.yml` constrói o livro em cada PR. O `.github/workflows/publicar.yml` roda depois do merge na `main`: quando o CHANGELOG tem uma versão fechada sem tag, cria a tag e o release e anexa o EPUB e o PDF.
+Antes de qualquer envio ao KDP, abrir o EPUB gerado em `codigos-fontes/_book/` no Kindle Previewer e corrigir os avisos. O workflow `.github/workflows/livro.yml` constrói o livro em cada PR, e um push novo no PR cancela a execução anterior dele (`concurrency` com `cancel-in-progress`, só em `pull_request`), para não gastar minutos de Actions; o `publicar.yml` não cancela. O `.github/workflows/publicar.yml` roda depois do merge na `main`: quando o CHANGELOG tem uma versão fechada sem tag, cria a tag e o release e anexa o EPUB e o PDF.
 
 O sumário aprovado está em [documentacoes/sumario.md](documentacoes/sumario.md) e as fontes a conferir em [documentacoes/fontes-a-pesquisar.md](documentacoes/fontes-a-pesquisar.md). Nada vai para o `referencias.bib` sem ter sido conferido.
