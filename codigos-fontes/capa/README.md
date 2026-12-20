@@ -15,7 +15,7 @@ cd codigos-fontes/capa
 sh gerar-capa.sh volume-2
 ```
 
-O script embute as fontes no SVG e exporta pelo Quick Look do macOS (`qlmanage` e `sips`); em outro sistema, troque essa etapa por outra ferramenta de rasterização. O EPUB não leva a capa dentro (a KDP não converte o arquivo com ela); o JPEG é enviado à parte, na etapa de capa do painel.
+O script embute as fontes no SVG e exporta pelo Quick Look do macOS (`qlmanage` e `sips`); em outro sistema, troque essa etapa por outra ferramenta de rasterização. O EPUB não leva a capa dentro (a KDP não converte o arquivo com ela); o JPEG é enviado à parte, na etapa de capa do painel. O PDF, ao contrário, abre com a capa em página inteira: o caminho `capa/volume-2/capa.jpg` está escrito no `codigos-fontes/_quarto.yml` (bloco `pdf`, no `include-in-header`), e um volume novo muda esse caminho junto.
 
 ## Novo volume
 

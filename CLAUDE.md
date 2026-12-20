@@ -20,7 +20,7 @@ quarto render              # gera todos os formatos
 quarto preview             # pré-visualiza com recarga automática
 ```
 
-A capa de cada volume sai de `codigos-fontes/capa/` (modelo em SVG, fontes e dados do volume); para refazê-la, `sh gerar-capa.sh volume-2` dentro dessa pasta (exige macOS). O EPUB sai sem a capa dentro (a KDP não converte o arquivo com ela): o `capa/volume-2/capa.jpg` é enviado à parte, na etapa de capa do painel. Não pôr `epub-cover-image` de volta em `_quarto.yml` (decisão "Capa no EPUB" em `documentacoes/publicacao-kdp.md`).
+A capa de cada volume sai de `codigos-fontes/capa/` (modelo em SVG, fontes e dados do volume); para refazê-la, `sh gerar-capa.sh volume-2` dentro dessa pasta (exige macOS). O EPUB sai sem a capa dentro (a KDP não converte o arquivo com ela): o `capa/volume-2/capa.jpg` é enviado à parte, na etapa de capa do painel. Não pôr `epub-cover-image` de volta em `_quarto.yml` (decisão "Capa no EPUB" em `documentacoes/publicacao-kdp.md`). O PDF, ao contrário, abre com a capa em página inteira, pelo `\AtBeginDocument` do bloco `pdf` do `_quarto.yml` (decisão "Capa no PDF", no mesmo arquivo); a capa não é o `epub-cover-image`, e quem refizer a capa de outro volume troca o caminho nesse bloco.
 
 Depois de gerar o EPUB, o `post-render` do `_quarto.yml` roda `codigos-fontes/templates/ajustar-epub.sh`, que acrescenta ao arquivo o marco do começo da leitura (capítulo 1) e o endereço completo do índice e tira o atributo `alt` dos `div` das figuras (o EPUB 3 só o aceita na imagem); o script exige `zip` e `unzip` e só mexe em EPUB.
 

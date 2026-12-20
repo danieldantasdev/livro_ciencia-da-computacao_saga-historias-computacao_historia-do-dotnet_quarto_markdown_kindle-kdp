@@ -79,3 +79,13 @@ format:
           \addtokomafont{disposition}{\color{roxosaga}}
           \AtBeginDocument{\hypersetup{colorlinks=true,linkcolor=roxosaga,urlcolor=roxosaga,citecolor=roxosaga}}
           \sloppy
+          \usepackage{tikz}
+          \AtBeginDocument{%
+            \thispagestyle{empty}%
+            \pagecolor[HTML]{1A0F3D}%
+            \begin{tikzpicture}[remember picture,overlay]
+            \node[inner sep=0pt] at (current page.center) {\includegraphics[height=\paperheight]{capa/volume-2/capa.jpg}};
+            \end{tikzpicture}%
+            \clearpage
+            \nopagecolor
+            \setcounter{page}{1}}
