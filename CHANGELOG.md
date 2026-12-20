@@ -8,6 +8,7 @@ Cada versão corresponde a uma milestone `vX.Y.Z · Tema` e a uma release no Git
 
 ### Alterado
 
+- Capa do volume 2: o código da capa passa a desligar as ligaduras da JetBrains Mono, e o `::` do IL deixa de sair afastado pela ligadura; o `capa.jpg` é regerado e só esse detalhe muda. O README da capa ganha a regra para os volumes novos (tarefa #251).
 - Capa do volume 2: troca o degradê índigo com a linha do tempo pelo código real em índigo e lilás (o programa "Olá, .NET" em IL, com números de linha e o `dotnet run`), com a JetBrains Mono; a versão clara fica nas alternativas. O `modelo.svg` ganha o esqueleto novo e o volume passa a ter `codigo.svg` no lugar de `forma.svg`; o `dados.env` troca as duas cores de destaque por `FUNDO`, `TINTA`, `DESTAQUE`, `FILETE`, `REALCE`, `COMENTARIO` e `NUMERO`. O ADR003 substitui o ADR001 no que toca à capa e o glossário acerta "faixa da saga" e "cor do volume" (tarefa #245).
 - `PADROES.md`: nova regra para a tarefa que vai em mais de um PR: o PR parcial sai de uma branch sem ligação com a tarefa (ou com a ligação desfeita) e diz `Refs #N`, e só o PR que a conclui leva `Closes #N`. Provado em 19/12/2026 num repositório de teste: a branch ligada fecha a tarefa no merge mesmo com `Refs`; a branch desligada ou nunca ligada deixa a tarefa aberta; o `Closes` fecha (tarefa #233).
 
