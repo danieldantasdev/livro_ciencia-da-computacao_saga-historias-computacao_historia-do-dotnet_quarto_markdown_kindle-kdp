@@ -23,7 +23,7 @@ C4Container
         Container(figuras, "Figuras", "figuras/", "SVG, que é a fonte, e PNG, que o texto usa")
         Container(refs, "Referências", "referencias.bib", "321 entradas, citadas no texto com [@chave]")
         Container(quarto, "Quarto", "_quarto.yml", "Ordem dos capítulos e os formatos EPUB e PDF")
-        Container(capa, "Capa", "capa/", "O capa.jpg sai do modelo em SVG e do código do volume (volume-2/codigo.svg); as prévias das capas alternativas ficam em alternativas/; nada disso entra no EPUB")
+        Container(capa, "Capa", "capa/", "O capa.jpg sai do modelo em SVG e do código do volume (volume-2/codigo.svg); as prévias das capas alternativas ficam em alternativas/; o capa.jpg entra no PDF e no EPUB com capa (só para leitura), nunca no EPUB da KDP")
         Container(livro, "Livro gerado", "_book/", "O EPUB, já ajustado, e o PDF, que o Quarto gera direto; o EPUB com capa, só para leitura, sai à parte em com-capa/ e, na release, com -com-capa no nome")
         Container(ajuste, "Ajuste do EPUB", "templates/, em sh e CSS", "Marca o começo da leitura e acerta o índice; só mexe em EPUB")
     }
@@ -38,4 +38,4 @@ C4Container
     UpdateLayoutConfig($c4ShapeInRow="3", $c4BoundaryInRow="1")
 ```
 
-**Legenda:** padrão do C4 nível 2: cada caixa é uma pasta ou um arquivo de `codigos-fontes/`. Toda seta é horizontal ou vertical, porque o Mermaid curva as diagonais. Por isso o PDF, que o Quarto gera direto em `_book/`, e a capa, que o Daniel envia à parte ao painel da KDP, ficam sem seta: a primeira é dita na caixa do "Livro gerado" e a segunda na caixa da "Capa". A pasta `alternativas/` guarda as capas que não foram escolhidas, cada uma com o SVG e a prévia em JPEG, para uma troca futura; nenhuma entra no livro. O "Ajuste do EPUB" roda como `post-render` do `_quarto.yml`. Fica de fora quem testa os exemplos (`testes/integracoes/`, em `conteineres/testes.md`) e quem roda a geração no CI (em `sequencias/publicar-depois-do-merge.md`).
+**Legenda:** padrão do C4 nível 2: cada caixa é uma pasta ou um arquivo de `codigos-fontes/`. Toda seta é horizontal ou vertical, porque o Mermaid curva as diagonais. Por isso o PDF, que o Quarto gera direto em `_book/`, e a capa ficam sem seta: o PDF é dito na caixa do "Livro gerado" e a capa na caixa da "Capa". A capa entra no PDF e no EPUB com capa, e o Daniel a envia à parte ao painel da KDP. A pasta `alternativas/` guarda as capas que não foram escolhidas, cada uma com o SVG e a prévia em JPEG, para uma troca futura; nenhuma entra no livro. O "Ajuste do EPUB" roda como `post-render` do `_quarto.yml`. Fica de fora quem testa os exemplos (`testes/integracoes/`, em `conteineres/testes.md`) e quem roda a geração no CI (em `sequencias/publicar-depois-do-merge.md`).
