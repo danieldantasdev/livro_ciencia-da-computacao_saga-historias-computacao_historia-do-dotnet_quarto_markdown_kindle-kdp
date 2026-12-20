@@ -5,7 +5,8 @@ A capa de cada volume é um SVG gerado a partir de um modelo comum, exportado em
 ## Pastas
 
 - `modelo.svg`: a estrutura fixa da capa, com marcas `@@...@@` no lugar do que muda por volume
-- `fontes/`: Source Serif 4 e Inter, com as licenças OFL 1.1
+- `fontes/`: Source Serif 4, Inter e JetBrains Mono (esta só nas alternativas), com as licenças OFL 1.1
+- `alternativas/`: as capas do volume 2 que foram propostas e não entraram, para uma troca futura (veja o [README dela](alternativas/README.md))
 - `volume-2/`: `dados.env` (textos e cores), `forma.svg` (a linha do tempo) e `capa.jpg` (o resultado)
 
 ## Gerar a capa
@@ -14,6 +15,8 @@ A capa de cada volume é um SVG gerado a partir de um modelo comum, exportado em
 cd codigos-fontes/capa
 sh gerar-capa.sh volume-2
 ```
+
+Para refazer a prévia de uma alternativa: `sh gerar-capa.sh alternativas/b-desenho-tecnico`.
 
 O script embute as fontes no SVG e exporta pelo Quick Look do macOS (`qlmanage` e `sips`); em outro sistema, troque essa etapa por outra ferramenta de rasterização. O EPUB não leva a capa dentro (a KDP não converte o arquivo com ela); o JPEG é enviado à parte, na etapa de capa do painel. O PDF, ao contrário, abre com a capa em página inteira: o caminho `capa/volume-2/capa.jpg` está escrito no `codigos-fontes/_quarto.yml` (bloco `pdf`, no `include-in-header`), e um volume novo muda esse caminho junto.
 
