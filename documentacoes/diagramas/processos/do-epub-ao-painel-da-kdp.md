@@ -4,12 +4,12 @@
 - **Tipo:** processo
 - **Assunto:** publicação
 - **Descreve:** `documentacoes/publicacao-kdp.md`, `codigos-fontes/_quarto.yml`, `codigos-fontes/capa/volume-2/capa.jpg`
-- **Última conferência:** 2026-12-19
+- **Última conferência:** 2026-12-20
 
 ```mermaid
 flowchart TD
     subgraph repo["Repositório"]
-        gerar["Gera o EPUB<br/>quarto render --to epub"]
+        gerar["Gera o EPUB sem capa dentro<br/>quarto render --to epub; o EPUB com capa não vai ao painel"]
     end
 
     subgraph daniel["Daniel"]

@@ -17,4 +17,4 @@ A imagem foi reduzida em tamanho e, na capa, recortada em vinheta (máscara circ
 
 ## Se a capa for usada
 
-A licença exige o crédito acima visível junto ao livro: na página de direitos do livro (créditos da obra, licença e a indicação de que a imagem foi alterada) e no `documentacoes/publicacao-kdp.md`. A tabela de decisões da KDP, que hoje diz "sem fotografia, ilustração nem logotipo de terceiros", precisa mudar antes.
+A licença exige o crédito acima visível junto ao livro: na página de direitos do livro (créditos da obra, licença e a indicação de que a imagem foi alterada) e no `documentacoes/publicacao-kdp.md`. A tabela de decisões da KDP, que em 20/12/2026 diz "sem fotografia, ilustração nem logotipo de terceiros", precisa mudar antes.

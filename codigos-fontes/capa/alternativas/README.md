@@ -24,7 +24,7 @@ O script exige macOS (`qlmanage` e `sips`). A `c-gravura.svg` leva a gravura emb
 
 ## Para trocar a capa em uso
 
-Uma alternativa vira a capa de verdade passando o conteúdo dela para o `modelo.svg` e os textos para o `dados.env` e o `codigo.svg` do volume, por uma tarefa própria e um ADR que substitua o [ADR003](../../../documentacoes/registros-de-decisao-de-arquitetura/ADR003-capa-de-codigo-real-em-fundo-claro.md). Trocar a capa já enviada à KDP é porta sem volta (veja `documentacoes/publicacao-kdp.md`). A `c-gravura` ainda muda a regra "sem fotografia, ilustração nem imagem de terceiros" da tabela de decisões da KDP.
+Uma alternativa vira a capa de verdade passando o conteúdo dela para o `modelo.svg` e os textos para o `dados.env` e o `codigo.svg` do volume, por uma tarefa própria e um ADR que substitua o [ADR003](../../../documentacoes/registros-de-decisao-de-arquitetura/ADR003-capa-de-codigo-real.md). Trocar a capa já enviada à KDP é porta sem volta (veja `documentacoes/publicacao-kdp.md`). A `c-gravura` ainda muda a regra "sem fotografia, ilustração nem logotipo de terceiros" da tabela de decisões da KDP.
 
 ## O trecho de IL
 
