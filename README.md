@@ -24,6 +24,21 @@ Livro em português do Brasil, escrito em Quarto (Markdown) e publicado como e-b
 | IV. .NET moderno | 11 a 15 | v0.5.0 | escrita |
 | V. Pessoas, impacto e futuro | 16 a 18 e apêndices | v0.6.0 | escrita |
 
+As versões depois do texto escrito, até a publicação:
+
+| Versão | Tema | Situação |
+| --- | --- | --- |
+| v0.7.0 | Apêndices | lançada |
+| v0.8.0 | Revisão geral | lançada |
+| v0.9.0 | Testes | lançada |
+| v1.0.0 | Diagramas | lançada |
+| v1.1.0 | Verificação de links | lançada |
+| v1.2.0 | Alinhamento com o C# | lançada |
+| v1.3.0 | Rascunho na KDP | lançada |
+| v1.4.0 | Publicação em produção | em andamento |
+
+A v1.3.0 só deixou o livro como rascunho no painel da Amazon KDP, sem publicar; a única publicação de fato é a v1.4.0. A situação "lançada" é a das versões com tag e seção no [CHANGELOG](CHANGELOG.md); "em andamento" é a versão que está em "Agora" no [ROADMAP](ROADMAP.md), onde está o plano completo.
+
 Nenhum ponto `[VERIFICAR]` resta no texto: cada fato foi conferido em fonte lida, e o que não pôde ser confirmado aparece como lacuna declarada ao leitor. O plano completo está no [ROADMAP](ROADMAP.md).
 
 ## Fluxo de trabalho
