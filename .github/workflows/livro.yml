@@ -9,6 +9,12 @@ on:
 permissions:
   contents: write
 
+# Um push novo no PR cancela a execução anterior do mesmo PR, para não gastar minutos de Actions com um commit que já não vale.
+# O livro só roda em pull_request, então isto nunca cancela uma execução da main (a publicação é do publicar.yml, que não cancela).
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
 jobs:
   construir:
     uses: danieldantasdev/claude-code-vertical_marketplace-skills-agents-hooks_personal-toolkit_github-actions_posix-sh-2024/.github/workflows/modelo-livro-quarto.yml@v2
