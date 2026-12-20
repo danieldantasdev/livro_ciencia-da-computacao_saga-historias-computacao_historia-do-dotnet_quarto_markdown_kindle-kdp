@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 2560" width="1600" height="2560">
 <defs>
 <style>
-@font-face{font-family:"Source Serif 4";src:url(data:font/ttf;base64,@@FONTE_SERIF@@);font-weight:200 900}
-@font-face{font-family:"Inter";src:url(data:font/ttf;base64,@@FONTE_SANS@@);font-weight:100 900}
+@font-face{font-family:"Source Serif 4";src:url(../fontes/SourceSerif4.ttf);font-weight:200 900}
+@font-face{font-family:"Inter";src:url(../fontes/Inter.ttf);font-weight:100 900}
 .serif{font-family:"Source Serif 4",serif;font-weight:700;fill:#1C1630}
 .sans{font-family:"Inter",sans-serif;fill:#1C1630}
 </style>
@@ -21,7 +21,7 @@
 <text x="150" y="720" class="serif" style="font-size:270px">do .NET</text>
 <text x="150" y="840" class="sans" style="font-size:80px;font-weight:400">da Origem ao Presente</text>
 
-<image x="100" y="930" width="1400" height="1330" preserveAspectRatio="xMidYMid slice" mask="url(#mascara)" style="mix-blend-mode:multiply" href="data:image/jpeg;base64,@@MAGOT@@"/>
+<image x="100" y="930" width="1400" height="1330" preserveAspectRatio="xMidYMid slice" mask="url(#mascara)" style="mix-blend-mode:multiply" href="magot.jpg"/>
 
 <line x1="150" y1="2290" x2="1450" y2="2290" stroke="#5B3BB0" stroke-width="3"/>
 <text x="150" y="2362" class="sans" style="font-size:42px;font-weight:600;letter-spacing:8px;fill:#5B3BB0">HISTÓRIAS DA COMPUTAÇÃO</text>

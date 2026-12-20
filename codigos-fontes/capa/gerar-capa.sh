@@ -51,9 +51,10 @@ base64 < "$dir/fontes/SourceSerif4.ttf" | tr -d '\n' > "$tmp/serif.b64"
 base64 < "$dir/fontes/Inter.ttf" | tr -d '\n' > "$tmp/sans.b64"
 
 if [ "$modo" = alternativa ]; then
-# A alternativa já é um SVG completo: só as marcas das fontes (e da gravura, se usar) são trocadas.
+# A alternativa já é um SVG completo, que abre direto num navegador (fontes e gravura por caminho
+# relativo); como o Quick Look não carrega arquivo externo, os caminhos viram dados embutidos aqui.
 base64 < "$dir/fontes/JetBrainsMono.ttf" | tr -d '\n' > "$tmp/mono.b64"
-if grep -q '@@MAGOT@@' "$svg"; then
+if grep -q 'href="magot.jpg"' "$svg"; then
   base64 < "$dir/alternativas/magot.jpg" | tr -d '\n' > "$tmp/magot.b64"
 else
   : > "$tmp/magot.b64"
@@ -64,7 +65,13 @@ function trocar(marca, valor,   i) {
   while ((i = index($0, marca)) > 0) $0 = substr($0, 1, i - 1) valor substr($0, i + length(marca))
 }
 BEGIN { a = ler(serif); b = ler(sans); m = ler(mono); g = ler(magot) }
-{ trocar("@@FONTE_SERIF@@", a); trocar("@@FONTE_SANS@@", b); trocar("@@FONTE_MONO@@", m); trocar("@@MAGOT@@", g); print }
+{
+  trocar("url(../fontes/SourceSerif4.ttf)", "url(data:font/ttf;base64," a ")")
+  trocar("url(../fontes/Inter.ttf)", "url(data:font/ttf;base64," b ")")
+  trocar("url(../fontes/JetBrainsMono.ttf)", "url(data:font/ttf;base64," m ")")
+  trocar("href=\"magot.jpg\"", "href=\"data:image/jpeg;base64," g "\"")
+  print
+}
 ' "$svg" > "$tmp/completo.svg"
 else
   # Textos, cores, forma e fontes entram no modelo; o awk troca as marcas por texto literal (sem os

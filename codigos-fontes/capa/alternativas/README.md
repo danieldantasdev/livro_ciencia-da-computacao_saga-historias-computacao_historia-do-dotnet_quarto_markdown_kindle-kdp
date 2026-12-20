@@ -19,7 +19,7 @@ cd codigos-fontes/capa
 sh gerar-capa.sh alternativas/c-gravura
 ```
 
-O script exige macOS (`qlmanage` e `sips`) e embute as fontes de `../fontes/` (e a gravura `magot.jpg`, quando o SVG a usa) antes de exportar. Os SVG têm as marcas `@@FONTE_SERIF@@`, `@@FONTE_SANS@@`, `@@FONTE_MONO@@` e `@@MAGOT@@` no lugar das fontes e da imagem; abrir o SVG direto num navegador não as resolve.
+O script exige macOS (`qlmanage` e `sips`). Os SVG apontam para as fontes de `../fontes/` e para a gravura `magot.jpg` por caminho relativo, e por isso abrem direto num navegador, com a imagem e as fontes, desde que ele consiga ler os arquivos ao lado (confira pela pasta servida, por exemplo `python3 -m http.server` dentro de `codigos-fontes/capa`; alguns navegadores bloqueiam fonte de um `file://`). O Quick Look não carrega arquivo externo; por isso o `gerar-capa.sh` troca esses caminhos por dados embutidos antes de exportar o JPEG.
 
 ## Para trocar a capa em uso
 
