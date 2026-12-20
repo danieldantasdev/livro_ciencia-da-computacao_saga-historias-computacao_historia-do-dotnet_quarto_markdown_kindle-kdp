@@ -8,6 +8,7 @@ Cada versão corresponde a uma milestone `vX.Y.Z · Tema` e a uma release no Git
 
 ### Alterado
 
+- Capa do volume 2: troca o degradê índigo com a linha do tempo pelo código real em fundo claro (o programa "Olá, .NET" em IL, com números de linha e o `dotnet run`), com as cores da saga e a JetBrains Mono. O `modelo.svg` ganha o esqueleto novo e o volume passa a ter `codigo.svg` no lugar de `forma.svg`; o `dados.env` troca as duas cores de destaque por `FUNDO`, `TINTA`, `DESTAQUE`, `COMENTARIO` e `NUMERO`. O PDF abre com a capa sobre o fundo dela (`#F7F4EC`), sem as faixas escuras das laterais. O ADR003 substitui o ADR001 no que toca à capa e o glossário acerta "faixa da saga" e "cor do volume" (tarefa #245).
 - `PADROES.md`: nova regra para a tarefa que vai em mais de um PR: o PR parcial sai de uma branch sem ligação com a tarefa (ou com a ligação desfeita) e diz `Refs #N`, e só o PR que a conclui leva `Closes #N`. Provado em 19/12/2026 num repositório de teste: a branch ligada fecha a tarefa no merge mesmo com `Refs`; a branch desligada ou nunca ligada deixa a tarefa aberta; o `Closes` fecha (tarefa #233).
 
 - Conferência da tabela de status do `README.md`: o `conferir-status.sh` passa a ler também as milestones do `documentacoes/sumario.md` e reprova a versão que um dos dois não lista, o tema diferente e a ordem ou a repetição diferente; a seção do sumário que traz a tabela passa de "Cronograma" a "Milestones", o nome que o script lê (tarefa #236).
