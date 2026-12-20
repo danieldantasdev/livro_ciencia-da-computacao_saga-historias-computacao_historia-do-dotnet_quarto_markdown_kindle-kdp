@@ -6,6 +6,10 @@ Cada versão corresponde a uma milestone `vX.Y.Z · Tema` e a uma release no Git
 
 ## [Não lançado]
 
+### Alterado
+
+- `PADROES.md`: a seção de figuras ganha duas regras, que o nome do arquivo de uma figura (e o `{#fig-...}` e a `@fig-...`) não leva termo da coluna "Evitar" do glossário, porque o `conferir-termos.sh` o acusa, e que o `fig-alt` descreve só o que o SVG desenha (tarefa #231; as regras vêm da retrospectiva da v1.3.0 do livro do C#).
+
 ### Adicionado
 
 - Conferência da tabela de status do `README.md`: o `conferir-status.sh` reprova a versão "lançada" sem seção no `CHANGELOG.md`, a versão fechada que o README ainda dá como em andamento ou a fazer, a seção do CHANGELOG sem linha no README e a versão em andamento que o `ROADMAP.md` não lista em "Agora" (tarefa #229). É o mesmo script do livro do C#.
