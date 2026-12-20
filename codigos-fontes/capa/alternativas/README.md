@@ -9,6 +9,7 @@ Na reformulação da capa, o Daniel pediu as variantes lado a lado para escolher
 | `a2-codigo-real-ajustada` | A mesma ideia com foco na linha `ldstr "Olá, .NET"`, em fonte grande, e o resto do código discreto | off-white `#F7F4EC` | Descartada: sem o foco, a primeira lê melhor |
 | `b-desenho-tecnico` | Cinco faixas empilhadas (C#, Roslyn, IL, CLR/JIT/GC, sistema operacional) com as chaves de compilação e execução | índigo liso `#1A0F3D` | Alternativa |
 | `c-gravura` | Gravura do Magot (*Macaca sylvanus*), em vinheta | creme `#EDE3CC` | Alternativa; exige crédito, veja [CREDITOS.md](CREDITOS.md) |
+| `d-degrade-linha-do-tempo` | A capa anterior: tipografia sobre degradê índigo, com a linha do tempo do .NET (ADR001) | degradê índigo `#2B1660`, `#1A0F3D` e `#0F0826` | Alternativa; foi a capa em uso até 20/12/2026 |
 
 Cada variante tem o SVG (`NOME.svg`) e a prévia (`NOME.jpg`). O roxo do miolo `#5B3BB0` é a cor de família nas capas claras; nas escuras o destaque é o lilás `#B794F6`.
 

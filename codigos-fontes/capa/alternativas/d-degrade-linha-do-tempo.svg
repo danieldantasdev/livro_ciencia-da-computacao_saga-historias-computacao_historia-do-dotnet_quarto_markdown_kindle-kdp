@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 2560" width="1600" height="2560">
+<defs>
+<style>
+@font-face{font-family:"Source Serif 4";src:url(../fontes/SourceSerif4.ttf);font-weight:200 900}
+@font-face{font-family:"Inter";src:url(../fontes/Inter.ttf);font-weight:100 900}
+.serif{font-family:"Source Serif 4",serif;font-weight:700;fill:#F4EFFF}
+.sans{font-family:"Inter",sans-serif;fill:#F4EFFF}
+</style>
+<linearGradient id="fundo" x1="0" y1="0" x2="0.35" y2="1"><stop offset="0" stop-color="#2B1660"/><stop offset="0.55" stop-color="#1A0F3D"/><stop offset="1" stop-color="#0F0826"/></linearGradient>
+<linearGradient id="acc" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#B794F6"/><stop offset="1" stop-color="#7C5CD6"/></linearGradient>
+</defs>
+<title>A História do .NET</title>
+<rect width="1600" height="2560" fill="url(#fundo)"/>
+<text x="800" y="150" text-anchor="middle" class="sans" style="font-size:36px;font-weight:500;letter-spacing:6px;fill:#B9A9E0">BIBLIOTECA DE COMPUTAÇÃO · CIÊNCIA DA COMPUTAÇÃO</text>
+<line x1="190" y1="1300" x2="190" y2="1400" stroke="#B9A9E0" stroke-width="3" opacity="0.28"/>
+<line x1="342" y1="1264" x2="342" y2="1400" stroke="#B9A9E0" stroke-width="3" opacity="0.28"/>
+<line x1="495" y1="1198" x2="495" y2="1400" stroke="#B9A9E0" stroke-width="3" opacity="0.28"/>
+<line x1="648" y1="1112" x2="648" y2="1400" stroke="#B9A9E0" stroke-width="3" opacity="0.28"/>
+<line x1="800" y1="1010" x2="800" y2="1400" stroke="#B9A9E0" stroke-width="3" opacity="0.28"/>
+<line x1="952" y1="895" x2="952" y2="1400" stroke="#B9A9E0" stroke-width="3" opacity="0.28"/>
+<line x1="1105" y1="767" x2="1105" y2="1400" stroke="#B9A9E0" stroke-width="3" opacity="0.28"/>
+<line x1="1258" y1="629" x2="1258" y2="1400" stroke="#B9A9E0" stroke-width="3" opacity="0.28"/>
+<line x1="1410" y1="480" x2="1410" y2="1400" stroke="#B9A9E0" stroke-width="3" opacity="0.28"/>
+<line x1="150" y1="1400" x2="1450" y2="1400" stroke="#B9A9E0" stroke-width="3" opacity="0.5"/>
+<path d="M190 1300 L342 1264 L495 1198 L648 1112 L800 1010 L952 895 L1105 767 L1258 629 L1410 480" fill="none" stroke="url(#acc)" stroke-width="10" stroke-linejoin="round"/>
+<circle cx="190" cy="1300" r="18" fill="#1A0F3D" stroke="url(#acc)" stroke-width="10"/>
+<circle cx="342" cy="1264" r="22" fill="#1A0F3D" stroke="url(#acc)" stroke-width="10"/>
+<circle cx="495" cy="1198" r="27" fill="#1A0F3D" stroke="url(#acc)" stroke-width="10"/>
+<circle cx="648" cy="1112" r="32" fill="#1A0F3D" stroke="url(#acc)" stroke-width="10"/>
+<circle cx="800" cy="1010" r="36" fill="#1A0F3D" stroke="url(#acc)" stroke-width="10"/>
+<circle cx="952" cy="895" r="40" fill="#1A0F3D" stroke="url(#acc)" stroke-width="10"/>
+<circle cx="1105" cy="767" r="45" fill="#1A0F3D" stroke="url(#acc)" stroke-width="10"/>
+<circle cx="1258" cy="629" r="50" fill="#1A0F3D" stroke="url(#acc)" stroke-width="10"/>
+<circle cx="1410" cy="480" r="54" fill="#F4EFFF" stroke="url(#acc)" stroke-width="10"/>
+<line x1="150" y1="1500" x2="1450" y2="1500" stroke="#B794F6" stroke-width="3" opacity="0.7"/>
+<text x="150" y="1572" class="sans" style="font-size:44px;font-weight:600;letter-spacing:8px;fill:#B794F6">HISTÓRIAS DA COMPUTAÇÃO</text>
+<text x="1450" y="1572" text-anchor="end" class="sans" style="font-size:44px;font-weight:600;letter-spacing:8px;fill:#B794F6">VOL. 2</text>
+<text x="150" y="1800" class="serif" style="font-size:230px">A História</text>
+<text x="150" y="2010" class="serif" style="font-size:230px">do .NET</text>
+<text x="150" y="2130" class="sans" style="font-size:78px;font-weight:400">da Origem ao Presente</text>
+<text x="150" y="2400" class="sans" style="font-size:70px;font-weight:600;letter-spacing:6px">DANIEL DANTAS</text>
+</svg>
