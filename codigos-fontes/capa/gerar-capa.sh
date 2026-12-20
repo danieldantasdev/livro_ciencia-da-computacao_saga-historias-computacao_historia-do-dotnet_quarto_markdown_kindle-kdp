@@ -51,25 +51,19 @@ base64 < "$dir/fontes/SourceSerif4.ttf" | tr -d '\n' > "$tmp/serif.b64"
 base64 < "$dir/fontes/Inter.ttf" | tr -d '\n' > "$tmp/sans.b64"
 
 if [ "$modo" = alternativa ]; then
-# A alternativa já é um SVG completo, que abre direto num navegador (fontes e gravura por caminho
-# relativo); como o Quick Look não carrega arquivo externo, os caminhos viram dados embutidos aqui.
+# A alternativa já é um SVG completo (a gravura vai embutida nele); as fontes ficam por caminho
+# relativo no SVG e, como o Quick Look não carrega arquivo externo, viram dados embutidos aqui.
 base64 < "$dir/fontes/JetBrainsMono.ttf" | tr -d '\n' > "$tmp/mono.b64"
-if grep -q 'href="magot.jpg"' "$svg"; then
-  base64 < "$dir/alternativas/magot.jpg" | tr -d '\n' > "$tmp/magot.b64"
-else
-  : > "$tmp/magot.b64"
-fi
-awk -v serif="$tmp/serif.b64" -v sans="$tmp/sans.b64" -v mono="$tmp/mono.b64" -v magot="$tmp/magot.b64" '
+awk -v serif="$tmp/serif.b64" -v sans="$tmp/sans.b64" -v mono="$tmp/mono.b64" '
 function ler(arquivo,   linha, s) { s = ""; while ((getline linha < arquivo) > 0) s = s linha; close(arquivo); return s }
 function trocar(marca, valor,   i) {
   while ((i = index($0, marca)) > 0) $0 = substr($0, 1, i - 1) valor substr($0, i + length(marca))
 }
-BEGIN { a = ler(serif); b = ler(sans); m = ler(mono); g = ler(magot) }
+BEGIN { a = ler(serif); b = ler(sans); m = ler(mono) }
 {
   trocar("url(../fontes/SourceSerif4.ttf)", "url(data:font/ttf;base64," a ")")
   trocar("url(../fontes/Inter.ttf)", "url(data:font/ttf;base64," b ")")
   trocar("url(../fontes/JetBrainsMono.ttf)", "url(data:font/ttf;base64," m ")")
-  trocar("href=\"magot.jpg\"", "href=\"data:image/jpeg;base64," g "\"")
   print
 }
 ' "$svg" > "$tmp/completo.svg"

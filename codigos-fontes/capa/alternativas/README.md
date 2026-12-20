@@ -19,7 +19,7 @@ cd codigos-fontes/capa
 sh gerar-capa.sh alternativas/c-gravura
 ```
 
-O script exige macOS (`qlmanage` e `sips`). Os SVG apontam para as fontes de `../fontes/` e para a gravura `magot.jpg` por caminho relativo, e por isso abrem direto num navegador, com a imagem e as fontes, desde que ele consiga ler os arquivos ao lado (confira pela pasta servida, por exemplo `python3 -m http.server` dentro de `codigos-fontes/capa`; alguns navegadores bloqueiam fonte de um `file://`). O Quick Look não carrega arquivo externo; por isso o `gerar-capa.sh` troca esses caminhos por dados embutidos antes de exportar o JPEG.
+O script exige macOS (`qlmanage` e `sips`). A `c-gravura.svg` leva a gravura embutida (3,4 MB), então a imagem aparece em qualquer visualizador. Os SVG apontam para as fontes de `../fontes/` por caminho relativo: abertos direto num navegador, com a pasta `capa` servida (por exemplo `python3 -m http.server` dentro de `codigos-fontes/capa`), mostram as fontes certas; num visualizador que não lê arquivo ao lado, o texto cai na fonte padrão. O Quick Look não carrega arquivo externo; por isso o `gerar-capa.sh` troca os caminhos das fontes por dados embutidos antes de exportar o JPEG.
 
 ## Para trocar a capa em uso
 

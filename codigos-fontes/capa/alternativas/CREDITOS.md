@@ -9,7 +9,7 @@ A variante `c-gravura` usa uma gravura do acervo da Wellcome Collection, publica
 | Arquivo | `Magot_monkey_or_barbary_macaque_Wellcome_M0009429.jpg`, em <https://commons.wikimedia.org/wiki/File:Magot_monkey_or_barbary_macaque_Wellcome_M0009429.jpg> |
 | Licença | CC BY 4.0 |
 | Arquivo original | 3378 x 3108 px, 5,34 MB; SHA-256 começa por `35c16df4ef786b12` |
-| Arquivo aqui (`magot.jpg`) | reduzido a 2000 px de largura, cerca de 2,5 MB; SHA-256 começa por `b9a4261afdffd853` |
+| Imagem aqui | reduzida a 2000 px de largura (cerca de 2,5 MB) e embutida em `c-gravura.svg`; SHA-256 do JPEG começa por `b9a4261afdffd853` |
 
 ## Alterações
 
