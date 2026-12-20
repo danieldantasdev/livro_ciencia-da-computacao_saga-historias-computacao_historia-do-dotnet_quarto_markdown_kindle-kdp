@@ -22,6 +22,7 @@ Cada versão corresponde a uma milestone `vX.Y.Z · Tema` e a uma release no Git
 
 ### Adicionado
 
+- Capas alternativas do volume 2 em `codigos-fontes/capa/alternativas/`: o código real em fundo claro (a escolhida) e em índigo, a versão com foco na linha `ldstr`, o desenho técnico e a gravura do Magot, cada uma com a prévia em JPEG. O `gerar-capa.sh` passa a aceitar `alternativas/NOME` (por exemplo `sh gerar-capa.sh alternativas/b-desenho-tecnico`), e a fonte JetBrains Mono (OFL 1.1) entra em `capa/fontes/`. A gravura é CC BY 4.0 (Wellcome Collection) e os créditos ficam em `alternativas/CREDITOS.md` (tarefa #243).
 - Conferência da tabela de status do `README.md`: o `conferir-status.sh` reprova a versão "lançada" sem seção no `CHANGELOG.md`, a versão fechada que o README ainda dá como em andamento ou a fazer, a seção do CHANGELOG sem linha no README e a versão em andamento que o `ROADMAP.md` não lista em "Agora" (tarefa #229). É o mesmo script do livro do C#.
 
 - PDF: o arquivo passa a abrir com a capa do volume em página inteira, antes da folha de rosto, e fica com uma página a mais; as demais páginas, a numeração e o sumário não mudam, e o EPUB continua sem a capa dentro (tarefa #241).
