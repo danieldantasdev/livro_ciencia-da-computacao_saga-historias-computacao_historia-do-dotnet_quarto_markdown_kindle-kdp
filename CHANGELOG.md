@@ -17,6 +17,7 @@ Cada versão corresponde a uma milestone `vX.Y.Z · Tema` e a uma release no Git
 
 ### Alterado
 
+- Capítulo 17: cada número da pesquisa do Stack Overflow passa a citar a página da pesquisa que o traz. As quatro páginas que faltavam entram no `referencias.bib` (leitura de 20/12/2026), "voluntários" passa a ser dito como interpretação do capítulo, no texto, na legenda, no exercício e no gabarito, e a data das leituras no apêndice D vai até 20/12/2026. Nenhum valor do texto muda (tarefa #271).
 - Conferência dos termos a evitar: a linha "CIL" do glossário passa a listar `MSIL, IL` como termos a evitar, e o `conferir-termos.sh` acusa o "MSIL" e o "IL" soltos nos textos e em `documentacoes/`; a nota de grafia do capítulo 4 e a citação da página "Ilasm.exe (IL Assembler)" passam a trazer o nome antigo em itálico, sem mudar o texto (tarefa #269).
 - Conferência dos termos a evitar: o `conferir-termos.sh` passa a ler também os `.md`, `.env` e `.svg` de `documentacoes/` (menos o glossário) e de `codigos-fontes/capa/`, e não só os capítulos, os apêndices e o prefácio; a `main` já cumpre, sem achado novo (tarefa #261).
 - Glossário: os termos "capa alternativa" e "modelo da capa" ganham verbete (só do processo, fora do apêndice C), e o ADR003, que já é a capa em uso, passa de "Proposto" para "Aceito", com a sincronização do modelo entre os dois livros e o risco de divergência registrados (tarefa #260)
