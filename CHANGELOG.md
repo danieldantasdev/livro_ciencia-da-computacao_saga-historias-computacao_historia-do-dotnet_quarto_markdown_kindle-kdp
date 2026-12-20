@@ -8,6 +8,10 @@ Cada versão corresponde a uma milestone `vX.Y.Z · Tema` e a uma release no Git
 
 ### Alterado
 
+- CI: um push novo num PR cancela a execução anterior do `livro.yml` do mesmo PR, para gastar menos minutos de GitHub Actions; o `publicar.yml` segue sem cancelar (tarefa #234).
+
+### Alterado
+
 - `PADROES.md`: a seção de figuras ganha duas regras, que o nome do arquivo de uma figura (e o `{#fig-...}` e a `@fig-...`) não leva termo da coluna "Evitar" do glossário, porque o `conferir-termos.sh` o acusa, e que o `fig-alt` descreve só o que o SVG desenha (tarefa #231; as regras vêm da retrospectiva da v1.3.0 do livro do C#).
 
 ### Adicionado
