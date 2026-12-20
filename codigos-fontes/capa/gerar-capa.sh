@@ -38,7 +38,7 @@ else
   # shellcheck disable=SC1090
   . "$dir/$volume/dados.env"
 
-  for variavel in LINHA_TOPO SAGA VOLUME TITULO_1 TITULO_2 APOIO AUTOR FUNDO TINTA DESTAQUE COMENTARIO NUMERO; do
+  for variavel in LINHA_TOPO SAGA VOLUME TITULO_1 TITULO_2 APOIO AUTOR FUNDO TINTA DESTAQUE FILETE REALCE COMENTARIO NUMERO; do
     eval "valor=\${$variavel:-}"
     [ -n "$valor" ] || { echo "$volume/dados.env não define $variavel" >&2; exit 1; }
   done
@@ -76,7 +76,7 @@ else
     -v t_linha_topo="$LINHA_TOPO" -v t_saga="$SAGA" -v t_volume="$VOLUME" \
     -v t_titulo_1="$TITULO_1" -v t_titulo_2="$TITULO_2" -v t_apoio="$APOIO" -v t_autor="$AUTOR" \
     -v t_fundo="$FUNDO" -v t_tinta="$TINTA" -v t_destaque="$DESTAQUE" \
-    -v t_comentario="$COMENTARIO" -v t_numero="$NUMERO" \
+    -v t_comentario="$COMENTARIO" -v t_numero="$NUMERO" -v t_filete="$FILETE" -v t_realce="$REALCE" \
     -v serif="$tmp/serif.b64" -v sans="$tmp/sans.b64" -v mono="$tmp/mono.b64" -v codigo="$dir/$volume/codigo.svg" '
   function ler(arquivo,   linha, s) { s = ""; while ((getline linha < arquivo) > 0) s = s linha "\n"; close(arquivo); return s }
   function xml(s) { gsub(/&/, "\\&amp;", s); gsub(/</, "\\&lt;", s); gsub(/>/, "\\&gt;", s); return s }
@@ -91,6 +91,7 @@ else
     trocar("@@TITULO_1@@", xml(t_titulo_1)); trocar("@@TITULO_2@@", xml(t_titulo_2)); trocar("@@APOIO@@", xml(t_apoio))
     trocar("@@AUTOR@@", xml(t_autor)); trocar("@@FUNDO@@", t_fundo); trocar("@@TINTA@@", t_tinta)
     trocar("@@DESTAQUE@@", t_destaque); trocar("@@COMENTARIO@@", t_comentario); trocar("@@NUMERO@@", t_numero)
+    trocar("@@FILETE@@", t_filete); trocar("@@REALCE@@", t_realce)
     print
   }' "$dir/modelo.svg" > "$tmp/completo.svg"
 fi

@@ -11,13 +11,14 @@
 .dest{fill:@@DESTAQUE@@}
 .com{fill:@@COMENTARIO@@}
 .tr-dest{stroke:@@DESTAQUE@@}
-.tr-tinta{stroke:@@TINTA@@}
+.tr-filete{stroke:@@FILETE@@}
+.realce{opacity:@@REALCE@@}
 </style>
 </defs>
 <title>@@TITULO_1@@ @@TITULO_2@@</title>
 <rect width="1600" height="2560" fill="@@FUNDO@@"/>
 <text x="150" y="140" class="sans dest" style="font-size:34px;font-weight:500;letter-spacing:5px">@@LINHA_TOPO@@</text>
-<line x1="150" y1="190" x2="1450" y2="190" stroke="@@TINTA@@" stroke-width="3"/>
+<line x1="150" y1="190" x2="1450" y2="190" stroke="@@FILETE@@" stroke-width="3"/>
 <text x="150" y="470" class="serif" style="font-size:270px">@@TITULO_1@@</text>
 <text x="150" y="720" class="serif" style="font-size:270px">@@TITULO_2@@</text>
 <text x="150" y="840" class="sans" style="font-size:80px;font-weight:400">@@APOIO@@</text>
