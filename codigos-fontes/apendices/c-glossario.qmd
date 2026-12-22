@@ -1,4 +1,4 @@
-# Apêndice C. Glossário {.unnumbered #apx-glossario}
+# Glossário {#apx-glossario}
 
 ## Objetivos
 
