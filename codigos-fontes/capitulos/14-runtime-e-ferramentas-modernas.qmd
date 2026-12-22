@@ -12,7 +12,7 @@ Ao terminar este capítulo, você será capaz de:
 
 ### Por dentro e por fora
 
-Os capítulos 11 a 13 contaram as versões. Este olha para o que mudou **dentro** do runtime (o coletor de lixo e os compiladores) e **em volta** dele (SDK, NuGet e linha de comando). São três assuntos de motor e um de oficina, e a ordem é a de quem aprende: primeiro a memória, depois o código de máquina, depois as ferramentas que o produzem. A regra de leitura continua a dos capítulos anteriores: as fontes são, em sua maioria, a documentação e o blog da própria equipe, e o que for número de desempenho é alegação dela, registrada com a fonte ao lado.
+Os capítulos [-@sec-dotnet-core] a [-@sec-dotnet-6-ao-10] contaram as versões. Este olha para o que mudou **dentro** do runtime (o coletor de lixo e os compiladores) e **em volta** dele (SDK, NuGet e linha de comando). São três assuntos de motor e um de oficina, e a ordem é a de quem aprende: primeiro a memória, depois o código de máquina, depois as ferramentas que o produzem. A regra de leitura continua a dos capítulos anteriores: as fontes são, em sua maioria, a documentação e o blog da própria equipe, e o que for número de desempenho é alegação dela, registrada com a fonte ao lado.
 
 ### O coletor de lixo e suas gerações
 
@@ -67,11 +67,11 @@ O preço está na lista de limitações. Segundo a documentação, uma aplicaç�
 
 Segundo a documentação, os pré-requisitos do compilador nativo são o Visual Studio 2022 ou posterior com a carga de trabalho *Desktop development with C++* no Windows, o clang no Linux e as ferramentas de linha de comando do Xcode no macOS [@msl-native-aot]. O livro não traz medições independentes de partida nem de memória.
 
-Para o livro, vale lembrar a diferença entre as duas formas de "antecipado" que já apareceram: o ReadyToRun acelera a partida, mas ainda depende do runtime e do JIT; o Native AOT dispensa os dois. O capítulo 8 já tinha mostrado o AOT em outro contexto, o do Xamarin.iOS.
+Para o livro, vale lembrar a diferença entre as duas formas de "antecipado" que já apareceram: o ReadyToRun acelera a partida, mas ainda depende do runtime e do JIT; o Native AOT dispensa os dois. O capítulo [-@sec-mono-xamarin-unity] já tinha mostrado o AOT em outro contexto, o do Xamarin.iOS.
 
 ### O SDK, a `dotnet` CLI e o NuGet
 
-O **SDK** (*software development kit*) do .NET é o conjunto de ferramentas que constrói aplicações; a **interface de linha de comando** do .NET, a `dotnet` CLI, vem com ele e é descrita como uma cadeia de ferramentas multiplataforma para desenvolver, compilar, executar e publicar aplicações [@msl-dotnet-cli-visao-geral]. A estrutura de um comando é sempre a mesma: o *driver* (`dotnet`), o comando e, se houver, argumentos e opções, como em `dotnet new console`, `dotnet build` e `dotnet publish` [@msl-dotnet-cli-visao-geral]. O *driver* tem duas funções: executar uma aplicação dependente do framework (`dotnet app.dll`) ou executar um comando; neste caso, primeiro escolhe a versão do SDK, que é a de número mais alto instalada, a menos que exista um arquivo `global.json` que a fixe [@msl-dotnet-cli-visao-geral]. Isso explica a recomendação do capítulo 13: o SDK mais novo serve a todas as versões do runtime.
+O **SDK** (*software development kit*) do .NET é o conjunto de ferramentas que constrói aplicações; a **interface de linha de comando** do .NET, a `dotnet` CLI, vem com ele e é descrita como uma cadeia de ferramentas multiplataforma para desenvolver, compilar, executar e publicar aplicações [@msl-dotnet-cli-visao-geral]. A estrutura de um comando é sempre a mesma: o *driver* (`dotnet`), o comando e, se houver, argumentos e opções, como em `dotnet new console`, `dotnet build` e `dotnet publish` [@msl-dotnet-cli-visao-geral]. O *driver* tem duas funções: executar uma aplicação dependente do framework (`dotnet app.dll`) ou executar um comando; neste caso, primeiro escolhe a versão do SDK, que é a de número mais alto instalada, a menos que exista um arquivo `global.json` que a fixe [@msl-dotnet-cli-visao-geral]. Isso explica a recomendação do capítulo [-@sec-dotnet-6-ao-10]: o SDK mais novo serve a todas as versões do runtime.
 
 A `dotnet` CLI tem origem na virada do .NET Core. Na RC2 do ASP.NET Core, em maio de 2016, a "CLI do .NET" foi introduzida e substituiu as ferramentas `dnvm`, `dnx` e `dnu` por uma só, e a aplicação web virou uma aplicação de console com `Program.cs` e `Main` [@aspnet-core-rc2-2016]. 
 
@@ -79,13 +79,13 @@ Depois vieram os acréscimos que a tornaram o centro do fluxo: no .NET Core 2.0,
 
 O **NuGet** é o mecanismo de compartilhamento de código do .NET: define como os pacotes são criados, hospedados e consumidos e fornece as ferramentas para cada papel [@msl-nuget-introducao]. Um pacote é um único arquivo ZIP com a extensão `.nupkg`, que contém o código compilado (DLLs), arquivos relacionados e um manifesto descritivo, com informações como o número da versão [@msl-nuget-introducao]. O repositório público é o nuget.org, mas há também hospedagem privada, em rede ou no sistema de arquivos local [@msl-nuget-introducao].
 
-A compatibilidade de destino, que o capítulo 12 mostrou com o .NET Standard e o *multitargeting*, é o que o NuGet usa para extrair de um pacote só os assemblies necessários ao projeto [@msl-nuget-introducao]. A `dotnet` CLI cobre parte das funções do NuGet (criar e consumir pacotes) dentro da mesma cadeia de ferramentas [@msl-nuget-introducao]. O comando de adicionar um pacote mudou de forma no SDK 10: `dotnet package add`, em lugar de `dotnet add package` nas anteriores [@msl-nuget-dotnet-cli]. Testado com o SDK 10.0.202, o formato antigo ainda é aceito; o livro não data o aparecimento do novo.
+A compatibilidade de destino, que o capítulo [-@sec-dotnet-standard-e-dotnet-5] mostrou com o .NET Standard e o *multitargeting*, é o que o NuGet usa para extrair de um pacote só os assemblies necessários ao projeto [@msl-nuget-introducao]. A `dotnet` CLI cobre parte das funções do NuGet (criar e consumir pacotes) dentro da mesma cadeia de ferramentas [@msl-nuget-introducao]. O comando de adicionar um pacote mudou de forma no SDK 10: `dotnet package add`, em lugar de `dotnet add package` nas anteriores [@msl-nuget-dotnet-cli]. Testado com o SDK 10.0.202, o formato antigo ainda é aceito; o livro não data o aparecimento do novo.
 
 O anúncio do .NET 10 informa mais de 478 mil pacotes no NuGet, baixados mais de 800 bilhões de vezes [@dotnet-10-2025].
 
 ### O que fica deste capítulo
 
-O runtime ficou mais adaptativo em cada camada: o coletor de lixo ajusta o uso de memória ao ambiente, o JIT compila em camadas e se apoia no que observa da própria execução, e o Native AOT oferece a saída oposta, sem JIT. As ferramentas ficaram mais simples: uma só `dotnet` CLI, o restauro implícito, o NuGet como forma comum de distribuição. O capítulo 15 sobe um nível e olha para o que se construiu em cima dessa base.
+O runtime ficou mais adaptativo em cada camada: o coletor de lixo ajusta o uso de memória ao ambiente, o JIT compila em camadas e se apoia no que observa da própria execução, e o Native AOT oferece a saída oposta, sem JIT. As ferramentas ficaram mais simples: uma só `dotnet` CLI, o restauro implícito, o NuGet como forma comum de distribuição. O capítulo [-@sec-ecossistema] sobe um nível e olha para o que se construiu em cima dessa base.
 
 ## Exemplos
 

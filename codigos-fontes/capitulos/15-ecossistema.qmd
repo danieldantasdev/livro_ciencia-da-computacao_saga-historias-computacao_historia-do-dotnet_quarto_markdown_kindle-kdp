@@ -12,7 +12,7 @@ Ao terminar este capítulo, você será capaz de:
 
 ### Uma plataforma e o que se constrói nela
 
-Os capítulos 11 a 14 contaram o que a plataforma é. Este conta o que se construiu **em cima** dela: o acesso a dados (Entity Framework), a interface web (Blazor), os aplicativos de celular e desktop (MAUI), a orquestração de serviços (Aspire) e a entrega na nuvem (contêineres). Cada peça resolve um problema, e cada uma tem uma história que se liga às anteriores: o Entity Framework Core nasceu junto com o .NET Core, o MAUI é a sucessão do Xamarin.Forms, e o Aspire só faz sentido com a base de contêineres e de observabilidade que o .NET 8 trouxe. A regra de leitura é a dos capítulos anteriores: as fontes são, em sua maioria, da própria equipe, e o que for avaliação de qualidade é alegação dela.
+Os capítulos [-@sec-dotnet-core] a [-@sec-runtime-e-ferramentas-modernas] contaram o que a plataforma é. Este conta o que se construiu **em cima** dela: o acesso a dados (Entity Framework), a interface web (Blazor), os aplicativos de celular e desktop (MAUI), a orquestração de serviços (Aspire) e a entrega na nuvem (contêineres). Cada peça resolve um problema, e cada uma tem uma história que se liga às anteriores: o Entity Framework Core nasceu junto com o .NET Core, o MAUI é a sucessão do Xamarin.Forms, e o Aspire só faz sentido com a base de contêineres e de observabilidade que o .NET 8 trouxe. A regra de leitura é a dos capítulos anteriores: as fontes são, em sua maioria, da própria equipe, e o que for avaliação de qualidade é alegação dela.
 
 ### Entity Framework e Entity Framework Core
 
@@ -22,7 +22,7 @@ Em junho de 2016, a equipe lançou o **EF Core 1.0**, no mesmo dia do .NET Core 
 
 A documentação explica que o EF Core se baseia em um código novo [@msl-ef-versoes-passadas]; um detalhe de nome que ajuda a entender isso é que, entre o RC1 e o RC2, a equipe mudou o nome de "Entity Framework 7" para "Entity Framework Core 1.0", para deixar claro que se tratava de uma base nova, sem herdar todos os recursos nem toda a superfície de API (*application programming interface*, interface de programação de aplicações) do EF6 (*Entity Framework* 6) [@ef-core-rc2-2016]. A primeira versão tinha uma lista curta de bancos suportados (SQL Server, SQLite, Postgres, SQL Server Compact e um provedor em memória para testes) e uma lista de problemas conhecidos, entre eles consultas assíncronas mais lentas e um provedor LINQ ainda em amadurecimento [@ef-core-1-0-2016].
 
-A relação com os capítulos anteriores é direta. O EF Core 1.0 mirava o .NET Framework 4.5.1 e o .NET Standard 1.3 [@msl-ef-core-1-0]. O EF Core 3.1 rodava no .NET Core e no .NET Framework por meio do .NET Standard 2.0, mas o EF Core 5.0 não roda no .NET Framework [@msl-ef-comparacao]. É a mudança de alvo do capítulo 12 vista de uma biblioteca: o .NET Standard deixou de ser o denominador comum, e o EF Core acompanhou o .NET 5.
+A relação com os capítulos anteriores é direta. O EF Core 1.0 mirava o .NET Framework 4.5.1 e o .NET Standard 1.3 [@msl-ef-core-1-0]. O EF Core 3.1 rodava no .NET Core e no .NET Framework por meio do .NET Standard 2.0, mas o EF Core 5.0 não roda no .NET Framework [@msl-ef-comparacao]. É a mudança de alvo do capítulo [-@sec-dotnet-standard-e-dotnet-5] vista de uma biblioteca: o .NET Standard deixou de ser o denominador comum, e o EF Core acompanhou o .NET 5.
 
 O EF Core não substitui o EF6 sem custo. A documentação recomenda o EF Core para as aplicações novas em .NET Core, a menos que a aplicação precise de algo suportado só no .NET Framework; para as aplicações existentes, manter o EF6 se o código de acesso a dados é estável, e portar para o EF Core se ele está evoluindo ou precisa de recursos só do EF Core. E avisa: o EF Core não é um substituto direto do EF6 [@msl-ef-comparacao]. Alguns recursos do EF6 não serão implementados, como o editor gráfico de modelos, o formato EDMX e a linguagem Entity SQL [@msl-ef-comparacao]. O EF6 continua mantido como produto suportado, mas sem novos recursos maiores planejados; o EF Core é o foco da equipe [@msl-ef-versoes-passadas].
 
@@ -48,7 +48,7 @@ Uma das mudanças de arquitetura é o *handler*: no lugar dos *custom renderers*
 
 O fim do Xamarin é datado: o suporte a todos os SDKs do Xamarin, incluindo o Xamarin.Forms, terminou em 01/05/2024 [@msl-suporte-xamarin]. Para quem tinha um aplicativo, a documentação oferece um caminho de migração que inclui o *.NET Upgrade Assistant*, que converte os projetos para o formato SDK, ajusta o *target framework* e troca pacotes [@msl-maui-upgrade]. 
 
-Isso fecha o arco do capítulo 8: o Xamarin, nascido do Mono em 2011, termina em um produto da própria plataforma, e o capítulo 13 já registrou o último passo, o MAUI passando a usar o CoreCLR como runtime padrão no .NET 11 [@maui-coreclr-2026; @dotnet-11-2026].
+Isso fecha o arco do capítulo [-@sec-mono-xamarin-unity]: o Xamarin, nascido do Mono em 2011, termina em um produto da própria plataforma, e o capítulo [-@sec-dotnet-6-ao-10] já registrou o último passo, o MAUI passando a usar o CoreCLR como runtime padrão no .NET 11 [@maui-coreclr-2026; @dotnet-11-2026].
 
 ### Aspire: orquestração de aplicações distribuídas
 
@@ -64,19 +64,19 @@ A página de lançamento de 2024 traz, em dezembro de 2026, um aviso de que o As
 
 ### Nuvem e contêineres
 
-O capítulo 14 mostrou o SDK; a entrega de aplicações em contêineres é o uso mais comum dele na nuvem. A trajetória tem marcos verificáveis. No .NET Core 3.0, a equipe disse ter endurecido o .NET para o Docker, de modo que o coletor de lixo e o *pool* de *threads* funcionassem melhor em contêineres com memória ou CPU (*central processing unit*, unidade central de processamento) limitadas, e que as imagens ficaram menores [@dotnet-core-3-0-2019]. No .NET 8, todas as imagens passaram a incluir um usuário sem privilégios (`app`), e as imagens de aplicações ASP.NET Core passaram a escutar a porta 8080, em vez da 80 usada no .NET 6 e 7 [@msl-docker-introducao; @dotnet-8-2023].
+O capítulo [-@sec-runtime-e-ferramentas-modernas] mostrou o SDK; a entrega de aplicações em contêineres é o uso mais comum dele na nuvem. A trajetória tem marcos verificáveis. No .NET Core 3.0, a equipe disse ter endurecido o .NET para o Docker, de modo que o coletor de lixo e o *pool* de *threads* funcionassem melhor em contêineres com memória ou CPU (*central processing unit*, unidade central de processamento) limitadas, e que as imagens ficaram menores [@dotnet-core-3-0-2019]. No .NET 8, todas as imagens passaram a incluir um usuário sem privilégios (`app`), e as imagens de aplicações ASP.NET Core passaram a escutar a porta 8080, em vez da 80 usada no .NET 6 e 7 [@msl-docker-introducao; @dotnet-8-2023].
 
-A mudança mais prática foi o **contêiner pelo SDK**: a documentação diz que o SDK empacota a aplicação e as dependências em uma imagem de contêiner sem um Dockerfile, com imagens-base otimizadas da Microsoft, e que a partir do SDK 8.0.200 o suporte vem por padrão, sem pacotes extras [@msl-publicacao-visao-geral]. O SDK cria a imagem sem o Docker; o Docker ou o Podman só são necessários para executar a imagem localmente, e a imagem pode também ser salva em um arquivo ou enviada direto a um registro de contêineres [@msl-sdk-conteiner]. Combinado com o Native AOT (*ahead-of-time*, antecipada) do capítulo 14, que o anúncio do .NET 8 associa a imagens menores [@dotnet-8-2023], o resultado é o desenho que o Aspire pressupõe: serviços pequenos, empacotados como imagens, observáveis por padrão.
+A mudança mais prática foi o **contêiner pelo SDK**: a documentação diz que o SDK empacota a aplicação e as dependências em uma imagem de contêiner sem um Dockerfile, com imagens-base otimizadas da Microsoft, e que a partir do SDK 8.0.200 o suporte vem por padrão, sem pacotes extras [@msl-publicacao-visao-geral]. O SDK cria a imagem sem o Docker; o Docker ou o Podman só são necessários para executar a imagem localmente, e a imagem pode também ser salva em um arquivo ou enviada direto a um registro de contêineres [@msl-sdk-conteiner]. Combinado com o Native AOT (*ahead-of-time*, antecipada) do capítulo [-@sec-runtime-e-ferramentas-modernas], que o anúncio do .NET 8 associa a imagens menores [@dotnet-8-2023], o resultado é o desenho que o Aspire pressupõe: serviços pequenos, empacotados como imagens, observáveis por padrão.
 
 ### O que fica deste capítulo
 
-O ecossistema moderno é, em grande parte, o resultado das decisões dos capítulos anteriores. O EF Core usou a abertura do .NET Core para recomeçar do zero; o Blazor levou o runtime ao navegador e, depois, a aplicações nativas; o MAUI absorveu o Xamarin dentro da plataforma; o Aspire e os contêineres respondem à nuvem. O capítulo 16 volta às pessoas que fizeram isso acontecer.
+O ecossistema moderno é, em grande parte, o resultado das decisões dos capítulos anteriores. O EF Core usou a abertura do .NET Core para recomeçar do zero; o Blazor levou o runtime ao navegador e, depois, a aplicações nativas; o MAUI absorveu o Xamarin dentro da plataforma; o Aspire e os contêineres respondem à nuvem. O capítulo [-@sec-pessoas-e-cultura] volta às pessoas que fizeram isso acontecer.
 
 ## Exemplos
 
 ### Exemplo 1: consulta com o EF Core e SQLite
 
-O código completo está em `codigos-fontes/codigo/cap15-ef-core-sqlite/`. O programa cria um banco SQLite em memória, grava três plataformas (.NET Framework, de 2002; .NET Core, de 2016; .NET 5, de 2020, os anos de lançamento vistos nos capítulos 3, 11 e 12) e consulta as lançadas a partir de 2016, mostrando o SQL que o EF Core gera (`ToQueryString`). Com o SDK do .NET 10:
+O código completo está em `codigos-fontes/codigo/cap15-ef-core-sqlite/`. O programa cria um banco SQLite em memória, grava três plataformas (.NET Framework, de 2002; .NET Core, de 2016; .NET 5, de 2020, os anos de lançamento vistos nos capítulos [-@sec-nascimento-do-dotnet], [-@sec-dotnet-core] e [-@sec-dotnet-standard-e-dotnet-5]) e consulta as lançadas a partir de 2016, mostrando o SQL que o EF Core gera (`ToQueryString`). Com o SDK do .NET 10:
 
 ```sh
 cd codigos-fontes/codigo/cap15-ef-core-sqlite
@@ -131,7 +131,7 @@ Uma aplicação em .NET Framework usa o EF6 com um modelo EDMX e quase não muda
 
 1. Em 27/06/2016, no mesmo dia do .NET Core 1.0 e do ASP.NET Core 1.0 [@ef-core-1-0-2016; @msl-ef-versoes-passadas].
 2. Para deixar claro que era uma base de código nova, que não herdava todos os recursos nem a superfície de API do EF6 [@ef-core-rc2-2016].
-3. O 3.1 rodava no .NET Framework pelo .NET Standard 2.0; o 5.0 não roda nele. A causa é a unificação do .NET 5, do capítulo 12 [@msl-ef-comparacao].
+3. O 3.1 rodava no .NET Framework pelo .NET Standard 2.0; o 5.0 não roda nele. A causa é a unificação do .NET 5, do capítulo [-@sec-dotnet-standard-e-dotnet-5] [@msl-ef-comparacao].
 4. Blazor Server (componentes no servidor, com conexão em tempo real) e Blazor WebAssembly (componentes no navegador, com um runtime em WebAssembly) [@blazor-wasm-3-2-2020].
 5. Maneiras de renderizar um componente: estática no servidor, interativa no servidor, interativa no cliente (WebAssembly) e automática, aplicadas por componente com `@rendermode` [@msl-blazor-renderizacao].
 6. Estende o Xamarin.Forms do celular ao desktop, com os controles reconstruídos para desempenho e extensibilidade e um único projeto [@msl-maui-o-que-e].
