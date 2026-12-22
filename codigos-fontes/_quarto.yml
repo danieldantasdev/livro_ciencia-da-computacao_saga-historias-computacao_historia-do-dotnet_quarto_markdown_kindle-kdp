@@ -84,6 +84,14 @@ format:
           \addtokomafont{disposition}{\color{roxosaga}}
           \AtBeginDocument{\hypersetup{colorlinks=true,linkcolor=roxosaga,urlcolor=roxosaga,citecolor=roxosaga}}
           \sloppy
+          \usepackage{etoolbox}
+          \makeatletter
+          \AtBeginDocument{\let\entradadesumario\addcontentsline
+            \renewcommand{\addcontentsline}[3]{%
+              \in@{\numberline}{#3}%
+              \ifin@\else\ifstrequal{#2}{chapter}{\phantomsection}{}\fi
+              \entradadesumario{#1}{#2}{#3}}}
+          \makeatother
           \usepackage{tikz}
           \AtBeginDocument{%
             \thispagestyle{empty}%
