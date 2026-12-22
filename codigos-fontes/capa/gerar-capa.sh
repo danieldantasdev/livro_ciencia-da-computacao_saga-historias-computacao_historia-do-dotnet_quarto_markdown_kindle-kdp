@@ -2,8 +2,13 @@
 # Gera a capa de um volume (JPEG de 1600 x 2560 px, RGB) a partir de modelo.svg e dos dados do volume
 # (dados.env e codigo.svg), ou a prévia de uma
 # capa alternativa (alternativas/NOME.svg, SVG completo, sem dados.env).
-# Uso: sh gerar-capa.sh volume-2
-#      sh gerar-capa.sh alternativas/b-desenho-tecnico
+# Uso: sh gerar-capa.sh [pasta-da-capa] volume-2
+#      sh gerar-capa.sh [pasta-da-capa] alternativas/b-desenho-tecnico
+# A pasta da capa (modelo.svg, fontes/, volume-N/ e alternativas/) é o primeiro argumento; sem ele, é a
+# pasta onde está o script (a cópia que cada livro guarda em codigos-fontes/capa/); com um argumento só,
+# ele é sempre o alvo, mesmo que exista um diretório com esse nome. A fonte única deste
+# script é o repositório central (ADR013): o livro guarda uma cópia igual, e a regra 9 de arquitetura
+# de livro (regra-09-capa.sh) confere a igualdade.
 # Exige macOS (qlmanage e sips); as fontes (e a gravura da alternativa que a usa) são embutidas no
 # SVG antes da exportação.
 # dados.env não é executado: o script lê uma linha CHAVE="valor" por vez (o valor fica entre aspas
@@ -13,8 +18,15 @@
 # digitação para o script, em vez de sair na capa.
 set -eu
 
-[ $# -eq 1 ] || { echo "uso: sh gerar-capa.sh volume-2 | sh gerar-capa.sh alternativas/NOME" >&2; exit 1; }
-alvo=$1
+[ $# -ge 1 ] && [ $# -le 2 ] || { echo "uso: sh gerar-capa.sh [pasta-da-capa] volume-2 | sh gerar-capa.sh [pasta-da-capa] alternativas/NOME" >&2; exit 1; }
+if [ $# -eq 2 ]; then
+  [ -n "$1" ] && [ -d "$1" ] || { echo "pasta da capa inexistente: $1" >&2; exit 1; }
+  dir=$(CDPATH='' cd -- "$1" && pwd)
+  alvo=$2
+else
+  dir=$(CDPATH='' cd -- "$(dirname -- "$0")" && pwd)
+  alvo=$1
+fi
 case $alvo in
   alternativas/*) modo=alternativa; nome=${alvo#alternativas/} ;;
   *) modo=volume; nome=$alvo ;;
@@ -23,7 +35,6 @@ case $nome in
   ''|*[!a-z0-9-]*) echo "nome inválido: use letras minúsculas, números e hífen" >&2; exit 1 ;;
 esac
 
-dir=$(cd "$(dirname "$0")" && pwd)
 variaveis="LINHA_TOPO SAGA VOLUME TITULO_1 TITULO_2 APOIO AUTOR FUNDO TINTA DESTAQUE FILETE REALCE COMENTARIO NUMERO"
 
 tmp=$(mktemp -d)
@@ -75,6 +86,7 @@ linha_raiz='<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 2560" widt
 [ "$(head -n 1 "$svg")" = "$linha_raiz" ] || { echo "a primeira linha de $(basename "$svg") mudou; ajuste o script" >&2; exit 1; }
 
 if [ "$modo" = volume ]; then
+  # shellcheck disable=SC2013 # as marcas são @@NOME@@ sem espaço: separar por palavra é o que se quer
   for marca in $(grep -o '@@[A-Z0-9_]*@@' "$svg" | sort -u); do
     nome_marca=${marca#@@}
     nome_marca=${nome_marca%@@}
@@ -85,9 +97,16 @@ if [ "$modo" = volume ]; then
   done
 fi
 
-base64 < "$dir/fontes/SourceSerif4.ttf" | tr -d '\n' > "$tmp/serif.b64"
-base64 < "$dir/fontes/Inter.ttf" | tr -d '\n' > "$tmp/sans.b64"
-base64 < "$dir/fontes/JetBrainsMono.ttf" | tr -d '\n' > "$tmp/mono.b64"
+# Cada fonte vira uma linha só de base64; sem a fonte ou com o base64 falhando, o script para (um
+# pipeline com tr no fim engoliria a falha do base64 e a capa sairia sem a fonte).
+embutir() { # embutir <fonte.ttf> <saida.b64>
+  [ -f "$1" ] || { echo "sem fontes/$(basename "$1")" >&2; exit 1; }
+  base64 < "$1" > "$2.bruto" || { echo "o base64 falhou ao ler fontes/$(basename "$1")" >&2; exit 1; }
+  tr -d '\n' < "$2.bruto" > "$2"
+}
+embutir "$dir/fontes/SourceSerif4.ttf" "$tmp/serif.b64"
+embutir "$dir/fontes/Inter.ttf" "$tmp/sans.b64"
+embutir "$dir/fontes/JetBrainsMono.ttf" "$tmp/mono.b64"
 
 if [ "$modo" = alternativa ]; then
 # A alternativa já é um SVG completo (a gravura vai embutida nele); as fontes ficam por caminho
@@ -111,6 +130,7 @@ else
   # Textos, cores, código e fontes entram no modelo; o awk troca as marcas por texto literal (sem os
   # caracteres especiais do sed) e escapa &, < e > para o XML. O código do volume (codigo.svg) entra
   # como está, só com classes de cor do modelo.
+  # shellcheck disable=SC2153 # VOLUME, como as outras variáveis do dados.env, nasce no eval da leitura
   awk \
     -v t_linha_topo="$LINHA_TOPO" -v t_saga="$SAGA" -v t_volume="$VOLUME" \
     -v t_titulo_1="$TITULO_1" -v t_titulo_2="$TITULO_2" -v t_apoio="$APOIO" -v t_autor="$AUTOR" \
