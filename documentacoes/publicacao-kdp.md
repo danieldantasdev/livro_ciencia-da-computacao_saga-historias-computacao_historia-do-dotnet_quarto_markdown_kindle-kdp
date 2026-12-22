@@ -75,7 +75,7 @@ Configuração no painel, em Biblioteca, "Criar série" (17/12/2026):
 | Relação do livro com a série | Conteúdo principal |
 | Número do livro | 2 |
 
-Descrição da série (1559 caracteres; o painel mostra o limite de 4.000). Os três títulos ("O que a saga faz de diferente", "Os volumes" e "Para quem é") vão em negrito se o campo da série oferecer formatação; se não oferecer, ficam como linhas soltas, e vale conferir na tela.
+Descrição da série (uma só para os dois volumes, com o resumo de cada um; 1.856 caracteres, e o painel mostra o limite de 4.000). Os três títulos ("O que a saga faz de diferente", "Os volumes" e "Para quem é") vão em negrito se o campo da série oferecer formatação; se não oferecer, ficam como linhas soltas, e vale conferir na tela.
 
 > Histórias da Computação é uma saga que conta de onde vêm as linguagens e as plataformas de que quem programa depende todo dia. Em vez de ensinar a usar uma tecnologia, a saga pergunta por que ela é como é: quem tomou as decisões, em que contexto, o que existia antes e o que mudou depois.
 >
@@ -83,11 +83,11 @@ Descrição da série (1559 caracteres; o painel mostra o limite de 4.000). Os t
 >
 > As datas, os números e as afirmações sobre o que aconteceu vêm de fontes citadas no próprio texto. Quando nenhuma fonte documenta algo, o texto diz que há uma lacuna em vez de preencher o vazio, e quando interpreta, avisa que é interpretação. O que as pessoas pensavam ou queriam só aparece quando elas mesmas o disseram em público.
 >
-> No volume 2, cada capítulo abre com objetivos, fecha com um resumo e traz exercícios com gabarito, e os exemplos de código foram executados. A linha do tempo, o glossário e a lista de fontes ficam reunidos nos apêndices, para consulta rápida.
+> Cada capítulo abre com objetivos, fecha com um resumo e traz exercícios com gabarito, e os exemplos de código foram executados. A linha do tempo, o glossário e a lista de fontes ficam reunidos nos apêndices, para consulta rápida.
 >
 > Os volumes
 >
-> Volume 1: sobre o C#.
+> Volume 1: A História do C#, da Origem ao Presente. Conta o mundo anterior à linguagem (C, C++, Java, Delphi e a disputa com a Sun), o projeto COOL e o C# 1.0, o amadurecimento do C# 2.0 ao 5.0, o Roslyn e o design em aberto, o C# moderno até o C# 15, e as ferramentas, as pessoas e a comparação com Java, Kotlin, TypeScript e Rust.
 >
 > Volume 2: A História do .NET, da Origem ao Presente. Conta o mundo anterior à plataforma (COM, Visual Basic e a disputa com a Sun), o lançamento em 2002, o .NET Framework, o Mono, o Xamarin e o Unity, a abertura do código em 2014, o .NET Core, o .NET Standard e a unificação no .NET 5, o ciclo anual de versões, as pessoas e a comunidade, e a comparação com a JVM, o Node, o Go e o Rust.
 >
@@ -95,7 +95,7 @@ Descrição da série (1559 caracteres; o painel mostra o limite de 4.000). Os t
 >
 > Para quem programa e quer entender a história por trás das ferramentas que usa, e para quem estuda ou ensina computação e precisa de uma narrativa com fontes. A saga conta a história das tecnologias; não ensina a programar.
 
-Acrescentar o volume 1 à série quando ele estiver no painel.
+O texto é o mesmo do `publicacao-kdp.md` do volume 1: quem mudar um muda o outro. Acrescentar o livro do volume 1 à série quando ele estiver no painel.
 
 ## Palavras-chave (decididas no painel, 17/12/2026)
 
