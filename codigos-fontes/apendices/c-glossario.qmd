@@ -51,6 +51,9 @@ Reunir os termos do livro, com a grafia adotada. Os termos estão em ordem alfab
 **CLS**
 :   *Common Language Specification* (especificação comum de linguagens): o subconjunto de regras que uma linguagem deve seguir para interoperar com as demais. Grafia: CLS.
 
+**Código gerenciado**
+:   *Managed code*: o código escrito com um compilador que tem o CLR como alvo e que recebe os serviços do ambiente de execução (coleta de lixo, verificação, integração entre linguagens). Grafia: código gerenciado.
+
 **COM**
 :   *Component Object Model* (modelo de objetos componentes): o modelo de componentes binários do Windows anterior ao .NET, base do OLE e do ActiveX. Grafia: COM, com a expansão em itálico na primeira ocorrência.
 
@@ -62,9 +65,6 @@ Reunir os termos do livro, com a grafia adotada. Os termos estão em ordem alfab
 
 **CTS**
 :   *Common Type System* (sistema de tipos comum): as regras de tipos compartilhadas pelas linguagens do .NET. Grafia: CTS.
-
-**Código gerenciado**
-:   *Managed code*: o código escrito com um compilador que tem o CLR como alvo e que recebe os serviços do ambiente de execução (coleta de lixo, verificação, integração entre linguagens). Grafia: código gerenciado.
 
 **Current**
 :   O nome que a política de ciclo de vida da época dava às versões do .NET Core de vida curta; neste livro equivale ao suporte de prazo padrão (STS) (capítulos [-@sec-dotnet-core] e [-@sec-dotnet-6-ao-10]). Grafia: *Current*, em itálico, ao citar a política da época.
@@ -97,7 +97,7 @@ Reunir os termos do livro, com a grafia adotada. Os termos estão em ordem alfab
 :   *Garbage collector* (coletor de lixo): o componente que libera automaticamente a memória gerenciada que não é mais usada. Grafia: GC, com "coletor de lixo" no texto corrido.
 
 **Heap**
-:   *Heap*: a região de memória em que o *runtime* aloca os objetos. No .NET, o *heap* gerenciado é a região contígua de espaço de endereços que o *runtime* reserva e o coletor de lixo administra (o GC de servidor tem um *heap* por processador lógico); o *heap* de objetos grandes (*large object heap*, LOH) guarda objetos de 85.000 bytes ou mais e faz parte dele. Grafia: *heap*, em itálico no texto corrido; "*heap* gerenciado" e "*heap* de objetos grandes", com a sigla LOH, no feminino ("a LOH"), só depois da expansão; sem itálico no texto dentro da figura e no texto alternativo (`fig-alt`), e com itálico na legenda, que é texto corrido.
+:   *Heap*: a região de memória em que o *runtime* aloca os objetos. No .NET, o *heap* gerenciado é a região contígua de espaço de endereços que o *runtime* reserva e o coletor de lixo administra (o GC de servidor tem um *heap* por processador lógico); o *heap* de objetos grandes (*large object heap*, LOH) guarda objetos de 85.000 bytes ou mais e faz parte dele. Grafia: *heap*, em itálico no texto corrido; a sigla do *heap* de objetos grandes é LOH.
 
 **Hipótese de mundo fechado**
 :   *Closed world assumption*: a condição da compilação antecipada de que todo o código chamável em execução seja conhecido na compilação; limita reflexão e código dinâmico no GraalVM Native Image e no Native AOT. Grafia: hipótese de mundo fechado, com o original em itálico na primeira ocorrência.

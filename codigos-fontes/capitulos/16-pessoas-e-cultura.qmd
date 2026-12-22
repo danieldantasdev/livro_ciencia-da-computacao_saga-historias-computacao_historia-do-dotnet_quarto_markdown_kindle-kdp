@@ -24,7 +24,7 @@ A @tbl-pessoas reúne as pessoas que as fontes deste livro permitem situar, com 
 
 | Pessoa | Papel documentado | Fonte |
 | --- | --- | --- |
-| Miguel de Icaza | Na página pessoal, diz trabalhar na Microsoft com ferramentas e linguagens, sobretudo na pilha móvel .NET (Xamarin) e no Visual Studio para Mac; lista o Mono, o Xamarin, o GNOME e o Gnumeric entre os projetos | [@icaza-pagina-pessoal] |
+| Miguel de Icaza | Saiu da Microsoft em março de 2022; a página pessoal, sem data, ainda diz que trabalha lá, sobretudo na pilha móvel .NET (Xamarin) e no Visual Studio para Mac, e lista o Mono, o Xamarin, o GNOME e o Gnumeric entre os projetos | [@icaza-pagina-pessoal; @register-icaza-2022] |
 | Scott Hanselman | Na página "sobre", descreve-se como vice-presidente e membro do corpo técnico na Microsoft e no GitHub; cobre .NET, código aberto, Azure, GitHub e IA | [@hanselman-sobre] |
 | Stephen Toub | Autor da postagem anual de desempenho do .NET 10 (10/09/2025), com o cargo de *Distinguished Engineer* exibido na caixa de autor | [@dotnet-10-desempenho-2025] |
 | Richard Lander | Gerente de produto, autor da postagem do .NET 6 RC2 (12/10/2021) | [@dotnet-6-rc2-2021] |
@@ -115,7 +115,7 @@ Código aberto não paga, sozinho, quem o mantém. Entre 2025 e 2026, vários ma
 | --- | --- | --- | --- |
 | Fluent Assertions | Anúncio de 13/01/2025: a versão 8 e as seguintes passam a ter licença comercial paga da Xceed, com licença gratuita para uso não comercial; as versões 7 e anteriores seguem sob a Apache 2.0 | Sustentabilidade do desenvolvimento, segundo o FAQ da empresa | [@xceed-fluent-assertions-2025; @xceed-fluent-assertions-faq] |
 | AutoMapper e MediatR | Anúncio de 02/04/2025; lançamento das edições comerciais em 02/07/2025, com licença dupla (RPL 1.5 e comercial) e edição gratuita para receita anual abaixo de 5 milhões de dólares | Sustentabilidade de longo prazo, depois de perder o patrocínio corporativo que o mantenedor tinha | [@bogard-comercial-2025; @bogard-edicoes-2025] |
-| Moq | O repositório diz que a versão 4 usa a licença BSD-3 e a 5 usa a MIT, e o repositório traz selos do SponsorLink, ferramenta que pode exibir avisos a quem não patrocina | O SponsorLink se descreve como forma de dar visibilidade às necessidades de financiamento | [@moq-issue-1728; @sponsorlink] |
+| Moq | O repositório diz que a versão 4 usa a licença BSD-3 e a 5 usa a MIT, e traz selos do SponsorLink, ferramenta que pode exibir avisos a quem não patrocina | O SponsorLink se descreve como forma de dar visibilidade às necessidades de financiamento | [@moq-issue-1728; @sponsorlink] |
 
 : Mudanças de modelo em bibliotecas do ecossistema {#tbl-sustentabilidade}
 

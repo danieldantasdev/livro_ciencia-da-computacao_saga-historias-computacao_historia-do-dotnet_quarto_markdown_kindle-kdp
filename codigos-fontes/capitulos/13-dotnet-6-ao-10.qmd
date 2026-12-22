@@ -16,7 +16,7 @@ O capítulo [-@sec-dotnet-standard-e-dotnet-5] terminou com uma promessa feita e
 
 ### O quadro de versões
 
-A @tbl-versoes-dotnet reúne as datas de lançamento e de fim de suporte e os marcos de destaque de cada versão, com o tipo de suporte (suporte de longo prazo, LTS, ou de prazo padrão, STS) do .NET 6 ao .NET 10, com o .NET 11 por ser a versão em vigor ao fim da escrita deste livro. As datas de lançamento vêm dos anúncios no Blog do .NET; as de fim de suporte, do índice de versões do repositório `dotnet/core`.
+A @tbl-versoes-dotnet reúne as datas de lançamento e de fim de suporte e os marcos de destaque de cada versão, com o tipo de suporte (suporte de longo prazo, LTS, ou de prazo padrão, STS) de cada uma, do .NET 6 ao .NET 11, este a versão mais nova ao fim da escrita deste livro. As datas de lançamento vêm dos anúncios no Blog do .NET; as de fim de suporte, do índice de versões do repositório `dotnet/core`.
 
 | Versão | Lançamento | Fim do suporte | Marcos de destaque |
 | --- | --- | --- | --- |
@@ -48,7 +48,9 @@ A duração do suporte de prazo padrão **mudou** no meio do período. Até o .N
 
 O anúncio dá a razão: componentes distribuídos fora do ciclo do .NET têm ciclo próprio, e o prazo mais curto dificultava a adoção desses componentes, que dependem de versões do runtime [@dotnet-sts-24-meses-2025]. As versões LTS não mudaram [@dotnet-sts-24-meses-2025].
 
-Com isso, o .NET 8 (LTS) e o .NET 9 (STS) terminaram o suporte no mesmo dia, 10/11/2026 [@dotnet-8-9-fim-2026]. Isso deixa o fim do suporte do .NET 8 quatro dias aquém dos três anos e um dia aquém de um ano depois do lançamento do .NET 10, os dois critérios da regra das versões LTS; o livro não traz o motivo de o suporte do .NET 8 terminar em 10/11/2026. (O capítulo [-@sec-dotnet-standard-e-dotnet-5] registrou que o anúncio do .NET 5 previa suporte por três meses depois do .NET 6, e o fim real ficou seis meses depois; a regra de seis meses é a que a equipe descreve, em 2025, para as STS anteriores ao .NET 9 [@dotnet-5-0-2020; @dotnet-sts-24-meses-2025]. O livro não data a passagem de três para seis meses.)
+Com isso, o .NET 8 (LTS) e o .NET 9 (STS) terminaram o suporte no mesmo dia, 10/11/2026 [@dotnet-8-9-fim-2026]. Isso deixa o fim do suporte do .NET 8 quatro dias aquém dos três anos e um dia aquém de um ano depois do lançamento do .NET 10, os dois critérios da regra das versões LTS; a equipe explica a data do .NET 8 pela regra dos doze meses depois do lançamento do .NET 10 [@dotnet-sts-24-meses-2025].
+
+(O capítulo [-@sec-dotnet-standard-e-dotnet-5] registrou que o anúncio do .NET 5 previa suporte por três meses depois do .NET 6, e o fim real ficou seis meses depois; a regra de seis meses é a que a equipe descreve, em 2025, para as STS anteriores ao .NET 9 [@dotnet-5-0-2020; @dotnet-sts-24-meses-2025]. O livro não data a passagem de três para seis meses.)
 
 O exemplo do capítulo calcula essas janelas a partir das datas do quadro.
 
@@ -64,7 +66,7 @@ O exemplo do capítulo calcula essas janelas a partir das datas do quadro.
 
 **.NET 10 (novembro de 2025).** Versão LTS, descrita como a mais rápida até agora, com melhor *inlining* e devirtualização no JIT (*just-in-time*, sob demanda), o suporte a AVX10.2 e a Arm64 SVE e melhorias no Native AOT, além do C# 14 [@dotnet-10-2025]. O anúncio informa mais de 478 mil pacotes no NuGet, baixados mais de 800 bilhões de vezes [@dotnet-10-2025]. É a versão em suporte de longo prazo no fim da escrita deste livro.
 
-**.NET 11 (novembro de 2026).** Versão STS, com o C# 15 (tipos de união), um *host* de interface de linha de comando em Native AOT e o .NET MAUI usando o CoreCLR como runtime por padrão, o que fecha o arco da unificação dos runtimes iniciada no capítulo [-@sec-dotnet-standard-e-dotnet-5] [@dotnet-11-2026]. O capítulo [-@sec-presente-e-futuro] trata do estado em dezembro de 2026.
+**.NET 11 (novembro de 2026).** Versão STS, com o C# 15 (tipos de união), um *host* de interface de linha de comando em Native AOT e o .NET MAUI usando o CoreCLR como runtime por padrão, o que leva quase ao fim a unificação dos runtimes iniciada no capítulo [-@sec-dotnet-standard-e-dotnet-5] [@dotnet-11-2026]; o Blazor WebAssembly continua no Mono [@maui-coreclr-2026]. O capítulo [-@sec-presente-e-futuro] trata do estado em dezembro de 2026.
 
 ### O papel das postagens de desempenho
 

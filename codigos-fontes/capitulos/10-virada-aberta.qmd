@@ -88,7 +88,7 @@ A @fig-contribuicoes-da-comunidade-ao-net-core compara a parcela vinda da comuni
 
 ![Parcela das solicitações de contribuição aos projetos do .NET Core vinda da comunidade, um ano antes do lançamento da versão 1.0 e no lançamento. A Microsoft disse "quase metade", sem número exato, e por isso o comprimento da segunda barra é só indicativo, abaixo de 50%; os números são da própria Microsoft, obtidos pela API do GitHub. Fonte: elaborada a partir de [@dotnet-core-1-0-2016].](../figuras/contribuicoes-da-comunidade-ao-net-core.png){#fig-contribuicoes-da-comunidade-ao-net-core width=70% fig-alt="Gráfico de duas barras horizontais, com o eixo marcado de 0% a 60%, da parcela das solicitações de contribuição vinda da comunidade: 20% um ano antes da versão 1.0 e, na versão 1.0, quase metade. A segunda barra, só com contorno, tem comprimento apenas indicativo, abaixo de 50%, porque não há número exato."}
 
-O comentário do *Register* de 2010 sobre o Silverlight (capítulo [-@sec-silverlight-windows-phone-uwp]), de que um projeto aberto teria evitado o abandono, ganha um teste prático nesse arco: o .NET Core nasceu aberto [@register-silverlight-2010]. Se a abertura bastou para evitar descontinuações é uma pergunta que as fontes conferidas não respondem.
+O comentário do *Register* de 2010 sobre o Silverlight (capítulo [-@sec-silverlight-windows-phone-uwp]), de que um projeto aberto teria evitado o abandono [@register-silverlight-2010], ganha um teste prático nesse arco: o .NET Core nasceu aberto [@dotnet-core-open-source-2014]. Se a abertura bastou para evitar descontinuações é uma pergunta que as fontes conferidas não respondem.
 
 ### O que fica deste capítulo
 

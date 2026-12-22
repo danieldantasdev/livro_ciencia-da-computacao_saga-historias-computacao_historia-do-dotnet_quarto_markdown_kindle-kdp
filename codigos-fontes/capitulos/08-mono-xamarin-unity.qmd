@@ -57,7 +57,7 @@ A arquitetura difere conforme o sistema, e a diferença é uma lição sobre a p
 
 Por que a diferença? A documentação do Xamarin explica: como o *kernel* do iOS impede que uma aplicação gere código dinamicamente, o Xamarin.iOS não aceita nenhuma forma de geração dinâmica de código e compila tudo antecipadamente, sem JIT [@msl-xamarin-ios-limitacoes]. A documentação da Unity trata o JIT como algo disponível apenas em parte das plataformas e coloca o AOT como requisito no iOS e na maioria dos consoles [@unity-backends].
 
-A Xamarin também ofereceu o Xamarin.Forms, descrito pela documentação como uma estrutura de interface de código aberto que permite criar aplicações para iOS, Android e Windows a partir de uma só base de código, com interfaces em XAML (*Extensible Application Markup Language*, linguagem de marcação extensível de aplicações) e lógica em C# [@msl-o-que-e-xamarin]. O XAML já apareceu no capítulo [-@sec-bcl-e-camadas-de-aplicacao], no contexto do WPF (*Windows Presentation Foundation*). O Xamarin.Forms é a ponte entre aquele mundo e este. No índice do NuGet, a primeira versão do pacote com data é a 1.0.6188, publicada no NuGet em 28 de maio de 2014 [@nuget-xamarin-forms].
+A Xamarin também ofereceu o Xamarin.Forms, descrito pela documentação como uma estrutura de interface de código aberto que permite criar aplicações para iOS, Android e Windows a partir de uma só base de código, com interfaces em XAML (*Extensible Application Markup Language*, linguagem de marcação extensível de aplicações) e lógica em C# [@msl-o-que-e-xamarin]. O XAML já apareceu no capítulo [-@sec-bcl-e-camadas-de-aplicacao], no contexto do WPF (*Windows Presentation Foundation*). O Xamarin.Forms é a ponte entre aquele mundo e este. No índice do NuGet, a primeira versão do pacote com data é a 1.0.6188, publicada em 28 de maio de 2014 [@nuget-xamarin-forms].
 
 ### A aquisição pela Microsoft (2016)
 
@@ -87,7 +87,7 @@ A mesma postagem registra a trajetória do runtime. Por muitos anos, a Unity uso
 
 O IL2CPP merece explicação. Em maio de 2015, a Unity descreveu a tecnologia em duas partes: um compilador antecipado (AOT) que traduz a CIL para código-fonte C++, e uma biblioteca de execução que fornece o coletor de lixo, o acesso independente de plataforma a *threads* e arquivos e as chamadas internas [@unity-il2cpp-2015]. Na ocasião, o primeiro sistema que usava o IL2CPP, o iOS de 64 bits, tinha sido lançado em janeiro de 2015, e o Unity 5 trouxe o WebGL [@unity-il2cpp-2015]. O compilador `il2cpp.exe` é ele mesmo um programa gerenciado, escrito em C#, e recebe assemblies produzidos pelo compilador Mono que acompanha a Unity [@unity-il2cpp-2015].
 
-A documentação da Unity consultada em dezembro de 2026 (versão 6000.7), descreve os *scripting back ends* (motores de execução de scripts, em tradução livre) disponíveis [@unity-backends]:
+A documentação da Unity consultada em dezembro de 2026 (versão 6000.7) descreve os *scripting back ends* (motores de execução de scripts, em tradução livre) disponíveis [@unity-backends]:
 
 | Característica | Mono | IL2CPP |
 | --- | --- | --- |
@@ -106,7 +106,9 @@ Na documentação consultada em 15/12/2026 (versão 6000.7), o CoreCLR continua 
 
 ### O fim do ciclo do Mono
 
-O que aconteceu com o Mono depois da aquisição? A página de notícias do projeto resume. Diz que a Microsoft assumiu a custódia do projeto com a compra da Xamarin, em 2016; que a última versão importante foi lançada em julho de 2019 e a última correção em fevereiro de 2024; que a organização WineHQ assumiu a custódia do Mono original; e que a Microsoft mantém uma ramificação moderna do runtime Mono no repositório `dotnet/runtime`, para a qual os trabalhos foram transferidos [@mono-novidades]. A página não data a transferência para a WineHQ. O suporte ao Xamarin terminou em 1º de maio de 2024, para todos os SDKs do Xamarin, inclusive o Xamarin.Forms [@msl-suporte-xamarin]. A página da lista de versões confirma o último número estável (6.12.0.206) e a série 6.x, com a versão 6.0.0 em 17 de julho de 2019 [@mono-versoes].
+O que aconteceu com o Mono depois da aquisição? A página de notícias do projeto resume. Sobre o projeto até então, ela diz que a Microsoft assumiu a custódia do projeto com a compra da Xamarin, em 2016; que a última versão importante foi lançada em julho de 2019 e a última correção em fevereiro de 2024; que a organização WineHQ assumiu a custódia do Mono original; e que a Microsoft mantém uma ramificação moderna do runtime Mono no repositório `dotnet/runtime`, para a qual os trabalhos foram transferidos [@mono-novidades]. A página não data a transferência para a WineHQ. O suporte ao Xamarin terminou em 1º de maio de 2024, para todos os SDKs do Xamarin, inclusive o Xamarin.Forms [@msl-suporte-xamarin].
+
+A lista de versões do projeto vai até a 6.12.0.206, na série 6.x, com a versão 6.0.0 em 17 de julho de 2019 [@mono-versoes]. A WineHQ publicou depois a 6.14.0, em março de 2025, e a 6.14.1, de correções, em maio de 2025 [@mono-winehq].
 
 O texto do projeto reconhece o legado: o Mono foi a primeira implementação do .NET em Android, iOS, Linux e outros sistemas e ajudou a tornar real o .NET multiplataforma [@mono-novidades]. 
 
@@ -114,7 +116,7 @@ A ramificação moderna ainda tem uso. O .NET 11, com suporte a partir de 10 de 
 
 ### O que fica deste capítulo
 
-O Mono mostra o que um padrão público sozinho podia fazer. Quem o criou precisava da especificação da Ecma (segundo seu próprio relato), contou com apoio empresarial instável (Ximian, Novell, Xamarin) e acabou sendo, ao fim, absorvido pela empresa cuja plataforma imitava. Em contrapartida, o Mono deixou três legados verificáveis: o primeiro .NET em outros sistemas e em celulares, a prática de escrever C# para iOS e Android, e a presença do runtime dentro de uma das engines de jogos mais usadas. O capítulo [-@sec-silverlight-windows-phone-uwp] mostra o outro lado do esforço de a Microsoft ir além do Windows: as plataformas que ela mesma criou e abandonou.
+O Mono mostra o que um padrão público sozinho podia fazer. Quem o criou precisava da especificação da Ecma (segundo seu próprio relato), contou com apoio empresarial instável (Ximian, Novell, Xamarin) e acabou sendo, ao fim, absorvido pela empresa cuja plataforma imitava. Em contrapartida, o Mono deixou três legados verificáveis: o primeiro .NET em Android, iOS, Linux e outros sistemas, a prática de escrever C# para iOS e Android, e a presença do runtime dentro de uma das engines de jogos mais usadas. O capítulo [-@sec-silverlight-windows-phone-uwp] mostra o outro lado do esforço de a Microsoft ir além do Windows: as plataformas que ela mesma criou e abandonou.
 
 ## Exemplos
 

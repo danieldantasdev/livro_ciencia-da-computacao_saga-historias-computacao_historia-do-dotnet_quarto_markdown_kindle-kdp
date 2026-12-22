@@ -6,7 +6,7 @@ Ao terminar este capítulo, você será capaz de:
 
 - Resumir o estado da plataforma em dezembro de 2026 com base em fontes oficiais
 - Apresentar as questões em aberto de forma honesta, separando fato de previsão
-- Fechar a saga do volume 2 e apontar leituras e fontes para continuar
+- Fechar o volume 2 da saga e apontar leituras e fontes para continuar
 
 ## Conteúdo
 
@@ -73,7 +73,7 @@ As cinco questões abaixo saem das fontes deste volume. Para cada uma, o livro d
 - árvores de expressão sempre interpretadas;
 - genéricos sobre tipos por valor são instanciados antecipadamente, o que pode aumentar o tamanho em disco;
 - suporte parcial a recursos do ASP.NET Core;
-- iOS e tvOS aparecem como suporte experimental.
+- o Android aparece como suporte experimental, sem interoperabilidade Java integrada.
 
 Para o Blazor WebAssembly, a documentação de modelos de hospedagem lista: componentes restritos às capacidades do navegador, necessidade de *hardware* e *software* com suporte a WebAssembly, carga inicial maior e mais lenta, e código enviado ao cliente que não se protege da inspeção. Ela diz ainda que o desempenho próximo ao nativo só vem com compilação antecipada (AOT), ao custo de um aplicativo maior [@msl-blazor-hospedagem].
 
@@ -81,7 +81,7 @@ Para o Blazor WebAssembly, a documentação de modelos de hospedagem lista: comp
 
 A política de suporte do MAUI, atualizada em 07/12/2026, lista o MAUI 11 (lançado em 10/11/2026) com fim de suporte em 09/05/2028 e o MAUI 10 com fim em 11/05/2027 [@ms-maui-politica]. O livro não consultou pesquisas de adoção por plataforma de interface.
 
-**4. O que fazer com o .NET Framework.** A 4.8 e a 4.8.1 seguem a política do Windows em que estão instaladas, a documentação diz que o .NET Framework continuará a ser incluído no Windows e recomenda o .NET para projetos novos (capítulo [-@sec-versoes-1-a-4-8]) [@msl-versoes-dependencias; @ms-ciclo-dotnet-framework]. A página de ciclo de vida da Microsoft mostra a 4.8 (18/04/2019) e a 4.8.1 (09/08/2022) sem data de fim, sob a *Component Lifecycle Policy*, que as liga ao Windows em que estão instaladas [@ms-ciclo-dotnet-framework].
+**4. O que fazer com o .NET Framework.** A 4.8 e a 4.8.1 seguem a política do Windows em que estão instaladas, a documentação diz que o .NET Framework 4.x continuará a ser incluído no Windows e recomenda o .NET para projetos novos (capítulo [-@sec-versoes-1-a-4-8]) [@msl-versoes-dependencias; @ms-ciclo-dotnet-framework]. A página de ciclo de vida da Microsoft mostra a 4.8 (18/04/2019) e a 4.8.1 (09/08/2022) sem data de fim, sob a *Component Lifecycle Policy*, que as liga ao Windows em que estão instaladas [@ms-ciclo-dotnet-framework].
 
 Como contraste, o Visual Studio 2026, a ferramenta usada para esses projetos, segue a *Modern Lifecycle Policy*, com início em 11/11/2025 e retirada do produto listada para 10/11/2027 [@msl-lifecycle-vs2026]. Interpretação do livro: como a 4.8.x segue o Windows em que está instalada, o fim dela acompanha o do Windows, e não uma data própria.
 
