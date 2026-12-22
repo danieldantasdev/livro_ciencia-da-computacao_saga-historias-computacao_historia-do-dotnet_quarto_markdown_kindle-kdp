@@ -172,6 +172,19 @@ Segundo rascunho no painel, tarefa #217, com o livro depois do alinhamento com o
 
 Mudanças no livro desde o rascunho de 18/12/2026: o conteúdo de TPL, DLR e do CLR dos genéricos nos capítulos 4, 5 e 6 (tarefa #200), o verbete "Heap" no apêndice C, as entradas repetidas do `referencias.bib` unificadas (324 entradas), e, nos capítulos, siglas expandidas, frases de tempo relativo com ano, traduções sem aspas e parágrafos com no máximo três chaves de citação, sem mudar o que o texto afirma. As 28 figuras e a descrição da página não mudaram.
 
+## Conferência no Kindle Previewer (22/12/2026)
+
+Tarefa #299, com o EPUB gerado depois da releitura final (#298), no Kindle Previewer 4.0.6.
+
+| Item | Resultado |
+| --- | --- |
+| Conversão, pela linha de comando | Sucesso, 0 erros e 0 problemas de qualidade, com o aviso esperado "Cover not specified" |
+| Sumário e figuras | Os 379 links do sumário levam a um destino que existe e as 28 figuras carregam (conferido nos arquivos do EPUB) |
+| Celular, tela grande e modo escuro | Tudo legível, incluindo código, tabelas e figuras (informado pelo Daniel em 22/12/2026) |
+| Capa | O `capa.jpg` (1600 px de largura) não mostra corte; a miniatura só se confere no painel, depois do reenvio |
+
+Nada a corrigir.
+
 ## Roteiro de envio no painel da KDP
 
 Passos que cabem ao Daniel, na ordem; a ordem dos campos no painel não foi verificada. Os valores a colar estão nas seções acima; o que depende do painel fica marcado.
