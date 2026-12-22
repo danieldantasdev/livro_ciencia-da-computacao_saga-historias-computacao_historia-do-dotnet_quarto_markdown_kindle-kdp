@@ -86,7 +86,7 @@ format:
           \sloppy
           \usepackage{etoolbox}
           \makeatletter
-          \AtBeginDocument{%
+          \AfterEndPreamble{%
             \let\addcontentslinesaga\addcontentsline
             \renewcommand{\addcontentsline}[3]{%
               \ifstrequal{#2}{chapter}{\in@{\numberline}{#3}\ifin@\else

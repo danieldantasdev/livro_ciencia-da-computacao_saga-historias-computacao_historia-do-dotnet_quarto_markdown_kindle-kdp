@@ -39,6 +39,7 @@ Cada versão corresponde a uma milestone `vX.Y.Z · Tema` e a uma release no Git
 
 ### Corrigido
 
+- No PDF, os marcadores de Prefácio, Agradecimentos, Sobre o autor e Referências passam a abrir a própria página (tarefa #293)
 - No sumário do PDF, Prefácio, Agradecimentos, Sobre o autor e Referências passam a levar à própria página; antes, os três primeiros levavam à capa (tarefa #285)
 - As tabelas dos apêndices passam a ser numeradas pelo apêndice (A.1, B.1, D.1), e não como tabelas do capítulo 18; as seções dos apêndices ganham número, e os números de tabelas e seções perdem o ponto final no PDF (tarefa #283)
 - Agradecimentos: o nome da esposa do autor tem a grafia corrigida para "Evellin de Oliveira"; o EPUB do rascunho na KDP, gerado antes, precisa ser reenviado (tarefa #275).
