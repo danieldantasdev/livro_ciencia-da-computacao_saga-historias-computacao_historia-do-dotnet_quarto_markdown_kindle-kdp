@@ -1,4 +1,4 @@
-# Apêndice B. Recursos e marcos por versão {.unnumbered #apx-recursos-por-versao}
+# Recursos e marcos por versão {#apx-recursos-por-versao}
 
 ## Objetivos
 

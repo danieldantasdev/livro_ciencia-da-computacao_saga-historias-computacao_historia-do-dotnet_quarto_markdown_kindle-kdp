@@ -1,4 +1,4 @@
-# Apêndice A. Linha do tempo {.unnumbered #apx-linha-do-tempo}
+# Linha do tempo {#apx-linha-do-tempo}
 
 ## Objetivos
 

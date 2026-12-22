@@ -54,6 +54,10 @@ book:
     - apendices/c-glossario.qmd
     - apendices/d-fontes.qmd
 
+crossref:
+  appendix-title: "Apêndice"
+  appendix-delim: "."
+
 bibliography: referencias.bib
 
 format:
@@ -62,6 +66,7 @@ format:
     toc: true
   pdf:
     documentclass: scrbook
+    classoption: [numbers=noenddot, appendixprefix=true]
     papersize: a5
     toc: true
     columns: 30
