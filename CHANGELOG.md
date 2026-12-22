@@ -32,6 +32,10 @@ Cada versão corresponde a uma milestone `vX.Y.Z · Tema` e a uma release no Git
 - README: a tabela de status ganha a segunda tabela, com as versões v0.7.0 a v1.4.0 e a situação de cada uma, para o script ter o que conferir.
 - Documentos da capa e do EPUB: acerta o que ficou contradizendo o estado atual (o diagrama `da-fonte-ao-livro`, a linha "Prévia e capa" da KDP, o link do ADR003 e a regra de qual EPUB vai ao painel) e junta as seções repetidas do "Não lançado" (tarefa #258).
 
+### Corrigido
+
+- Agradecimentos: o nome da esposa do autor tem a grafia corrigida para "Evellin de Oliveira"; o EPUB do rascunho na KDP, gerado antes, precisa ser reenviado (tarefa #275).
+
 ## [1.3.0] · Rascunho na KDP - 2026-12-19
 
 ### Alterado

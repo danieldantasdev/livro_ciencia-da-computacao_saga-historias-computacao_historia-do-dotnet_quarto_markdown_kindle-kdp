@@ -180,7 +180,7 @@ Passos que cabem ao Daniel, na ordem; a ordem dos campos no painel não foi veri
 
 1. Gerar o EPUB final (`cd codigos-fontes && quarto render --to epub`); o arquivo sai em `codigos-fontes/_book/`. Em 17/12/2026 ele tem cerca de 4,9 MB, e em 19/12/2026, 4,7 MB (4.722.491 bytes). O PDF não vai para o painel; o workflow `publicar` o gera e o anexa ao release. Enviar sempre o EPUB de `codigos-fontes/_book/`, nunca o de `_book/com-capa/` nem o `-com-capa.epub` da release.
 2. Abrir o EPUB no Kindle Previewer e corrigir os avisos. Olhar o texto das figuras mais densas (`mapa-das-cinco-partes` e as figuras `linha-do-tempo-*`), porque os PNGs estão em 1x; se ficarem borrados, uma hipótese é 1,5x, que ainda precisa ser medida (tamanho do EPUB e custo de entrega).
-3. Terminar a leitura final do livro (#85) e conferir a grafia do nome "Evellyn de Oliveira" nos agradecimentos.
+3. Terminar a leitura final do livro (#85).
 4. Reconfirmar, contra as fontes `so-2026-metodologia` e `so-2026-linguagens` do `referencias.bib`, os números do Stack Overflow no capítulo 17.
 
 **No painel (Kindle eBook)**

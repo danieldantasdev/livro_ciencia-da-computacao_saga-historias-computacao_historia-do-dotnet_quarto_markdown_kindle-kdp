@@ -4,7 +4,7 @@
 - **Tipo:** processo
 - **Assunto:** publicação
 - **Descreve:** `documentacoes/publicacao-kdp.md`, `codigos-fontes/_quarto.yml`, `codigos-fontes/capa/volume-2/capa.jpg`
-- **Última conferência:** 2026-12-20
+- **Última conferência:** 2026-12-22
 
 ```mermaid
 flowchart TD
@@ -15,7 +15,7 @@ flowchart TD
     subgraph daniel["Daniel"]
         previewer["Abre o EPUB no Kindle Previewer"]
         avisos{"Há avisos?"}
-        conferencias["Leitura final e conferências<br/>grafia dos agradecimentos e números do capítulo 17"]
+        conferencias["Leitura final e conferências<br/>números do capítulo 17"]
     end
 
     subgraph painel["Painel da KDP, Kindle eBook"]
