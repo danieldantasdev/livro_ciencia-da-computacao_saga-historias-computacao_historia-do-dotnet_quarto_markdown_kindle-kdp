@@ -185,6 +185,8 @@ Tarefa #299, com o EPUB gerado depois da releitura final (#298), no Kindle Previ
 
 Nada a corrigir.
 
+Depois disso, a tarefa #303 pôs as figuras do EPUB na largura da tela (numa de 375 px, de 251 ou 305 px para 359 px). O EPUB novo converteu com 0 erros e 0 problemas de qualidade, e o Daniel conferiu as figuras no Kindle Previewer em 22/12/2026: ficaram boas.
+
 ## Roteiro de envio no painel da KDP
 
 Passos que cabem ao Daniel, na ordem; a ordem dos campos no painel não foi verificada. Os valores a colar estão nas seções acima; o que depende do painel fica marcado.

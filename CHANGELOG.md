@@ -41,6 +41,7 @@ Cada versão corresponde a uma milestone `vX.Y.Z · Tema` e a uma release no Git
 ### Corrigido
 
 - Texto: a releitura final corrige fatos desatualizados (datas de fim de suporte do .NET Framework, o 3.5 no Windows 11, EF Core 5.0, .NET Upgrade Assistant, ReadyToRun, Native AOT no iOS, Node.js, Mono), contradições, remissões, redação e duas figuras (tarefa #298).
+- No EPUB, as figuras passam a ocupar a largura da tela, e o texto dentro delas fica maior no celular; no PDF, nada muda (tarefa #303).
 - No PDF, os marcadores de Prefácio, Agradecimentos, Sobre o autor e Referências passam a abrir a própria página (tarefa #293)
 - No sumário do PDF, Prefácio, Agradecimentos, Sobre o autor e Referências passam a levar à própria página; antes, os três primeiros levavam à capa (tarefa #285)
 - As tabelas dos apêndices passam a ser numeradas pelo apêndice (A.1, B.1, D.1), e não como tabelas do capítulo 18; as seções dos apêndices ganham número, e os números de tabelas e seções perdem o ponto final no PDF (tarefa #283)
