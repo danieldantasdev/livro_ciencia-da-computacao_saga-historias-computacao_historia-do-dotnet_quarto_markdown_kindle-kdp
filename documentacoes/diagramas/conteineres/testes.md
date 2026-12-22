@@ -3,8 +3,8 @@
 - **Pergunta que responde:** onde vive cada tipo de teste do livro, e o que vem do repositório central?
 - **Tipo:** contêineres
 - **Assunto:** testes
-- **Descreve:** `.github/workflows/livro.yml`, `testes/`, `codigos-fontes/codigo/`, `codigos-fontes/templates/ajustar-epub.sh`
-- **Última conferência:** 2026-12-18
+- **Descreve:** `.github/workflows/livro.yml`, `testes/`, `codigos-fontes/codigo/`, `codigos-fontes/templates/ajustar-epub.sh`, `codigos-fontes/capa/gerar-capa.sh`
+- **Última conferência:** 2026-12-22
 
 ```mermaid
 ---
@@ -19,7 +19,7 @@ C4Container
 
     Container(ajuste, "Ajuste do EPUB", "templates/ajustar-epub.sh", "O script que o teste unitário exercita")
     Container(livro, "CI do livro", "livro.yml, job testes", "Chama o modelo com os SDKs do .NET 8 e 10")
-    Container_Ext(regras, "Regras de arquitetura", "regra-01 a regra-08, em sh", "Do repositório central; a 7 só roda com REGRAS_OPCIONAIS=1, e este livro não a liga")
+    Container_Ext(regras, "Regras de arquitetura", "regra-01 a regra-09, em sh", "Do repositório central; a 7 só roda com REGRAS_OPCIONAIS=1, e este livro não a liga; a 9 (cópia do gerar-capa.sh) roda com regra-capa: true, ligada aqui")
     Container(unitarios, "Testes unitários", "testes/unitarios/, em sh", "testar-ajustar-epub.sh, com um EPUB mínimo")
     Container_Ext(modelo, "Modelo de testes", "modelo-testes-livro.yml@v2", "Do repositório central; três jobs: unitários, integração e arquitetura")
     Container(arquitetura, "Job de arquitetura", "executar-arquitetura.sh", "Roda as regras sobre este livro")
