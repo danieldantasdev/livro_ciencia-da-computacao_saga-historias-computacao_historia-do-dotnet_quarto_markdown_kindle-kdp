@@ -38,15 +38,19 @@ while [ $# -gt 0 ]; do case $1 in --out) saida=$2; shift ;; esac; shift; done
 X
 chmod +x "$tmp/bin/qlmanage" "$tmp/bin/sips"
 
-roda() { # argumentos do script; guarda a saída e o status
-  FALSO_SVG="$tmp/quadrado.svg" PATH="$tmp/bin:$PATH" sh "$tmp/capa/gerar-capa.sh" "$@" >"$tmp/saida.txt" 2>&1
+roda_em() { # pasta de trabalho e argumentos do script; guarda a saída e o status
+  pasta=$1; shift
+  (cd "$pasta" && FALSO_SVG="$tmp/quadrado.svg" PATH="$tmp/bin:$PATH" sh "$tmp/capa/gerar-capa.sh" "$@") >"$tmp/saida.txt" 2>&1
   status=$?
 }
+roda() { roda_em "$tmp/bin" "$@"; } # pasta de trabalho sem volume-t, para o argumento sozinho não virar pasta
 mensagem() { grep -c -- "$1" "$tmp/saida.txt"; }
 
 # Argumentos
 roda; confere "$status" 1 "sem argumento falha"
-roda a b; confere "$status" 1 "dois argumentos falham"
+roda a b; confere "$status:$(mensagem 'pasta da capa inexistente')" "1:1" "dois argumentos com pasta inexistente falham"
+roda_em "$tmp/capa" volume-t; confere "$status:$(mensagem 'faltou o alvo')" "1:1" "argumento sozinho que é pasta da pasta atual pede o alvo"
+roda a b c; confere "$status:$(mensagem 'uso:')" "1:1" "três argumentos falham com o uso"
 roda ../x; confere "$status:$(mensagem 'nome inválido')" "1:1" "../x é nome inválido"
 roda alternativas/../volume-t; confere "$status:$(mensagem 'nome inválido')" "1:1" "alternativas/../volume é nome inválido"
 roda Volume-T; confere "$status:$(mensagem 'nome inválido')" "1:1" "maiúscula é nome inválida"
@@ -60,6 +64,10 @@ confere "$(grep -c '@@' "$tmp/quadrado.svg")" 0 "nenhuma marca sobra no SVG"
 fundo=$(sed -n 's/^FUNDO="\(.*\)"$/\1/p' "$tmp/capa/volume-t/dados.env")
 confere "$(grep -c "<rect width=\"2560\" height=\"2560\" fill=\"$fundo\"/>" "$tmp/quadrado.svg")" 1 "o fundo do quadrado vem do FUNDO do volume"
 confere "$([ -f "$tmp/capa/volume-t/capa.jpg" ] && echo sim || echo nao)" sim "grava o capa.jpg do volume"
+
+# Pasta da capa como primeiro argumento
+roda "$tmp/capa" volume-t; confere "$status" 0 "gera o volume com a pasta da capa como primeiro argumento"
+roda_em "$tmp/capa" . volume-t; confere "$status" 0 "gera o volume com ponto como pasta da capa, de dentro dela"
 
 # dados.env
 sed '/^APOIO=/d' "$tmp/capa/volume-t/dados.env" >"$tmp/dados-sem-apoio"
