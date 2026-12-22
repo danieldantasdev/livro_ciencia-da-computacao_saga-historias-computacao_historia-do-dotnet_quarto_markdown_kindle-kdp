@@ -12,7 +12,7 @@ Ao terminar este capítulo, você será capaz de:
 
 ### Como este capítulo trata pessoas
 
-Os quinze capítulos anteriores contaram a história por produtos, datas e decisões. Este conta o lado humano, e a regra de leitura é mais estrita: **só entra o que uma fonte pública diz**. Quando uma pessoa aparece, o livro registra o papel que a própria fonte lhe dá (um cargo exibido numa página, a autoria de uma postagem), nunca uma intenção, uma opinião ou um mérito que ninguém documentou. Pessoas ligadas à linguagem C# são tema do volume 1, ainda por publicar; aqui entram as ligadas à plataforma.
+Os quinze capítulos anteriores contaram a história por produtos, datas e decisões. Este conta o lado humano, e a regra de leitura é mais estrita: **só entra o que uma fonte pública diz**. Quando uma pessoa aparece, o livro registra o papel que a própria fonte lhe dá (um cargo exibido numa página, a autoria de uma postagem), nunca uma intenção, uma opinião ou um mérito que ninguém documentou. Pessoas ligadas à linguagem C# são tema do volume 1; aqui entram as ligadas à plataforma.
 
 Isso deixa lacunas, e elas ficam à vista. Duas das pessoas mais citadas nas conversas sobre o .NET, Scott Guthrie e Anders Hejlsberg, aparecem neste livro só como o que as fontes dos capítulos anteriores já registraram: Guthrie anunciou a abertura de 2014, segundo o relato de Miguel de Icaza [@icaza-open-source-2014]. Sobre Hejlsberg, uma página do Microsoft Learn o descreve como *Technical Fellow* na divisão de desenvolvedores e projetista-chefe do C# [@hejlsberg-learn-documentario]. 
 

@@ -6,7 +6,7 @@ Ao terminar este capítulo, você será capaz de:
 
 - Reconstituir a cronologia da abertura do .NET e do surgimento do .NET Core
 - Explicar o papel da .NET Foundation e do licenciamento aberto
-- Situar o Roslyn como marco da abertura (sem detalhar o compilador, que é tema do volume 1, ainda por publicar)
+- Situar o Roslyn como marco da abertura (sem detalhar o compilador, que é tema do volume 1)
 
 ## Conteúdo
 
@@ -68,7 +68,7 @@ Em dezembro de 2026, os repositórios centrais da organização `dotnet` no GitH
 
 ### O Roslyn como marco
 
-O Roslyn entra aqui como marco da abertura, e o capítulo o trata apenas por esse ângulo; o compilador, em si, é assunto do volume 1, ainda por publicar. Em 3 de abril de 2014, a Microsoft liberou o Roslyn como código aberto, por meio da Microsoft Open Technologies, com a equipe de desenvolvimento passando a trabalhar no CodePlex [@soma-dotnet-foundation-2014]. O projeto inclui as próximas versões dos compiladores de C# e de Visual Basic e uma API de "compilador como serviço" que alimenta a integração com ambientes de desenvolvimento e abre o compilador a outras integrações [@soma-dotnet-foundation-2014]. Na mesma apresentação, Miguel de Icaza mostrou o Roslyn dando IntelliSense de C# ao Xamarin Studio rodando num MacBook [@soma-dotnet-foundation-2014], uma imagem que resume o sentido da abertura: as ferramentas de .NET deixavam de depender do Windows e do Visual Studio.
+O Roslyn entra aqui como marco da abertura, e o capítulo o trata apenas por esse ângulo; o compilador, em si, é assunto do volume 1. Em 3 de abril de 2014, a Microsoft liberou o Roslyn como código aberto, por meio da Microsoft Open Technologies, com a equipe de desenvolvimento passando a trabalhar no CodePlex [@soma-dotnet-foundation-2014]. O projeto inclui as próximas versões dos compiladores de C# e de Visual Basic e uma API de "compilador como serviço" que alimenta a integração com ambientes de desenvolvimento e abre o compilador a outras integrações [@soma-dotnet-foundation-2014]. Na mesma apresentação, Miguel de Icaza mostrou o Roslyn dando IntelliSense de C# ao Xamarin Studio rodando num MacBook [@soma-dotnet-foundation-2014], uma imagem que resume o sentido da abertura: as ferramentas de .NET deixavam de depender do Windows e do Visual Studio.
 
 Em janeiro de 2015, a equipe do Roslyn anunciou a mudança do CodePlex para o GitHub, sob a .NET Foundation, junto com a adoção do Git para uso interno; reconheceu que seria preciso reabrir o processo de contribuição depois de simplificá-lo e que a migração dos problemas já abertos era a parte mais difícil [@csharp-github-2015]. O arquivo de licença mais antigo do histórico do repositório no GitHub, de 19 de março de 2014 (anterior ao anúncio do Roslyn, de 3 de abril), cita a Apache 2.0, e a licença em dezembro de 2026 é a MIT [@roslyn-licenca-2014; @github-repositorios-dotnet]. O livro não data a troca.
 
@@ -120,7 +120,7 @@ Uma biblioteca de um projeto livre quer reutilizar código do `corefx` num progr
 - Em 3 de abril de 2014, no Build, a Microsoft anunciou a .NET Foundation e abriu o Roslyn; em 12 de novembro de 2014, anunciou o .NET Core como código aberto, sob a licença MIT e com uma promessa de patentes.
 - A justificativa oficial: lançar a base de um .NET multiplataforma, em vez de manter bases de código separadas como a do Mono, e construir um ecossistema mais forte, com o desenvolvimento feito em público no GitHub.
 - O .NET Core foi apresentado como resposta à fragmentação das versões reduzidas (Compact Framework, Silverlight, Windows Phone, Windows Store) e como pilha modular, não atrelada ao Windows.
-- O Roslyn é o marco do compilador como serviço, aberto em 2014 e movido para o GitHub em janeiro de 2015; o compilador é tema do volume 1, ainda por publicar.
+- O Roslyn é o marco do compilador como serviço, aberto em 2014 e movido para o GitHub em janeiro de 2015; o compilador é tema do volume 1.
 - A versão 1.0 do .NET Core, do ASP.NET Core e do Entity Framework Core saiu em 27 de junho de 2016, com apoio da Red Hat.
 - A promessa de patentes teve críticas quanto ao escopo; a contribuição da comunidade, segundo a Microsoft, chegou a quase metade das solicitações; os números são da própria Microsoft.
 
@@ -148,4 +148,4 @@ Uma biblioteca de um projeto livre quer reutilizar código do `corefx` num progr
 7. Uma organização sem fins lucrativos 501(c)(6) criada para apoiar um ecossistema de código aberto em torno do .NET [@dotnet-foundation-quem].
 8. Aplica-se só ao uso em runtime ou aplicação .NET; vale para implementações compatíveis; é uma promessa de não processar e não uma licença; e o CLA transfere riscos ao contribuidor [@ifross-net-aberto].
 9. Quase 10 mil contribuidores e quase metade das solicitações vindas da comunidade, contra 20% um ano antes; são números da própria Microsoft, e não uma medição independente [@dotnet-core-1-0-2016].
-10. Porque a abertura do compilador mostrou a Microsoft expondo um componente central por uma API pública; o compilador do C# é tema do volume 1, ainda por publicar [@soma-dotnet-foundation-2014].
+10. Porque a abertura do compilador mostrou a Microsoft expondo um componente central por uma API pública; o compilador do C# é tema do volume 1 [@soma-dotnet-foundation-2014].
