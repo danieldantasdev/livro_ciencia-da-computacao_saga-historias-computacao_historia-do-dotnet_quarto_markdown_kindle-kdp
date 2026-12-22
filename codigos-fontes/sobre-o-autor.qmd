@@ -8,7 +8,7 @@ Escreve artigos técnicos no Medium sobre desenvolvimento de software, arquitetu
 
 ## Onde me encontrar {.unnumbered}
 
-- E-mail: [contatodanieldantasdev\@gmail.com](mailto:contatodanieldantasdev@gmail.com)
+- E-mail: [contatodanieldantasdev@gmail.com](mailto:contatodanieldantasdev@gmail.com)
 - LinkedIn: [linkedin.com/in/danieldantasdev](https://www.linkedin.com/in/danieldantasdev)
 - GitHub: [github.com/danieldantasdev](https://github.com/danieldantasdev)
-- Medium: [medium.com/\@danieldantasdev](https://medium.com/@danieldantasdev)
+- Medium: [medium.com/&#64;danieldantasdev](https://medium.com/&#64;danieldantasdev)
