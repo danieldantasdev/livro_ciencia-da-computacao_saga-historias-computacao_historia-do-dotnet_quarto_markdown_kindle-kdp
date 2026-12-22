@@ -25,7 +25,7 @@ C4Context
         System_Ext(kdp, "Amazon KDP", "Painel em que o EPUB e a capa são enviados")
         System_Ext(github, "GitHub", "Guarda os repositórios, o CI, as tarefas e os releases")
         Person_Ext(leitor, "Leitor", "Compra e lê o e-book")
-        System(volume1, "Livro C#", "Volume 1 da saga, com a mesma estrutura; ainda não publicado")
+        System(volume1, "Livro C#", "Volume 1 da saga, com a mesma estrutura")
     }
 
     Rel_L(daniel, claude, "Conversa e aprova")

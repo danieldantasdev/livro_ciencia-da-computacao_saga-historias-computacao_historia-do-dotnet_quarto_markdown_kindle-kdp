@@ -4,7 +4,7 @@ O planejamento vivo fica no GitHub Project do repositório (visualizações Tabe
 
 ## Agora
 
-- v1.4.0 · Publicação em produção (setembro de 2027): validações finais do rascunho e publicação em produção na Amazon KDP.
+- v1.4.0 · Publicação em produção (setembro de 2027): validações finais do rascunho e publicação em produção na Amazon KDP, depois da publicação do volume 1 (C#).
 
 ## Próximo
 
