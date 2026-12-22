@@ -20,7 +20,7 @@ C4Container
     Container(ajuste, "Ajuste do EPUB", "templates/ajustar-epub.sh", "O script que o teste unitário exercita")
     Container(livro, "CI do livro", "livro.yml, job testes", "Chama o modelo com os SDKs do .NET 8 e 10")
     Container_Ext(regras, "Regras de arquitetura", "regra-01 a regra-09, em sh", "Do repositório central; a 7 só roda com REGRAS_OPCIONAIS=1, e este livro não a liga; a 9 (cópia do gerar-capa.sh) roda com regra-capa: true, ligada aqui")
-    Container(unitarios, "Testes unitários", "testes/unitarios/, em sh", "testar-ajustar-epub.sh, com um EPUB mínimo")
+    Container(unitarios, "Testes unitários", "testes/unitarios/, em sh", "ajustar-epub/testar.sh, com um EPUB mínimo, e os testes dos outros scripts")
     Container_Ext(modelo, "Modelo de testes", "modelo-testes-livro.yml@v2", "Do repositório central; jobs de unitários, integração e arquitetura, e o job opcional diagramas, que renderiza os diagramas com o mmdc")
     Container(arquitetura, "Job de arquitetura", "executar-arquitetura.sh", "Roda as regras sobre este livro")
     Container(exemplos, "Exemplos de código", "codigo/", "18 pastas de projetos .NET")

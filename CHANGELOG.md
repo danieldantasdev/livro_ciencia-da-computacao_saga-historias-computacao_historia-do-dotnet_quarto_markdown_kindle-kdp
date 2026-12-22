@@ -19,6 +19,7 @@ Cada versão corresponde a uma milestone `vX.Y.Z · Tema` e a uma release no Git
 
 ### Alterado
 
+- O índice do EPUB passa a mostrar as cinco partes do livro, com os capítulos dentro de cada uma (tarefa #286)
 - As menções aos capítulos passam a usar a numeração automática: no EPUB e no PDF viram ligação para o capítulo citado, com o mesmo número de antes. O `conferir-citacoes.sh` passa a acusar a palavra repetida antes de referência cruzada (tarefa #281)
 - Capa: o `codigos-fontes/capa/gerar-capa.sh` passa a ser a cópia igual do script do repositório central (ADR013), com a sintaxe `[pasta-da-capa] alvo`; o `capa.jpg` sai igual ao de antes (tarefa #273).
 - Capítulo 17: cada número da pesquisa do Stack Overflow passa a citar a página da pesquisa que o traz. As quatro páginas que faltavam entram no `referencias.bib` (leitura de 20/12/2026), "voluntários" passa a ser dito como interpretação do capítulo, no texto, na legenda, no exercício e no gabarito, e a data das leituras no apêndice D vai até 20/12/2026. Nenhum valor do texto muda (tarefa #271).

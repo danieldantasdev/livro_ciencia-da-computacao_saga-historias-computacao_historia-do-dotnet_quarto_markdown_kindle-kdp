@@ -10,7 +10,7 @@ As regras de código ou de texto ficam no [PADROES.md](PADROES.md) e os termos d
 
 ## Comandos
 
-Todos os comandos rodam dentro de `codigos-fontes/`. Exigem o Quarto e, para o PDF, uma instalação de LaTeX (por exemplo `quarto install tinytex`).
+Todos os comandos rodam dentro de `codigos-fontes/`. Exigem o Quarto e, para o PDF, uma instalação de LaTeX (por exemplo `quarto install tinytex`). O EPUB e o teste do ajuste dele exigem também o `jq`.
 
 ```sh
 cd codigos-fontes
@@ -25,7 +25,7 @@ A capa de cada volume sai de `codigos-fontes/capa/` (modelo em SVG, fontes e dad
 
 **Qual EPUB vai à KDP.** Só o de `codigos-fontes/_book/`, o que não tem a capa dentro. O EPUB com capa, o de `_book/com-capa/`, tem o mesmo nome, e na release leva `-com-capa` antes de `.epub`: nunca vai ao painel.
 
-Depois de gerar o EPUB, o `post-render` do `_quarto.yml` roda `codigos-fontes/templates/ajustar-epub.sh`, que acrescenta ao arquivo o marco do começo da leitura (capítulo 1) e o endereço completo do índice e tira o atributo `alt` dos `div` das figuras (o EPUB 3 só o aceita na imagem); o script exige `zip` e `unzip` e só mexe em EPUB.
+Depois de gerar o EPUB, o `post-render` do `_quarto.yml` roda `codigos-fontes/templates/ajustar-epub.sh`, que acrescenta ao arquivo o marco do começo da leitura (capítulo 1) e o endereço completo do índice e tira o atributo `alt` dos `div` das figuras (o EPUB 3 só o aceita na imagem). Também agrupa os capítulos por parte no índice (`nav.xhtml` e `toc.ncx`), que o Quarto só monta no PDF; parte com arquivo `.qmd` próprio não é suportada. O script exige `zip`, `unzip` e, porque o livro tem partes, o `quarto` e o `jq`, e só mexe em EPUB. É cópia do `ajustar-epub.sh` do repositório central (v2.32.0); corrige-se lá e copia-se de novo, e nada no CI confere a igualdade.
 
 Os exemplos de código do livro ficam em `codigos-fontes/codigo/` e os testes deles em `testes/integracoes/ExemplosDoLivro.Testes/` (xUnit). Para rodar, da raiz do repositório: `dotnet test testes/integracoes/ExemplosDoLivro.Testes`. Exige o SDK do .NET 10 (o do .NET 8 também, para o exemplo multialvo do capítulo 12) e acesso ao NuGet. O exemplo do capítulo 18 (lê o índice oficial na internet) fica de fora e está em `testes/exemplos-sem-teste.txt`, com o motivo; do capítulo 14 só o programa é testado, não a publicação com Native AOT.
 

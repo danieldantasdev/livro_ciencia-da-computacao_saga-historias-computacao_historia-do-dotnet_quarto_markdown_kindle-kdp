@@ -4,7 +4,7 @@
 - **Tipo:** linha do tempo
 - **Assunto:** publicação
 - **Descreve:** o `CHANGELOG.md`, o `ROADMAP.md` e as milestones deste repositório (volume 2, *A História do .NET*) e do volume 1 (*A História do C#*) no GitHub
-- **Última conferência:** 2026-12-19
+- **Última conferência:** 2026-12-22
 
 ```mermaid
 timeline
