@@ -9,7 +9,7 @@ Reunir as famílias de fontes em que o livro se apoia, só com o que foi consult
 ### Regras de uso das fontes
 
 1. **Só entra o que foi consultado.** Nenhuma fonte entrou na lista de referências sem ter sido aberta e conferida; o que não pôde ser consultado aparece no texto como lacuna, dita em uma frase.
-2. **Cada fonte tem data de acesso.** As páginas da internet mudam; a data de acesso diz quando o livro as consultou (as leituras foram feitas de 14 a 20/12/2026).
+2. **Cada fonte tem data de acesso.** As páginas da internet mudam; a data de acesso diz quando o livro as consultou (as leituras foram feitas de 14 a 22/12/2026).
 3. **Fonte primária primeiro.** Anúncios, documentação, páginas de ciclo de vida e repositórios oficiais pesam mais que reportagens; reportagens e análises de terceiros aparecem identificadas como tais.
 4. **Opinião é atribuída.** O que é interpretação de quem escreveu a fonte aparece no texto como interpretação dele.
 5. **Sem citação longa.** O livro parafraseia e cita só trechos curtos, em respeito aos direitos autorais.

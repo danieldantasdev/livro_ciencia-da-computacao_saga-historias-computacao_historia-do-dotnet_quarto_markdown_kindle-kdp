@@ -63,7 +63,7 @@ A página de versões lista os recursos principais das primeiras versões, e é 
 
 **Versão 4.6.** A documentação a apresenta no pacote ".NET 2015", que também introduz o .NET Core e o ASP.NET Core, e descreve um novo compilador JIT de 64 bits, de codinome RyuJIT, com melhorias significativas de desempenho e aceleração de *hardware* para tipos SIMD (*single instruction, multiple data*, instrução única, dados múltiplos) [@msl-novidades-framework]. É a primeira vez, neste livro, em que o .NET Framework e o .NET Core aparecem na mesma frase; o capítulo [-@sec-dotnet-core] conta o resto.
 
-**Versões 4.7 a 4.8.** As páginas de novidades dão ênfase a acessibilidade, a melhorias de criptografia (no 4.8, menor impacto do modo FIPS (*Federal Information Processing Standards*, padrões federais de processamento de informação dos Estados Unidos) e do WPF (suporte a DPI (*dots per inch*, pontos por polegada) alto, no 4.8), entre outras [@msl-novidades-framework]. A 4.8.1 acrescenta suporte nativo a Arm64 e melhorias de acessibilidade em dicas de ferramenta [@msl-novidades-framework]. O tom dessas versões, descrito pela própria documentação, é o de uma plataforma estável: a 4.8 e a 4.8.1 constroem sobre as versões anteriores da série 4.x, adicionando correções e alguns recursos novos, mantendo-se um produto muito estável [@msl-novidades-framework].
+**Versões 4.7 a 4.8.** As páginas de novidades dão ênfase a acessibilidade, a melhorias de criptografia (no 4.8, menor impacto do modo FIPS (*Federal Information Processing Standards*, padrões federais de processamento de informação dos Estados Unidos)) e de WPF (suporte a DPI (*dots per inch*, pontos por polegada) alto, no 4.8), entre outras [@msl-novidades-framework]. A 4.8.1 acrescenta suporte nativo a Arm64 e melhorias de acessibilidade em dicas de ferramenta [@msl-novidades-framework]. O tom dessas versões, descrito pela própria documentação, é o de uma plataforma estável: a 4.8 e a 4.8.1 constroem sobre as versões anteriores da série 4.x, adicionando correções e alguns recursos novos, mantendo-se um produto muito estável [@msl-novidades-framework].
 
 A @tbl-recursos resume esse percurso.
 
@@ -121,15 +121,19 @@ Esse trecho é da documentação e não foi executado neste livro, porque exige 
 
 ### A implantação atrelada ao Windows
 
-Um objetivo do capítulo era reconhecer a implantação atrelada ao Windows. O que as fontes permitem afirmar é uma tabela de relações. A página de versões correlaciona cada versão do .NET Framework com versões do Windows e do Windows Server, indicando em quais o framework vem instalado por padrão, em quais pode ser instalado e em quais precisa ser habilitado no Painel de Controle [@msl-versoes-dependencias]. Por exemplo, a 4.8.1 vem instalada apenas nas versões mais novas do Windows 11 e do Windows Server 2025, segundo a página consultada em dezembro de 2026; a 3.5 vem instalada, mas precisa ser habilitada, em vários Windows e Windows Server [@msl-versoes-dependencias]. A política de ciclo de vida acrescenta que, para o .NET Framework 3.5 SP1, a partir do Windows 10 versão 1809 e do Windows Server 2019, o produto passou a seguir a política fixa, e que antes disso era considerado componente do sistema operacional em que estava instalado [@ms-ciclo-dotnet-framework].
+Um objetivo do capítulo era reconhecer a implantação atrelada ao Windows. O que as fontes permitem afirmar é uma tabela de relações. A página de versões correlaciona cada versão do .NET Framework com versões do Windows e do Windows Server, indicando em quais o framework vem instalado por padrão, em quais pode ser instalado e em quais precisa ser habilitado no Painel de Controle [@msl-versoes-dependencias]. Por exemplo, a 4.8.1 vem instalada apenas nas versões mais novas do Windows 11 e do Windows Server 2025, segundo a página consultada em dezembro de 2026; a 3.5 vem instalada, mas precisa ser habilitada, em vários Windows e Windows Server [@msl-versoes-dependencias].
 
-Mais: o .NET Framework é mantido independentemente das atualizações do Windows com correções de segurança em geral trimestrais, e continuará a ser incluído no Windows, sem planos de remoção [@msl-versoes-dependencias].
+A política de ciclo de vida acrescenta que, para o .NET Framework 3.5 SP1, a partir do Windows 10 versão 1809 e do Windows Server 2019, o produto passou a seguir a política fixa, e que antes disso era considerado componente do sistema operacional em que estava instalado [@ms-ciclo-dotnet-framework].
+
+No Windows 11 26H1 (compilação 28000) e posteriores, a 3.5 deixou de ser componente do Windows e é instalada à parte, com suporte até 09/01/2029 [@msl-dotnet-35-windows-11].
+
+Mais: o .NET Framework é mantido independentemente das atualizações do Windows com correções de segurança em geral trimestrais, e a série 4.x continuará a ser incluída no Windows, sem planos de remoção [@msl-versoes-dependencias].
 
 Dessas passagens sai a leitura que o livro propõe, assinalada como interpretação: o .NET Framework era um componente do Windows, instalado e atualizado com ele ou ao lado dele, e por isso a evolução da plataforma e a do sistema operacional estavam entrelaçadas. É esse entrelaçamento que a abertura do código e o .NET Core desfazem, mais adiante. A documentação consultada descreve o estado, mas não o motivo da decisão, e o livro não o atribui.
 
 ### O fim do desenvolvimento ativo
 
-A página de ciclo de vida mostra o outro lado das datas da @fig-versoes-do-net-framework-e-clr: o suporte de cada versão. As versões 2.0 e 3.0 têm fim listado em 13/07/2011; as 4.0, 4.5 e 4.5.1, em 13/01/2016; as 4.5.2, 4.6 e 4.6.1, em 27/04/2022 (a advertência da própria página, na frase seguinte, fala em 26 de abril); a 4.6.2, em 13/01/2027; e a 3.5 SP1, em 10/01/2029 [@ms-ciclo-dotnet-framework]. As versões 4.7, 4.7.1, 4.7.2, 4.8 e 4.8.1 não trazem data de fim na tabela, e a política indica que o produto segue o ciclo de vida de componente do Windows em que está instalado [@ms-ciclo-dotnet-framework]. A própria página adverte que as 4.5.2, 4.6 e 4.6.1 foram aposentadas em 26 de abril de 2022 porque foram assinadas com certificados SHA-1 (*Secure Hash Algorithm 1*, algoritmo de resumo seguro 1), algoritmo que deixou de ser seguro [@ms-ciclo-dotnet-framework].
+A página de ciclo de vida mostra o outro lado das datas da @fig-versoes-do-net-framework-e-clr: o suporte de cada versão. As versões 2.0 e 3.0 têm fim listado em 12/07/2011; as 4.0, 4.5 e 4.5.1, em 12/01/2016; as 4.5.2, 4.6 e 4.6.1, em 26/04/2022; a 4.6.2, em 12/01/2027; e a 3.5 SP1, em 09/01/2029 (datas no horário do Pacífico, usado pela Microsoft) [@ms-ciclo-dotnet-framework]. As versões 4.7, 4.7.1, 4.7.2, 4.8 e 4.8.1 não trazem data de fim na tabela, e a política indica que o produto segue o ciclo de vida de componente do Windows em que está instalado [@ms-ciclo-dotnet-framework]. A própria página adverte que as 4.5.2, 4.6 e 4.6.1 foram aposentadas em 26 de abril de 2022 porque foram assinadas com certificados SHA-1 (*Secure Hash Algorithm 1*, algoritmo de resumo seguro 1), algoritmo que deixou de ser seguro [@ms-ciclo-dotnet-framework].
 
 Há ainda um efeito no Visual Studio: a partir do Visual Studio 2022, ele deixou de incluir componentes das versões 4.0 a 4.5.1, por não serem mais suportadas, e não compila aplicações para elas [@msl-versoes-dependencias].
 
@@ -155,7 +159,7 @@ Executado com o SDK (*software development kit*, kit de desenvolvimento de softw
 
 ### Exemplo 2: calcular a janela de uma versão
 
-Usando a @fig-versoes-do-net-framework-e-clr e a página de ciclo de vida: o .NET Framework 4.0 começou em 12/04/2010 e teve fim listado em 13/01/2016. Quanto tempo foi isso? Cerca de 5 anos e 9 meses [@ms-ciclo-dotnet-framework].
+Usando a @fig-versoes-do-net-framework-e-clr e a página de ciclo de vida: o .NET Framework 4.0 começou em 12/04/2010 e teve fim listado em 12/01/2016. Quanto tempo foi isso? Cerca de 5 anos e 9 meses [@ms-ciclo-dotnet-framework].
 
 ### Exemplo 3: decidir a versão-alvo
 
@@ -170,7 +174,7 @@ Uma equipe tem uma aplicação feita para o .NET Framework 4.5.1 e quer rodá-la
 - A convivência de versões mudou: lado a lado (1.x), camadas sobre o CLR 2.0 (2.0 a 3.5) e atualizações no lugar sobre o CLR 4 (4.x).
 - O GAC compartilha assemblies de nome forte entre aplicações, mas a recomendação oficial é preferir dependências privadas.
 - O framework era um componente atrelado ao Windows, atualizado de forma independente apenas em parte.
-- Em dezembro de 2026, a documentação recomenda o .NET para novos projetos e mantém o .NET Framework incluído no Windows.
+- Em dezembro de 2026, a documentação recomenda o .NET para novos projetos e mantém o .NET Framework 4.x incluído no Windows.
 
 ## Exercícios
 
@@ -180,7 +184,7 @@ Uma equipe tem uma aplicação feita para o .NET Framework 4.5.1 e quer rodá-la
 4. Explique a execução lado a lado e diga por que o nome forte é parte dela.
 5. Qual o papel do GAC e por que a documentação recomenda usá-lo só quando necessário?
 6. O que mudou entre as versões 2.0, 3.0 e 3.5 e a versão 4 quanto à instalação?
-7. Calcule por quantos anos, segundo a política de ciclo de vida, a versão 2.0 teve suporte (de 17/02/2006 a 13/07/2011).
+7. Calcule por quantos anos, segundo a política de ciclo de vida, a versão 2.0 teve suporte (de 17/02/2006 a 12/07/2011).
 8. Por que as versões 4.5.2, 4.6 e 4.6.1 foram aposentadas em abril de 2022?
 9. Que indícios documentados sustentam a leitura de que o .NET Framework era um componente do Windows?
 10. Qual das três estratégias de instalação do .NET Framework é a mais favorável a quem já tem aplicações, e qual é o custo dela?

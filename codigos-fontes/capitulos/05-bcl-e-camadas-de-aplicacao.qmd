@@ -26,7 +26,7 @@ A visão geral das bibliotecas principais lista o que esses tipos fazem: represe
 
 #### Um exemplo concreto: as coleções
 
-As coleções mostram bem como a BCL cresceu. Os tipos de `System.Collections` guardam os elementos como `Object`, e a documentação orienta a preferir, sempre que possível, as coleções genéricas de `System.Collections.Generic` ou de `System.Collections.Concurrent`, tratando as primeiras como tipos legados [@msl-colecoes-vb]. Segundo essa mesma documentação, as coleções de `System.Collections.Concurrent` surgiram no .NET Framework 4 [@msl-colecoes-vb]. As coleções genéricas, por sua vez, garantem a segurança de tipos: acrescentar a um `List<Int32>` um elemento que não seja `Int32` provoca erro de compilação [@msl-tipos-colecoes].
+As coleções mostram bem como a BCL cresceu. Os tipos de `System.Collections` guardam os elementos como `Object`, e a documentação orienta a preferir, sempre que possível, as coleções genéricas de `System.Collections.Generic` ou de `System.Collections.Concurrent`, e trata os tipos de `System.Collections` como legados [@msl-colecoes-vb]. Segundo essa mesma documentação, as coleções de `System.Collections.Concurrent` surgiram no .NET Framework 4 [@msl-colecoes-vb]. As coleções genéricas, por sua vez, garantem a segurança de tipos: acrescentar a um `List<Int32>` um elemento que não seja `Int32` provoca erro de compilação [@msl-tipos-colecoes].
 
 O trecho do programa `codigos-fontes/codigo/cap05-colecoes-e-dados/` que coloca as duas gerações lado a lado:
 
@@ -42,7 +42,7 @@ var generica = new List<int> { 10, 20, 30 };
 Console.WriteLine($"List<int>: soma = {generica.Sum()}");
 ```
 
-Com o SDK (*software development kit*, kit de desenvolvimento de software) 10.0.202, as duas somas dão 60. A diferença está no que o compilador pode conferir: na versão antiga, o `(int)` é uma promessa do programador que só será verificada em tempo de execução; na genérica, o tipo já está na declaração. Essa mudança, de "tudo é objeto" para "o tipo faz parte da declaração", foi uma das mais importantes da BCL, e o capítulo [-@sec-versoes-1-a-4-8] situa em qual versão do .NET Framework ela chegou. Os genéricos chegaram com o .NET Framework 2.0, como mostra o quadro de versões do capítulo [-@sec-versoes-1-a-4-8].
+Com o SDK (*software development kit*, kit de desenvolvimento de software) 10.0.202, as duas somas dão 60. A diferença está no que o compilador pode conferir: na versão antiga, o `(int)` é uma promessa do programador que só será verificada em tempo de execução; na genérica, o tipo já está na declaração. Essa mudança, de "tudo é objeto" para "o tipo faz parte da declaração", foi uma das mais importantes da BCL. Os genéricos chegaram com o .NET Framework 2.0, como mostra a @tbl-recursos.
 
 ### Tarefas e paralelismo: a TPL
 
@@ -202,4 +202,4 @@ O tipo `System.Collections.Generic.List<T>` pertence a qual espaço de nomes, e 
 7. Um campo oculto que leva o estado dos controles entre requisições; aumentava o tamanho do conteúdo HTTP [@msl-arquitetura-webforms; @msl-controles-aspnet2].
 8. Web Forms: *Page Controller*, usa *view state*, mais difícil de testar. MVC: *Front Controller*, sem *view state*, mais fácil de testar [@msl-o-que-e-webforms; @msl-mvc-visao-geral].
 9. Serviços web ASMX, .NET Remoting, Enterprise Services (DCOM) e MSMQ [@msl-wcf-visual-studio].
-10. Por exemplo: um modelo de eventos que preserva o estado sobre o HTTP e a boa adequação a equipes pequenas que aproveitam muitos componentes prontos.
+10. Por exemplo: um modelo de eventos que preserva o estado sobre o HTTP e a boa adequação a equipes pequenas que aproveitam muitos componentes prontos [@msl-o-que-e-webforms].

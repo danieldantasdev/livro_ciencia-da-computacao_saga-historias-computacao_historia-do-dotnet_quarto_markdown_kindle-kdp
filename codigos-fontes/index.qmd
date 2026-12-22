@@ -8,6 +8,6 @@ Ele é o volume 2 da saga *Histórias da Computação*. O volume 1 é dedicado �
 
 Uma história de mais de duas décadas tem muito a contar e muito a esquecer. Por isso o livro adota uma regra: toda data, número e afirmação sobre o que aconteceu vem de uma fonte consultada, e a fonte está citada. Quando uma fonte não existe ou não foi possível lê-la, o texto diz isso em vez de preencher o vazio. Quando o livro interpreta, ele avisa que é interpretação. O que as pessoas pensavam ou queriam só aparece quando elas mesmas o disseram em público.
 
-Os capítulos seguem a ordem do tempo, com uma exceção explicada no capítulo [-@sec-introducao]. Cada um abre com objetivos, traz exemplos que foram executados e fecha com um resumo e exercícios com gabarito. Os quatro apêndices reúnem a linha do tempo, os recursos por versão, o glossário e as fontes, para consulta rápida.
+Os capítulos seguem a ordem do tempo, com uma exceção explicada no capítulo [-@sec-introducao]. Cada um abre com objetivos, traz exemplos (o código que não foi executado vem avisado) e fecha com um resumo e exercícios com gabarito. Os quatro apêndices reúnem a linha do tempo, os recursos por versão, o glossário e as fontes, para consulta rápida.
 
 Você não precisa saber programar em C# para acompanhar a história, mas ela fica mais viva se você já abriu um projeto .NET. Se o livro ajudar você a entender melhor a plataforma que usa, ele terá cumprido o que prometeu.

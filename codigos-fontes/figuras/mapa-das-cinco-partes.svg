@@ -6,7 +6,7 @@ text{font-family:"Inter",sans-serif}
 </style>
 </defs>
 <title>As cinco partes do livro</title>
-<desc>Cinco blocos em sequência, de cima para baixo, um para cada parte do livro, com o tema e os capítulos: I. Antes do .NET: O mundo anterior, o projeto interno e o lançamento de 2002, capítulos 1 a 3; II. .NET Framework: Arquitetura, bibliotecas, versões e padronização, capítulos 4 a 7; III. Alternativas e a virada aberta: Mono, Xamarin, Unity, becos sem saída e a abertura, capítulos 8 a 10; IV. .NET moderno: .NET Core, .NET Standard, .NET 5 a 10, runtime e ecossistema, capítulos 11 a 15; V. Pessoas, impacto e futuro: Cultura, comparações e estado atual, capítulos 16 a 18.</desc>
+<desc>Cinco blocos em sequência, de cima para baixo, um para cada parte do livro, com o tema e os capítulos: I. Antes do .NET: O mundo anterior, o projeto interno e o lançamento de 2002, capítulos 1 a 3; II. .NET Framework: Arquitetura, bibliotecas, versões e padronização, capítulos 4 a 7; III. Alternativas e a virada aberta: Mono, Xamarin, Unity, becos sem saída e a abertura, capítulos 8 a 10; IV. .NET moderno: .NET Core, .NET Standard, .NET 5 a 11, runtime e ecossistema, capítulos 11 a 15; V. Pessoas, impacto e futuro: Cultura, comparações e estado em dezembro de 2026, capítulos 16 a 18.</desc>
 <rect width="1000" height="1272" fill="#FFFFFF"/>
 <rect x="60" y="30" width="880" height="216" rx="24" fill="#FFFFFF" stroke="#5B3BB0" stroke-width="5"/>
 <text x="90" y="83" text-anchor="start" font-size="34" font-weight="700" fill="#1F1535">I. Antes do .NET</text>
@@ -28,12 +28,12 @@ text{font-family:"Inter",sans-serif}
 <line x1="500" y1="766" x2="500" y2="788" stroke="#5B3BB0" stroke-width="6"/><polygon points="484,784 516,784 500,810" fill="#5B3BB0"/>
 <rect x="60" y="810" width="880" height="216" rx="24" fill="#FFFFFF" stroke="#5B3BB0" stroke-width="5"/>
 <text x="90" y="863" text-anchor="start" font-size="34" font-weight="700" fill="#1F1535">IV. .NET moderno</text>
-<text x="90" y="907" text-anchor="start" font-size="34" font-weight="400" fill="#1F1535">.NET Core, .NET Standard, .NET 5 a 10,</text>
+<text x="90" y="907" text-anchor="start" font-size="34" font-weight="400" fill="#1F1535">.NET Core, .NET Standard, .NET 5 a 11,</text>
 <text x="90" y="951" text-anchor="start" font-size="34" font-weight="400" fill="#1F1535">runtime e ecossistema</text>
 <text x="90" y="995" text-anchor="start" font-size="34" font-weight="700" fill="#5B3BB0">Capítulos 11 a 15</text>
 <line x1="500" y1="1026" x2="500" y2="1048" stroke="#5B3BB0" stroke-width="6"/><polygon points="484,1044 516,1044 500,1070" fill="#5B3BB0"/>
 <rect x="60" y="1070" width="880" height="172" rx="24" fill="#FFFFFF" stroke="#5B3BB0" stroke-width="5"/>
 <text x="90" y="1123" text-anchor="start" font-size="34" font-weight="700" fill="#1F1535">V. Pessoas, impacto e futuro</text>
-<text x="90" y="1167" text-anchor="start" font-size="34" font-weight="400" fill="#1F1535">Cultura, comparações e estado atual</text>
+<text x="90" y="1167" text-anchor="start" font-size="34" font-weight="400" fill="#1F1535">Cultura, comparações, estado em 12/2026</text>
 <text x="90" y="1211" text-anchor="start" font-size="34" font-weight="700" fill="#5B3BB0">Capítulos 16 a 18</text>
 </svg>

@@ -116,7 +116,7 @@ A primeira: no .NET Framework, os números não avançam de modo regular. Há sa
 
 A segunda: a partir do .NET 5, uma nova versão principal sai todo ano, em novembro, e a política da Microsoft distingue dois tipos. As versões de numeração par são LTS (*long-term support*, suporte de longo prazo) e têm três anos de suporte; as de numeração ímpar são STS (*standard-term support*, suporte de prazo padrão) e têm dois anos [@ms-politica-dotnet]. Por essa política, o .NET 10 (LTS) e o .NET 11 (STS) estão ativos em dezembro de 2026, ambos com fim de suporte previsto para 14 de novembro de 2028 [@ms-politica-dotnet]. A página da Microsoft muda com o tempo; os prazos foram conferidos em 16/12/2026. O capítulo [-@sec-dotnet-6-ao-10] trata do assunto com calma.
 
-A terceira: o .NET Framework continua existindo. A página de ciclo de vida lista a versão 4.8.1 sem data de fim, e a documentação diz que ele continuará a ser incluído no Windows, sem planos de remoção, embora recomende o .NET para novos desenvolvimentos [@ms-ciclo-dotnet-framework; @msl-visao-framework]. A história que vamos contar, portanto, não é a de uma tecnologia que acabou, e sim a de uma plataforma que se dividiu, se abriu e se reuniu.
+A terceira: o .NET Framework continua existindo. A página de ciclo de vida lista a versão 4.8.1 sem data de fim, e a documentação diz que a série 4.x continuará a ser incluída no Windows, sem planos de remoção, embora recomende o .NET para novos desenvolvimentos [@ms-ciclo-dotnet-framework; @msl-visao-framework]. A história que vamos contar, portanto, não é a de uma tecnologia que acabou, e sim a de uma plataforma que se dividiu, se abriu e se reuniu.
 
 ### O .NET e o C#: a divisão com o volume 1
 
@@ -130,7 +130,7 @@ Há um ponto de contato histórico que vale registrar desde já. O C# e a *Commo
 
 O livro tem cinco partes, que a @fig-mapa-das-cinco-partes mostra em ordem, com o tema e os capítulos de cada uma.
 
-![As cinco partes do livro, com o tema e os capítulos de cada uma. Fonte: elaborada a partir da organização deste livro.](../figuras/mapa-das-cinco-partes.png){#fig-mapa-das-cinco-partes width=70% fig-alt="Cinco blocos em sequência, de cima para baixo, ligados por setas: Parte I, Antes do .NET, com o mundo anterior, o projeto interno e o lançamento de 2002, capítulos 1 a 3; Parte II, .NET Framework, com arquitetura, bibliotecas, versões e padronização, capítulos 4 a 7; Parte III, Alternativas e a virada aberta, com Mono, Xamarin, Unity, becos sem saída e a abertura, capítulos 8 a 10; Parte IV, .NET moderno, com .NET Core, .NET Standard, .NET 5 a 10, runtime e ecossistema, capítulos 11 a 15; e Parte V, Pessoas, impacto e futuro, com cultura, comparações e estado em dezembro de 2026, capítulos 16 a 18."}
+![As cinco partes do livro, com o tema e os capítulos de cada uma. Fonte: elaborada a partir da organização deste livro.](../figuras/mapa-das-cinco-partes.png){#fig-mapa-das-cinco-partes width=70% fig-alt="Cinco blocos em sequência, de cima para baixo, ligados por setas: Parte I, Antes do .NET, com o mundo anterior, o projeto interno e o lançamento de 2002, capítulos 1 a 3; Parte II, .NET Framework, com arquitetura, bibliotecas, versões e padronização, capítulos 4 a 7; Parte III, Alternativas e a virada aberta, com Mono, Xamarin, Unity, becos sem saída e a abertura, capítulos 8 a 10; Parte IV, .NET moderno, com .NET Core, .NET Standard, .NET 5 a 11, runtime e ecossistema, capítulos 11 a 15; e Parte V, Pessoas, impacto e futuro, com cultura, comparações e estado em dezembro de 2026, capítulos 16 a 18."}
 
 A ordem é, em geral, cronológica, com uma exceção deliberada: a Parte II, sobre o .NET Framework, começa pela arquitetura (capítulo [-@sec-clr-cil-jit]) antes de contar as versões (capítulo [-@sec-versoes-1-a-4-8]), porque é difícil entender as decisões de cada versão sem conhecer as peças. Atrás das partes há quatro apêndices: a linha do tempo, os recursos por versão, o glossário e as fontes.
 
@@ -140,9 +140,9 @@ A ordem é, em geral, cronológica, com uma exceção deliberada: a Parte II, so
 
 **Linhas do tempo.** Cada parte traz marcos com datas. Toda data do livro vem de uma fonte, citada no texto. Quando duas fontes divergem, dizemos qual escolhemos e por quê, como fizemos acima com o lançamento do .NET Framework 1.0. O apêndice A reúne os marcos em uma só linha do tempo.
 
-**Linhas do tempo de versões.** São figuras com uma data e um marco por linha, como a @fig-versoes-do-dotnet-2002-2026, escritas para ler bem em telas pequenas: uma data e um marco por linha, com texto curto. O apêndice B reúne os recursos e marcos por versão.
+**Linhas do tempo de versões.** São figuras, como a @fig-versoes-do-dotnet-2002-2026, escritas para ler bem em telas pequenas: uma data e um marco por linha, com texto curto. O apêndice B reúne os recursos e marcos por versão.
 
-**Código.** Só entra código que foi executado. Cada exemplo indica a versão do SDK e da linguagem com que foi testado, e o código completo fica em `codigos-fontes/codigo/`, organizado por capítulo. Os exemplos são curtos e servem para ilustrar uma ideia, não para ensinar a programar.
+**Código.** Só entra código que foi executado, salvo aviso em contrário. Cada exemplo indica a versão do SDK com que foi testado, e o código completo fica em `codigos-fontes/codigo/`, organizado por capítulo. Os exemplos são curtos e servem para ilustrar uma ideia, não para ensinar a programar.
 
 **Fatos e interpretações.** Quando contamos o que aconteceu, citamos a fonte. Quando interpretamos, por exemplo ao explicar por que uma decisão foi tomada, dizemos que é interpretação. Intenções que nenhuma fonte documenta não são atribuídas a ninguém.
 
@@ -162,12 +162,12 @@ Considere a frase "Migramos nossa aplicação do .NET Framework 4.8 para o .NET 
 
 ### Exemplo 3: variar o programa da abertura
 
-Altere a linha de `TargetFramework` para `net8.0` e execute de novo. Com o SDK 10.0.202 e o runtime 8.0.15 instalados, o programa foi construído para o .NET 8 e a primeira linha da saída passou a ser `Plataforma: .NET 8.0.15`. A lição é que o SDK e o runtime são peças independentes: o mesmo SDK constrói programas para várias versões da plataforma, desde que o runtime correspondente esteja instalado para executá-los. Sem o runtime 8, o comando falha. Testamos com uma instalação isolada que tinha só o runtime 10.0.6: o programa não executou, e a mensagem pedia para instalar ou atualizar o .NET, apontando o framework `Microsoft.NETCore.App` na versão 8.0.0 como o ausente.
+Altere a linha de `TargetFramework` para `net8.0` e execute de novo. O suporte do .NET 8 terminou em 10/11/2026 [@dotnet-8-9-fim-2026]; o exemplo serve só para mostrar a separação entre o SDK e o runtime. Com o SDK 10.0.202 e o runtime 8.0.15 instalados, o programa foi construído para o .NET 8 e a primeira linha da saída passou a ser `Plataforma: .NET 8.0.15`. A lição é que o SDK e o runtime são peças independentes: o mesmo SDK constrói programas para várias versões da plataforma, desde que o runtime correspondente esteja instalado para executá-los. Sem o runtime 8, o comando falha. Testamos com uma instalação isolada que tinha só o runtime 10.0.6: o programa não executou, e a mensagem pedia para instalar ou atualizar o .NET, apontando o framework `Microsoft.NETCore.App` na versão 8.0.0 como o ausente.
 
 ## Resumo
 
 - A palavra ".NET" tem vários sentidos: a visão ou marca da Microsoft a partir de 2000, a plataforma, as implementações (.NET Framework, Mono, .NET) e as versões.
-- Segundo a documentação oficial, o .NET moderno se compõe de ambiente de execução, bibliotecas, compilador, SDK e ferramentas e pilhas de aplicação; os três primeiros são os pilares.
+- Segundo a documentação oficial, o .NET moderno se compõe de ambiente de execução, bibliotecas, compilador, SDK e ferramentas e pilhas de aplicação; a documentação chama de pilares o ambiente de execução, as bibliotecas e as linguagens.
 - O .NET Framework e o Visual Studio .NET foram lançados em 13 de fevereiro de 2002, depois de uma disponibilidade antecipada em janeiro para assinantes do MSDN.
 - As linhas de versão são três: .NET Framework (1.0 a 4.8.1), .NET Core (1.0 a 3.1) e .NET (5 em diante), com um ciclo anual de novembro e suporte LTS ou STS a partir do .NET 5.
 - Este volume trata da plataforma e do ecossistema; o volume 1 é dedicado à linguagem C#.
@@ -192,5 +192,5 @@ Altere a linha de `TargetFramework` para `net8.0` e execute de novo. Com o SDK 1
 4. De 17/02/2006 a 12/04/2010 passam-se pouco mais de 4 anos e 1 mês; em anos completos, são 4.
 5. (a) implementação; (b) marca ou visão; (c) versão; (d) plataforma.
 6. Versões pares (LTS) têm três anos de suporte; versões ímpares (STS) têm dois anos. Como uma nova versão principal sai a cada novembro, uma STS tem dois anos de suporte, tempo em que saem duas versões principais novas: o fim do suporte do .NET 9 (STS) foi em 10/11/2026, e nessa data já existiam o .NET 10 e o .NET 11 [@ms-politica-dotnet; @dotnet-core-indice-versoes].
-7. A página de ciclo de vida lista a versão 4.8.1 sem data de fim, e a documentação diz que o .NET Framework continuará incluído no Windows, sem planos de remoção [@ms-ciclo-dotnet-framework; @msl-visao-framework].
+7. A página de ciclo de vida lista a versão 4.8.1 sem data de fim, e a documentação diz que o .NET Framework 4.x continuará incluído no Windows, sem planos de remoção [@ms-ciclo-dotnet-framework; @msl-visao-framework].
 8. Se a pergunta é "o que a linguagem permite escrever?", o assunto é do volume 1; se é "onde e como o programa roda, e quem mantém a plataforma?", é deste volume.
