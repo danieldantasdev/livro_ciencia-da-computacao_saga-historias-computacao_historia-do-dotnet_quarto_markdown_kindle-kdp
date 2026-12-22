@@ -8,6 +8,7 @@ Cada versão corresponde a uma milestone `vX.Y.Z · Tema` e a uma release no Git
 
 ### Adicionado
 
+- CI: o job `testes` liga a regra 9 do repositório central (`regra-capa: true`), que reprova o PR cujo `codigos-fontes/capa/gerar-capa.sh` difere do script do central (tarefa #276)
 - EPUB com a capa dentro, só para ler em qualquer leitor: `quarto render --to epub -M epub-cover-image:capa/volume-2/capa.jpg --output-dir _book/com-capa` gera o EPUB em `_book/com-capa/`, sem arquivo de configuração a mais. O EPUB que vai à KDP continua sem a capa dentro, e o `publicacao-kdp.md` diz qual dos dois enviar. Na release, o EPUB com capa é gerado e anexado sozinho, com `-com-capa` no nome, pela entrada `capa-do-epub` do modelo do repositório central (tarefas #253, #255 e #262).
 - Alternativa D em `codigos-fontes/capa/alternativas/`: a capa que estava em uso antes da troca (degradê índigo com a linha do tempo), com o SVG e a prévia idêntica à capa de então (tarefa #247).
 - Capas alternativas do volume 2 em `codigos-fontes/capa/alternativas/`: o código real em índigo e lilás (a em uso) e em fundo claro, a versão com foco na linha `ldstr`, o desenho técnico e a gravura do Magot, cada uma com a prévia em JPEG. O `gerar-capa.sh` passa a aceitar `alternativas/NOME` (por exemplo `sh gerar-capa.sh alternativas/b-desenho-tecnico`), e a fonte JetBrains Mono (OFL 1.1) entra em `capa/fontes/`. A gravura é CC BY 4.0 (Wellcome Collection) e os créditos ficam em `alternativas/CREDITOS.md` (tarefa #243).
