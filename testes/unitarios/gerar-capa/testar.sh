@@ -49,7 +49,8 @@ mensagem() { grep -c -- "$1" "$tmp/saida.txt"; }
 # Argumentos
 roda; confere "$status" 1 "sem argumento falha"
 roda a b; confere "$status:$(mensagem 'pasta da capa inexistente')" "1:1" "dois argumentos com pasta inexistente falham"
-roda_em "$tmp/capa" volume-t; confere "$status:$(mensagem 'faltou o alvo')" "1:1" "argumento sozinho que é pasta da pasta atual pede o alvo"
+rm -f "$tmp/capa/volume-t/capa.jpg"
+roda_em "$tmp/capa" volume-t; confere "$status:$([ -f "$tmp/capa/volume-t/capa.jpg" ] && echo sim || echo nao)" "0:sim" "argumento sozinho é o alvo, mesmo com pasta de mesmo nome na pasta atual"
 roda a b c; confere "$status:$(mensagem 'uso:')" "1:1" "três argumentos falham com o uso"
 roda ../x; confere "$status:$(mensagem 'nome inválido')" "1:1" "../x é nome inválido"
 roda alternativas/../volume-t; confere "$status:$(mensagem 'nome inválido')" "1:1" "alternativas/../volume é nome inválido"
