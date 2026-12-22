@@ -23,6 +23,7 @@ jobs:
       capa-do-epub: capa/volume-2/capa.jpg
       referencia-nao-resolvida-reprova: true
       citacao-nao-resolvida-reprova: true
+      epubcheck-reprova: true
 
   # Unitários (testes/unitarios/, os testar.sh dos scripts de conferência e do ajustar-epub), integração
   # (testes/integracoes/, com os SDKs do .NET 8 e 10: o exemplo multialvo do capítulo 12 roda nos dois) e

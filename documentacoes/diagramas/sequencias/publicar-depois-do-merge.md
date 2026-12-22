@@ -4,7 +4,7 @@
 - **Tipo:** sequência
 - **Assunto:** publicação
 - **Descreve:** `.github/workflows/publicar.yml`
-- **Última conferência:** 2026-12-18
+- **Última conferência:** 2026-12-22
 
 ```mermaid
 sequenceDiagram
@@ -34,9 +34,9 @@ sequenceDiagram
         loop epub e pdf
             construir->>construir: quarto render, e o post-render ajusta o EPUB
         end
-        construir->>construir: Confere os arquivos e valida o EPUB, só avisando
-        construir->>gh: Anexa o EPUB e o PDF ao release da tag
+        construir->>construir: Confere os arquivos e valida os EPUBs com o EPUBCheck
+        construir->>gh: Sem erro, anexa os EPUBs e o PDF ao release da tag
     end
 ```
 
-**Legenda:** cada seta cheia é uma chamada, e a tracejada é uma resposta. Sem versão fechada sem tag no `CHANGELOG.md`, o job `publicar` termina sem fazer nada e o `construir` nem roda: é o que acontece em todo merge que não fecha uma versão. O `publicar.yml` não move a tag `v2`, porque essa opção é só do repositório central. O EPUBCheck só avisa e não reprova o job. O release de uma versão não significa livro à venda: o envio à KDP é manual (em `processos/do-epub-ao-painel-da-kdp.md`). O passo do PR, que gera os mesmos arquivos para conferir, está em `processos/da-tarefa-ao-release.md`.
+**Legenda:** cada seta cheia é uma chamada, e a tracejada é uma resposta. Sem versão fechada sem tag no `CHANGELOG.md`, o job `publicar` termina sem fazer nada e o `construir` nem roda: é o que acontece em todo merge que não fecha uma versão. O `publicar.yml` não move a tag `v2`, porque essa opção é só do repositório central. Erro do EPUBCheck reprova o job `construir`, e o release, já criado, fica sem os arquivos. O release de uma versão não significa livro à venda: o envio à KDP é manual (em `processos/do-epub-ao-painel-da-kdp.md`). O passo do PR, que gera os mesmos arquivos para conferir, está em `processos/da-tarefa-ao-release.md`.
