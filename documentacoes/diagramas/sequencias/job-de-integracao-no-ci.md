@@ -4,7 +4,7 @@
 - **Tipo:** sequência
 - **Assunto:** testes
 - **Descreve:** `.github/workflows/livro.yml`, `testes/integracoes/`, `codigos-fontes/codigo/`
-- **Última conferência:** 2026-12-18
+- **Última conferência:** 2026-12-22
 
 ```mermaid
 sequenceDiagram

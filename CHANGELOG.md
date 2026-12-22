@@ -19,6 +19,7 @@ Cada versão corresponde a uma milestone `vX.Y.Z · Tema` e a uma release no Git
 
 ### Alterado
 
+- O CI e a publicação passam a falhar quando o EPUBCheck acha erro num dos EPUBs, em vez de só avisar (tarefa #289)
 - O índice do EPUB passa a mostrar as cinco partes do livro, com os capítulos dentro de cada uma (tarefa #286)
 - As menções aos capítulos passam a usar a numeração automática: no EPUB e no PDF viram ligação para o capítulo citado, com o mesmo número de antes. O `conferir-citacoes.sh` passa a acusar a palavra repetida antes de referência cruzada (tarefa #281)
 - Capa: o `codigos-fontes/capa/gerar-capa.sh` passa a ser a cópia igual do script do repositório central (ADR013), com a sintaxe `[pasta-da-capa] alvo`; o `capa.jpg` sai igual ao de antes (tarefa #273).
