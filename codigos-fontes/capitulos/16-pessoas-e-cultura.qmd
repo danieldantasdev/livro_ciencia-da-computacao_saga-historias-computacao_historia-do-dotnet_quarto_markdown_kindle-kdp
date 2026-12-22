@@ -36,7 +36,7 @@ A @tbl-pessoas reúne as pessoas que as fontes deste livro permitem situar, com 
 
 Duas observações sobre a tabela. A primeira é que ela é uma amostra de quem **assina** o que o livro cita, e não uma lista de quem "fez" o .NET: o trabalho de equipes inteiras de engenharia, que não assinam postagens, não deixa rastro nessas fontes. A segunda é que, de Icaza, o livro já usou o relato de 2014 sobre a abertura [@icaza-open-source-2014], e o índice do blog dele traz um aviso de que o que ali se escreve é pessoal e não representa o empregador [@icaza-pagina-pessoal]; é assim que o livro o trata, como testemunha, e não como porta-voz. O texto de 2014, "Microsoft Open Sources .NET and Mono", de 12/11/2014, continua acessível no arquivo do blog, embora o índice da página inicial em dezembro de 2026 não o liste [@icaza-open-source-2014].
 
-Há ainda os nomes que o capítulo 10 mostrou pela autoria: Immo Landwerth, citado como autor de uma das postagens do anúncio de 2014 [@dotnet-core-open-source-2014], e S. Somasegar, executivo da Microsoft que assina o anúncio da .NET Foundation [@soma-dotnet-foundation-2014]. 
+Há ainda os nomes que o capítulo [-@sec-virada-aberta] mostrou pela autoria: Immo Landwerth, citado como autor de uma das postagens do anúncio de 2014 [@dotnet-core-open-source-2014], e S. Somasegar, executivo da Microsoft que assina o anúncio da .NET Foundation [@soma-dotnet-foundation-2014]. 
 
 Nos perfis públicos do GitHub, David Fowler exibe o cargo de *Distinguished Engineer* na Microsoft [@github-davidfowl], Damian Edwards se descreve como *PM Architect* em Aspire e .NET [@github-damianedwards] e Rich Lander como integrante da equipe do .NET [@github-richlander]. São autodescrições de perfil, e não páginas institucionais. O que cada um fez fora dessas postagens fica sem registro aqui. 
 
@@ -62,7 +62,7 @@ A INETA, associação de grupos de usuários de .NET, foi lançada em fevereiro 
 
 ### A transição cultural
 
-O capítulo 10 mostrou o que a Microsoft **prometeu** em 2014: repositório público como sistema principal, revisões públicas, documentos de design compartilhados e contribuições por *pull request* [@dotnet-core-open-source-2014]. Cultura, porém, se vê quando uma decisão colide com a promessa. Um caso bem documentado, de outubro de 2021, mostra o novo hábito em ação e os seus limites.
+O capítulo [-@sec-virada-aberta] mostrou o que a Microsoft **prometeu** em 2014: repositório público como sistema principal, revisões públicas, documentos de design compartilhados e contribuições por *pull request* [@dotnet-core-open-source-2014]. Cultura, porém, se vê quando uma decisão colide com a promessa. Um caso bem documentado, de outubro de 2021, mostra o novo hábito em ação e os seus limites.
 
 **O caso do Hot Reload.** O *Hot Reload* aplica mudanças de código a um programa em execução, sem reiniciá-lo; o comando `dotnet watch` é a forma de usá-lo pela linha de comando. A @tbl-hot-reload reconstrói a sequência pelas postagens e pelas páginas do GitHub.
 
@@ -99,11 +99,11 @@ Cada área tem um líder e responsáveis, numa tabela pública, com uma lista de
 
 A adesão é pedida por formulário e aprovada pelo comitê de adesão, e membros ativos podem se candidatar ao conselho; há comitês de adesão, de projetos e de divulgação [@foundation-adesao; @foundation-comites]. A Fundação adota o *Contributor Covenant* 2.0 como código de conduta, com quatro níveis de consequência: correção, advertência, banimento temporário e permanente [@foundation-conduta].
 
-Convém comparar com o texto de 2014 do capítulo 10, que prometia uma "organização independente" [@soma-dotnet-foundation-2014]. A página de dezembro de 2026 se descreve como independente, mas os estatutos mantêm um papel especial para a Microsoft [@foundation-estatutos]. O livro registra os dois fatos, sem julgar. 
+Convém comparar com o texto de 2014 do capítulo [-@sec-virada-aberta], que prometia uma "organização independente" [@soma-dotnet-foundation-2014]. A página de dezembro de 2026 se descreve como independente, mas os estatutos mantêm um papel especial para a Microsoft [@foundation-estatutos]. O livro registra os dois fatos, sem julgar. 
 
 A composição da diretoria foge ao texto: a página consultada em 15/12/2026 listava nove nomes, e as atas de agosto e de outubro de 2026 também listam nove diretores, entre presentes e ausentes [@foundation-ata-2026-08; @foundation-ata-2026-10], acima do máximo de sete dos estatutos; a página mostra ainda mandatos de 2026 a 2029, acima dos dois anos da política. Nenhuma página da Fundação explica a diferença. 
 
-O *Technical Steering Group* do capítulo 10, por sua vez, foi criado no fim de março de 2016, segundo a própria Fundação, para formalizar a coordenação entre as equipes dos componentes centrais do .NET e permitir a participação de empresas; entraram Microsoft, Red Hat, JetBrains e Unity [@dotnet-foundation-tsg-2016], e o Google, em novembro do mesmo ano [@dotnet-foundation-google-tsg-2016]. 
+O *Technical Steering Group* do capítulo [-@sec-virada-aberta], por sua vez, foi criado no fim de março de 2016, segundo a própria Fundação, para formalizar a coordenação entre as equipes dos componentes centrais do .NET e permitir a participação de empresas; entraram Microsoft, Red Hat, JetBrains e Unity [@dotnet-foundation-tsg-2016], e o Google, em novembro do mesmo ano [@dotnet-foundation-google-tsg-2016]. 
 
 Os estatutos mandam a diretoria adotar uma política de governança de projetos, mas a lista de políticas não a traz com esse título; o documento mais próximo é a carta do Comitê de Projetos, no repositório da Fundação no GitHub, que prevê um comitê de voluntários sem poder de decisão, os níveis *Applicant*, *Seed*, *Member* e *Retired* e a exigência de ao menos uma licença permissiva aprovada pela OSI (*Open Source Initiative*) [@foundation-projects-carta].
 
@@ -182,7 +182,7 @@ Um comentário numa issue diz que a decisão foi um "fiasco" da .NET Foundation.
 
 ## Gabarito dos exercícios {.unnumbered}
 
-1. Segundo Icaza, Guthrie anunciou a abertura do código sob a licença MIT, com uma promessa de patentes (capítulo 10); o livro não afirma o que ele pensava ou queria, porque nenhuma fonte citada o documenta [@icaza-open-source-2014].
+1. Segundo Icaza, Guthrie anunciou a abertura do código sob a licença MIT, com uma promessa de patentes (capítulo [-@sec-virada-aberta]); o livro não afirma o que ele pensava ou queria, porque nenhuma fonte citada o documenta [@icaza-open-source-2014].
 2. Toub: autor da postagem de desempenho do .NET 10, com o cargo de *Distinguished Engineer* [@dotnet-10-desempenho-2025]. Hunter: diretor de gerenciamento de programa, autor do pedido de desculpas [@hunter-hot-reload-cli-2021].
 3. O lançamento do .NET 11 e do Visual Studio 2026; a página diz que foi a 16ª edição [@dotnet-conf-2026].
 4. 20/10/2021, anúncio de que o Hot Reload ficaria só no Visual Studio; 21/10, issue pedindo a justificativa; 22/10, PR da comunidade revertendo a remoção; 23/10, merge e pedido de desculpas [@lyalin-hot-reload-2021; @sdk-issue-22247; @sdk-pr-22262; @hunter-hot-reload-cli-2021].

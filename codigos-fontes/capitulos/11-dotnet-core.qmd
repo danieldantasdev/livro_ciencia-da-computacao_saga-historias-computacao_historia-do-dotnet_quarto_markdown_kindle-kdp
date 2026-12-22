@@ -12,7 +12,7 @@ Ao terminar este capítulo, você será capaz de:
 
 ### De uma promessa a um produto
 
-O capítulo 10 terminou em 27 de junho de 2016, com o lançamento do .NET Core 1.0. Este capítulo conta o que aconteceu nos três anos e meio seguintes, até o .NET Core 3.1: sete versões, uma reescrita da plataforma web, uma troca de formato de projeto no meio do caminho e, no fim, a chegada dos aplicativos de área de trabalho do Windows. A regra de leitura é a do capítulo anterior: quase todas as fontes são postagens da própria equipe, e o livro as usa para fixar o que foi **dito** em cada data, separando o que é número da Microsoft do que foi medido por terceiros.
+O capítulo [-@sec-virada-aberta] terminou em 27 de junho de 2016, com o lançamento do .NET Core 1.0. Este capítulo conta o que aconteceu nos três anos e meio seguintes, até o .NET Core 3.1: sete versões, uma reescrita da plataforma web, uma troca de formato de projeto no meio do caminho e, no fim, a chegada dos aplicativos de área de trabalho do Windows. A regra de leitura é a do capítulo anterior: quase todas as fontes são postagens da própria equipe, e o livro as usa para fixar o que foi **dito** em cada data, separando o que é número da Microsoft do que foi medido por terceiros.
 
 ### O calendário de suporte
 
@@ -20,7 +20,7 @@ A @fig-calendario-de-suporte-do-net-core mostra, para cada versão, o período d
 
 ![Calendário de suporte do .NET Core 1.0 ao 3.1. Barra preenchida: versão de suporte de longo prazo (LTS); barra só com contorno: versão *Current*; o 1.1 segue o anúncio de 2016. Fonte: elaborada a partir de [@dotnet-core-1-0-2016; @dotnet-core-1-1-2016; @dotnet-core-2-0-2017; @dotnet-core-2-1-2018; @dotnet-core-2-2-2018; @dotnet-core-3-0-2019; @dotnet-core-3-1-2019] (lançamentos) e [@dotnet-core-indice-versoes; @msl-fim-suporte-2019; @msl-fim-suporte-2020; @msl-fim-suporte-2022] (fim do suporte).](../figuras/calendario-de-suporte-do-net-core.png){#fig-calendario-de-suporte-do-net-core width=70% fig-alt="Barras horizontais do lançamento ao fim do suporte de cada versão do .NET Core, de 2016 a 2022, numa escala de anos. LTS, suporte de longo prazo, em barra preenchida; Current, versão de vida curta, em barra só com contorno. .NET Core 1.0 (LTS), de 27/06/2016 a 27/06/2019; 1.1 (Current), de 16/11/2016 a 27/06/2019; 2.0 (Current), de 14/08/2017 a 01/10/2018; 2.1 (LTS), de 30/05/2018 a 21/08/2021; 2.2 (Current), de 04/12/2018 a 23/12/2019; 3.0 (Current), de 23/09/2019 a 03/03/2020; 3.1 (LTS), de 03/12/2019 a 13/12/2022."}
 
-A figura distingue as versões de suporte de longo prazo (*Long-term support*, LTS) das versões *Current*, que a política da época tratava como de vida curta; o capítulo 13 retoma a política de dezembro de 2026, com o ciclo anual. A @tbl-versoes-core traz o marco de cada versão.
+A figura distingue as versões de suporte de longo prazo (*Long-term support*, LTS) das versões *Current*, que a política da época tratava como de vida curta; o capítulo [-@sec-dotnet-6-ao-10] retoma a política de dezembro de 2026, com o ciclo anual. A @tbl-versoes-core traz o marco de cada versão.
 
 | Versão | Marco |
 | --- | --- |
@@ -62,9 +62,9 @@ O ponto de chegada é de 7 de março de 2017: as ferramentas do .NET Core 1.0 (a
 
 ### 2.0 a 2.2: compatibilidade e maturidade
 
-O .NET Core 2.0, de 14/08/2017, é o marco da compatibilidade. O anúncio diz que a especificação do .NET Standard 2.0 foi finalizada junto com o .NET Core 2.0, que mais que dobra o conjunto de APIs disponíveis, e que projetos do .NET Core e do .NET Standard passaram a poder referenciar pacotes e projetos do .NET Framework [@dotnet-core-2-0-2017; @dotnet-standard-2-0-2017]. O capítulo 12 trata do .NET Standard. O mesmo anúncio recomenda que bibliotecas ainda mirem o .NET Standard, e não o .NET Core, para continuarem utilizáveis no .NET Framework e na Xamarin [@dotnet-core-2-0-2017].
+O .NET Core 2.0, de 14/08/2017, é o marco da compatibilidade. O anúncio diz que a especificação do .NET Standard 2.0 foi finalizada junto com o .NET Core 2.0, que mais que dobra o conjunto de APIs disponíveis, e que projetos do .NET Core e do .NET Standard passaram a poder referenciar pacotes e projetos do .NET Framework [@dotnet-core-2-0-2017; @dotnet-standard-2-0-2017]. O capítulo [-@sec-dotnet-standard-e-dotnet-5] trata do .NET Standard. O mesmo anúncio recomenda que bibliotecas ainda mirem o .NET Standard, e não o .NET Core, para continuarem utilizáveis no .NET Framework e na Xamarin [@dotnet-core-2-0-2017].
 
-O .NET Core 2.1, de 30/05/2018, foi a primeira versão de suporte de longo prazo depois da 1.0 e o ponto de maturidade. O anúncio cita `Span<T>`, um tipo para operar sobre dados sem alocações, as ferramentas distribuídas como pacotes NuGet (`dotnet tool install -g`, inspiradas nas globais do npm), e o primeiro suporte ao Alpine Linux e a processadores ARM32 [@dotnet-core-2-1-2018]. A decisão de tornar o 2.1, e não o 2.0, a versão LTS tem uma explicação no próprio texto: a gestão das dependências de plataforma tinha sido um problema significativo no 1.0 e só ficou resolvida no 2.1 [@dotnet-core-2-1-2018]. O .NET Core 2.2, de 04/12/2018, trouxe eventos do runtime consumíveis pela classe `EventListener` e deixou a compilação em camadas ainda como opção, o que o capítulo 14 retoma [@dotnet-core-2-2-2018].
+O .NET Core 2.1, de 30/05/2018, foi a primeira versão de suporte de longo prazo depois da 1.0 e o ponto de maturidade. O anúncio cita `Span<T>`, um tipo para operar sobre dados sem alocações, as ferramentas distribuídas como pacotes NuGet (`dotnet tool install -g`, inspiradas nas globais do npm), e o primeiro suporte ao Alpine Linux e a processadores ARM32 [@dotnet-core-2-1-2018]. A decisão de tornar o 2.1, e não o 2.0, a versão LTS tem uma explicação no próprio texto: a gestão das dependências de plataforma tinha sido um problema significativo no 1.0 e só ficou resolvida no 2.1 [@dotnet-core-2-1-2018]. O .NET Core 2.2, de 04/12/2018, trouxe eventos do runtime consumíveis pela classe `EventListener` e deixou a compilação em camadas ainda como opção, o que o capítulo [-@sec-runtime-e-ferramentas-modernas] retoma [@dotnet-core-2-2-2018].
 
 ### 3.0: o desktop e o fim do ASP.NET Core no .NET Framework
 
@@ -86,7 +86,7 @@ O que o .NET Core entregou e o que deixou de entregar? A @fig-core-e-framework-2
 
 Nota: a figura não compara o servidor do WCF (*Windows Communication Foundation*), Workflow e .NET Remoting. A documentação de portabilidade lista, para o .NET 6 em diante, tecnologias que não existem (domínios de aplicação, só em parte; .NET Remoting; segurança de acesso a código; Windows Workflow Foundation) e diz que o servidor WCF pode ser usado com o CoreWCF [@msl-tecnologias-indisponiveis]. O livro não consultou uma lista própria do .NET Core 3.1, por isso não os compara.
 
-A política da Microsoft em 2016 já dizia que .NET Framework, .NET Core e Xamarin continuariam como produtos distintos, para Windows, nuvem multiplataforma e dispositivos móveis [@dotnet-core-1-0-2016]. O capítulo 12 mostra como essa divisão acabou.
+A política da Microsoft em 2016 já dizia que .NET Framework, .NET Core e Xamarin continuariam como produtos distintos, para Windows, nuvem multiplataforma e dispositivos móveis [@dotnet-core-1-0-2016]. O capítulo [-@sec-dotnet-standard-e-dotnet-5] mostra como essa divisão acabou.
 
 ### Portar código existente
 

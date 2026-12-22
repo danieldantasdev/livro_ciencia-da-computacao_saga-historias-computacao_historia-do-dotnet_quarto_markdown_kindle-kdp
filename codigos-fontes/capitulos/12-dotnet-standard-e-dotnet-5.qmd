@@ -12,13 +12,13 @@ Ao terminar este capítulo, você será capaz de:
 
 ### Um problema de quem escreve bibliotecas
 
-O capítulo 11 terminou com duas plataformas na máquina do desenvolvedor, o .NET Framework e o .NET Core, e uma terceira, o Mono (com a Xamarin), nos celulares e nos jogos. Quem escrevia uma biblioteca para outras pessoas usarem enfrentava um problema prático: para qual delas compilar? Este capítulo conta como a Microsoft respondeu primeiro com uma **especificação** (o .NET Standard), depois com uma **unificação** (o .NET 5), e por que a segunda tornou a primeira, em grande parte, desnecessária.
+O capítulo [-@sec-dotnet-core] terminou com duas plataformas na máquina do desenvolvedor, o .NET Framework e o .NET Core, e uma terceira, o Mono (com a Xamarin), nos celulares e nos jogos. Quem escrevia uma biblioteca para outras pessoas usarem enfrentava um problema prático: para qual delas compilar? Este capítulo conta como a Microsoft respondeu primeiro com uma **especificação** (o .NET Standard), depois com uma **unificação** (o .NET 5), e por que a segunda tornou a primeira, em grande parte, desnecessária.
 
 ### O problema: três bibliotecas de classes base
 
 A postagem que apresentou o .NET Standard, de 26/09/2016, descreve o problema como uma bifurcação histórica: a plataforma foi dividida ao longo dos anos para atender necessidades que uma só plataforma não atenderia, como o .NET Compact Framework, criado para os celulares do ano 2000, e o Unity, descrito ali como uma bifurcação do Mono que roda em mais de vinte plataformas [@dotnet-standard-intro-2016]. A bifurcação tinha um custo: havia três grandes sabores do .NET, e quem queria código que funcionasse em todos precisava dominar três bibliotecas de classes base diferentes [@dotnet-standard-intro-2016]. O texto aponta também duas inconsistências do .NET Core inicial, que tinha a menor superfície de API (*application programming interface*, interface de programação de aplicações) das três: diferenças drásticas na disponibilidade de APIs básicas (como rede e criptografia) e no formato de partes centrais, em especial a reflexão, o que tornava a portabilidade do código para o .NET Core muito mais difícil do que deveria [@dotnet-standard-intro-2016].
 
-As bibliotecas de classes portáteis (PCL), citadas no capítulo 10, eram a solução anterior, e a mesma postagem explica por que elas não bastavam: com uma PCL, o desenvolvedor escolhe as plataformas e a ferramenta mostra a interseção das APIs, de modo que ele continua pensando em bibliotecas de classes diferentes e não consegue prever com facilidade quais APIs terá [@dotnet-standard-intro-2016].
+As bibliotecas de classes portáteis (PCL), citadas no capítulo [-@sec-virada-aberta], eram a solução anterior, e a mesma postagem explica por que elas não bastavam: com uma PCL, o desenvolvedor escolhe as plataformas e a ferramenta mostra a interseção das APIs, de modo que ele continua pensando em bibliotecas de classes diferentes e não consegue prever com facilidade quais APIs terá [@dotnet-standard-intro-2016].
 
 ### O que é o .NET Standard
 
@@ -34,7 +34,7 @@ Duas leituras: o salto de 13.501 para 32.638 APIs entre a 1.6 e a 2.0 é o que a
 
 A documentação de dezembro de 2026 recomenda mirar o .NET Standard 2.0, e não o 2.1, quando o objetivo for alcançar o .NET Framework, e avisa que, a partir do .NET 9, um aviso de compilação é emitido para projetos que mirem o .NET Standard 1.x [@msl-net-standard]. O pacote NETStandard.Library 1.6.0 foi publicado no NuGet em 27/06/2016 e o 2.0.0 em 11/08/2017 [@nuget-netstandard-library]; o livro não data as demais versões do .NET Standard.
 
-O modo de usar é por **moniker**: bibliotecas que miram o .NET Standard usam `netstandard2.0`, por exemplo, no arquivo de projeto [@msl-net-standard]. O capítulo 9 mostrou o mesmo mecanismo com as plataformas extintas.
+O modo de usar é por **moniker**: bibliotecas que miram o .NET Standard usam `netstandard2.0`, por exemplo, no arquivo de projeto [@msl-net-standard]. O capítulo [-@sec-silverlight-windows-phone-uwp] mostrou o mesmo mecanismo com as plataformas extintas.
 
 ### 2018 e 2019: a divisão que o .NET Standard não curou
 
@@ -42,7 +42,7 @@ O .NET Standard resolvia o problema das bibliotecas, mas não o das plataformas.
 
 No mesmo dia, Richard Lander anunciou o passo seguinte: a versão depois do .NET Core 3.0 se chamaria .NET 5 [@dotnet-5-intro-2019]. Segundo o texto, haveria um só .NET daqui para a frente, capaz de mirar Windows, Linux, macOS, iOS, Android, tvOS, watchOS e WebAssembly, que juntaria o melhor do .NET Core, do .NET Framework, da Xamarin e do Mono, numa só base de código [@dotnet-5-intro-2019]. O número 4 foi pulado para não confundir quem conhecia a série 4.x do .NET Framework, e o nome perdeu o "Core" por simplificação, com a ressalva de que quem preferisse o nome antigo podia continuar a usá-lo [@dotnet-5-intro-2019].
 
-O anúncio fixava também uma regra de calendário: o .NET Core 3.0 em setembro de 2019, o .NET 5 em novembro de 2020 e, depois, uma versão principal por ano, todo mês de novembro [@dotnet-5-intro-2019]. O capítulo 13 conta como isso se cumpriu.
+O anúncio fixava também uma regra de calendário: o .NET Core 3.0 em setembro de 2019, o .NET 5 em novembro de 2020 e, depois, uma versão principal por ano, todo mês de novembro [@dotnet-5-intro-2019]. O capítulo [-@sec-dotnet-6-ao-10] conta como isso se cumpriu.
 
 ### Como o .NET 5 uniria os runtimes
 
@@ -52,7 +52,7 @@ A @fig-runtimes-do-net-5 resume os dois runtimes e a divisão de trabalho previs
 
 ![Os dois runtimes do .NET 5, o CoreCLR do .NET Core e o Mono da Xamarin, segundo o anúncio de 2019. Fonte: elaborada a partir de [@dotnet-5-intro-2019].](../figuras/runtimes-do-net-5.png){#fig-runtimes-do-net-5 width=70% fig-alt="Dois blocos lado a lado convergem para um terceiro, o .NET 5. O .NET Core tem o runtime CoreCLR, com JIT, para alto desempenho e produtividade, e é o padrão para a maior parte das cargas. A Xamarin tem o runtime Mono, com compilador AOT, para início rápido e pegada pequena, necessário no iOS e no Blazor no navegador (WebAssembly). O .NET 5 previa os dois como runtimes substitutos diretos um do outro, com a escolha por uma chave de compilação."}
 
-O texto descreve também o início do trabalho: uma reunião técnica em dezembro de 2018, em Boston, com líderes das equipes do Mono/Xamarin, do .NET Core e da Unity, e um conjunto de passos já dados, como rodar o CoreFX sobre a MonoVM e rodar aplicações ASP.NET Core 3.0 nela [@dotnet-5-intro-2019]. A mesma postagem listava perguntas ainda abertas, entre elas "ainda precisamos do .NET Standard?" [@dotnet-5-intro-2019]. Para o leitor do capítulo 8, é o desfecho do Mono: o projeto que nasceu para levar o .NET ao Linux acabou incorporado como um dos runtimes da plataforma unificada.
+O texto descreve também o início do trabalho: uma reunião técnica em dezembro de 2018, em Boston, com líderes das equipes do Mono/Xamarin, do .NET Core e da Unity, e um conjunto de passos já dados, como rodar o CoreFX sobre a MonoVM e rodar aplicações ASP.NET Core 3.0 nela [@dotnet-5-intro-2019]. A mesma postagem listava perguntas ainda abertas, entre elas "ainda precisamos do .NET Standard?" [@dotnet-5-intro-2019]. Para o leitor do capítulo [-@sec-mono-xamarin-unity], é o desfecho do Mono: o projeto que nasceu para levar o .NET ao Linux acabou incorporado como um dos runtimes da plataforma unificada.
 
 ### O fim do .NET Standard como estratégia
 
@@ -72,7 +72,7 @@ O .NET 5.0 saiu em 10/11/2020, com o C# 9, o F# 5, o ASP.NET Core e o *Entity Fr
 
 A unificação foi então entregue em **duas versões**: a Microsoft disse que ajustou o plano diante da pandemia e das necessidades de clientes que aceleravam a adoção da nuvem [@dotnet-5-0-2020].
 
-O primeiro passo concreto foi a consolidação de repositórios, incluindo um grande subconjunto do Mono, num só repositório para runtime e bibliotecas, que o texto chama de condição prévia para entregar o mesmo produto em todo lugar; o Blazor WebAssembly foi o exemplo: passou a usar, para `List<T>`, o mesmo código do Blazor no servidor [@dotnet-5-0-2020]. (Esse repositório é o `dotnet/runtime`, mencionado no capítulo 10.) O anúncio informa também que o .NET 5 era uma versão *Current*, com suporte de três meses depois do .NET 6, ou seja, até meados de fevereiro de 2022 [@dotnet-5-0-2020].
+O primeiro passo concreto foi a consolidação de repositórios, incluindo um grande subconjunto do Mono, num só repositório para runtime e bibliotecas, que o texto chama de condição prévia para entregar o mesmo produto em todo lugar; o Blazor WebAssembly foi o exemplo: passou a usar, para `List<T>`, o mesmo código do Blazor no servidor [@dotnet-5-0-2020]. (Esse repositório é o `dotnet/runtime`, mencionado no capítulo [-@sec-virada-aberta].) O anúncio informa também que o .NET 5 era uma versão *Current*, com suporte de três meses depois do .NET 6, ou seja, até meados de fevereiro de 2022 [@dotnet-5-0-2020].
 
 Os registros posteriores de ciclo de vida dão outra data: o fim do suporte do .NET 5 ficou em 10/05/2022 [@msl-fim-suporte-2022; @dotnet-core-indice-versoes]. O livro não traz o motivo da mudança de fevereiro para maio de 2022.
 
@@ -96,13 +96,13 @@ O exemplo do capítulo faz isso na prática.
 
 ### O que fica deste capítulo
 
-O .NET Standard foi uma solução de **especificação** para um problema de **fragmentação**, e funcionou como ponte: deu às bibliotecas uma forma de alcançar o .NET Framework, o .NET Core e a Xamarin ao mesmo tempo. A unificação do .NET 5 atacou a causa, e não o sintoma, reduzindo as implementações a uma base de código compartilhada; por isso a especificação perdeu a razão de ser, exceto como ponte para o .NET Framework, que continua a existir. O capítulo 13 mostra o que a Microsoft fez com a plataforma única: um ciclo anual, versões de suporte longo e ganhos de desempenho a cada novembro.
+O .NET Standard foi uma solução de **especificação** para um problema de **fragmentação**, e funcionou como ponte: deu às bibliotecas uma forma de alcançar o .NET Framework, o .NET Core e a Xamarin ao mesmo tempo. A unificação do .NET 5 atacou a causa, e não o sintoma, reduzindo as implementações a uma base de código compartilhada; por isso a especificação perdeu a razão de ser, exceto como ponte para o .NET Framework, que continua a existir. O capítulo [-@sec-dotnet-6-ao-10] mostra o que a Microsoft fez com a plataforma única: um ciclo anual, versões de suporte longo e ganhos de desempenho a cada novembro.
 
 ## Exemplos
 
 ### Exemplo 1: uma biblioteca, dois alvos
 
-O código completo está em `codigos-fontes/codigo/cap12-biblioteca-multialvo/`. A solução tem uma biblioteca compilada para `netstandard2.0` e `net10.0`, e um aplicativo que mira `net8.0` e `net10.0`. Cada alvo do aplicativo recebe a cópia da biblioteca que melhor lhe serve. O .NET 8 terminou o suporte em 10/11/2026 (capítulo 13); o exemplo o usa só para mostrar a escolha do alvo. Com o SDK do .NET 10 e os runtimes 8 e 10 instalados:
+O código completo está em `codigos-fontes/codigo/cap12-biblioteca-multialvo/`. A solução tem uma biblioteca compilada para `netstandard2.0` e `net10.0`, e um aplicativo que mira `net8.0` e `net10.0`. Cada alvo do aplicativo recebe a cópia da biblioteca que melhor lhe serve. O .NET 8 terminou o suporte em 10/11/2026 (capítulo [-@sec-dotnet-6-ao-10]); o exemplo o usa só para mostrar a escolha do alvo. Com o SDK do .NET 10 e os runtimes 8 e 10 instalados:
 
 ```sh
 cd codigos-fontes/codigo/cap12-biblioteca-multialvo/Aplicacao

@@ -12,7 +12,7 @@ Ao terminar este capítulo, você será capaz de:
 
 ### A promessa que ficou pela metade
 
-No capítulo 3, a tabela de promessas do lançamento tinha uma linha que este capítulo precisa cobrar: "padrões públicos" e uso fora do Windows, por outros fornecedores [@ms-csharp-2000; @ms-beta1-ecma-2000; @ms-ecma-ratifica-2001].
+No capítulo [-@sec-nascimento-do-dotnet], a tabela de promessas do lançamento tinha uma linha que este capítulo precisa cobrar: "padrões públicos" e uso fora do Windows, por outros fornecedores [@ms-csharp-2000; @ms-beta1-ecma-2000; @ms-ecma-ratifica-2001].
 
 O comunicado de novembro de 2000 apresentava a CLI como um subconjunto do .NET Framework, com as bibliotecas de classes base e os componentes necessários para que outros fornecedores dessem suporte a C# em qualquer sistema operacional [@ms-beta1-ecma-2000]. Passados mais de vinte anos, a pergunta é objetiva: o que de fato foi padronizado, quem usou o padrão e o que a palavra "portabilidade" entregou?
 
@@ -33,7 +33,7 @@ A página da Ecma sobre o ECMA-335 descreve a CLI como o padrão que define a in
 - **Partição V**: o formato de troca de informações de depuração.
 - **Partição VI**: anexos, com programas de exemplo em linguagem de montagem da CIL, entre outros.
 
-Reconhece-se aí o vocabulário do capítulo 4: o CTS e o CLS, os metadados, a CIL e o JIT (o "sistema virtual de execução" é o nome padronizado do componente que o CLR (*Common Language Runtime*, ambiente comum de execução de linguagens) implementa). A documentação do CLR diz isso de forma direta: compiladores e ferramentas produzem saída que o CLR consome porque o sistema de tipos, o formato dos metadados e o ambiente de execução são definidos por um padrão público [@msl-clr].
+Reconhece-se aí o vocabulário do capítulo [-@sec-clr-cil-jit]: o CTS e o CLS, os metadados, a CIL e o JIT (o "sistema virtual de execução" é o nome padronizado do componente que o CLR (*Common Language Runtime*, ambiente comum de execução de linguagens) implementa). A documentação do CLR diz isso de forma direta: compiladores e ferramentas produzem saída que o CLR consome porque o sistema de tipos, o formato dos metadados e o ambiente de execução são definidos por um padrão público [@msl-clr].
 
 O livro descreve os padrões e remete às páginas da Ecma, sem reproduzir o texto deles [@ecma-334-pagina; @ecma-335-pagina].
 
@@ -61,7 +61,7 @@ Há, ainda, uma divergência de fontes a registrar. A documentação do .NET cit
 
 A página do ECMA-334 diz o que o padrão do C# descreve e o que ele deliberadamente não descreve. Descreve a representação dos programas C#, a sintaxe e as restrições da linguagem, as regras semânticas de interpretação e as restrições e limites de uma implementação conforme [@ecma-334-pagina]. Não descreve o mecanismo pelo qual os programas C# são transformados para uso por um sistema de processamento de dados, o mecanismo pelo qual são invocados, a transformação de dados de entrada e saída, o tamanho ou a complexidade de programa que exceda a capacidade de um sistema específico, nem os requisitos mínimos de um sistema capaz de suportar uma implementação conforme [@ecma-334-pagina]. É a distinção entre **linguagem** e **ferramenta**: o padrão diz o que o programa significa, não como o compilador funciona.
 
-No lado da CLI, a Partição IV cobre as bibliotecas padronizadas, organizadas em perfis [@ecma-335-pagina]. O comunicado de 2000, por sua vez, descrevia a CLI como um subconjunto do .NET Framework com bibliotecas de classes base [@ms-beta1-ecma-2000]. Nenhuma das fontes conferidas lista, uma a uma, as bibliotecas fora da Partição IV; mas a documentação do .NET Framework, ao descrever as bibliotecas do capítulo 5 (Windows Forms, WPF (*Windows Presentation Foundation*), ASP.NET, WCF (*Windows Communication Foundation*), ADO.NET), as apresenta como parte do .NET Framework e não como parte de um padrão público [@msl-visao-framework]. A conclusão provável (a de que essas camadas ficaram de fora do padrão) é do livro, e não de uma declaração das fontes. O conteúdo exato das bibliotecas e perfis da Partição IV não foi consultado, e o livro não lista o que o padrão não inclui.
+No lado da CLI, a Partição IV cobre as bibliotecas padronizadas, organizadas em perfis [@ecma-335-pagina]. O comunicado de 2000, por sua vez, descrevia a CLI como um subconjunto do .NET Framework com bibliotecas de classes base [@ms-beta1-ecma-2000]. Nenhuma das fontes conferidas lista, uma a uma, as bibliotecas fora da Partição IV; mas a documentação do .NET Framework, ao descrever as bibliotecas do capítulo [-@sec-bcl-e-camadas-de-aplicacao] (Windows Forms, WPF (*Windows Presentation Foundation*), ASP.NET, WCF (*Windows Communication Foundation*), ADO.NET), as apresenta como parte do .NET Framework e não como parte de um padrão público [@msl-visao-framework]. A conclusão provável (a de que essas camadas ficaram de fora do padrão) é do livro, e não de uma declaração das fontes. O conteúdo exato das bibliotecas e perfis da Partição IV não foi consultado, e o livro não lista o que o padrão não inclui.
 
 A @fig-padrao-e-implementacao resume a distinção entre padrão e implementação e o que o padrão do C# deixa de fora.
 
@@ -77,15 +77,15 @@ A Microsoft acrescentou, em separado, a **Promessa da Comunidade** (*Community P
 
 O que a promessa de portabilidade entregou? As fontes conferidas permitem três observações.
 
-**Primeira: o .NET Framework era uma implementação para Windows.** A documentação descreve o .NET Framework como uma tecnologia que dá suporte à criação e à execução de aplicações do Windows e de serviços web [@msl-visao-framework], e o capítulo 5 mostrou que boa parte das suas camadas (Windows Forms, WPF, ASP.NET sobre o IIS) estava ligada ao Windows. O padrão era multiplataforma na intenção; a implementação principal, não.
+**Primeira: o .NET Framework era uma implementação para Windows.** A documentação descreve o .NET Framework como uma tecnologia que dá suporte à criação e à execução de aplicações do Windows e de serviços web [@msl-visao-framework], e o capítulo [-@sec-bcl-e-camadas-de-aplicacao] mostrou que boa parte das suas camadas (Windows Forms, WPF, ASP.NET sobre o IIS) estava ligada ao Windows. O padrão era multiplataforma na intenção; a implementação principal, não.
 
 **Segunda: houve implementações independentes baseadas no padrão.** A principal delas, no material conferido, é o Mono. A página oficial do projeto diz que a implementação .NET do Mono se baseia nos padrões da Ecma para C# e para a CLI [@mono-sobre]. Descreve o *runtime* como uma implementação da CLI, com compilador JIT, compilador AOT (*ahead-of-time*, antecipada), carregador de bibliotecas, coletor de lixo, sistema de *threads* e interoperabilidade, e afirma que ele roda em Linux, macOS, BSD e Windows, em várias arquiteturas de processador [@mono-sobre]. Informa também que a biblioteca de classes do Mono é compatível com a do .NET Framework e que oferece classes adicionais, úteis para aplicações Linux [@mono-sobre].
 
-O projeto menciona apoio anterior da Novell e da Xamarin e, em dezembro de 2026, da Microsoft e da .NET Foundation, e licença MIT [@mono-sobre]. O compilador C# do Mono é descrito como completo para as versões 1.0 a 6.0 do C# e com suporte parcial ao C# 7, e a página aponta a terceira edição do ECMA-334 como referência para a especificação do C# 2.0 [@mono-compilador-csharp]. A história do Mono é tema do capítulo 8.
+O projeto menciona apoio anterior da Novell e da Xamarin e, em dezembro de 2026, da Microsoft e da .NET Foundation, e licença MIT [@mono-sobre]. O compilador C# do Mono é descrito como completo para as versões 1.0 a 6.0 do C# e com suporte parcial ao C# 7, e a página aponta a terceira edição do ECMA-334 como referência para a especificação do C# 2.0 [@mono-compilador-csharp]. A história do Mono é tema do capítulo [-@sec-mono-xamarin-unity].
 
 Note, na descrição do Mono, a expressão compatível com as classes do .NET Framework: o que os usuários queriam executar eram as aplicações, e não apenas o C# e a CLI. O padrão resolvia a base; a compatibilidade com o restante dependia de reimplementar, por conta própria, as bibliotecas que o padrão não trazia. Essa é a leitura do livro, a partir do que as fontes descrevem; nenhuma delas faz essa afirmação em termos gerais.
 
-**Terceira: o que mudou depois.** A documentação do .NET, de dezembro de 2026, descreve a plataforma moderna como gratuita, multiplataforma e de código aberto [@msl-introducao-dotnet]. O capítulo 1 apresentou essa definição; os capítulos 8, 10 e 11 contam como se chegou a ela. Para este capítulo, a conclusão é que o cumprimento amplo da promessa de portabilidade veio da mudança de implementação, e não da revisão do padrão.
+**Terceira: o que mudou depois.** A documentação do .NET, de dezembro de 2026, descreve a plataforma moderna como gratuita, multiplataforma e de código aberto [@msl-introducao-dotnet]. O capítulo [-@sec-introducao] apresentou essa definição; os capítulos [-@sec-mono-xamarin-unity], [-@sec-virada-aberta] e [-@sec-dotnet-core] contam como se chegou a ela. Para este capítulo, a conclusão é que o cumprimento amplo da promessa de portabilidade veio da mudança de implementação, e não da revisão do padrão.
 
 ### Impacto sobre projetos independentes
 
@@ -108,7 +108,7 @@ var metadados = pe.GetMetadataReader();
 Console.WriteLine($"Versão registrada na raiz dos metadados: {metadados.MetadataVersion}");
 ```
 
-Executado com o SDK (*software development kit*, kit de desenvolvimento de software) 10.0.202 num Mac, o programa imprime a versão 2.5 para o cabeçalho da CLI e `v4.0.30319` para a raiz dos metadados, além do número de tipos definidos no assembly e da plataforma em execução. O interessante é a lição: um assembly compilado em dezembro de 2026, no .NET 10, num Mac, carrega no cabeçalho uma versão de formato (2.5) e uma cadeia de versão de metadados (`v4.0.30319`) herdadas de décadas atrás. O formato de arquivo que o capítulo 4 chamou de "assembly" é o mesmo que a Partição II descreve, e é isso que permitiu a ferramentas e implementações diferentes lerem os mesmos arquivos. O exemplo apenas lê esses valores; o livro não confere na Partição II do ECMA-335 o que o padrão exige para eles.
+Executado com o SDK (*software development kit*, kit de desenvolvimento de software) 10.0.202 num Mac, o programa imprime a versão 2.5 para o cabeçalho da CLI e `v4.0.30319` para a raiz dos metadados, além do número de tipos definidos no assembly e da plataforma em execução. O interessante é a lição: um assembly compilado em dezembro de 2026, no .NET 10, num Mac, carrega no cabeçalho uma versão de formato (2.5) e uma cadeia de versão de metadados (`v4.0.30319`) herdadas de décadas atrás. O formato de arquivo que o capítulo [-@sec-clr-cil-jit] chamou de "assembly" é o mesmo que a Partição II descreve, e é isso que permitiu a ferramentas e implementações diferentes lerem os mesmos arquivos. O exemplo apenas lê esses valores; o livro não confere na Partição II do ECMA-335 o que o padrão exige para eles.
 
 ### O que fica deste capítulo
 
@@ -139,7 +139,7 @@ Quantos anos separam a 1ª edição do ECMA-334 (dezembro de 2001) da 7ª (dezem
 
 - O C# (ECMA-334, ISO/IEC 23270) e a CLI (ECMA-335, ISO/IEC 23271) foram padronizados; as primeiras edições saíram em dezembro de 2001.
 - O ECMA-335 se divide em seis partições: arquitetura, metadados, CIL, perfis e bibliotecas, formato de depuração e anexos.
-- Os padrões descrevem a linguagem e a infraestrutura, não o funcionamento de um compilador nem as bibliotecas de aplicação do capítulo 5, cuja inclusão no padrão não está documentada.
+- Os padrões descrevem a linguagem e a infraestrutura, não o funcionamento de um compilador nem as bibliotecas de aplicação do capítulo [-@sec-bcl-e-camadas-de-aplicacao], cuja inclusão no padrão não está documentada.
 - As declarações de patentes da Ecma e a Promessa da Comunidade da Microsoft deram base escrita para implementações independentes, com escopo limitado.
 - O Mono é a implementação independente documentada nas fontes conferidas; a compatibilidade com as bibliotecas do .NET Framework exigiu reimplementá-las.
 - O .NET Framework era uma implementação para Windows; a portabilidade ampla veio com a mudança de implementação, não com o padrão.

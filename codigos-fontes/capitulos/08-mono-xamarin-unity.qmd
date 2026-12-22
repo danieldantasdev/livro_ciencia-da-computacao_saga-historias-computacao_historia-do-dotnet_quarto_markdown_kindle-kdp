@@ -12,7 +12,7 @@ Ao terminar este capítulo, você será capaz de:
 
 ### De onde vem a pergunta
 
-O capítulo 7 terminou com uma constatação incômoda: o padrão da CLI (*Common Language Infrastructure*, infraestrutura comum de linguagens) existia, mas a implementação que quase todo mundo usava só rodava no Windows. Quem quisesse executar C# em outro sistema precisava de uma segunda implementação, escrita por outras pessoas, a partir de documentos públicos. Esse é o assunto deste capítulo, o primeiro da Parte III. Ele acompanha um único projeto, o Mono, por três caminhos: o do software livre no Linux, o dos celulares e o dos jogos.
+O capítulo [-@sec-padronizacao-e-portabilidade] terminou com uma constatação incômoda: o padrão da CLI (*Common Language Infrastructure*, infraestrutura comum de linguagens) existia, mas a implementação que quase todo mundo usava só rodava no Windows. Quem quisesse executar C# em outro sistema precisava de uma segunda implementação, escrita por outras pessoas, a partir de documentos públicos. Esse é o assunto deste capítulo, o primeiro da Parte III. Ele acompanha um único projeto, o Mono, por três caminhos: o do software livre no Linux, o dos celulares e o dos jogos.
 
 Uma advertência. O Mono é um projeto cuja história foi contada muitas vezes, em geral por quem participou dela, e boa parte desses relatos é memória pessoal. Neste capítulo, o que tem fonte datada aparece com a fonte, o que é lembrança de alguém aparece como lembrança, e onde não há fonte pública o texto diz isso numa frase.
 
@@ -30,7 +30,7 @@ A página de história do Mono permite montar uma linha do tempo dos primeiros a
 
 Dois pontos merecem comentário. O primeiro é o licenciamento: as bibliotecas de classes foram relicenciadas para a licença MIT já em janeiro de 2002 [@mono-historia]; o runtime, porém, continuou sob licença dupla (LGPL, com uma versão comercial) por mais catorze anos, como se vê adiante [@mono-licenca-mit-2016]. O segundo é a rapidez: em um ano, o projeto foi do anúncio à compilação da `mscorlib`, último passo para o runtime se hospedar sozinho [@mono-historia].
 
-A página do projeto descreve o que o Mono é: uma implementação do .NET baseada nos padrões da Ecma, com compilador de C#, runtime com JIT (*just-in-time*, sob demanda) e AOT (*ahead-of-time*, antecipada), e uma biblioteca de classes compatível com a do .NET Framework [@mono-sobre]. A promessa de portabilidade do capítulo 7, que o padrão sozinho não cumpria, ganhava assim a forma de um projeto concreto.
+A página do projeto descreve o que o Mono é: uma implementação do .NET baseada nos padrões da Ecma, com compilador de C#, runtime com JIT (*just-in-time*, sob demanda) e AOT (*ahead-of-time*, antecipada), e uma biblioteca de classes compatível com a do .NET Framework [@mono-sobre]. A promessa de portabilidade do capítulo [-@sec-padronizacao-e-portabilidade], que o padrão sozinho não cumpria, ganhava assim a forma de um projeto concreto.
 
 Uma observação sobre apoio empresarial. A página oficial diz que o Mono foi apoiado antes pela Novell, depois pela Xamarin e, por fim, pela Microsoft e pela .NET Foundation [@mono-sobre]. O livro não data a incorporação da Ximian pela Novell.
 
@@ -38,7 +38,7 @@ Uma observação sobre apoio empresarial. A página oficial diz que o Mono foi a
 
 Ao longo dos anos 2000, o Mono ganhou vida própria. A página do projeto descreve o suporte a Linux, macOS, BSD e Windows, em arquiteturas como x86, x86-64, ARM, PowerPC e s390 [@mono-sobre]. Cita, ainda, como lugares onde o Mono rodava, o Nintendo Wii, o PlayStation 3, o iPhone e o Android [@mono-sobre]. Os componentes eram o compilador de C#, o runtime (com JIT, AOT, carregador de bibliotecas, coletor de lixo e *threads*), a biblioteca compatível com o .NET Framework e uma coleção própria de classes, como as ligações para Gtk+, Zip, LDAP (*Lightweight Directory Access Protocol*, protocolo leve de acesso a diretórios) e OpenGL [@mono-sobre].
 
-A palavra "compatível" tem peso. A mesma página afirma que aplicações ASP.NET, ADO.NET, Silverlight e Windows Forms poderiam rodar sem recompilação [@mono-sobre]. O que a página não diz, e o livro não pode afirmar, é com que grau de fidelidade isso acontecia; cada projeto real dependia de quais classes da BCL (*Base Class Library*, biblioteca de classes base) e quais camadas do capítulo 5 usava.
+A palavra "compatível" tem peso. A mesma página afirma que aplicações ASP.NET, ADO.NET, Silverlight e Windows Forms poderiam rodar sem recompilação [@mono-sobre]. O que a página não diz, e o livro não pode afirmar, é com que grau de fidelidade isso acontecia; cada projeto real dependia de quais classes da BCL (*Base Class Library*, biblioteca de classes base) e quais camadas do capítulo [-@sec-bcl-e-camadas-de-aplicacao] usava.
 
 ### A virada de 2011: do Mono da Novell à Xamarin
 
@@ -57,7 +57,7 @@ A arquitetura difere conforme o sistema, e a diferença é uma lição sobre a p
 
 Por que a diferença? A documentação do Xamarin explica: como o *kernel* do iOS impede que uma aplicação gere código dinamicamente, o Xamarin.iOS não aceita nenhuma forma de geração dinâmica de código e compila tudo antecipadamente, sem JIT [@msl-xamarin-ios-limitacoes]. A documentação da Unity trata o JIT como algo disponível apenas em parte das plataformas e coloca o AOT como requisito no iOS e na maioria dos consoles [@unity-backends].
 
-A Xamarin também ofereceu o Xamarin.Forms, descrito pela documentação como uma estrutura de interface de código aberto que permite criar aplicações para iOS, Android e Windows a partir de uma só base de código, com interfaces em XAML (*Extensible Application Markup Language*, linguagem de marcação extensível de aplicações) e lógica em C# [@msl-o-que-e-xamarin]. O XAML já apareceu no capítulo 5, no contexto do WPF (*Windows Presentation Foundation*). O Xamarin.Forms é a ponte entre aquele mundo e este. No índice do NuGet, a primeira versão do pacote com data é a 1.0.6188, publicada no NuGet em 28 de maio de 2014 [@nuget-xamarin-forms].
+A Xamarin também ofereceu o Xamarin.Forms, descrito pela documentação como uma estrutura de interface de código aberto que permite criar aplicações para iOS, Android e Windows a partir de uma só base de código, com interfaces em XAML (*Extensible Application Markup Language*, linguagem de marcação extensível de aplicações) e lógica em C# [@msl-o-que-e-xamarin]. O XAML já apareceu no capítulo [-@sec-bcl-e-camadas-de-aplicacao], no contexto do WPF (*Windows Presentation Foundation*). O Xamarin.Forms é a ponte entre aquele mundo e este. No índice do NuGet, a primeira versão do pacote com data é a 1.0.6188, publicada no NuGet em 28 de maio de 2014 [@nuget-xamarin-forms].
 
 ### A aquisição pela Microsoft (2016)
 
@@ -77,7 +77,7 @@ A segunda parte da história veio um mês depois, na conferência Build, em 31 d
 
 O texto do próprio Icaza, do mesmo dia, detalha a mudança de licença: as bibliotecas de classes já estavam sob a MIT, mas o runtime tinha licença dupla, com a LGPL e uma versão comercial para os casos em que a LGPL não servia [@mono-licenca-mit-2016]. Passar o runtime para a MIT removia barreiras ao uso do C# em muitos cenários, entre eles o de embutir o Mono como motor de *scripts* em engines de jogos [@mono-licenca-mit-2016]. A Xamarin também abriu extensões proprietárias que havia desenvolvido em cinco anos, entre elas a porta do runtime para ARM64 e o compartilhamento genérico de tipos de valor [@mono-licenca-mit-2016].
 
-Um detalhe do blog do .NET vale registrar: a mesma postagem afirma que o Xamarin passou a vir incluído no Visual Studio, sem custo extra, e que o Mono sustenta o Xamarin e foi usado em sistemas de jogos e em aplicações de área de trabalho e de servidor [@dotnet-build-2016]. A leitura do livro é que, em 2016, a Microsoft deixava de tratar a plataforma fora do Windows como assunto de terceiros. A distância entre o discurso de 22 de junho de 2000, do capítulo 3, e a ação de 2016 é de quase dezesseis anos. O capítulo 10 retoma o contexto desse movimento.
+Um detalhe do blog do .NET vale registrar: a mesma postagem afirma que o Xamarin passou a vir incluído no Visual Studio, sem custo extra, e que o Mono sustenta o Xamarin e foi usado em sistemas de jogos e em aplicações de área de trabalho e de servidor [@dotnet-build-2016]. A leitura do livro é que, em 2016, a Microsoft deixava de tratar a plataforma fora do Windows como assunto de terceiros. A distância entre o discurso de 22 de junho de 2000, do capítulo [-@sec-nascimento-do-dotnet], e a ação de 2016 é de quase dezesseis anos. O capítulo [-@sec-virada-aberta] retoma o contexto desse movimento.
 
 ### O Mono na Unity
 
@@ -114,7 +114,7 @@ A ramificação moderna ainda tem uso. O .NET 11, com suporte a partir de 10 de 
 
 ### O que fica deste capítulo
 
-O Mono mostra o que um padrão público sozinho podia fazer. Quem o criou precisava da especificação da Ecma (segundo seu próprio relato), contou com apoio empresarial instável (Ximian, Novell, Xamarin) e acabou sendo, ao fim, absorvido pela empresa cuja plataforma imitava. Em contrapartida, o Mono deixou três legados verificáveis: o primeiro .NET em outros sistemas e em celulares, a prática de escrever C# para iOS e Android, e a presença do runtime dentro de uma das engines de jogos mais usadas. O capítulo 9 mostra o outro lado do esforço de a Microsoft ir além do Windows: as plataformas que ela mesma criou e abandonou.
+O Mono mostra o que um padrão público sozinho podia fazer. Quem o criou precisava da especificação da Ecma (segundo seu próprio relato), contou com apoio empresarial instável (Ximian, Novell, Xamarin) e acabou sendo, ao fim, absorvido pela empresa cuja plataforma imitava. Em contrapartida, o Mono deixou três legados verificáveis: o primeiro .NET em outros sistemas e em celulares, a prática de escrever C# para iOS e Android, e a presença do runtime dentro de uma das engines de jogos mais usadas. O capítulo [-@sec-silverlight-windows-phone-uwp] mostra o outro lado do esforço de a Microsoft ir além do Windows: as plataformas que ela mesma criou e abandonou.
 
 ## Exemplos
 

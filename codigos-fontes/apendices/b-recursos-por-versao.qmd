@@ -2,13 +2,13 @@
 
 ## Objetivos
 
-Reunir, em tabelas simples e legíveis em tela pequena, os recursos e marcos de cada versão da plataforma, com data e fonte. As tabelas resumem os capítulos 6, 11, 12 e 13; o detalhe e as ressalvas de cada linha estão neles.
+Reunir, em tabelas simples e legíveis em tela pequena, os recursos e marcos de cada versão da plataforma, com data e fonte. As tabelas resumem os capítulos [-@sec-versoes-1-a-4-8], [-@sec-dotnet-core], [-@sec-dotnet-standard-e-dotnet-5] e [-@sec-dotnet-6-ao-10]; o detalhe e as ressalvas de cada linha estão neles.
 
 ## Conteúdo
 
-### .NET Framework (capítulo 6)
+### .NET Framework (capítulo [-@sec-versoes-1-a-4-8])
 
-A coluna CLR (*Common Language Runtime*, ambiente comum de execução de linguagens) mostra a versão do ambiente de execução. A 1.1 fica sem data aqui porque nenhuma das fontes conferidas traz a data (capítulo 6).
+A coluna CLR (*Common Language Runtime*, ambiente comum de execução de linguagens) mostra a versão do ambiente de execução. A 1.1 fica sem data aqui porque nenhuma das fontes conferidas traz a data (capítulo [-@sec-versoes-1-a-4-8]).
 
 | Versão | Início do suporte | CLR | Destaques |
 | --- | --- | --- | --- |
@@ -25,9 +25,9 @@ A coluna CLR (*Common Language Runtime*, ambiente comum de execução de linguag
 
 : Versões do .NET Framework {#tbl-apx-b1}
 
-Fontes: [@ms-ciclo-dotnet-framework; @msl-versoes-dependencias; @msl-novidades-framework]. A data da 3.5 é a que a tabela de ciclo de vida traz para o SP1, e a coluna "Início do suporte" segue essa tabela (capítulo 6). As versões intermediárias (4.5.1, 4.5.2, 4.6.1, 4.6.2, 4.7, 4.7.1 e 4.7.2) estão na tabela completa do capítulo 6.
+Fontes: [@ms-ciclo-dotnet-framework; @msl-versoes-dependencias; @msl-novidades-framework]. A data da 3.5 é a que a tabela de ciclo de vida traz para o SP1, e a coluna "Início do suporte" segue essa tabela (capítulo [-@sec-versoes-1-a-4-8]). As versões intermediárias (4.5.1, 4.5.2, 4.6.1, 4.6.2, 4.7, 4.7.1 e 4.7.2) estão na tabela completa do capítulo [-@sec-versoes-1-a-4-8].
 
-### .NET Core (capítulo 11)
+### .NET Core (capítulo [-@sec-dotnet-core])
 
 | Versão | Lançamento | Fim do suporte | Destaques |
 | --- | --- | --- | --- |
@@ -41,7 +41,7 @@ Fontes: [@ms-ciclo-dotnet-framework; @msl-versoes-dependencias; @msl-novidades-f
 
 : Versões do .NET Core {#tbl-apx-b2}
 
-*Current* é o nome que a política da época dava ao que, em dezembro de 2026, se chama suporte de prazo padrão (STS); a 1.1 aparece assim segundo o anúncio (capítulo 11).
+*Current* é o nome que a política da época dava ao que, em dezembro de 2026, se chama suporte de prazo padrão (STS); a 1.1 aparece assim segundo o anúncio (capítulo [-@sec-dotnet-core]).
 
 Fontes:
 
@@ -49,7 +49,7 @@ Fontes:
 - .NET Core 1.1 a 2.1: [@dotnet-core-1-1-2016; @dotnet-core-2-0-2017; @dotnet-core-2-1-2018];
 - .NET Core 2.2 a 3.1: [@dotnet-core-2-2-2018; @dotnet-core-3-0-2019; @dotnet-core-3-1-2019].
 
-### .NET Standard (capítulo 12)
+### .NET Standard (capítulo [-@sec-dotnet-standard-e-dotnet-5])
 
 | Versão | APIs | Quem a implementa |
 | --- | --- | --- |
@@ -63,7 +63,7 @@ Fontes:
 
 Fontes: [@msl-net-standard; @dotnet-standard-2-0-2017; @dotnet-standard-futuro-2020]. Não houve versão depois da 2.1.
 
-### .NET 5 em diante (capítulos 12 e 13)
+### .NET 5 em diante (capítulos [-@sec-dotnet-standard-e-dotnet-5] e [-@sec-dotnet-6-ao-10])
 
 | Versão | Lançamento | Fim do suporte | Destaques |
 | --- | --- | --- | --- |
@@ -83,7 +83,7 @@ Fontes:
 - .NET 5 a 8: [@dotnet-5-0-2020; @dotnet-6-2021; @dotnet-7-2022; @dotnet-8-2023];
 - .NET 9 a 11: [@dotnet-9-2024; @dotnet-10-2025; @dotnet-11-2026].
 
-A duração do suporte das versões STS mudou de 18 para 24 meses em 2025 (capítulo 13) [@dotnet-sts-24-meses-2025]. Para a situação após dezembro de 2026, consulte a política de suporte oficial, e não esta tabela.
+A duração do suporte das versões STS mudou de 18 para 24 meses em 2025 (capítulo [-@sec-dotnet-6-ao-10]) [@dotnet-sts-24-meses-2025]. Para a situação após dezembro de 2026, consulte a política de suporte oficial, e não esta tabela.
 
 ### Marcos do runtime e do SDK por assunto
 
