@@ -3,40 +3,41 @@
 - **Pergunta que responde:** onde vive cada tipo de teste do livro, e o que vem do repositório central?
 - **Tipo:** contêineres
 - **Assunto:** testes
-- **Descreve:** `.github/workflows/livro.yml`, `testes/`, `codigos-fontes/codigo/`, `codigos-fontes/templates/ajustar-epub.sh`, `codigos-fontes/capa/gerar-capa.sh`
+- **Descreve:** `.github/workflows/livro.yml`, `testes/`, `codigos-fontes/codigo/`, `codigos-fontes/scripts/`, `codigos-fontes/templates/ajustar-epub.sh`, `codigos-fontes/capa/gerar-capa.sh`
 - **Última conferência:** 2026-12-22
 
 ```mermaid
----
-config:
-  c4:
-    c4ShapeMargin: 100
-    diagramMarginX: 40
-    wrap: true
----
-C4Container
-    title Testes do livro
+flowchart TD
+    ci["CI do livro<br/>livro.yml, jobs testes e termos"]
 
-    Container(ajuste, "Ajuste do EPUB", "templates/ajustar-epub.sh", "O script que o teste unitário exercita")
-    Container(livro, "CI do livro", "livro.yml, job testes", "Chama o modelo com os SDKs do .NET 8 e 10")
-    Container_Ext(regras, "Regras de arquitetura", "regra-01 a regra-09, em sh", "Do repositório central; a 7 só roda com REGRAS_OPCIONAIS=1, e este livro não a liga; a 9 (cópia do gerar-capa.sh) roda com regra-capa: true, ligada aqui")
-    Container(unitarios, "Testes unitários", "testes/unitarios/, em sh", "ajustar-epub/testar.sh, com um EPUB mínimo, e os testes dos outros scripts")
-    Container_Ext(modelo, "Modelo de testes", "modelo-testes-livro.yml@v2", "Do repositório central; jobs de unitários, integração e arquitetura, e o job opcional diagramas, que renderiza os diagramas com o mmdc")
-    Container(arquitetura, "Job de arquitetura", "executar-arquitetura.sh", "Roda as regras sobre este livro")
-    Container(exemplos, "Exemplos de código", "codigo/", "18 pastas de projetos .NET")
-    Container(integracao, "Testes de integração", "testes/integracoes/, em xUnit", "Copia cada exemplo para uma pasta temporária, roda o dotnet e confere a saída que o capítulo mostra")
-    Container(semteste, "Exemplos sem teste", "testes/exemplos-sem-teste.txt", "O exemplo do capítulo 18, que lê a internet, com o motivo")
+    subgraph central["Do central, tag v2"]
+        modelo["modelo-testes-livro.yml<br/>jobs unitários, integração, arquitetura e diagramas"]
+        regras["Regras de arquitetura<br/>regra-01 a regra-09, em sh"]
+    end
 
-    Rel_D(livro, modelo, "Chama na tag v2")
-    Rel_L(modelo, unitarios, "Job unitários")
-    Rel_R(modelo, arquitetura, "Job arquitetura")
-    Rel_D(modelo, integracao, "Job integração")
-    Rel_U(unitarios, ajuste, "Testa")
-    Rel_D(regras, arquitetura, "Baixadas do central")
-    Rel_L(integracao, exemplos, "Copia e roda")
-    Rel_D(arquitetura, semteste, "A regra 4 lê")
+    subgraph repo["Repositório do livro"]
+        integracao["testes/integracoes/, em xUnit"]
+        exemplos["codigos-fontes/codigo/<br/>18 pastas de projetos .NET"]
+        semteste["testes/exemplos-sem-teste.txt<br/>o exemplo do capítulo 18, com o motivo"]
+        unitarios["testes/unitarios/<br/>um testar.sh por script"]
+        scripts["codigos-fontes/scripts/conferir-*.sh<br/>nove conferências do texto e dos documentos"]
+        outros["Outros scripts<br/>ajuste do EPUB, capa e desenho dos diagramas"]
+        texto["Texto, referencias.bib<br/>e documentos"]
+    end
 
-    UpdateLayoutConfig($c4ShapeInRow="3", $c4BoundaryInRow="1")
+    ci -->|job testes| modelo
+    modelo -->|job integração| integracao
+    integracao -->|copia e roda| exemplos
+    modelo -->|job arquitetura| regras
+    regras -->|a regra 4 lê| semteste
+    modelo -->|job unitários| unitarios
+    unitarios -->|testam| scripts
+    unitarios -->|testam| outros
+    ci -->|job termos| scripts
+    scripts -->|leem| texto
+
+    classDef fora fill:#eeeeee,stroke:#777777
+    class modelo,regras fora
 ```
 
-**Legenda:** padrão do C4 nível 2. As caixas cinzas são do repositório central; as demais são deste livro. Toda seta é horizontal ou vertical, porque o Mermaid curva as diagonais. O `testes/arquiteturas/` do livro está vazio, porque as regras de arquitetura vêm todas do central. A regra 4 confere que todo exemplo de `codigo/` tem teste ou está em `exemplos-sem-teste.txt`; por isso a seta do job de arquitetura vai até esse arquivo, e não até `codigo/`. Do capítulo 14 só o programa é testado, e não a publicação com Native AOT. Fica de fora a ordem das chamadas, que está em `sequencias/job-de-integracao-no-ci.md`.
+**Legenda:** as caixas cinzas são do repositório central, e as demais são deste livro. O job `termos` roda os nove `conferir-*.sh` sobre o texto e os documentos em cada PR, e os testes unitários conferem os próprios scripts. O job `testes` chama o modelo com os SDKs do .NET 8 e 10; o job de diagramas renderiza os arquivos de `documentacoes/diagramas/` com o `mmdc`. A regra 7 só roda com `REGRAS_OPCIONAIS=1`, e este livro não a liga; a 9 (cópia do `gerar-capa.sh`) roda com `regra-capa: true`, ligada aqui. O `testes/arquiteturas/` do livro está vazio, porque as regras vêm todas do central. A regra 4 confere que todo exemplo de `codigo/` tem teste ou está em `exemplos-sem-teste.txt`. Do capítulo 14 só o programa é testado, e não a publicação com Native AOT. A ordem das chamadas da integração está em `sequencias/job-de-integracao-no-ci.md`.
