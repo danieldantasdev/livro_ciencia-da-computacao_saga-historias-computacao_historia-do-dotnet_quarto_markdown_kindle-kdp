@@ -25,7 +25,7 @@ C4Context
         System_Ext(kdp, "Amazon KDP", "Painel em que o EPUB e a capa são enviados")
         System_Ext(github, "GitHub", "Guarda os repositórios, o CI, as tarefas e os releases")
         Person_Ext(leitor, "Leitor", "Compra e lê o e-book")
-        System(volume1, "Livro C#", "A História do C#, de outra saga, com a mesma estrutura")
+        System(livroCsharp, "Livro C#", "A História do C#, de outra saga, com a mesma estrutura")
     }
 
     Rel_L(daniel, claude, "Conversa e aprova")
@@ -34,7 +34,7 @@ C4Context
     Rel_D(livro, kdp, "EPUB e capa, enviados pelo Daniel")
     Rel_D(central, github, "Publica tags")
     Rel_D(kdp, leitor, "Vende o e-book")
-    Rel_D(github, volume1, "Guarda o irmão")
+    Rel_D(github, livroCsharp, "Guarda o irmão")
 
     UpdateLayoutConfig($c4ShapeInRow="2", $c4BoundaryInRow="1")
 ```
