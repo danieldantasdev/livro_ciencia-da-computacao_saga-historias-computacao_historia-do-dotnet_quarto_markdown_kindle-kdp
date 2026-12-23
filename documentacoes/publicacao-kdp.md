@@ -152,7 +152,7 @@ Escrevi este livro porque amo o .NET e todo o universo que vem do C, do C++ e do
 
 Usando o .NET todos os dias, percebi que a maioria das pessoas que programa nele sabe usar a plataforma, mas raramente sabe por que ela é como é: por que existe um ambiente de execução, por que há tantas versões e nomes, por que o código se abriu em 2014. Quis entender isso e contar essa história com fontes, citando as fontes, para que o leitor saiba o que está documentado, o que é lacuna e o que é interpretação.
 
-Também escrevo porque acredito em compartilhar o que aprendo. Já escrevo artigos técnicos, estudo em um mestrado de Engenharia de Software e fiz uma pós em Docência, e este livro junta essas três coisas: pesquisa, ensino e a paixão pela plataforma. Ele é o volume 2 da saga *Histórias da Computação*; o volume 1 é sobre o C#.
+Também escrevo porque acredito em compartilhar o que aprendo. Escrevo artigos técnicos, ingressei em um mestrado na linha de Engenharia de Software e fiz uma pós em Docência, e este livro junta essas três coisas: pesquisa, ensino e a paixão pela plataforma. Ele é o volume 2 da saga *Histórias da Computação*; o volume 1 é sobre o C#.
 
 **Links:** GitHub (https://github.com/danieldantasdev), Medium (https://danieldantasdev.medium.com) e LinkedIn (https://www.linkedin.com/in/danieldantasdev/), a escolher no painel. Antes de publicar, pôr o link do volume 1.
 
