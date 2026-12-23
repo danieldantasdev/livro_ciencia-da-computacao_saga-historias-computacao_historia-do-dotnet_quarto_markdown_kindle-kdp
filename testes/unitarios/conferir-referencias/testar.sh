@@ -34,6 +34,9 @@ caso "número depois de referência na lista falha" 1 'Os capítulos [-@sec-a] a
 caso "letra depois de referência na lista falha" 1 'Os apêndices [-@sec-apx-a] e B.'
 caso "número na linha de baixo falha" 1 'Visto no capítulo' '3, adiante.'
 caso "palavra no fim da linha sem número passa" 0 'Visto no capítulo' '[-@sec-a].'
+caso "tabela em título falha" 1 '### Exemplo 1: ler a @tbl-x'
+caso "figura em título falha" 1 '## Ler a @fig-x'
+caso "tabela no texto passa" 0 'Pela @tbl-x, veja a @fig-y.'
 caso "referência em título falha" 1 '### C# 1.0 (capítulo [-@sec-a])'
 caso "célula com referência e número falha" 1 '| Data | Cap. |' '| --- | --- |' '| 1969 | [-@sec-a] e 9 |'
 

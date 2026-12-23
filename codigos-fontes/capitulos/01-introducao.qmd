@@ -150,9 +150,9 @@ A ordem é, em geral, cronológica, com uma exceção deliberada: a Parte II, so
 
 ## Exemplos
 
-### Exemplo 1: ler um marco da @fig-versoes-do-dotnet-2002-2026
+### Exemplo 1: ler um marco da linha do tempo de versões
 
-Pergunta: qual era a versão mais recente do .NET Framework no fim de abril de 2019?
+Pergunta: pela @fig-versoes-do-dotnet-2002-2026, qual era a versão mais recente do .NET Framework no fim de abril de 2019?
 
 Resposta: o marco ".NET Framework 4.8, 18/04/2019" mostra que o ciclo de vida da 4.8 começou em 18/04/2019; como o da 4.8.1 só começou em 09/08/2022, a 4.8 era a mais recente no fim de abril de 2019 [@ms-ciclo-dotnet-framework].
 
