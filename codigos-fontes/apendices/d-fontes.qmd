@@ -1,4 +1,4 @@
-# Fontes {#apx-fontes}
+# Fontes {#sec-apx-fontes}
 
 ## Objetivos
 
@@ -36,16 +36,16 @@ Reunir as famílias de fontes em que o livro se apoia, só com o que foi consult
 
 | Capítulos | Fontes principais |
 | --- | --- |
-| 1 a 3 | Microsoft Learn, Blog do .NET, comunicados e arquivos históricos da Microsoft sobre 2000 a 2002 |
-| 4 e 5 | Documentação do CLR e da BCL; menção ao padrão ECMA-335 |
-| 6 e 7 | Políticas de ciclo de vida; páginas da Ecma e as promessas de patentes |
-| 8 | Páginas do Mono, textos de Miguel de Icaza, documentação da Unity |
-| 9 | Políticas de fim de suporte; reportagens da imprensa especializada |
-| 10 | Postagens de 2014 a 2016; a .NET Foundation; a análise do ifrOSS |
-| 11 a 15 | Blog do .NET, Microsoft Learn e o índice de versões do `dotnet/core` |
-| 16 | Páginas da .NET Foundation, repositórios do GitHub, postagens de mantenedores |
-| 17 | Documentação oficial de cada plataforma e as pesquisas de 2026 |
-| 18 | Política de suporte, anúncio do .NET 11 e documentação de 2026 |
+| [-@sec-introducao] a [-@sec-nascimento-do-dotnet] | Microsoft Learn, Blog do .NET, comunicados e arquivos históricos da Microsoft sobre 2000 a 2002 |
+| [-@sec-clr-cil-jit] e [-@sec-bcl-e-camadas-de-aplicacao] | Documentação do CLR e da BCL; menção ao padrão ECMA-335 |
+| [-@sec-versoes-1-a-4-8] e [-@sec-padronizacao-e-portabilidade] | Políticas de ciclo de vida; páginas da Ecma e as promessas de patentes |
+| [-@sec-mono-xamarin-unity] | Páginas do Mono, textos de Miguel de Icaza, documentação da Unity |
+| [-@sec-silverlight-windows-phone-uwp] | Políticas de fim de suporte; reportagens da imprensa especializada |
+| [-@sec-virada-aberta] | Postagens de 2014 a 2016; a .NET Foundation; a análise do ifrOSS |
+| [-@sec-dotnet-core] a [-@sec-ecossistema] | Blog do .NET, Microsoft Learn e o índice de versões do `dotnet/core` |
+| [-@sec-pessoas-e-cultura] | Páginas da .NET Foundation, repositórios do GitHub, postagens de mantenedores |
+| [-@sec-perspectiva] | Documentação oficial de cada plataforma e as pesquisas de 2026 |
+| [-@sec-presente-e-futuro] | Política de suporte, anúncio do .NET 11 e documentação de 2026 |
 
 : Fontes por capítulo {#tbl-apx-d2}
 

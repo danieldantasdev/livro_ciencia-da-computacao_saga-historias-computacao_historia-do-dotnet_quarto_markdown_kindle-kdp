@@ -42,6 +42,7 @@ Cada versão corresponde a uma milestone `vX.Y.Z · Tema` e a uma release no Git
 
 ### Corrigido
 
+- Texto: todo número de capítulo e letra de apêndice, também nas tabelas, passa a ser referência automática e clicável, e o apêndice B diz o capítulo numa frase abaixo do título (tarefa #308).
 - Texto: 17 citações e duas entradas das Referências perdiam o ponto de ".NET" depois de outra citação ou de um título terminado em "!", como em "NET MAUI Roadmap" (tarefa #312).
 - Texto: a releitura final corrige fatos desatualizados (datas de fim de suporte do .NET Framework, o 3.5 no Windows 11, EF Core 5.0, .NET Upgrade Assistant, ReadyToRun, Native AOT no iOS, Node.js, Mono), contradições, remissões, redação e duas figuras (tarefa #298).
 - No EPUB, as figuras passam a ocupar a largura da tela, e o texto dentro delas fica maior no celular; no PDF, nada muda (tarefa #303).

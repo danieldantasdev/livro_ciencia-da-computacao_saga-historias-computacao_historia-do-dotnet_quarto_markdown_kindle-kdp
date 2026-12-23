@@ -82,11 +82,11 @@ A partir dos comunicados de 2000 a 2002, podemos listar o que a plataforma prome
 
 | Promessa | Fonte | Capítulo |
 | --- | --- | --- |
-| Muitas linguagens sobre um mesmo ambiente de execução | [@ms-pdc-2000; @ms-lancamento-vsnet-2002] | 4 |
-| Serviços web em XML e SOAP como centro do modelo | [@ms-visao-net-2000; @ms-pdc-2000] | 5 |
-| Padrões públicos (C# e CLI na Ecma) | [@ms-csharp-2000; @ms-ecma-ratifica-2001] | 7 |
-| Uso fora do Windows, por outros fornecedores | [@ms-beta1-ecma-2000] | 7 e 8 |
-| Plataforma para dispositivos (.NET Compact Framework) | [@ms-pdc-2000] | 8 e 9 |
+| Muitas linguagens sobre um mesmo ambiente de execução | [@ms-pdc-2000; @ms-lancamento-vsnet-2002] | [-@sec-clr-cil-jit] |
+| Serviços web em XML e SOAP como centro do modelo | [@ms-visao-net-2000; @ms-pdc-2000] | [-@sec-bcl-e-camadas-de-aplicacao] |
+| Padrões públicos (C# e CLI na Ecma) | [@ms-csharp-2000; @ms-ecma-ratifica-2001] | [-@sec-padronizacao-e-portabilidade] |
+| Uso fora do Windows, por outros fornecedores | [@ms-beta1-ecma-2000] | [-@sec-padronizacao-e-portabilidade] e [-@sec-mono-xamarin-unity] |
+| Plataforma para dispositivos (.NET Compact Framework) | [@ms-pdc-2000] | [-@sec-mono-xamarin-unity] e [-@sec-silverlight-windows-phone-uwp] |
 
 : Promessas da plataforma entre 2000 e 2002 {#tbl-promessas}
 

@@ -61,5 +61,7 @@ jobs:
         run: sh codigos-fontes/scripts/conferir-siglas.sh
       - name: Conferir os números e as chaves dos apêndices A e D
         run: sh codigos-fontes/scripts/conferir-apendices.sh
+      - name: Conferir que capítulo e apêndice vão por referência cruzada
+        run: sh codigos-fontes/scripts/conferir-referencias.sh
       - name: Conferir a tabela de status do README
         run: sh codigos-fontes/scripts/conferir-status.sh
