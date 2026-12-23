@@ -6,7 +6,7 @@ Ao terminar este capítulo, você será capaz de:
 
 - Resumir o estado da plataforma em dezembro de 2026 com base em fontes oficiais
 - Apresentar as questões em aberto de forma honesta, separando fato de previsão
-- Fechar o volume 2 da saga e apontar leituras e fontes para continuar
+- Fechar o volume [a verificar] da saga e apontar leituras e fontes para continuar
 
 ## Conteúdo
 
@@ -28,7 +28,7 @@ Na leitura da política (atualizada em 08/12/2026), as duas versões com suporte
 
 **O que o .NET 11 traz.** Segundo o anúncio, os destaques são [@dotnet-11-2026]:
 
-- C# 15, com tipos de união (*union types*) e hierarquias fechadas, versão padrão da linguagem para `net11.0`; a segurança de memória do C# 15 segue em prévia (a linguagem é tema do volume 1);
+- C# 15, com tipos de união (*union types*) e hierarquias fechadas, versão padrão da linguagem para `net11.0`; a segurança de memória do C# 15 segue em prévia (a linguagem é tema de *A História do C#*);
 - no SDK (*software development kit*, kit de desenvolvimento de software), o executor da `dotnet` CLI (*command-line interface*, interface de linha de comando) em Native AOT (*ahead-of-time*, antecipada), ligado por padrão, e um servidor do MSBuild "quente";
 - o *runtime async*, ainda em prévia;
 - no ASP.NET Core, validação assíncrona e OpenAPI 3.2 por padrão; componentes de inteligência artificial (IA) para o Blazor, ainda experimentais;
@@ -104,7 +104,7 @@ Este livro tentou não repetir o que está nas fontes, e sim organizá-las. Para
 - **Estado após dezembro de 2026:** a política de suporte (`dotnet.microsoft.com`), o índice de versões e o roteiro no repositório `dotnet/core` [@ms-politica-dotnet; @dotnet-core-indice-versoes; @dotnet-roadmap], e as postagens de lançamento do Blog do .NET [@dotnet-11-2026].
 - **Documentação:** o Microsoft Learn, com as páginas de novidades de cada versão [@msl-novidades-dotnet-11-runtime].
 - **Governança e comunidade:** as páginas da .NET Foundation e o repositório `dotnet/runtime`, com o guia de contribuição (capítulo [-@sec-pessoas-e-cultura]).
-- **A linguagem:** o C#, o compilador e o processo de design da linguagem ficaram fora deste livro e são assunto do volume 1 desta saga.
+- **A linguagem:** o C#, o compilador e o processo de design da linguagem ficaram fora deste livro e são assunto de *A História do C#*.
 - **Consulta rápida:** os apêndices deste livro (linha do tempo, recursos por versão, glossário e fontes).
 
 ## Exemplos

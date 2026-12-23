@@ -19,7 +19,7 @@ Dados que vão ao painel da KDP. A versão 1.3.0 · Rascunho na KDP (a tarefa #2
 | --- | --- |
 | Título | A História do .NET |
 | Subtítulo | da Origem ao Presente |
-| Série e volume | Histórias da Computação, volume 2 (detalhes na seção "Série") |
+| Série e volume | Histórias das Plataformas e Frameworks, volume [a verificar] (detalhes na seção "Série") |
 | Autor | Daniel Dantas |
 | Idioma | Português (Brasil) |
 | Edição | 1ª edição |
@@ -30,7 +30,7 @@ Título e subtítulo são os da capa ("A História do .NET" e "da Origem ao Pres
 
 ## Descrição da página
 
-Texto a colar no painel, revisado em 22/12/2026 (2629 caracteres; o painel mostra o limite de 4.000). Os títulos das seções ("O que você vai encontrar", "O que o livro faz de diferente" e "Para quem é") vão em negrito pela barra de formatação do campo. O subtítulo longo do livro não entrou na descrição.
+Texto a colar no painel, revisado em 23/12/2026 (2689 caracteres; o painel mostra o limite de 4.000). Os títulos das seções ("O que você vai encontrar", "O que o livro faz de diferente" e "Para quem é") vão em negrito pela barra de formatação do campo. O subtítulo longo do livro não entrou na descrição.
 
 > Quem programa em .NET usa, todo dia, decisões que alguém tomou há mais de vinte anos: o código que vira uma linguagem intermediária, o coletor de lixo que libera a memória, a biblioteca de classes que já vem pronta. Raramente se pergunta por que o .NET é assim. Este livro faz essa pergunta e responde a ela com fontes, do mundo que existia antes da plataforma até o presente.
 >
@@ -58,7 +58,7 @@ Texto a colar no painel, revisado em 22/12/2026 (2629 caracteres; o painel mostr
 >
 > Para quem programa em .NET e quer saber por que a plataforma é como é, e para quem estuda ou ensina computação e procura uma narrativa com fontes. O livro conta a história da plataforma; não ensina a programar.
 >
-> Este é o volume 2 da saga Histórias da Computação. O volume 1 é sobre o C#.
+> Este livro faz parte da saga Histórias das Plataformas e Frameworks, volume [a verificar]. A linguagem C# é o tema de A História do C#.
 
 Envelhece com o tempo: a contagem de 28 figuras (confere com `codigos-fontes/figuras/`, 28 SVG em 16 capítulos), que também aparece nos metadados e na seção "Direitos, citações e imagens". Nesse caso, atualizar o texto no painel e aqui.
 
@@ -69,15 +69,15 @@ Configuração no painel, em Biblioteca, "Criar série" (17/12/2026):
 | Campo | Valor |
 | --- | --- |
 | Idioma | Português (Brasil) |
-| Nome da série | Histórias da Computação |
-| Ordem de leitura | Ordenada (mostra o número junto ao título, como o "Vol. 2" da capa) |
+| Nome da série | Histórias das Plataformas e Frameworks |
+| Ordem de leitura | Ordenada (mostra o número junto ao título, como o da capa) |
 | Imagem da série | Automática, a partir das capas |
 | Relação do livro com a série | Conteúdo principal |
-| Número do livro | 2 |
+| Número do livro | [a verificar] |
 
-Descrição da série (uma só para os dois volumes, com o resumo de cada um; 1.856 caracteres, e o painel mostra o limite de 4.000). Os três títulos ("O que a saga faz de diferente", "Os volumes" e "Para quem é") vão em negrito se o campo da série oferecer formatação; se não oferecer, ficam como linhas soltas, e vale conferir na tela.
+Descrição da série (1550 caracteres; o painel mostra o limite de 4.000). **Texto de 23/12/2026, aprovado pelo Daniel (tarefa #325).** Os três títulos ("O que a saga faz de diferente", "Os volumes" e "Para quem é") vão em negrito se o campo da série oferecer formatação; se não oferecer, ficam como linhas soltas, e vale conferir na tela.
 
-> Histórias da Computação é uma saga que conta de onde vêm as linguagens e as plataformas de que quem programa depende todo dia. Em vez de ensinar a usar uma tecnologia, a saga pergunta por que ela é como é: quem tomou as decisões, em que contexto, o que existia antes e o que mudou depois.
+> Histórias das Plataformas e Frameworks é uma saga que conta de onde vêm as plataformas e os frameworks de que quem programa depende todo dia. Em vez de ensinar a usar uma tecnologia, a saga pergunta por que ela é como é: quem tomou as decisões, em que contexto, o que existia antes e o que mudou depois.
 >
 > O que a saga faz de diferente
 >
@@ -87,15 +87,13 @@ Descrição da série (uma só para os dois volumes, com o resumo de cada um; 1.
 >
 > Os volumes
 >
-> Volume 1: A História do C#, da Origem ao Presente. Conta o mundo anterior à linguagem (C, C++, Java, Delphi e a disputa com a Sun), o projeto COOL e o C# 1.0, o amadurecimento do C# 2.0 ao 5.0, o Roslyn e o design em aberto, o C# moderno até o C# 15, e as ferramentas, as pessoas e a comparação com Java, Kotlin, TypeScript e Rust.
->
-> Volume 2: A História do .NET, da Origem ao Presente. Conta o mundo anterior à plataforma (COM, Visual Basic e a disputa com a Sun), o lançamento em 2002, o .NET Framework, o Mono, o Xamarin e o Unity, a abertura do código em 2014, o .NET Core, o .NET Standard e a unificação no .NET 5, o ciclo anual de versões, as pessoas e a comunidade, e a comparação com a JVM, o Node, o Go e o Rust.
+> Volume [a verificar]: A História do .NET, da Origem ao Presente. Conta o mundo anterior à plataforma (COM, Visual Basic e a disputa com a Sun), o lançamento em 2002, o .NET Framework, o Mono, o Xamarin e o Unity, a abertura do código em 2014, o .NET Core, o .NET Standard e a unificação no .NET 5, o ciclo anual de versões, as pessoas e a comunidade, e a comparação com a JVM, o Node, o Go e o Rust.
 >
 > Para quem é
 >
 > Para quem programa e quer entender a história por trás das ferramentas que usa, e para quem estuda ou ensina computação e precisa de uma narrativa com fontes. A saga conta a história das tecnologias; não ensina a programar.
 
-O texto é o mesmo do `publicacao-kdp.md` do volume 1: quem mudar um muda o outro. Acrescentar o livro do volume 1 à série quando ele estiver no painel.
+O livro *A História do C#* é de outra saga (*Histórias das Linguagens de Programação*) e não entra nesta série no painel.
 
 ## Palavras-chave (decididas no painel, 17/12/2026)
 
@@ -144,7 +142,7 @@ Daniel Dantas é arquiteto, analista e desenvolvedor de sistemas, com foco no ba
 
 É graduado em Análise e Desenvolvimento de Sistemas pelo Senac RJ. No Instituto Militar de Engenharia (IME), ingressou no mestrado em Sistemas e Computação, na linha de Engenharia de Software. Tem especializações em Inteligência Artificial Aplicada, em Arquitetura de Software e Soluções, em Engenharia de Software, em Docência em Sistemas de Informação e em Matemática Orientada à Computação Aplicada.
 
-Escreve artigos técnicos no Medium e é o autor da saga *Histórias da Computação*, que conta de onde vêm as linguagens e as plataformas de que dependemos todos os dias. Este livro é o volume 2, sobre o .NET; o volume 1 é sobre o C#.
+Escreve artigos técnicos no Medium e é o autor da saga *Histórias das Plataformas e Frameworks*, que conta de onde vêm as linguagens e as plataformas de que dependemos todos os dias. Este livro faz parte da saga *Histórias das Plataformas e Frameworks*, volume [a verificar].
 
 **Por que escrevi este livro**
 
@@ -152,11 +150,11 @@ Escrevi este livro porque amo o .NET e todo o universo que vem do C, do C++ e do
 
 Usando o .NET todos os dias, percebi que a maioria das pessoas que programa nele sabe usar a plataforma, mas raramente sabe por que ela é como é: por que existe um ambiente de execução, por que há tantas versões e nomes, por que o código se abriu em 2014. Quis entender isso e contar essa história com fontes, citando as fontes, para que o leitor saiba o que está documentado, o que é lacuna e o que é interpretação.
 
-Também escrevo porque acredito em compartilhar o que aprendo. Escrevo artigos técnicos, ingressei em um mestrado na linha de Engenharia de Software e fiz uma pós em Docência, e este livro junta essas três coisas: pesquisa, ensino e a paixão pela plataforma. Ele é o volume 2 da saga *Histórias da Computação*; o volume 1 é sobre o C#.
+Também escrevo porque acredito em compartilhar o que aprendo. Escrevo artigos técnicos, ingressei em um mestrado na linha de Engenharia de Software e fiz uma pós em Docência, e este livro junta essas três coisas: pesquisa, ensino e a paixão pela plataforma. Ele faz parte da saga *Histórias das Plataformas e Frameworks*, volume [a verificar].
 
-**Links:** GitHub (https://github.com/danieldantasdev), Medium (https://danieldantasdev.medium.com) e LinkedIn (https://www.linkedin.com/in/danieldantasdev/), a escolher no painel. Antes de publicar, pôr o link do volume 1.
+**Links:** GitHub (https://github.com/danieldantasdev), Medium (https://danieldantasdev.medium.com) e LinkedIn (https://www.linkedin.com/in/danieldantasdev/), a escolher no painel. Antes de publicar, pôr o link de *A História do C#*.
 
-**No livro:** o prefácio traz o motivo e a seção "Sobre o autor" traz a biografia completa, igual nos dois volumes salvo a frase do volume (tarefa #321), e a do painel é a versão curta dela. Desde a tarefa #307, a seção termina com "Onde me encontrar" (e-mail, LinkedIn, GitHub e Medium). **Origem dos fatos:** o currículo de abril de 2025 e o LinkedIn, passados pelo Daniel em 16/12/2026; a Engenharia de Software concluída e o Senac DN foram ditos por ele; a biografia completa de 23/12/2026 é a aprovada por ele na tarefa 263 do volume 1. **Redação do assistente, aprovada em 16/12/2026:** "Desde que comecei a programar, fiquei fascinado", "o C pela clareza com que mostra como o computador funciona", "o C++ pelo que acrescentou" e "Usando o .NET todos os dias, percebi". **A conferir:** o limite de caracteres da biografia no painel; se passar, cortar a lista de especializações.
+**No livro:** o prefácio traz o motivo e a seção "Sobre o autor" traz a biografia completa, igual nos dois livros salvo a frase da saga (tarefa #321), e a do painel é a versão curta dela. Desde a tarefa #307, a seção termina com "Onde me encontrar" (e-mail, LinkedIn, GitHub e Medium). **Origem dos fatos:** o currículo de abril de 2025 e o LinkedIn, passados pelo Daniel em 16/12/2026; a Engenharia de Software concluída e o Senac DN foram ditos por ele; a biografia completa de 23/12/2026 é a aprovada por ele na tarefa 263 do livro do C#. **Redação do assistente, aprovada em 16/12/2026:** "Desde que comecei a programar, fiquei fascinado", "o C pela clareza com que mostra como o computador funciona", "o C++ pelo que acrescentou" e "Usando o .NET todos os dias, percebi". **A conferir:** o limite de caracteres da biografia no painel; se passar, cortar a lista de especializações.
 
 ## Rascunho da v1.3.0 (19/12/2026)
 
@@ -200,7 +198,7 @@ Passos que cabem ao Daniel, na ordem; a ordem dos campos no painel não foi veri
 
 **No painel (Kindle eBook)**
 
-1. Criar a série (seção "Série"), se ainda não existir. Detalhes: título, subtítulo, série e volume (conteúdo principal, número 2), autor, idioma, edição, descrição, direitos de publicação, palavras-chave e as categorias (seções "Palavras-chave" e "Categorias").
+1. Criar a série (seção "Série"), se ainda não existir, e trocar para ela o rascunho que ainda está na série antiga. Detalhes: título, subtítulo, série e volume (conteúdo principal, número [a verificar]), autor, idioma, edição, descrição, direitos de publicação, palavras-chave e as categorias (seções "Palavras-chave" e "Categorias").
 2. Declaração de IA: feita em 17/12/2026, com as respostas da tabela de decisões (textos e imagens, ferramenta Claude; traduções, nenhuma). A capa conta como imagem.
 3. Conteúdo: marcar **com DRM** (gestão de direitos digitais, decidido em 17/12/2026; a KDP pergunta no painel, e o Daniel confere na tela se a escolha pode ser desfeita depois da publicação, porque a regra não foi lida); enviar o EPUB, que não leva a capa dentro, e a capa `codigos-fontes/capa/volume-2/capa.jpg` à parte, na etapa de capa; sem ISBN.
 4. Prévia: conferir no visualizador do painel.
@@ -232,9 +230,9 @@ Passos que cabem ao Daniel, na ordem; a ordem dos campos no painel não foi veri
 | DRM | **Decidido (17/12/2026): com DRM** (gestão de direitos digitais), para proteger as vendas do e-book; a escolha é feita no painel ao enviar o arquivo, e o Daniel confere na tela se ela pode ser desfeita depois da publicação, porque a regra da KDP não foi lida |
 | ISBN | Sem ISBN no e-book; a KDP atribui o ASIN. O ISBN só entra se houver impresso |
 | Título e subtítulo | **Decidido (16/12/2026):** "A História do .NET" e "da Origem ao Presente" |
-| Volume 1 | **Decidido (22/12/2026):** o volume 1 sai primeiro, e os textos o citam sem dizer se já foi publicado (substitui a decisão de 16/12/2026) |
+| Livro do C# | **Decidido (22/12/2026):** *A História do C#* sai primeiro, e os textos o citam sem dizer se já foi publicado. Desde 23/12/2026 ele é de outra saga e é citado pelo título (tarefa #325) |
 | Canais de divulgação | **Decidido (16/12/2026):** LinkedIn, Medium e GitHub; anúncio pago só como teste opcional |
-| Série | **Decidido (17/12/2026):** "Histórias da Computação", ordenada, o volume 2 como conteúdo principal e número 2, com descrição própria (seção "Série"). **No rascunho de 18/12/2026 o painel mostra o número 1**, porque o volume 1 ainda não foi criado lá; ao criar o rascunho do C#, reordenar a série para o C# ficar como volume 1 e o .NET como volume 2 |
+| Série | **Decidido (23/12/2026, tarefa #325, ADR004):** "Histórias das Plataformas e Frameworks", ordenada, este livro como conteúdo principal, número [a verificar]; substitui a decisão de 17/12/2026 ("Histórias da Computação", número 2). **O rascunho de 18/12/2026 no painel ainda está na série antiga:** trocar a série antes de enviar |
 | Texto da página do autor | **Decidido (23/12/2026):** texto abaixo, aprovado pelo Daniel (tarefa #321; substitui a decisão de 16/12/2026) |
 | Categorias | **Decidido (17/12/2026):** os três caminhos da seção "Categorias" (Ciência da computação, Internet e Web, e Programação e desenvolvimento de software), que o painel passou a mostrar com a loja principal na Amazon.com.br; substituem os três temas decididos em 16/12/2026 (programação, desenvolvimento de software e história da computação) |
 | Rascunho na v1.3.0 | **Decidido (18/12/2026):** a versão do rascunho (tarefa #28; era a v1.1.0 e passou a ser a v1.3.0 em 19/12/2026) termina com o livro completo como rascunho no painel da KDP, sem enviar para revisão, porque o autor quer fechar pendências e fazer validações antes de publicar. A publicação em produção é a tarefa #188, na milestone `v1.4.0 · Publicação em produção`. O ASIN do rascunho pode mudar, então só o da publicação vai para o `README.md` |

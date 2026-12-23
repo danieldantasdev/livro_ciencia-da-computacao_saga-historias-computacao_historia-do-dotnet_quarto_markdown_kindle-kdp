@@ -1,4 +1,4 @@
-# Plano de lançamento do volume 2
+# Plano de lançamento de *A História do .NET*
 
 Rascunho da tarefa #28. Cada item diz quem faz e o que depende de decisão do Daniel. O que depende de recurso da KDP ou da Amazon (promoções, página do autor) está marcado "conferir": não li a página de ajuda desses recursos, e eles mudam.
 
@@ -32,7 +32,7 @@ A KDP leva um tempo para revisar o livro antes de publicá-lo; conferir no paine
 ## Página do autor e avisos aos leitores
 
 - **Página do autor:** biografia aprovada em 23/12/2026, em [publicacao-kdp.md](publicacao-kdp.md); falta conferir no painel o limite de caracteres e como ligar a página ao livro.
-- **Antes de publicar:** o volume 1 já está publicado; pôr o link do volume 2 na página dele.
+- **Antes de publicar:** o livro *A História do C#* já está publicado; pôr o link deste livro na página dele.
 - **Atualizações:** o livro vai até o .NET 11; versões novas são tema de uma edição futura. Combinar com o Daniel se haverá nova edição e quando, para dizer na página.
 
 ## Depois do lançamento

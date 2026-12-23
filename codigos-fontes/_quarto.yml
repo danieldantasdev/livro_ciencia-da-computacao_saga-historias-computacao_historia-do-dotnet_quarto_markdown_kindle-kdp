@@ -8,8 +8,8 @@ lang: pt-BR
 serie:
   colecao: "Biblioteca de Computação"
   categoria: "Ciência da Computação"
-  saga: "Histórias da Computação"
-  volume: 2
+  saga: "Histórias das Plataformas e Frameworks"
+  volume: "[a verificar]"
 
 book:
   title: "A História do .NET: da Origem ao Presente"

@@ -1,0 +1,27 @@
+# ADR004: três sagas
+
+- **Situação:** Aceito
+- **Data:** 2026-12-23
+
+## Contexto
+
+O livro do C# e este eram os volumes 1 e 2 de uma única saga, "Histórias da Computação". O autor quer usar esse nome para os fundamentos (matemática, Turing, computador, algoritmos e estruturas de dados), que não são nem linguagem nem plataforma.
+
+## Decisão
+
+São três sagas:
+
+- **Histórias da Computação:** os fundamentos.
+- **Histórias das Linguagens de Programação:** *A História do C#*.
+- **Histórias das Plataformas e Frameworks:** este livro, *A História do .NET*.
+
+O número de cada volume fica como "[a verificar]" em todos os lugares, capa inclusive, e é definido antes da publicação.
+
+## Consequências
+
+- *A História do C#* passa a ser citado pelo título, e não como "volume 1".
+- Cada saga tem a própria série no painel da KDP.
+- A identidade visual (ADR001 e ADR003) e o estilo dos diagramas (ADR002) continuam valendo para os dois livros; os títulos desses registros ficam como foram escritos.
+- O nome do repositório, a pasta `codigos-fontes/capa/volume-2/` e as capas alternativas não mudam.
+- Os nomes novos são longos, e por isso o número do volume sai da linha da saga e vai para a linha do autor, no `modelo.svg`.
+- A marca "[a verificar]" aparece para quem lê: o livro não pode ser publicado com ela.
