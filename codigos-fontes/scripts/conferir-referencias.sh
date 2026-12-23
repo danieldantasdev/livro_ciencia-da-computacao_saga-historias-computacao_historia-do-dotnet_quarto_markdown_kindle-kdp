@@ -4,12 +4,12 @@
 # Três achados, que falham (status 1):
 #  - "capítulo 3", "Capítulos 1 e 2", "cap. 4" ou "apêndice B" em texto, título ou tabela, o número que segue uma referência na
 #    mesma lista ("capítulos [-@sec-a] e 9") e o que fica na linha de baixo da palavra;
-#  - referência a capítulo ou apêndice num título, porque os marcadores do PDF perdem o número;
+#  - referência a capítulo, apêndice, seção, tabela ou figura num título, porque os marcadores do PDF perdem o número;
 #  - número fora de referência em célula de coluna de tabela chamada "Cap.", "Capítulo" ou "Capítulos".
 # Ficam de fora bloco de código, código em linha, a linha de figura (a que começa por "![", cuja descrição pode citar o que
 # a figura mostra) e o capítulo de outra obra, quando o número é seguido de " da obra" ou de " de *" (título em itálico).
 # Não vê o número em negrito ou itálico, "caps.", "Cap 3" sem ponto, "APÊNDICE" em maiúsculas, o ordinal ("o 3º capítulo")
-# nem o cabeçalho de coluna em negrito. Cerca de código só vale na coluna 0, com crases.
+# nem o cabeçalho de coluna em negrito. No título, só vê @sec-, @apx-, @tbl- e @fig- em minúsculas. Cerca de código só vale na coluna 0, com crases.
 # Sem argumento, lê os capítulos, os apêndices e o prefácio (index.qmd).
 
 [ "$#" -gt 0 ] || set -- codigos-fontes/capitulos/*.qmd codigos-fontes/apendices/*.qmd codigos-fontes/index.qmd
@@ -25,7 +25,7 @@ for arq in "$@"; do
       gsub(/`[^`]*`/, "", l)
       if (pendente && l ~ /^[ \t]*([0-9]+|[A-D]([ .,;:)]|$))/) { printf "%s:%d: número digitado na linha de baixo da palavra; use a referência cruzada\n", arq, NR; achou = 1 }
       pendente = (l ~ /(^|[^A-Za-z])((C|c)ap(í|Í|i)tulos?|(A|a)p(ê|Ê|e)ndices?)[ \t]*$/)
-      if (l ~ /^#+[ \t].*@(sec|apx)-/) { printf "%s:%d: referência em título; os marcadores do PDF perdem o número\n", arq, NR; achou = 1 }
+      if (l ~ /^#+[ \t].*@(sec|apx|tbl|fig)-/) { printf "%s:%d: referência em título; os marcadores do PDF perdem o número\n", arq, NR; achou = 1 }
       if (l ~ /@(sec|apx)-[A-Za-z0-9-]+\](, | e | a | ou | até )([0-9]+|[A-D]([ .,;:)]|$))/) { printf "%s:%d: número digitado depois de uma referência na mesma lista\n", arq, NR; achou = 1 }
       t = l
       gsub(/(C|c)(ap|AP)(í|Í|i)(tulo|TULO)s?[ \t]+[0-9]+( da obra| de \*)/, "", t)

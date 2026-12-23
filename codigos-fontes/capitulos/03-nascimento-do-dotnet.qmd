@@ -110,9 +110,9 @@ Ao fim do capítulo [-@sec-nascimento-do-dotnet], a Parte I cumpriu o seu trabal
 
 ## Exemplos
 
-### Exemplo 1: ler a cronologia da @fig-linha-do-tempo-2000-2002
+### Exemplo 1: ler a cronologia do lançamento
 
-Pergunta: quanto tempo passou entre o anúncio da plataforma ".NET" e o lançamento oficial do .NET Framework? De 22/06/2000 a 13/02/2002 passaram-se cerca de 1 ano e 8 meses. Entre a disponibilidade inicial para desenvolvedores na PDC (11/07/2000) e o lançamento, foram cerca de 1 ano e 7 meses [@ms-pdc-2000; @ms-lancamento-vsnet-2002].
+Pergunta: pela @fig-linha-do-tempo-2000-2002, quanto tempo passou entre o anúncio da plataforma ".NET" e o lançamento oficial do .NET Framework? De 22/06/2000 a 13/02/2002 passaram-se cerca de 1 ano e 8 meses. Entre a disponibilidade inicial para desenvolvedores na PDC (11/07/2000) e o lançamento, foram cerca de 1 ano e 7 meses [@ms-pdc-2000; @ms-lancamento-vsnet-2002].
 
 ### Exemplo 2: separar fato e interpretação
 
