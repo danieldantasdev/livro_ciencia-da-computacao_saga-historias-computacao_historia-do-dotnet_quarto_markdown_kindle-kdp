@@ -8,6 +8,7 @@ Cada versão corresponde a uma milestone `vX.Y.Z · Tema` e a uma release no Git
 
 ### Adicionado
 
+- Leitura: cada citação do texto passa a ser um link para a entrada dela em "Referências", no EPUB e no PDF (tarefa #310).
 - Texto: a seção "Sobre o autor" passa a terminar com "Onde me encontrar", com links para o e-mail, o LinkedIn, o GitHub e o Medium do autor (tarefa #307).
 - CI: o job `testes` liga a renderização dos diagramas (`diagramas: true`): o `mmdc` renderiza cada diagrama Mermaid de `documentacoes/diagramas/` e o PR com sintaxe que o Mermaid não aceita é reprovado, com o nome do arquivo (tarefa #279)
 - CI: o job `testes` liga a regra 9 do repositório central (`regra-capa: true`), que reprova o PR cujo `codigos-fontes/capa/gerar-capa.sh` difere do script do central (tarefa #276)

@@ -59,6 +59,7 @@ crossref:
   appendix-delim: "."
 
 bibliography: referencias.bib
+link-citations: true
 
 format:
   epub:
