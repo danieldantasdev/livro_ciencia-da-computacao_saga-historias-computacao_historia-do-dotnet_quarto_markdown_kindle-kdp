@@ -8,6 +8,7 @@ Cada versão corresponde a uma milestone `vX.Y.Z · Tema` e a uma release no Git
 
 ### Adicionado
 
+- Leitura: a referência a capítulo, seção, apêndice, figura e tabela passa a ser clicável inteira (a palavra e o número), e não só no número; numa lista, como "capítulos 2 e 3", a palavra vai com o primeiro (tarefa #309).
 - Leitura: cada citação do texto passa a ser um link para a entrada dela em "Referências", no EPUB e no PDF (tarefa #310).
 - Texto: a seção "Sobre o autor" passa a terminar com "Onde me encontrar", com links para o e-mail, o LinkedIn, o GitHub e o Medium do autor (tarefa #307).
 - CI: o job `testes` liga a renderização dos diagramas (`diagramas: true`): o `mmdc` renderiza cada diagrama Mermaid de `documentacoes/diagramas/` e o PR com sintaxe que o Mermaid não aceita é reprovado, com o nome do arquivo (tarefa #279)

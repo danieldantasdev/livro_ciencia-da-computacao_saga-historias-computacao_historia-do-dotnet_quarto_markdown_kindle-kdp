@@ -25,6 +25,8 @@ A capa de cada volume sai de `codigos-fontes/capa/` (modelo em SVG, fontes e dad
 
 **Qual EPUB vai à KDP.** Só o de `codigos-fontes/_book/`, o que não tem a capa dentro. O EPUB com capa, o de `_book/com-capa/`, tem o mesmo nome, e na release leva `-com-capa` antes de `.epub`: nunca vai ao painel.
 
+A referência cruzada é clicável inteira por causa do filtro `codigos-fontes/templates/referencia-inteira.lua`, ligado no `_quarto.yml` com `at: post-quarto`: no EPUB ele leva para dentro do link a palavra "capítulo", "seção" ou "apêndice" escrita antes de `[-@sec-...]`, e no PDF faz o mesmo e junta "Figura" e "Tabela" ao número. Numa lista ("capítulos 2 e 3"), só o primeiro número leva a palavra, e título não é mexido (a palavra sumiria dos marcadores do PDF). O teste é `sh testes/unitarios/referencia-inteira/testar.sh` (usa o `quarto pandoc` ou o `pandoc`).
+
 No EPUB, toda figura ocupa a largura da tela (`codigos-fontes/templates/epub.css`): o `width` dos `.qmd` vale só no PDF.
 
 Depois de gerar o EPUB, o `post-render` do `_quarto.yml` roda `codigos-fontes/templates/ajustar-epub.sh`, que acrescenta ao arquivo o marco do começo da leitura (capítulo 1) e o endereço completo do índice e tira o atributo `alt` dos `div` das figuras (o EPUB 3 só o aceita na imagem). Também agrupa os capítulos por parte no índice (`nav.xhtml` e `toc.ncx`), que o Quarto só monta no PDF; parte com arquivo `.qmd` próprio não é suportada. O script exige `zip`, `unzip` e, porque o livro tem partes, o `quarto` e o `jq`, e só mexe em EPUB. É cópia do `ajustar-epub.sh` do repositório central (v2.32.0); corrige-se lá e copia-se de novo, e nada no CI confere a igualdade.
