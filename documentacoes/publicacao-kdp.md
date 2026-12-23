@@ -142,7 +142,7 @@ Daniel Dantas é arquiteto, analista e desenvolvedor de sistemas, com foco no ba
 
 É graduado em Análise e Desenvolvimento de Sistemas pelo Senac RJ. No Instituto Militar de Engenharia (IME), ingressou no mestrado em Sistemas e Computação, na linha de Engenharia de Software. Tem especializações em Inteligência Artificial Aplicada, em Arquitetura de Software e Soluções, em Engenharia de Software, em Docência em Sistemas de Informação e em Matemática Orientada à Computação Aplicada.
 
-Escreve artigos técnicos no Medium e é o autor da saga *Histórias das Plataformas e Frameworks*, que conta de onde vêm as linguagens e as plataformas de que dependemos todos os dias. Este livro faz parte da saga *Histórias das Plataformas e Frameworks*, volume [a verificar].
+Escreve artigos técnicos no Medium e é o autor da saga *Histórias das Plataformas e Frameworks*, que conta de onde vêm as plataformas e os frameworks de que dependemos todos os dias. Este livro faz parte da saga *Histórias das Plataformas e Frameworks*, volume [a verificar].
 
 **Por que escrevi este livro**
 
