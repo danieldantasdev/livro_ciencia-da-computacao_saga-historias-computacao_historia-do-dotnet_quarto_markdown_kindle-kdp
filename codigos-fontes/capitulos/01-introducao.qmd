@@ -5,7 +5,7 @@
 Ao terminar este capítulo, você será capaz de:
 
 - Distinguir os sentidos da palavra ".NET" (plataforma, ambiente de execução, bibliotecas e ferramentas) ao longo da história
-- Situar o .NET na saga Histórias das Plataformas e Frameworks e entender a divisão de assuntos com o livro *A História do C#*
+- Situar o .NET na saga Histórias das Plataformas e Frameworks e entender a divisão de assuntos com o volume [a verificar], *A História do C#*
 - Saber ler as linhas do tempo e os calendários de versões usados no livro
 
 ## Conteúdo
@@ -120,9 +120,9 @@ A terceira: o .NET Framework continua existindo. A página de ciclo de vida list
 
 ### O .NET e o C#: a divisão entre os dois livros
 
-O livro *A História do C#* é dedicado à linguagem C#. Este volume trata do restante: a plataforma, o ambiente de execução, as bibliotecas, as ferramentas e o ecossistema.
+O volume [a verificar], *A História do C#*, é dedicado à linguagem C#. Este volume trata do restante: a plataforma, o ambiente de execução, as bibliotecas, as ferramentas e o ecossistema.
 
-A fronteira é nítida na teoria e porosa na prática. A documentação oficial lembra que o C# é a linguagem principal do .NET, que boa parte do .NET é escrita em C# e que a linguagem e o runtime se encaixam [@msl-introducao-dotnet]. Por exemplo, o comando `foreach` da linguagem funciona sobre coleções fornecidas pelas bibliotecas, e o comando `using` apoia-se em um recurso do runtime e das bibliotecas. Por isso, em alguns momentos, este volume resume o que caberia àquele livro e indica a remissão. A regra que seguimos é: se a pergunta é "o que a linguagem permite escrever?", ela fica para *A História do C#*; se é "onde e como o programa roda, e quem o mantém?", ela pertence a este.
+A fronteira é nítida na teoria e porosa na prática. A documentação oficial lembra que o C# é a linguagem principal do .NET, que boa parte do .NET é escrita em C# e que a linguagem e o runtime se encaixam [@msl-introducao-dotnet]. Por exemplo, o comando `foreach` da linguagem funciona sobre coleções fornecidas pelas bibliotecas, e o comando `using` apoia-se em um recurso do runtime e das bibliotecas. Por isso, em alguns momentos, este volume resume o que caberia àquele livro e indica a remissão. A regra que seguimos é: se a pergunta é "o que a linguagem permite escrever?", ela fica para o volume [a verificar], *A História do C#*; se é "onde e como o programa roda, e quem o mantém?", ela pertence a este.
 
 Há um ponto de contato histórico que vale registrar desde já. O C# e a *Common Language Infrastructure* (CLI, infraestrutura comum de linguagens) foram padronizados pela Ecma International, e as primeiras edições dos dois padrões foram publicadas em dezembro de 2001 [@msl-padroes-ecma]. Isso é anterior ao lançamento comercial de 2002 e será retomado no capítulo [-@sec-padronizacao-e-portabilidade].
 
@@ -170,7 +170,7 @@ Altere a linha de `TargetFramework` para `net8.0` e execute de novo. O suporte d
 - Segundo a documentação oficial, o .NET moderno se compõe de ambiente de execução, bibliotecas, compilador, SDK e ferramentas e pilhas de aplicação; a documentação chama de pilares o ambiente de execução, as bibliotecas e as linguagens.
 - O .NET Framework e o Visual Studio .NET foram lançados em 13 de fevereiro de 2002, depois de uma disponibilidade antecipada em janeiro para assinantes do MSDN.
 - As linhas de versão são três: .NET Framework (1.0 a 4.8.1), .NET Core (1.0 a 3.1) e .NET (5 em diante), com um ciclo anual de novembro e suporte LTS ou STS a partir do .NET 5.
-- Este volume trata da plataforma e do ecossistema; o livro *A História do C#* é dedicado à linguagem C#.
+- Este volume trata da plataforma e do ecossistema; o volume [a verificar], *A História do C#*, é dedicado à linguagem C#.
 - O livro tem cinco partes, e os exemplos de código são executados e identificam a versão do SDK.
 
 ## Exercícios
@@ -182,7 +182,7 @@ Altere a linha de `TargetFramework` para `net8.0` e execute de novo. O suporte d
 5. Classifique cada uso de ".NET" como marca, plataforma, implementação ou versão: (a) "O Mono é uma implementação do .NET Framework"; (b) "A estratégia .NET da Microsoft"; (c) "Estamos no .NET 11"; (d) "Esta biblioteca roda em qualquer lugar onde o .NET rode".
 6. Segundo a política de suporte de dezembro de 2026, uma versão de numeração par e uma de numeração ímpar do .NET têm prazos de suporte diferentes. Quais são esses prazos, e como isso se relaciona com o ciclo anual de novembro?
 7. O texto diz que o .NET Framework "não acabou". Que duas informações das fontes citadas sustentam essa afirmação?
-8. Descreva com suas palavras a regra usada neste livro para decidir se um assunto pertence a este volume ou a *A História do C#*.
+8. Descreva com suas palavras a regra usada neste livro para decidir se um assunto pertence a este volume ou ao volume [a verificar], *A História do C#*.
 
 ## Gabarito dos exercícios {.unnumbered}
 
@@ -193,4 +193,4 @@ Altere a linha de `TargetFramework` para `net8.0` e execute de novo. O suporte d
 5. (a) implementação; (b) marca ou visão; (c) versão; (d) plataforma.
 6. Versões pares (LTS) têm três anos de suporte; versões ímpares (STS) têm dois anos. Como uma nova versão principal sai a cada novembro, uma STS tem dois anos de suporte, tempo em que saem duas versões principais novas: o fim do suporte do .NET 9 (STS) foi em 10/11/2026, e nessa data já existiam o .NET 10 e o .NET 11 [@ms-politica-dotnet; @dotnet-core-indice-versoes].
 7. A página de ciclo de vida lista a versão 4.8.1 sem data de fim, e a documentação diz que o .NET Framework 4.x continuará incluído no Windows, sem planos de remoção [@ms-ciclo-dotnet-framework; @msl-visao-framework].
-8. Se a pergunta é "o que a linguagem permite escrever?", o assunto é de *A História do C#*; se é "onde e como o programa roda, e quem mantém a plataforma?", é deste volume.
+8. Se a pergunta é "o que a linguagem permite escrever?", o assunto é do volume [a verificar], *A História do C#*; se é "onde e como o programa roda, e quem mantém a plataforma?", é deste volume.

@@ -50,7 +50,7 @@ Outra parte da BCL mudou o modo de escrever programas com várias linhas de exec
 
 A TPL tem um marco de versão documentado. A página sobre o modelo assíncrono anterior (APM, *Asynchronous Programming Model*, modelo de programação assíncrona), feito de pares de métodos `Begin...` e `End...` e do tipo `IAsyncResult`, diz que, a partir do .NET Framework 4, a TPL oferece um novo modelo de programação assíncrona e paralela [@msl-apm]. A página da própria TPL acrescenta que, no .NET Framework 4, ela é a forma preferida de escrever código com várias *threads* e código paralelo [@msl-tpl]. Nenhuma das duas páginas diz que a TPL foi introduzida nessa versão; o que está documentado é a recomendação.
 
-A documentação traz também um aviso de custo: se um laço faz pouco trabalho em cada iteração, ou não roda muitas iterações, a sobrecarga do paralelismo pode deixar o código mais lento [@msl-tpl]. O livro *A História do C#* trata de `async` e `await` do ponto de vista da linguagem C#; aqui interessa que a biblioteca de tarefas faz parte da BCL do .NET Framework 4, e o capítulo [-@sec-versoes-1-a-4-8] a situa no quadro de versões.
+A documentação traz também um aviso de custo: se um laço faz pouco trabalho em cada iteração, ou não roda muitas iterações, a sobrecarga do paralelismo pode deixar o código mais lento [@msl-tpl]. O volume [a verificar], *A História do C#*, trata de `async` e `await` do ponto de vista da linguagem C#; aqui interessa que a biblioteca de tarefas faz parte da BCL do .NET Framework 4, e o capítulo [-@sec-versoes-1-a-4-8] a situa no quadro de versões.
 
 ### Um mapa das camadas
 

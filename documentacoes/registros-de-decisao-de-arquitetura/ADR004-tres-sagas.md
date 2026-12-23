@@ -19,7 +19,7 @@ O número de cada volume fica como "[a verificar]" em todos os lugares, capa inc
 
 ## Consequências
 
-- *A História do C#* passa a ser citado pelo título, e não como "volume 1".
+- *A História do C#* passa a ser citado pelo volume e pelo título ("o volume [a verificar], *A História do C#*").
 - Cada saga tem a própria série no painel da KDP.
 - A identidade visual (ADR001 e ADR003) e o estilo dos diagramas (ADR002) continuam valendo para os dois livros; os títulos desses registros ficam como foram escritos.
 - O nome do repositório, a pasta `codigos-fontes/capa/volume-2/` e as capas alternativas não mudam.
