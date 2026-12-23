@@ -6,7 +6,6 @@ project:
 lang: pt-BR
 
 serie:
-  colecao: "Biblioteca de Computação"
   categoria: "Ciência da Computação"
   saga: "Histórias das Plataformas e Frameworks"
   volume: "[a verificar]"

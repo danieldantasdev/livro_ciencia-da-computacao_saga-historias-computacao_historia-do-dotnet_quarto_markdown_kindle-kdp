@@ -6,7 +6,6 @@ Livro da saga Histórias das Plataformas e Frameworks (volume [a verificar]): a 
 
 | Nível | Nome |
 | --- | --- |
-| Coleção | Biblioteca de Computação |
 | Categoria | Ciência da Computação |
 | Saga | Histórias das Plataformas e Frameworks |
 | Volume | [a verificar] |
