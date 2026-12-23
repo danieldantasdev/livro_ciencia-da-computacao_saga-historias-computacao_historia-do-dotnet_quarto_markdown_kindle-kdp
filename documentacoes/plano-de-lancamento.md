@@ -31,7 +31,7 @@ A KDP leva um tempo para revisar o livro antes de publicá-lo; conferir no paine
 
 ## Página do autor e avisos aos leitores
 
-- **Página do autor:** biografia aprovada em 16/12/2026, em [publicacao-kdp.md](publicacao-kdp.md); falta conferir no painel o limite de caracteres e como ligar a página ao livro.
+- **Página do autor:** biografia aprovada em 23/12/2026, em [publicacao-kdp.md](publicacao-kdp.md); falta conferir no painel o limite de caracteres e como ligar a página ao livro.
 - **Antes de publicar:** o volume 1 já está publicado; pôr o link do volume 2 na página dele.
 - **Atualizações:** o livro vai até o .NET 11; versões novas são tema de uma edição futura. Combinar com o Daniel se haverá nova edição e quando, para dizer na página.
 
