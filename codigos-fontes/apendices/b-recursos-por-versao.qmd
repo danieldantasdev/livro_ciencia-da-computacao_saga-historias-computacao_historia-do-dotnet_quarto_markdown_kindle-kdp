@@ -1,4 +1,4 @@
-# Recursos e marcos por versão {#apx-recursos-por-versao}
+# Recursos e marcos por versão {#sec-apx-recursos-por-versao}
 
 ## Objetivos
 
@@ -6,7 +6,9 @@ Reunir, em tabelas simples e legíveis em tela pequena, os recursos e marcos de 
 
 ## Conteúdo
 
-### .NET Framework (capítulo [-@sec-versoes-1-a-4-8])
+### .NET Framework
+
+Detalhe no capítulo [-@sec-versoes-1-a-4-8].
 
 A coluna CLR (*Common Language Runtime*, ambiente comum de execução de linguagens) mostra a versão do ambiente de execução. A 1.1 fica sem data aqui porque nenhuma das fontes conferidas traz a data (capítulo [-@sec-versoes-1-a-4-8]).
 
@@ -27,7 +29,9 @@ A coluna CLR (*Common Language Runtime*, ambiente comum de execução de linguag
 
 Fontes: [@ms-ciclo-dotnet-framework; @msl-versoes-dependencias; @msl-novidades-framework]. A data da 3.5 é a que a tabela de ciclo de vida traz para o SP1, e a coluna "Início do suporte" segue essa tabela (capítulo [-@sec-versoes-1-a-4-8]). As versões intermediárias (4.5.1, 4.5.2, 4.6.1, 4.6.2, 4.7, 4.7.1 e 4.7.2) estão na tabela completa do capítulo [-@sec-versoes-1-a-4-8].
 
-### .NET Core (capítulo [-@sec-dotnet-core])
+### .NET Core
+
+Detalhe no capítulo [-@sec-dotnet-core].
 
 | Versão | Lançamento | Fim do suporte | Destaques |
 | --- | --- | --- | --- |
@@ -49,7 +53,9 @@ Fontes:
 - .NET Core 1.1 a 2.1: [@dotnet-core-1-1-2016; @dotnet-core-2-0-2017; @dotnet-core-2-1-2018];
 - .NET Core 2.2 a 3.1: [@dotnet-core-2-2-2018; @dotnet-core-3-0-2019; @dotnet-core-3-1-2019].
 
-### .NET Standard (capítulo [-@sec-dotnet-standard-e-dotnet-5])
+### .NET Standard
+
+Detalhe no capítulo [-@sec-dotnet-standard-e-dotnet-5].
 
 | Versão | APIs | Quem a implementa |
 | --- | --- | --- |
@@ -63,7 +69,9 @@ Fontes:
 
 Fontes: [@msl-net-standard; @dotnet-standard-2-0-2017; @dotnet-standard-futuro-2020]. Não houve versão depois da 2.1.
 
-### .NET 5 em diante (capítulos [-@sec-dotnet-standard-e-dotnet-5] e [-@sec-dotnet-6-ao-10])
+### .NET 5 em diante
+
+Detalhe nos capítulos [-@sec-dotnet-standard-e-dotnet-5] e [-@sec-dotnet-6-ao-10].
 
 | Versão | Lançamento | Fim do suporte | Destaques |
 | --- | --- | --- | --- |
@@ -89,12 +97,12 @@ A duração do suporte das versões STS mudou de 18 para 24 meses em 2025 (capí
 
 | Assunto | Marco | Capítulo |
 | --- | --- | --- |
-| Compilação em camadas | Opcional no .NET Core 2.1; padrão no 3.0 | 14 |
-| PGO dinâmico | Padrão desde o .NET 8 | 13 e 14 |
-| Native AOT | Aparece no .NET 7, com foco em aplicativos de console; amplia plataformas e reduz tamanhos no .NET 8 | 14 |
-| Blazor | Prévia em 2018; modos de renderização por componente no .NET 8 | 15 |
-| Aspire | Prévia em 14/11/2023; disponibilidade geral em 21/05/2024 | 15 |
-| `dotnet` CLI | Chega com o .NET Core (RC2, maio de 2016) | 11 e 14 |
+| Compilação em camadas | Opcional no .NET Core 2.1; padrão no 3.0 | [-@sec-runtime-e-ferramentas-modernas] |
+| PGO dinâmico | Padrão desde o .NET 8 | [-@sec-dotnet-6-ao-10] e [-@sec-runtime-e-ferramentas-modernas] |
+| Native AOT | Aparece no .NET 7, com foco em aplicativos de console; amplia plataformas e reduz tamanhos no .NET 8 | [-@sec-runtime-e-ferramentas-modernas] |
+| Blazor | Prévia em 2018; modos de renderização por componente no .NET 8 | [-@sec-ecossistema] |
+| Aspire | Prévia em 14/11/2023; disponibilidade geral em 21/05/2024 | [-@sec-ecossistema] |
+| `dotnet` CLI | Chega com o .NET Core (RC2, maio de 2016) | [-@sec-dotnet-core] e [-@sec-runtime-e-ferramentas-modernas] |
 
 : Marcos por assunto {#tbl-apx-b5}
 

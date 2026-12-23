@@ -138,9 +138,9 @@ A ordem é, em geral, cronológica, com uma exceção deliberada: a Parte II, so
 
 **Termos em inglês.** Na primeira vez que um termo técnico em inglês aparece, ele vem em *itálico*, seguido da tradução ou de uma explicação entre parênteses. Depois disso, usamos a tradução quando ela é de uso corrente, ou a sigla quando ela é o nome consagrado (CLR, CIL, JIT, SDK). Os termos e a grafia adotada estão no glossário.
 
-**Linhas do tempo.** Cada parte traz marcos com datas. Toda data do livro vem de uma fonte, citada no texto. Quando duas fontes divergem, dizemos qual escolhemos e por quê, como fizemos acima com o lançamento do .NET Framework 1.0. O apêndice A reúne os marcos em uma só linha do tempo.
+**Linhas do tempo.** Cada parte traz marcos com datas. Toda data do livro vem de uma fonte, citada no texto. Quando duas fontes divergem, dizemos qual escolhemos e por quê, como fizemos acima com o lançamento do .NET Framework 1.0. O apêndice [-@sec-apx-linha-do-tempo] reúne os marcos em uma só linha do tempo.
 
-**Linhas do tempo de versões.** São figuras, como a @fig-versoes-do-dotnet-2002-2026, escritas para ler bem em telas pequenas: uma data e um marco por linha, com texto curto. O apêndice B reúne os recursos e marcos por versão.
+**Linhas do tempo de versões.** São figuras, como a @fig-versoes-do-dotnet-2002-2026, escritas para ler bem em telas pequenas: uma data e um marco por linha, com texto curto. O apêndice [-@sec-apx-recursos-por-versao] reúne os recursos e marcos por versão.
 
 **Código.** Só entra código que foi executado, salvo aviso em contrário. Cada exemplo indica a versão do SDK com que foi testado, e o código completo fica em `codigos-fontes/codigo/`, organizado por capítulo. Os exemplos são curtos e servem para ilustrar uma ideia, não para ensinar a programar.
 
