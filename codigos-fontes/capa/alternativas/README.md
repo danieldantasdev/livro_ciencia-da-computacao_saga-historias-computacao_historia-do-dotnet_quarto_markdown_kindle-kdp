@@ -1,6 +1,6 @@
-# Capas alternativas do volume 2
+# Capas alternativas do volume [a verificar]
 
-Na reformulação da capa, o Daniel pediu as variantes lado a lado para escolher. A escolhida é a **A, código real**, na versão em índigo e lilás (**A3**), que virou a capa do volume 2 (ADR003) e é gerada pelo `modelo.svg`, "por enquanto"; as outras, inclusive a versão clara da A, ficam aqui, versionadas, para uma troca futura sem refazer o trabalho. A A3, a em uso, também fica na pasta, e as prévias das variantes A (A, A2 e A3) desligam as ligaduras da JetBrains Mono, como o modelo. Todas seguem o mesmo esqueleto (título no alto, imagem grande embaixo, faixa da saga fina e autor no pé) e têm 1600 x 2560 px.
+Na reformulação da capa, o Daniel pediu as variantes lado a lado para escolher. A escolhida é a **A, código real**, na versão em índigo e lilás (**A3**), que virou a capa deste livro (ADR003) e é gerada pelo `modelo.svg`, "por enquanto"; as outras, inclusive a versão clara da A, ficam aqui, versionadas, para uma troca futura sem refazer o trabalho. A A3, a em uso, também fica na pasta, e as prévias das variantes A (A, A2 e A3) desligam as ligaduras da JetBrains Mono, como o modelo. Todas seguem o mesmo esqueleto (título no alto, imagem grande embaixo, faixa da saga fina e autor no pé) e têm 1600 x 2560 px.
 
 | Arquivo | O que mostra | Fundo | Situação |
 | --- | --- | --- | --- |

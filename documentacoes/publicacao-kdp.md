@@ -158,7 +158,7 @@ Também escrevo porque acredito em compartilhar o que aprendo. Escrevo artigos t
 
 ## Rascunho da v1.3.0 (19/12/2026)
 
-Segundo rascunho no painel, tarefa #217, com o livro depois do alinhamento com o volume 1. O EPUB foi gerado de `chore/atualiza-rascunho-na-kdp/217` (4,7 MB, sem a capa dentro) e validado no Kindle Previewer 4.0.6, na linha de comando: 0 erros e 0 problemas de qualidade, com o aviso esperado "Cover not specified", porque a capa vai à parte.
+Segundo rascunho no painel, tarefa #217, com o livro depois do alinhamento com o livro do C#. O EPUB foi gerado de `chore/atualiza-rascunho-na-kdp/217` (4,7 MB, sem a capa dentro) e validado no Kindle Previewer 4.0.6, na linha de comando: 0 erros e 0 problemas de qualidade, com o aviso esperado "Cover not specified", porque a capa vai à parte.
 
 | Item | Resultado |
 | --- | --- |
