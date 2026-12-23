@@ -22,6 +22,7 @@ Cada versão corresponde a uma milestone `vX.Y.Z · Tema` e a uma release no Git
 
 ### Alterado
 
+- Texto: os "Agradecimentos" passam a agradecer a quem criou o C#, à Microsoft, à comunidade, aos professores e a quem lê, além da família, com links para os capítulos que contam o que se agradece (tarefa #323).
 - Texto: a seção "Sobre o autor" passa a detalhar a atuação em análise, arquitetura de sistemas e de soluções e desenvolvimento, a trajetória e a formação, sem depender do emprego atual (tarefa #321).
 - Texto: o prefácio, os capítulos, o glossário e a seção "Sobre o autor" citam o volume 1 da saga, sobre o C#, sem dizer que ele ainda não foi publicado (tarefa #297).
 - O CI e a publicação passam a falhar quando o EPUBCheck acha erro num dos EPUBs, em vez de só avisar (tarefa #289)

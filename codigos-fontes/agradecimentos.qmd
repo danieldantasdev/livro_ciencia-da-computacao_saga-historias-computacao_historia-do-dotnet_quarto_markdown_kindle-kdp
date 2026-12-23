@@ -1,5 +1,13 @@
 # Agradecimentos {.unnumbered}
 
-Agradeço à minha esposa, Evellin de Oliveira, que sempre me apoiou. Escrever um livro exige tempo, e foi esse apoio que me deu a força para começar este e a de seguir até o fim.
+Agradeço à minha esposa, Evellin de Oliveira, companheira de muitos anos, que me acompanha desde o começo. Ela ouviu trechos deste livro, mais de uma vez, e me apoiou nas muitas noites de escrita. Ela é parte essencial da minha vida, e este livro também é dela.
 
-Este livro também é dela.
+Agradeço a quem criou o C#. A Anders Hejlsberg, que já havia escrito o Turbo Pascal e sido arquiteto-chefe do Delphi quando passou a conduzir o projeto da nova linguagem na Microsoft, com um cuidado que se reconhece até hoje: acrescentar recursos sem perder a clareza. A Scott Wiltamuth, Peter Golde, Peter Sollich e Eric Gunnerson, que com ele formaram a equipe original de design (a história está no capítulo [-@sec-pessoas-e-cultura]). A Mads Torgersen, projetista-chefe nas versões mais recentes, e a todas as pessoas que, a cada versão, discutem, escrevem a especificação, constroem o compilador e testam o que chega até nós. Sem esse trabalho, não haveria história para contar.
+
+Agradeço à Microsoft, por criar o C# e o .NET, por abrir o código-fonte do compilador e da plataforma (uma virada contada no capítulo [-@sec-virada-aberta]) e por manter à vista de todos a documentação e a história das decisões sobre eles (o capítulo [-@sec-pessoas-e-cultura] mostra como). Muito do que se conta aqui pôde ser conferido nesse material.
+
+Agradeço também à comunidade do C# e do .NET, que aproveitou essa abertura para construir junto: envia *pull requests* com correções e melhorias, discute propostas, aponta problemas, ensina e compartilha o que aprende. A história contada neste livro também é feita por essas pessoas, como mostra o capítulo [-@sec-pessoas-e-cultura].
+
+Agradeço aos meus professores, que me ensinaram a perguntar antes de responder e a ir atrás das fontes. Há muito do que aprendi com eles nestas páginas.
+
+Agradeço, por fim, a você, que lê. Espero que este livro mostre que cada recurso que hoje parece natural nasceu de uma pergunta, de uma discussão e de uma escolha.
