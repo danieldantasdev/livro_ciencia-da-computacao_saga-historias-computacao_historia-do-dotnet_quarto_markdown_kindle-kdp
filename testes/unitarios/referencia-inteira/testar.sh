@@ -1,13 +1,16 @@
 #!/bin/sh
 # Testa codigos-fontes/templates/referencia-inteira.lua com trechos como os que o Quarto entrega ao filtro.
 # Uso: sh testes/unitarios/referencia-inteira/testar.sh  (usa o Pandoc do Quarto ou o "pandoc" do sistema)
+# O job de testes unitários não tem Pandoc: ali o teste é pulado, e quem o roda é o job "termos" do livro.yml, com
+# EXIGE_PANDOC=1, que faz a falta do Pandoc falhar.
 set -u
 
 raiz=$(CDPATH='' cd -- "$(dirname -- "$0")/../../.." && pwd)
 filtro="$raiz/codigos-fontes/templates/referencia-inteira.lua"
 if command -v quarto >/dev/null 2>&1; then pandoc_() { quarto pandoc "$@"; }
 elif command -v pandoc >/dev/null 2>&1; then pandoc_() { pandoc "$@"; }
-else echo "FALHA sem pandoc nem quarto"; exit 1; fi
+elif [ "${EXIGE_PANDOC:-}" = 1 ]; then echo "FALHA sem pandoc nem quarto"; exit 1
+else echo "pulado: sem pandoc nem quarto"; exit 0; fi
 falhas=0
 
 # caso "descrição" "blocos de entrada (native)" "trecho que a saída (native, numa linha) tem de conter"

@@ -25,7 +25,7 @@ A capa de cada volume sai de `codigos-fontes/capa/` (modelo em SVG, fontes e dad
 
 **Qual EPUB vai à KDP.** Só o de `codigos-fontes/_book/`, o que não tem a capa dentro. O EPUB com capa, o de `_book/com-capa/`, tem o mesmo nome, e na release leva `-com-capa` antes de `.epub`: nunca vai ao painel.
 
-A referência cruzada é clicável inteira por causa do filtro `codigos-fontes/templates/referencia-inteira.lua`, ligado no `_quarto.yml` com `at: post-quarto`: no EPUB ele leva para dentro do link a palavra "capítulo", "seção" ou "apêndice" escrita antes de `[-@sec-...]`, e no PDF faz o mesmo e junta "Figura" e "Tabela" ao número. Numa lista ("capítulos 2 e 3"), só o primeiro número leva a palavra, e título não é mexido (a palavra sumiria dos marcadores do PDF). O teste é `sh testes/unitarios/referencia-inteira/testar.sh` (usa o `quarto pandoc` ou o `pandoc`).
+A referência cruzada é clicável inteira por causa do filtro `codigos-fontes/templates/referencia-inteira.lua`, ligado no `_quarto.yml` com `at: post-quarto`: no EPUB ele leva para dentro do link a palavra "capítulo", "seção" ou "apêndice" escrita antes de `[-@sec-...]`, e no PDF faz o mesmo e junta "Figura" e "Tabela" ao número. Numa lista ("capítulos 2 e 3"), só o primeiro número leva a palavra, e título não é mexido (a palavra sumiria dos marcadores do PDF). O teste é `sh testes/unitarios/referencia-inteira/testar.sh` (usa o `quarto pandoc` ou o `pandoc`). O job de testes unitários do CI não tem Pandoc e pula esse teste; quem o roda é o job `termos` do `livro.yml`, que instala o Quarto.
 
 No EPUB, toda figura ocupa a largura da tela (`codigos-fontes/templates/epub.css`): o `width` dos `.qmd` vale só no PDF.
 

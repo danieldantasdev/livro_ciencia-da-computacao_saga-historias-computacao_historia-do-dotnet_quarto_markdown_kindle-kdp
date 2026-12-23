@@ -65,3 +65,6 @@ jobs:
         run: sh codigos-fontes/scripts/conferir-referencias.sh
       - name: Conferir a tabela de status do README
         run: sh codigos-fontes/scripts/conferir-status.sh
+      - uses: quarto-dev/quarto-actions/setup@v2
+      - name: Testar o filtro da referência clicável (precisa do Pandoc)
+        run: EXIGE_PANDOC=1 sh testes/unitarios/referencia-inteira/testar.sh
