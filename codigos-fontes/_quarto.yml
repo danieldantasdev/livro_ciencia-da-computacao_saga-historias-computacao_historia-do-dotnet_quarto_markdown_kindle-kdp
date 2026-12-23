@@ -54,6 +54,10 @@ book:
     - apendices/c-glossario.qmd
     - apendices/d-fontes.qmd
 
+filters:
+  - at: post-quarto
+    path: templates/referencia-inteira.lua
+
 crossref:
   appendix-title: "Apêndice"
   appendix-delim: "."

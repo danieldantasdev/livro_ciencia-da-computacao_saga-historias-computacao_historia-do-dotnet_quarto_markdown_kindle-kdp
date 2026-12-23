@@ -25,7 +25,7 @@ C4Container
         Container(quarto, "Quarto", "_quarto.yml", "Ordem dos capítulos e os formatos EPUB e PDF")
         Container(capa, "Capa", "capa/", "O capa.jpg sai do modelo em SVG e do código do volume (volume-2/codigo.svg); as prévias das capas alternativas ficam em alternativas/; o capa.jpg entra no PDF e no EPUB com capa (só para leitura), nunca no EPUB da KDP")
         Container(livro, "Livro gerado", "_book/", "O EPUB, já ajustado, e o PDF, que o Quarto gera direto; o EPUB com capa, só para leitura, sai à parte em com-capa/ e, na release, com -com-capa no nome")
-        Container(ajuste, "Ajuste do EPUB", "templates/, em sh e CSS", "Marca o começo da leitura, acerta o índice e o agrupa por parte; só mexe em EPUB")
+        Container(ajuste, "Ajustes do livro", "templates/, em sh, Lua e CSS", "O filtro deixa a referência clicável inteira, no EPUB e no PDF; o script marca o começo da leitura, acerta o índice e o agrupa por parte, só no EPUB")
     }
 
     Rel_R(exemplos, texto, "Citados no texto")
