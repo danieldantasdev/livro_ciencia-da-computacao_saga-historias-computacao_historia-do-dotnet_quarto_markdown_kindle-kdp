@@ -106,7 +106,7 @@ format:
             \thispagestyle{empty}%
             \pagecolor[HTML]{1A0F3D}%
             \begin{tikzpicture}[remember picture,overlay]
-            \node[inner sep=0pt] at (current page.center) {\includegraphics[height=\paperheight]{capa/volume-2/capa.jpg}};
+            \node[inner sep=0pt] at (current page.center) {\includegraphics[height=\paperheight]{capa/volume-a-verificar/capa.jpg}};
             \end{tikzpicture}%
             \clearpage
             \nopagecolor

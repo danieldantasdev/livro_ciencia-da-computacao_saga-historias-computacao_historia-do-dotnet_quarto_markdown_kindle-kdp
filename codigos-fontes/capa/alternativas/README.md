@@ -5,7 +5,7 @@ Na reformulação da capa, o Daniel pediu as variantes lado a lado para escolher
 | Arquivo | O que mostra | Fundo | Situação |
 | --- | --- | --- | --- |
 | `a-codigo-real` | Programa "Olá, .NET" em CIL, com números de linha, `.entrypoint` em destaque e o `dotnet run` com a saída | off-white `#F7F4EC` | Alternativa: a versão clara, pronta para uma troca |
-| `a3-codigo-real-roxa` | A mesma capa, em índigo e lilás, com as cores da saga | índigo `#1A0F3D` | Escolhida (é a capa em uso; o modelo gera a mesma imagem, e a prévia é idêntica ao `volume-2/capa.jpg`) |
+| `a3-codigo-real-roxa` | A mesma capa, em índigo e lilás, com as cores da saga | índigo `#1A0F3D` | Escolhida (é a capa em uso; o modelo gera a mesma imagem, e a prévia é idêntica ao `volume-a-verificar/capa.jpg`) |
 | `a2-codigo-real-ajustada` | A mesma ideia com foco na linha `ldstr "Olá, .NET"`, em fonte grande, e o resto do código discreto | off-white `#F7F4EC` | Descartada: sem o foco, a primeira lê melhor |
 | `b-desenho-tecnico` | Cinco faixas empilhadas (C#, Roslyn, CIL, CLR/JIT/GC, sistema operacional) com as chaves de compilação e execução | índigo liso `#1A0F3D` | Alternativa |
 | `c-gravura` | Gravura do Magot (*Macaca sylvanus*), em vinheta | creme `#EDE3CC` | Alternativa; exige crédito, veja [CREDITOS.md](CREDITOS.md) |

@@ -3,6 +3,7 @@
 - **Situação:** Aceito
 - **Data:** 2026-12-20
 - **Tarefa:** #245
+- **Alterado pelo [ADR004](ADR004-tres-sagas.md):** o número do volume passa para a linha do autor.
 
 ## Contexto
 
