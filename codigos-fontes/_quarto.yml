@@ -75,6 +75,10 @@ format:
     papersize: a5
     toc: true
     columns: 30
+    colorlinks: true
+    linkcolor: roxosaga
+    urlcolor: roxosaga
+    citecolor: roxosaga
     include-in-header:
       - text: |
           \usepackage{scrlayer-scrpage}
@@ -87,7 +91,6 @@ format:
           \usepackage{xcolor}
           \definecolor{roxosaga}{HTML}{5B3BB0}
           \addtokomafont{disposition}{\color{roxosaga}}
-          \AtBeginDocument{\hypersetup{colorlinks=true,linkcolor=roxosaga,urlcolor=roxosaga,citecolor=roxosaga}}
           \sloppy
           \usepackage{etoolbox}
           \makeatletter

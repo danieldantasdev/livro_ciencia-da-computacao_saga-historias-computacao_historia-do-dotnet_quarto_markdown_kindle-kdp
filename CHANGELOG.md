@@ -43,6 +43,7 @@ Cada versão corresponde a uma milestone `vX.Y.Z · Tema` e a uma release no Git
 
 ### Corrigido
 
+- PDF: os links (sumário, referências, citações e endereços) saem no roxo da saga, o mesmo dos títulos, e não mais em preto (tarefa #317).
 - PDF: os marcadores dos dois exemplos que citam figura deixam de sair sem o número; a figura passa a ser citada na pergunta do exemplo (tarefa #316).
 - Texto: todo número de capítulo e letra de apêndice, também nas tabelas, passa a ser referência automática e clicável, e o apêndice B diz o capítulo numa frase abaixo do título (tarefa #308).
 - Texto: 17 citações e duas entradas das Referências perdiam o ponto de ".NET" depois de outra citação ou de um título terminado em "!", como em "NET MAUI Roadmap" (tarefa #312).
