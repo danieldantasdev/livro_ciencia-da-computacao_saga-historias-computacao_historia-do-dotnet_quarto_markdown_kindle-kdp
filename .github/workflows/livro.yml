@@ -20,7 +20,7 @@ jobs:
     uses: danieldantasdev/claude-code-vertical_marketplace-skills-agents-hooks_personal-toolkit_github-actions_posix-sh-2024/.github/workflows/modelo-livro-quarto.yml@v2
     with:
       pasta: codigos-fontes
-      capa-do-epub: capa/volume-2/capa.jpg
+      capa-do-epub: capa/volume-a-verificar/capa.jpg
       referencia-nao-resolvida-reprova: true
       citacao-nao-resolvida-reprova: true
       epubcheck-reprova: true

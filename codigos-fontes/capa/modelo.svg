@@ -27,6 +27,6 @@
 
 <line x1="150" y1="2290" x2="1450" y2="2290" stroke="@@DESTAQUE@@" stroke-width="3"/>
 <text x="150" y="2362" class="sans dest" style="font-size:42px;font-weight:600;letter-spacing:8px">@@SAGA@@</text>
-<text x="1450" y="2362" text-anchor="end" class="sans dest" style="font-size:42px;font-weight:600;letter-spacing:8px">@@VOLUME@@</text>
+<text x="1450" y="2470" text-anchor="end" class="sans dest" style="font-size:42px;font-weight:600;letter-spacing:8px">@@VOLUME@@</text>
 <text x="150" y="2470" class="sans" style="font-size:66px;font-weight:600;letter-spacing:6px">@@AUTOR@@</text>
 </svg>

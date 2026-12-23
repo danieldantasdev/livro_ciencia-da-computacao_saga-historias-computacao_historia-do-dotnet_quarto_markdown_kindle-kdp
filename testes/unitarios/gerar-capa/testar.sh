@@ -18,7 +18,7 @@ confere() {
 mkdir -p "$tmp/bin" "$tmp/capa/volume-t" "$tmp/capa/alternativas"
 cp "$capa/gerar-capa.sh" "$capa/modelo.svg" "$tmp/capa/"
 cp -R "$capa/fontes" "$tmp/capa/fontes"
-cp "$capa/volume-2/dados.env" "$capa/volume-2/codigo.svg" "$tmp/capa/volume-t/"
+cp "$capa/volume-a-verificar/dados.env" "$capa/volume-a-verificar/codigo.svg" "$tmp/capa/volume-t/"
 
 # qlmanage falso: copia o SVG de entrada para a pasta de saída como se fosse a imagem, e guarda uma cópia.
 cat >"$tmp/bin/qlmanage" <<'X'

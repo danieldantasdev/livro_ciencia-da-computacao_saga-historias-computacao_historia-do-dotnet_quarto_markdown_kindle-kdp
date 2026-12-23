@@ -1,6 +1,6 @@
 # Sumário
 
-Sumário aprovado pelo Daniel em 14/12/2026. As datas, versões e nomes citados nos objetivos marcados "(a verificar)" dependem de conferência em fonte primária antes da escrita. A divisão com o volume 1 é: o volume 1 trata da linguagem C# (compilador, processo de design aberto, versões e pessoas da linguagem); este volume trata da plataforma, do runtime e do ecossistema, e só resume o que o volume 1 já cobre, com remissão.
+Sumário aprovado pelo Daniel em 14/12/2026. As datas, versões e nomes citados nos objetivos marcados "(a verificar)" dependem de conferência em fonte primária antes da escrita. A divisão com *A História do C#* é: aquele livro trata da linguagem C# (compilador, processo de design aberto, versões e pessoas da linguagem); este volume trata da plataforma, do runtime e do ecossistema, e só resume o que aquele livro já cobre, com remissão.
 
 Padrão por capítulo: objetivos, conteúdo, exemplos, resumo, exercícios. O livro traz linha do tempo e quadro de versões. Código só onde ajuda, testado, com a versão indicada.
 
@@ -33,7 +33,7 @@ Arquivo: `codigos-fontes/capitulos/01-introducao.qmd`. Escrita de 2027-01-04 a 2
 **Objetivos de aprendizagem**
 
 - Distinguir os sentidos da palavra "NET" (plataforma, runtime, bibliotecas e ferramentas) ao longo da história (a verificar)
-- Situar o .NET na saga Histórias da Computação e entender a divisão de assuntos com o volume 1 (C#)
+- Situar o .NET na saga Histórias das Plataformas e Frameworks e entender a divisão de assuntos com o livro *A História do C#*
 - Saber ler as linhas do tempo e os calendários de versões usados no livro
 
 **Tópicos**
@@ -41,7 +41,7 @@ Arquivo: `codigos-fontes/capitulos/01-introducao.qmd`. Escrita de 2027-01-04 a 2
 - O que se entende por .NET hoje e o que se entendia em 2002 (a verificar)
 - Mapa do livro: cinco partes e a ordem dos capítulos
 - Convenções: termos em itálico, linhas do tempo, quadros de versões e exemplos de código
-- Como este livro se relaciona com o volume 1 (C#)
+- Como este livro se relaciona com *A História do C#*
 
 ### Capítulo 2: O mundo pré-.NET: COM, Visual Basic, MFC, Java e a disputa com a Sun (~22 páginas)
 
@@ -196,7 +196,7 @@ Arquivo: `codigos-fontes/capitulos/10-virada-aberta.qmd`. Escrita de 2027-03-22 
 
 - Reconstituir a cronologia da abertura do .NET e do surgimento do .NET Core (a verificar)
 - Explicar o papel da .NET Foundation e do licenciamento aberto
-- Situar o Roslyn como marco da abertura (sem detalhar o compilador, que é tema do volume 1)
+- Situar o Roslyn como marco da abertura (sem detalhar o compilador, que é tema de *A História do C#*)
 
 **Tópicos**
 
@@ -338,7 +338,7 @@ Arquivo: `codigos-fontes/capitulos/18-presente-e-futuro.qmd`. Escrita de 2027-06
 
 - Resumir o estado atual da plataforma com base em fontes oficiais
 - Apresentar as questões em aberto de forma honesta, separando fato de previsão
-- Fechar a saga do volume 2 e apontar leituras e fontes para continuar
+- Fechar o volume [a verificar] da saga e apontar leituras e fontes para continuar
 
 **Tópicos**
 

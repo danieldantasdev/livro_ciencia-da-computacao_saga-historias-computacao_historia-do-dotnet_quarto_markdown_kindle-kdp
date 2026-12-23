@@ -14,7 +14,7 @@ Começou como desenvolvedor autônomo, com aplicações web e de computador em .
 
 É graduado em Análise e Desenvolvimento de Sistemas pelo Senac RJ. No Instituto Militar de Engenharia (IME), ingressou no mestrado em Sistemas e Computação, na linha de Engenharia de Software. Especializou-se pela XP Educação em Inteligência Artificial Aplicada e em Arquitetura de Software e Soluções, e pela Anhanguera em Docência em Sistemas de Informação, em Matemática Orientada à Computação Aplicada e em Engenharia de Software.
 
-Escreve artigos técnicos no Medium sobre desenvolvimento de software, arquitetura e boas práticas. Escreve a saga *Histórias da Computação*, que conta de onde vêm as linguagens e as plataformas de que dependemos todos os dias. Este livro é o volume 2, sobre o .NET; o volume 1 é sobre o C#.
+Escreve artigos técnicos no Medium sobre desenvolvimento de software, arquitetura e boas práticas. Escreve a saga *Histórias das Plataformas e Frameworks*, que conta de onde vêm as plataformas e os frameworks de que dependemos todos os dias. Este livro faz parte da saga *Histórias das Plataformas e Frameworks*, volume [a verificar].
 
 ## Onde me encontrar {.unnumbered}
 

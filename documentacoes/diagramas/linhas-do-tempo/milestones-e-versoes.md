@@ -1,10 +1,10 @@
 # Milestones e versões dos dois livros
 
-- **Pergunta que responde:** que versões de cada livro da saga já saíram, e quais milestones vêm depois?
+- **Pergunta que responde:** que versões de cada livro já saíram, e quais milestones vêm depois?
 - **Tipo:** linha do tempo
 - **Assunto:** publicação
-- **Descreve:** o `CHANGELOG.md`, o `ROADMAP.md` e as milestones deste repositório (volume 2, *A História do .NET*) e do volume 1 (*A História do C#*) no GitHub
-- **Última conferência:** 2026-12-22
+- **Descreve:** o `CHANGELOG.md`, o `ROADMAP.md` e as milestones deste repositório (*A História do .NET*) e do livro *A História do C#* no GitHub
+- **Última conferência:** 2026-12-23
 
 ```mermaid
 timeline
