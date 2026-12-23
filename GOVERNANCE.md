@@ -2,7 +2,7 @@
 
 ## Modelo
 
-livro_ciencia-da-computacao_saga-historias-computacao_historia-do-dotnet_quarto_markdown_kindle-kdp segue o modelo de **mantenedor único**: as decisões finais são do mantenedor listado em [MAINTAINERS.md](MAINTAINERS.md).
+livro_ciencia-da-computacao_saga-historias-plataformas_historia-do-dotnet_quarto_markdown_kindle-kdp segue o modelo de **mantenedor único**: as decisões finais são do mantenedor listado em [MAINTAINERS.md](MAINTAINERS.md).
 
 ## Como as decisões são tomadas
 

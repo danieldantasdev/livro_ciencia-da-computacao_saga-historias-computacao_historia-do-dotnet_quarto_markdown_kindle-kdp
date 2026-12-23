@@ -1,6 +1,6 @@
 # Como contribuir
 
-Obrigado pelo interesse em livro_ciencia-da-computacao_saga-historias-computacao_historia-do-dotnet_quarto_markdown_kindle-kdp. Este guia mostra o caminho de uma mudança, da ideia ao merge.
+Obrigado pelo interesse em livro_ciencia-da-computacao_saga-historias-plataformas_historia-do-dotnet_quarto_markdown_kindle-kdp. Este guia mostra o caminho de uma mudança, da ideia ao merge.
 
 ## Antes de começar
 

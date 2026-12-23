@@ -23,6 +23,7 @@ Cada versão corresponde a uma milestone `vX.Y.Z · Tema` e a uma release no Git
 ### Alterado
 
 - Saga: o livro passa para a saga "Histórias das Plataformas e Frameworks", com o número do volume marcado como "[a verificar]" no texto e na capa; o livro do C# passa a ser citado pelo volume ("[a verificar]") e pelo título (tarefa #325, ADR004).
+- Repositório: o nome passa de `saga-historias-computacao` para `saga-historias-plataformas`; o GitHub redireciona os endereços antigos (tarefa #325, ADR004).
 - Coleção: "Biblioteca de Computação" sai da capa e dos metadados, e a hierarquia começa em "Ciência da Computação" (tarefa #325, ADR004).
 - Texto: os "Agradecimentos" passam a agradecer a quem criou o C#, à Microsoft, à comunidade, aos professores e a quem lê, além da família, com links para os capítulos que contam o que se agradece (tarefa #323).
 - Texto: a seção "Sobre o autor" passa a detalhar a atuação em análise, arquitetura de sistemas e de soluções e desenvolvimento, a trajetória e a formação, sem depender do emprego atual (tarefa #321).

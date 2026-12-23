@@ -1,6 +1,6 @@
 # Código de Conduta
 
-Este repositório é um espaço de trabalho respeitoso. Este código vale para issues, PRs, revisões, discussões e qualquer outro canal ligado a livro_ciencia-da-computacao_saga-historias-computacao_historia-do-dotnet_quarto_markdown_kindle-kdp.
+Este repositório é um espaço de trabalho respeitoso. Este código vale para issues, PRs, revisões, discussões e qualquer outro canal ligado a livro_ciencia-da-computacao_saga-historias-plataformas_historia-do-dotnet_quarto_markdown_kindle-kdp.
 
 ## O que esperamos
 

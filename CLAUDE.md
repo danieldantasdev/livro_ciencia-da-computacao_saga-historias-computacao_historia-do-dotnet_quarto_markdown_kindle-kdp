@@ -1,4 +1,4 @@
-# livro_ciencia-da-computacao_saga-historias-computacao_historia-do-dotnet_quarto_markdown_kindle-kdp
+# livro_ciencia-da-computacao_saga-historias-plataformas_historia-do-dotnet_quarto_markdown_kindle-kdp
 
 Ciência da Computação › Saga Histórias das Plataformas e Frameworks, vol. [a verificar]: A História do .NET: da Origem ao Presente (Quarto, Kindle KDP, pt-BR)
 
