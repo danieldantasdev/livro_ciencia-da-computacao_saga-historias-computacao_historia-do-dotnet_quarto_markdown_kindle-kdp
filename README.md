@@ -63,6 +63,7 @@ Detalhes em [CONTRIBUTING.md](CONTRIBUTING.md).
 | [CHANGELOG.md](CHANGELOG.md) | Histórico de mudanças por versão |
 | [documentacoes/registros-de-decisao-de-arquitetura](documentacoes/registros-de-decisao-de-arquitetura/README.md) | Registros de decisão de arquitetura |
 | [documentacoes/sumario.md](documentacoes/sumario.md) | Sumário, objetivos por capítulo, páginas e cronograma |
+| [documentacoes/plano-das-figuras.md](documentacoes/plano-das-figuras.md) | As figuras de cada capítulo, com tipo, o que mostram e fontes |
 | [documentacoes/fontes-a-pesquisar.md](documentacoes/fontes-a-pesquisar.md) | Onde procurar as fontes do livro |
 | [documentacoes/publicacao-kdp.md](documentacoes/publicacao-kdp.md) | Os dados que vão ao painel da Amazon KDP e as decisões de publicação |
 | [documentacoes/plano-de-lancamento.md](documentacoes/plano-de-lancamento.md) | O plano de lançamento do livro |

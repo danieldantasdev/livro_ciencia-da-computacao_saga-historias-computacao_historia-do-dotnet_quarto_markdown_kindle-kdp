@@ -1,6 +1,6 @@
 # Figuras do livro
 
-Diagramas do miolo, no estilo do [ADR002](../../documentacoes/registros-de-decisao-de-arquitetura/ADR002-estilo-dos-diagramas-da-saga.md).
+Diagramas do miolo, no estilo do [ADR002](../../documentacoes/registros-de-decisao-de-arquitetura/ADR002-estilo-dos-diagramas-da-saga.md). O [plano das figuras](../../documentacoes/plano-das-figuras.md) lista cada uma, por capítulo.
 
 ## Arquivos
 
