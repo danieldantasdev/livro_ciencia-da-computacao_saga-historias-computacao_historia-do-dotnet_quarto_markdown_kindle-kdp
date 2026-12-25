@@ -16,7 +16,7 @@ Os quinze capítulos anteriores contaram a história por produtos, datas e decis
 
 Isso deixa lacunas, e elas ficam à vista. Duas das pessoas mais citadas nas conversas sobre o .NET, Scott Guthrie e Anders Hejlsberg, aparecem neste livro só como o que as fontes dos capítulos anteriores já registraram: Guthrie anunciou a abertura de 2014, segundo o relato de Miguel de Icaza [@icaza-open-source-2014]. Sobre Hejlsberg, uma página do Microsoft Learn o descreve como *Technical Fellow* na divisão de desenvolvedores e projetista-chefe do C# [@hejlsberg-learn-documentario]. 
 
-A página de autor de Guthrie no blog oficial da Microsoft exibe o cargo de *Executive Vice President, Cloud + AI* [@guthrie-blog-microsoft], e a descrição de uma entrevista de 2025 diz que ele construiu o primeiro protótipo do ASP.NET nas férias de fim de ano de 1997 [@pragmatic-guthrie-2025]. Em entrevista de 2003, Hejlsberg nomeia a equipe original do C#: Scott Wiltamuth, Peter Golde, Peter Sollich, Eric Gunnerson e ele mesmo [@artima-hejlsberg-2003]. Nenhuma das entrevistas conta a origem do .NET como um todo, e o livro não a reconstrói.
+A página de autor de Guthrie no blog oficial da Microsoft exibe o cargo de *Executive Vice President, Cloud + AI* [@guthrie-blog-microsoft], e a descrição de uma entrevista de 2025 diz que ele construiu o primeiro protótipo do ASP.NET nas férias de fim de ano de 1997 [@pragmatic-guthrie-2025]. Em entrevista de 2003, Hejlsberg nomeia a equipe original de projeto do C#: Scott Wiltamuth, Peter Golde, Peter Sollich, Eric Gunnerson e ele mesmo [@artima-hejlsberg-2003]. O livro consultou a descrição do episódio de 2025, e não a transcrição da entrevista; a origem do .NET como um todo não é reconstruída aqui.
 
 ### Quem aparece nas fontes, e com qual papel
 
@@ -38,7 +38,7 @@ Duas observações sobre a tabela. A primeira é que ela é uma amostra de quem 
 
 Há ainda os nomes que o capítulo [-@sec-virada-aberta] mostrou pela autoria: Immo Landwerth, citado como autor de uma das postagens do anúncio de 2014 [@dotnet-core-open-source-2014], e S. Somasegar, executivo da Microsoft que assina o anúncio da .NET Foundation [@soma-dotnet-foundation-2014]. 
 
-Nos perfis públicos do GitHub, David Fowler exibe o cargo de *Distinguished Engineer* na Microsoft [@github-davidfowl], Damian Edwards se descreve como *PM Architect* em Aspire e .NET [@github-damianedwards] e Rich Lander como integrante da equipe do .NET [@github-richlander]. São autodescrições de perfil, e não páginas institucionais. O que cada um fez fora dessas postagens fica sem registro aqui. 
+Nos perfis públicos do GitHub, David Fowler exibe o cargo de *Distinguished Engineer* na Microsoft [@github-davidfowl], Damian Edwards se descreve como *PM Architect* em Aspire e .NET [@github-damianedwards] e Richard Lander, que assina o perfil como Rich Lander, se descreve como integrante da equipe do .NET [@github-richlander]. São autodescrições de perfil, e não páginas institucionais. O que cada um fez fora dessas postagens fica sem registro aqui. 
 
 A biografia de Immo Landwerth na revista CODE o descreve como *program manager* na equipe da plataforma .NET da Microsoft, com foco em bibliotecas de classes, código aberto e projeto de API (*application programming interface*, interface de programação de aplicações) [@code-landwerth]; a página não traz data de publicação. Nenhuma página institucional da Microsoft com os cargos dos quatro foi encontrada.
 
@@ -46,7 +46,7 @@ A biografia de Immo Landwerth na revista CODE o descreve como *program manager* 
 
 A comunidade aparece nas fontes em três formas: eventos, grupos locais e contribuição direta ao código.
 
-**Eventos.** O .NET Conf é a conferência anual online do .NET. A edição de 2026 foi a 16ª, de 10 a 13 de novembro, e celebrou o lançamento do .NET 11 e do Visual Studio 2026; a página diz que o evento é virtual desde o começo, que atrai mais de 100 mil espectadores ao vivo e que patrocina centenas de eventos locais [@dotnet-conf-2026; @dotnet-conf-2026-microsoft]. Os patrocinadores listados incluem a .NET Foundation e a Microsoft.
+**Eventos.** O .NET Conf é a conferência anual online do .NET. A edição de 2026 foi a 16ª, de 10 a 13 de novembro, e a página da Microsoft a apresenta como o evento oficial de lançamento do .NET 11 [@dotnet-conf-2026-microsoft]. A página do evento fala em celebrar o lançamento do .NET 11 e do Visual Studio 2026, e diz que o evento é virtual desde o começo, que atrai mais de 100 mil espectadores ao vivo e que patrocina centenas de eventos locais [@dotnet-conf-2026]. Ela não diz qual versão do Visual Studio 2026 celebra: pela página de ciclo de vida, o ciclo do produto começou um ano antes, em 11/11/2025 (capítulo [-@sec-presente-e-futuro]) [@msl-lifecycle-vs2026]. Os patrocinadores listados na página do evento incluem a .NET Foundation e a Microsoft.
 
 O blog do .NET registra que o dotnetConf de 25 e 26 de junho de 2014 foi virtual e promovido pela comunidade de MVPs e pela Microsoft [@dotnetconf-2014-balanco], e a edição de março de 2015 se apresenta como a terceira, organizada em conjunto pela comunidade .NET e pela Microsoft [@dotnetconf-2015-volta]. O registro mais antigo consultado é de 25/04/2013, em que Scott Hanselman descreve o DotNetConf como uma conferência online gratuita, tocada pela comunidade, com Javier Lozano, Eric Hexter e Jon Galloway entre os organizadores [@hanselman-dotnetconf-2013]. Somada à edição de 2014 e à "3ª" de 2015, a de 2013 seria a primeira, mas nenhuma página consultada a chama assim, e a conta "16ª em 2026" não fecha com uma edição por ano; por isso o livro não afirma o ano da primeira edição.
 
@@ -58,13 +58,13 @@ A página do Meetup sobre .NET no Brasil lista 38 grupos e 118.221 membros, com 
 
 A INETA, associação de grupos de usuários de .NET, foi lançada em fevereiro de 2002 com cerca de 40 grupos e chegou a quase 500 grupos e mais de 170 mil membros em fevereiro de 2004, segundo Hanselman [@hanselman-ineta-2004]; seu encerramento, no fim de 2015, foi atribuído à falta de receita regular [@giard-ineta-2015].
 
-**Alcance.** O relatório Octoverse 2026, do GitHub, publicado em 28/10/2026, coloca o Brasil em terceiro lugar entre os países em número de desenvolvedores na plataforma, com 10,2 milhões em setembro de 2026 [@octoverse-2026]. O número mede desenvolvedores no GitHub, e não de .NET. O relatório não traz nenhuma ocorrência de ".NET" e não dá ranking nem número de contribuições de C#; o C# aparece só na seção sobre linguagens, agrupado com Java e C++ numa faixa de cerca de 21% a 34% das *pull requests* mescladas com envolvimento de IA, e numa projeção de contribuidores mensais por linguagem [@octoverse-2026]. Por isso o livro não usa o Octoverse como medida de uso do .NET.
+**Alcance.** O relatório Octoverse 2026, do GitHub, publicado em 28/10/2026, coloca o Brasil em terceiro lugar entre os países em número de desenvolvedores na plataforma, com 10,2 milhões em setembro de 2026 [@octoverse-2026]. O número mede desenvolvedores no GitHub, e não de .NET. O relatório não traz nenhuma ocorrência de ".NET" e não dá ranking nem número de contribuições de C#; o C# aparece só na seção sobre linguagens, agrupado com Java e C++ numa faixa de cerca de 21% a 34% das solicitações de mudança (*pull requests*) mescladas com envolvimento de IA, e numa projeção de contribuidores mensais por linguagem [@octoverse-2026]. Por isso o livro não usa o Octoverse como medida de uso do .NET.
 
 ### A transição cultural
 
-O capítulo [-@sec-virada-aberta] mostrou o que a Microsoft **prometeu** em 2014: repositório público como sistema principal, revisões públicas, documentos de design compartilhados e contribuições por *pull request* [@dotnet-core-open-source-2014]. Cultura, porém, se vê quando uma decisão colide com a promessa. Um caso bem documentado, de outubro de 2021, mostra o novo hábito em ação e os seus limites.
+O capítulo [-@sec-virada-aberta] mostrou o que a Microsoft **prometeu** em 2014: repositório público como sistema principal, revisões públicas, documentos de design compartilhados e contribuições por solicitação de mudança (*pull request*, PR) [@dotnet-core-open-source-2014]. Cultura, porém, se vê quando uma decisão colide com a promessa. Um caso bem documentado, de outubro de 2021, mostra o novo hábito em ação e os seus limites.
 
-**O caso do Hot Reload.** O *Hot Reload* aplica mudanças de código a um programa em execução, sem reiniciá-lo; o comando `dotnet watch` é a forma de usá-lo pela linha de comando. A @tbl-hot-reload reconstrói a sequência pelas postagens e pelas páginas do GitHub.
+**O caso do Hot Reload.** O Hot Reload aplica mudanças de código a um programa em execução, sem reiniciá-lo; o comando `dotnet watch` é a forma de usá-lo pela linha de comando. A @tbl-hot-reload reconstrói a sequência pelas postagens e pelas páginas do GitHub.
 
 | Data | Fato | Fonte |
 | --- | --- | --- |
@@ -75,7 +75,7 @@ O capítulo [-@sec-virada-aberta] mostrou o que a Microsoft **prometeu** em 2014
 
 : A remoção e a reversão do Hot Reload no `dotnet watch` {#tbl-hot-reload}
 
-Hunter admite, na própria postagem, dois erros: a equipe subestimou quantos desenvolvedores dependiam do uso pela linha de comando junto com o Visual Studio, e **removeu o código-fonte**, em vez de apenas deixar de chamar o caminho de código [@hunter-hot-reload-cli-2021]. Dos três dias entre a decisão e a reversão, dois foram de discussão pública no repositório. O fato central, para este capítulo, é que a reversão entrou pelo mesmo mecanismo de contribuição aberta que a Microsoft havia prometido: foi um membro da comunidade que abriu o PR (*pull request*, solicitação de mudança), e a Microsoft o aprovou [@sdk-pr-22262; @hunter-hot-reload-cli-2021].
+Hunter admite, na própria postagem, dois erros: a equipe subestimou quantos desenvolvedores dependiam do uso pela linha de comando junto com o Visual Studio, e **removeu o código-fonte**, em vez de apenas deixar de chamar o caminho de código [@hunter-hot-reload-cli-2021]. Dos três dias entre a decisão e a reversão, dois foram de discussão pública no repositório. O fato central, para este capítulo, é que a reversão entrou pelo mesmo mecanismo de contribuição aberta que a Microsoft havia prometido: foi um membro da comunidade que abriu o PR, e a Microsoft o aprovou [@sdk-pr-22262; @hunter-hot-reload-cli-2021].
 
 Sobre a data, a decisão foi anunciada na postagem de 20/10, e a postagem do RC2 (12/10) não trata do tema [@dotnet-6-rc2-2021; @lyalin-hot-reload-2021]. Também não foram achados pronunciamentos públicos de integrantes do conselho da .NET Foundation sobre o episódio, nem uma mudança de processo concreta; Hunter fala só em compromisso geral de desenvolver o .NET em público e aprender com os erros [@hunter-hot-reload-cli-2021]. 
 
@@ -160,7 +160,7 @@ Um comentário numa issue diz que a decisão foi um "fiasco" da .NET Foundation.
 
 ## Resumo
 
-- O livro registra de cada pessoa só o papel que uma fonte pública lhe dá; as lacunas (como a origem do .NET como um todo, que nenhuma entrevista citada conta) são ditas ao leitor.
+- O livro registra de cada pessoa só o papel que uma fonte pública lhe dá; as lacunas (como a origem do .NET como um todo, que o livro não reconstrói) são ditas ao leitor.
 - Comunidade, nas fontes do capítulo, significa eventos (o .NET Conf, que a página de 2026 chama de 16ª edição), grupos locais apoiados pela .NET Foundation e contribuição direta ao código.
 - Em outubro de 2021, a Microsoft anunciou que o Hot Reload do `dotnet watch` ficaria só no Visual Studio e, três dias depois, reverteu a decisão, a partir de um PR da comunidade e com um pedido de desculpas.
 - As contribuições a `dotnet/runtime` seguem um fluxo escrito (issue, PR, assinatura do CLA antes do merge, revisão por responsáveis de área) e as APIs novas passam por uma revisão formal.
@@ -184,7 +184,7 @@ Um comentário numa issue diz que a decisão foi um "fiasco" da .NET Foundation.
 
 1. Segundo Icaza, Guthrie anunciou a abertura do código sob a licença MIT, com uma promessa de patentes (capítulo [-@sec-virada-aberta]); o livro não afirma o que ele pensava ou queria, porque nenhuma fonte citada o documenta [@icaza-open-source-2014].
 2. Toub: autor da postagem de desempenho do .NET 10, com o cargo de *Distinguished Engineer* [@dotnet-10-desempenho-2025]. Hunter: diretor de gerenciamento de programa, autor do pedido de desculpas [@hunter-hot-reload-cli-2021].
-3. O lançamento do .NET 11 e do Visual Studio 2026; a página diz que foi a 16ª edição [@dotnet-conf-2026].
+3. O lançamento do .NET 11 e do Visual Studio 2026, nas palavras da página do evento; foi a 16ª edição [@dotnet-conf-2026]. A página não diz qual versão do Visual Studio 2026 celebra.
 4. 20/10/2021, anúncio de que o Hot Reload ficaria só no Visual Studio; 21/10, issue pedindo a justificativa; 22/10, PR da comunidade revertendo a remoção; 23/10, merge e pedido de desculpas [@lyalin-hot-reload-2021; @sdk-issue-22247; @sdk-pr-22262; @hunter-hot-reload-cli-2021].
 5. Subestimou quantos desenvolvedores dependiam do uso pela linha de comando e removeu o código-fonte em vez de só deixar de chamá-lo [@hunter-hot-reload-cli-2021].
 6. Porque a reversão veio por um PR da comunidade, aprovado pela Microsoft; a ressalva é que a decisão foi anunciada antes da discussão e que as fontes não mostram mudança de processo [@sdk-pr-22262; @hunter-hot-reload-cli-2021].

@@ -14,7 +14,7 @@ Ao terminar este capítulo, você será capaz de:
 
 O capítulo [-@sec-clr-cil-jit] descreveu o motor: o CLR (*Common Language Runtime*, ambiente comum de execução de linguagens), a CIL (*Common Intermediate Language*, linguagem intermediária comum) e o JIT (*just-in-time*, sob demanda). Ninguém, porém, escreve um programa chamando o motor diretamente. Escreve-se sobre bibliotecas, e é nelas que a promessa de produtividade de 2000 e 2002 foi cumprida ou não. A documentação do .NET Framework resume a estrutura em duas partes: o CLR e a biblioteca de classes do .NET Framework, que ela descreve como uma coleção abrangente e orientada a objetos de tipos reutilizáveis, usada para construir desde aplicações de linha de comando até as baseadas em ASP.NET [@msl-visao-framework]. Já o comunicado de ratificação da Ecma, que o capítulo [-@sec-nascimento-do-dotnet] citou, tinha dito algo muito parecido em 2001: o .NET Framework tem duas partes, o *common language runtime* e um conjunto hierárquico de bibliotecas, entre elas o ASP.NET, o ADO.NET e o Windows Forms [@ms-ecma-ratifica-2001].
 
-Este capítulo percorre essas bibliotecas em camadas, de baixo para cima: primeiro a base, a BCL; depois o acesso a dados, o ADO.NET; depois os modelos de aplicação para a área de trabalho (Windows Forms e WPF), para a web (ASP.NET) e para serviços (ASMX e WCF). A pergunta que guia a leitura é "que problema cada camada resolvia, na época, e o que veio depois dela?".
+Este capítulo percorre essas bibliotecas em camadas, de baixo para cima: primeiro a base, a BCL; depois o acesso a dados, o ADO.NET; depois os modelos de aplicação para a área de trabalho (Windows Forms e WPF), para a web (ASP.NET) e para serviços (ASMX e WCF). O capítulo [-@sec-introducao] os chamou de pilhas de aplicação (*app stacks*), o nome da documentação de dezembro de 2026; daqui em diante, o livro usa modelos de aplicação. A pergunta que guia a leitura é "que problema cada camada resolvia, na época, e o que veio depois dela?".
 
 Um aviso de método. A maior parte da documentação consultada descreve o estado dessas tecnologias em dezembro de 2026, e várias já têm página dizendo o que é recomendado nessa data. Quando o texto atribui uma motivação histórica a uma tecnologia, ela vem de um documento que a afirma; o resto é descrição.
 
@@ -83,7 +83,7 @@ var visao = new DataView(tabela) { RowFilter = "Ano >= 2007", Sort = "Ano DESC" 
 
 No exemplo completo, com o SDK 10.0.202, a visão filtrada traz 2 linhas das 3 da tabela, ordenadas pelo ano em ordem decrescente. O ponto de ensino é que os tipos `DataTable`, `DataView` e `DataSet` continuam presentes no .NET de dezembro de 2026 (o exemplo roda no .NET 10), o que mostra que a BCL antiga não desapareceu.
 
-O que veio depois? A documentação de dezembro de 2026 faz duas indicações. Para novos aplicativos com SQL Server, usar o pacote NuGet `Microsoft.Data.SqlClient`; e, para uma abstração de nível mais alto, em que a aplicação trabalha contra um modelo conceitual em vez do modelo de armazenamento, o *ADO.NET Entity Framework* [@msl-visao-adonet]. As classes do ADO.NET do .NET Framework ficam em `System.Data.dll`, integradas às classes XML de `System.Xml.dll` [@msl-visao-adonet]. O Entity Framework é tema do capítulo [-@sec-ecossistema]. O ano de surgimento do ADO.NET Entity Framework e o da separação do provedor do SQL Server em pacote próprio não constam das fontes conferidas, e o livro não os data.
+O que veio depois? A documentação de dezembro de 2026 faz duas indicações. Para novos aplicativos com SQL Server, usar o pacote NuGet `Microsoft.Data.SqlClient`; e, para uma abstração de nível mais alto, em que a aplicação trabalha contra um modelo conceitual em vez do modelo de armazenamento, o *ADO.NET Entity Framework* [@msl-visao-adonet]. As classes do ADO.NET do .NET Framework ficam em `System.Data.dll`, integradas às classes XML de `System.Xml.dll` [@msl-visao-adonet]. O capítulo [-@sec-ecossistema] trata do Entity Framework e data o surgimento dele. O ano da separação do provedor do SQL Server em pacote próprio não consta das fontes conferidas, e o livro não o data.
 
 ### Aplicações de área de trabalho: Windows Forms
 
@@ -101,7 +101,7 @@ A própria página nota que a ideia será familiar para quem trabalha com ASP.NE
 
 Outros pilares do WPF segundo a mesma documentação: controles e um sistema de layout com posicionamento relativo, que se adapta a mudanças de tamanho de janela e de configurações de tela; um motor de **vinculação de dados** (*data binding*) que copia dados dos objetos gerenciados para os controles e devolve as alterações; gráficos 2D e 3D e animação; texto e tipografia de alta qualidade; e estilos, modelos (*templates*) e recursos para personalizar a experiência [@msl-visao-wpf]. A unidade de medida é o pixel independente de dispositivo, de 1/96 de polegada [@msl-visao-wpf]. Comparado ao WinForms, o WPF muda o modelo de desenho (vetorial e acelerado por *hardware*) e o modelo de construção (marcação mais código por trás). Como o WinForms desenha seus controles não é descrito nas fontes conferidas, e o livro não faz essa comparação.
 
-Há um fato relevante em dezembro de 2026: o WPF também tem duas implementações, a de código aberto que roda no .NET e a do .NET Framework 4; e, embora o .NET seja multiplataforma, o WPF só funciona no Windows [@msl-visao-wpf]. O capítulo [-@sec-silverlight-windows-phone-uwp] volta ao tema quando falar da UWP (*Universal Windows Platform*).
+Há um fato relevante em dezembro de 2026: o WPF também tem duas implementações, a de código aberto que roda no .NET e a do .NET Framework 4; e, embora o .NET seja multiplataforma, o WPF só funciona no Windows [@msl-visao-wpf]. O capítulo [-@sec-silverlight-windows-phone-uwp] volta ao WPF ao contar a origem do Silverlight.
 
 ### Aplicações web: ASP.NET Web Forms
 
@@ -170,7 +170,7 @@ O tipo `System.Collections.Generic.List<T>` pertence a qual espaço de nomes, e 
 
 ## Resumo
 
-- O .NET Framework é o CLR mais uma biblioteca de classes; a BCL é a base de uso geral sobre a qual as camadas de aplicação são construídas.
+- O .NET Framework é o CLR mais uma biblioteca de classes; a BCL é a base de uso geral sobre a qual os modelos de aplicação são construídos.
 - As coleções mostram a evolução da BCL: de `System.Collections`, com `Object`, para as coleções genéricas, com tipo conferido na compilação.
 - A TPL, nos espaços de nomes `System.Threading` e `System.Threading.Tasks`, cuida de particionar o trabalho, agendar *threads* e cancelar; a documentação a apresenta como o novo modelo assíncrono e paralelo a partir do .NET Framework 4.
 - O ADO.NET separa o acesso a dados (provedores) da manipulação (`DataSet`), e, em dezembro de 2026, é complementado por pacotes como o `Microsoft.Data.SqlClient` e pelo Entity Framework.
@@ -193,7 +193,7 @@ O tipo `System.Collections.Generic.List<T>` pertence a qual espaço de nomes, e 
 
 ## Gabarito dos exercícios {.unnumbered}
 
-1. O conjunto de bibliotecas que compõe os espaços de nomes `System.*` (e, em menor grau, `Microsoft.*`), de uso geral e de nível baixo, sobre o qual as estruturas de aplicação são construídas [@msl-glossario-dotnet].
+1. O conjunto de bibliotecas que compõe os espaços de nomes `System.*` (e, em menor grau, `Microsoft.*`), de uso geral e de nível baixo, sobre o qual os modelos de aplicação são construídos [@msl-glossario-dotnet].
 2. Porque os tipos de `System.Collections` guardam `Object`, e as genéricas conferem o tipo na compilação [@msl-colecoes-vb; @msl-tipos-colecoes].
 3. Provedores de dados cuidam de conexão, comandos e resultados; o `DataSet` guarda e manipula os dados na memória, mesmo sem provedor [@msl-visao-adonet].
 4. Filtra (`Ano >= 2007`) e ordena (`Ano DESC`) as linhas da `DataTable`; os dados são criados na memória, e o `DataTable` não depende de conexão [@msl-visao-adonet].

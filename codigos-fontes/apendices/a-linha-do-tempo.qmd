@@ -8,7 +8,7 @@ Reunir, em uma só linha do tempo, os marcos da plataforma contados nos capítul
 
 ### Como ler
 
-As tabelas são divididas por período. Os blocos se sobrepõem; dentro de cada um, as linhas seguem a ordem do tempo. A coluna "Cap." indica o capítulo. Datas aproximadas aparecem como o capítulo as escreveu (mês ou ano). Quando o capítulo diz que uma data não foi conferida, o apêndice não a repete.
+As tabelas são divididas por período. Os blocos se sobrepõem; dentro de cada um, as linhas seguem a ordem do tempo. A coluna "Cap." indica o capítulo. Datas aproximadas aparecem como o capítulo as escreveu (mês ou ano). Quando o capítulo diz que uma data não foi conferida, o apêndice não a repete. As datas do .NET Framework 2.0 em diante são as de início do ciclo de vida na política da Microsoft, que podem diferir do dia do lançamento (capítulo [-@sec-versoes-1-a-4-8]).
 
 ### Antes do .NET (1991 a 2001)
 
@@ -66,7 +66,7 @@ As tabelas são divididas por período. Os blocos se sobrepõem; dentro de cada 
 | 16/09/2020 | Decisão de não lançar nova versão do .NET Standard | [-@sec-dotnet-standard-e-dotnet-5] | [@dotnet-standard-futuro-2020] |
 | 10/11/2020 | .NET 5.0 | [-@sec-dotnet-standard-e-dotnet-5] | [@dotnet-5-0-2020] |
 | 12/10/2021 | Fim do suporte ao Silverlight | [-@sec-silverlight-windows-phone-uwp] | [@msl-silverlight-fim] |
-| 20/10/2021 | *Hot Reload* só no Visual Studio (anúncio); decisão revertida em 23/10/2021 | [-@sec-pessoas-e-cultura] | [@lyalin-hot-reload-2021; @hunter-hot-reload-cli-2021] |
+| 20/10/2021 | Hot Reload só no Visual Studio (anúncio); decisão revertida em 23/10/2021 | [-@sec-pessoas-e-cultura] | [@lyalin-hot-reload-2021; @hunter-hot-reload-cli-2021] |
 | 08/11/2021 | .NET 6 | [-@sec-dotnet-6-ao-10] | [@dotnet-6-2021] |
 | 23/05/2022 | .NET MAUI | [-@sec-ecossistema] | [@maui-2022] |
 | 14/11/2023 | .NET 8 | [-@sec-dotnet-6-ao-10] | [@dotnet-8-2023] |

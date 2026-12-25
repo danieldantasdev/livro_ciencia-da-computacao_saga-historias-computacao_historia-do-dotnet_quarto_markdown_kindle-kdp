@@ -1,6 +1,6 @@
 # Sumário
 
-Sumário aprovado pelo Daniel em 14/12/2026. As datas, versões e nomes citados nos objetivos marcados "(a verificar)" dependem de conferência em fonte primária antes da escrita. A divisão com *A História do C#* é: aquele livro trata da linguagem C# (compilador, processo de design aberto, versões e pessoas da linguagem); este volume trata da plataforma, do runtime e do ecossistema, e só resume o que aquele livro já cobre, com remissão.
+Sumário aprovado pelo Daniel em 14/12/2026 e atualizado em 25/12/2026, depois da leitura do livro inteiro (tarefa #331): o título, os objetivos e os tópicos de cada capítulo são os que o texto entrega (os tópicos são os títulos das seções), e as marcas de conferência pendente dos objetivos e dos tópicos saíram, porque as datas, as versões e os nomes foram conferidos em fonte na escrita. As datas de escrita e as estimativas de páginas são as do plano original. A divisão com *A História do C#* é: aquele livro trata da linguagem C# (compilador, processo de design aberto, versões e pessoas da linguagem); este volume trata da plataforma, do runtime e do ecossistema, e só resume o que aquele livro já cobre, com remissão.
 
 Padrão por capítulo: objetivos, conteúdo, exemplos, resumo, exercícios. O livro traz linha do tempo e quadro de versões. Código só onde ajuda, testado, com a versão indicada.
 
@@ -32,16 +32,20 @@ Arquivo: `codigos-fontes/capitulos/01-introducao.qmd`. Escrita de 2027-01-04 a 2
 
 **Objetivos de aprendizagem**
 
-- Distinguir os sentidos da palavra "NET" (plataforma, runtime, bibliotecas e ferramentas) ao longo da história (a verificar)
-- Situar o .NET na saga Histórias das Plataformas e Frameworks e entender a divisão de assuntos com o livro *A História do C#*
+- Distinguir os sentidos da palavra ".NET" (plataforma, ambiente de execução, bibliotecas e ferramentas) ao longo da história
+- Situar o .NET na saga Histórias das Plataformas e Frameworks e entender a divisão de assuntos com o volume [a verificar], *A História do C#*
 - Saber ler as linhas do tempo e os calendários de versões usados no livro
 
 **Tópicos**
 
-- O que se entende por .NET hoje e o que se entendia em 2002 (a verificar)
-- Mapa do livro: cinco partes e a ordem dos capítulos
-- Convenções: termos em itálico, linhas do tempo, quadros de versões e exemplos de código
-- Como este livro se relaciona com *A História do C#*
+- Um programa de cinco linhas
+- O que se entende por .NET em dezembro de 2026
+- O que se entendia em 2002
+- Um nome, vários sentidos
+- Uma linha do tempo de versões
+- O .NET e o C#: a divisão entre os dois livros
+- O mapa do livro
+- Convenções do livro
 
 ### Capítulo 2: O mundo pré-.NET: COM, Visual Basic, MFC, Java e a disputa com a Sun (~22 páginas)
 
@@ -49,15 +53,20 @@ Arquivo: `codigos-fontes/capitulos/02-mundo-pre-dotnet.qmd`. Escrita de 2027-01-
 
 **Objetivos de aprendizagem**
 
-- Descrever o panorama de desenvolvimento para Windows antes do .NET: COM, Visual Basic, MFC e ASP clássico (a verificar)
-- Explicar por que a Microsoft precisou de uma nova plataforma, com base em fontes primárias
+- Descrever o panorama de desenvolvimento para Windows antes do .NET: COM (*Component Object Model*, modelo de objetos componentes), Visual Basic, MFC (*Microsoft Foundation Classes*, classes de fundação da Microsoft) e ASP clássico
+- Comparar os problemas do mundo anterior com os objetivos declarados do .NET Framework, separando fato de interpretação, com base na documentação oficial e nos comunicados da época
 - Resumir a disputa com a Sun em torno do Java sem atribuir intenções não documentadas
 
 **Tópicos**
 
-- COM e a história dos componentes no Windows
-- Visual Basic, MFC e o ASP clássico como modelos de desenvolvimento
-- Java e a disputa judicial com a Sun (datas e termos a verificar)
+- Um problema que qualquer programador de Windows conhecia
+- O panorama em uma linha do tempo
+- COM: componentes de software em formato binário
+- Visual Basic: o desenvolvimento por arrastar e soltar
+- MFC: C++ orientado a objetos para o Windows
+- ASP clássico: páginas dinâmicas no servidor
+- Java e a disputa com a Sun
+- Por que uma nova plataforma?
 - O que os desenvolvedores esperavam de uma nova plataforma
 
 ### Capítulo 3: Do projeto interno à Microsoft .NET: nascimento, nomes de código e lançamento de 2002 (~23 páginas)
@@ -66,16 +75,23 @@ Arquivo: `codigos-fontes/capitulos/03-nascimento-do-dotnet.qmd`. Escrita de 2027
 
 **Objetivos de aprendizagem**
 
-- Reconstituir, com fontes, a cronologia do projeto interno até o lançamento público (a verificar)
-- Identificar os nomes de código e de marketing usados e como mudaram (a verificar)
-- Avaliar a recepção inicial da plataforma e as promessas feitas no lançamento
+- Reconstituir, com fontes, a cronologia do projeto até o lançamento público, de 2000 a 2002
+- Identificar os nomes de código e de marketing usados e como mudaram
+- Distinguir o que a Microsoft prometeu no lançamento do que as fontes conferidas registram sobre a recepção inicial
 
 **Tópicos**
 
-- Origem do projeto dentro da Microsoft (a verificar)
-- Nomes de código e a escolha do nome comercial
-- Anúncio público e lançamento da versão 1.0
-- Primeira recepção: imprensa, desenvolvedores e concorrência
+- O dia em que o ".NET" ganhou um nome
+- O que se sabe sobre a origem interna
+- Cronologia pública, de 2000 a 2002
+- Do nome de trabalho ao nome comercial
+- C# e a infraestrutura de linguagens
+- A PDC de 2000: o .NET Framework chega aos desenvolvedores
+- Dos betas à versão final
+- O lançamento de 13 de fevereiro de 2002
+- As promessas do lançamento
+- Primeira recepção
+- O que a Parte I deixa para o resto do livro
 
 ## Parte II: .NET Framework (~100 páginas)
 
@@ -85,18 +101,23 @@ Arquivo: `codigos-fontes/capitulos/04-clr-cil-jit.qmd`. Escrita de 2027-02-01 a 
 
 **Objetivos de aprendizagem**
 
-- Explicar o papel do CLR, da CIL e do JIT e como eles se encaixam
-- Descrever o ciclo do código-fonte até a execução, de forma correta e testada em exemplo
-- Relacionar o CTS e o CLS com a interoperabilidade entre linguagens
+- Explicar o papel do CLR (*Common Language Runtime*, ambiente comum de execução de linguagens), da CIL (*Common Intermediate Language*, linguagem intermediária comum) e do JIT (*just-in-time*, sob demanda) e como eles se encaixam
+- Descrever o caminho do código-fonte até a execução e observá-lo no programa do exemplo
+- Relacionar o CTS (*Common Type System*, sistema de tipos comum) e o CLS (*Common Language Specification*, especificação comum de linguagens) com a interoperabilidade entre linguagens
 
 **Tópicos**
 
-- Compilação para CIL e execução pelo CLR
-- Compilação JIT e metadados de assemblies
+- Por que começar pelo coração da plataforma
+- O ciclo completo, em quatro passos
+- O CLR: o ambiente comum de execução
+- A CIL e os metadados: o que o compilador entrega
+- Exemplo: ver os metadados e a CIL de verdade
+- A compilação JIT: do intermediário ao código de máquina
 - CTS e CLS: tipos e regras comuns
-- Gerenciamento de memória e coleta de lixo em visão geral
-- O DLR: serviços para linguagens dinâmicas sobre o CLR
-- Exemplo curto de código com a versão do SDK indicada
+- Gerenciamento de memória e coleta de lixo, em visão geral
+- O DLR: serviços para linguagens dinâmicas
+- Juntando as peças
+- O que a arquitetura prometeu e o que ficou para os próximos capítulos
 
 ### Capítulo 5: A BCL e as camadas de aplicação: WinForms, ASP.NET, ADO.NET, WCF, WPF (~30 páginas)
 
@@ -104,18 +125,23 @@ Arquivo: `codigos-fontes/capitulos/05-bcl-e-camadas-de-aplicacao.qmd`. Escrita d
 
 **Objetivos de aprendizagem**
 
-- Descrever o papel da BCL e dos principais conjuntos de bibliotecas do .NET Framework
-- Comparar os modelos de aplicação WinForms, ASP.NET, WPF e WCF quanto ao problema que cada um resolvia
+- Descrever o papel da BCL (*Base Class Library*, biblioteca de classes base) e dos principais conjuntos de bibliotecas do .NET Framework
+- Comparar os modelos de aplicação WinForms, ASP.NET, WPF (*Windows Presentation Foundation*) e WCF (*Windows Communication Foundation*) quanto ao problema que cada um resolvia
 - Explicar o papel do ADO.NET no acesso a dados e como ele se relaciona com o que veio depois
 
 **Tópicos**
 
-- A BCL e seu crescimento ao longo das versões (a verificar)
+- Do motor ao carro inteiro
+- A BCL: a base comum
 - Tarefas e paralelismo: a TPL
-- Aplicações de área de trabalho: WinForms e WPF
-- Aplicações web: ASP.NET Web Forms e MVC
+- Um mapa das camadas
+- ADO.NET: o acesso a dados
+- Aplicações de área de trabalho: Windows Forms
+- Aplicações de área de trabalho: WPF
+- Aplicações web: ASP.NET Web Forms
+- Aplicações web: ASP.NET MVC
 - Serviços: ASMX e WCF
-- Acesso a dados: ADO.NET
+- Juntando tudo: uma plataforma para vários problemas
 
 ### Capítulo 6: As versões 1.0 a 4.8: marcos e decisões de design (~28 páginas)
 
@@ -123,17 +149,21 @@ Arquivo: `codigos-fontes/capitulos/06-versoes-1-a-4-8.qmd`. Escrita de 2027-02-1
 
 **Objetivos de aprendizagem**
 
-- Montar uma linha do tempo das versões do .NET Framework 1.0 a 4.8 com datas conferidas
-- Explicar as decisões de design mais relevantes de cada versão e seus motivos documentados
-- Reconhecer o modelo de instalação lado a lado e a implantação atrelada ao Windows (a verificar)
+- Montar uma linha do tempo das versões do .NET Framework 1.0 a 4.8 com as datas que a política de ciclo de vida registra
+- Descrever os recursos e as decisões de instalação de cada versão, separando o que a documentação afirma do que é interpretação
+- Reconhecer o modelo de instalação lado a lado e a implantação atrelada ao Windows
 
 **Tópicos**
 
-- Quadro de versões e marcos (datas a verificar)
-- Mudanças de runtime e de bibliotecas por versão
+- Por que um capítulo só de versões
+- Duas numerações: a do produto e a do CLR
+- As versões, as datas e o CLR
+- As decisões de design, versão a versão
 - O que os genéricos mudaram no CLR
-- Compatibilidade, instalação lado a lado e GAC (a verificar)
-- Fim do desenvolvimento ativo do .NET Framework
+- Instalação, camadas e o fim do empilhamento
+- A implantação atrelada ao Windows
+- O fim do desenvolvimento ativo
+- O que fica das versões
 
 ### Capítulo 7: Padronização (Ecma/ISO) e a promessa de portabilidade (~14 páginas)
 
@@ -141,16 +171,21 @@ Arquivo: `codigos-fontes/capitulos/07-padronizacao-e-portabilidade.qmd`. Escrita
 
 **Objetivos de aprendizagem**
 
-- Explicar o que foi padronizado (CLI e C#) e por que isso importava
+- Explicar o que foi padronizado (CLI (*Common Language Infrastructure*, infraestrutura comum de linguagens) e C#) e por que isso importava
 - Distinguir padrão de implementação e o que a promessa de portabilidade cumpriu ou não
 - Descrever o papel dos padrões ECMA-334 e ECMA-335 sem reproduzir seu texto
 
 **Tópicos**
 
-- O processo de padronização na ECMA e na ISO (a verificar)
+- A promessa que ficou pela metade
+- O que foi padronizado: duas especificações
+- As edições ao longo do tempo
 - O que os padrões cobrem e o que ficou de fora
-- A promessa de portabilidade e o que a realidade entregou
+- Patentes: a base legal para implementar
+- A realidade da portabilidade
 - Impacto sobre projetos independentes
+- Um exemplo concreto: o que o formato garante
+- O que fica deste capítulo
 
 ## Parte III: Alternativas e a virada aberta (~90 páginas)
 
@@ -160,16 +195,20 @@ Arquivo: `codigos-fontes/capitulos/08-mono-xamarin-unity.qmd`. Escrita de 2027-0
 
 **Objetivos de aprendizagem**
 
-- Contar a história do Mono e das pessoas que o criaram, com base em fontes públicas
-- Explicar como o Xamarin levou o .NET a dispositivos móveis e como foi incorporado pela Microsoft (a verificar)
+- Contar a história do Mono e das pessoas que o criaram
+- Explicar como o Xamarin levou o .NET a dispositivos móveis e como foi incorporado pela Microsoft
 - Descrever o papel do Mono na engine Unity e suas consequências para o ecossistema de jogos
 
 **Tópicos**
 
-- Origem do Mono e o projeto de código aberto (a verificar)
-- Xamarin: iOS e Android com .NET
-- Unity e seu uso de .NET: histórico e limitações
-- Aquisição do Xamarin pela Microsoft (data a verificar)
+- De onde vem a pergunta
+- O nascimento do Mono (2000 a 2004)
+- Um ecossistema dentro do ecossistema
+- A virada de 2011: do Mono da Novell à Xamarin
+- A aquisição pela Microsoft (2016)
+- O Mono na Unity
+- O fim do ciclo do Mono
+- O que fica deste capítulo
 
 ### Capítulo 9: Silverlight, Windows Phone e UWP: becos sem saída e lições (~28 páginas)
 
@@ -177,16 +216,19 @@ Arquivo: `codigos-fontes/capitulos/09-silverlight-windows-phone-uwp.qmd`. Escrit
 
 **Objetivos de aprendizagem**
 
-- Descrever o propósito e o fim do Silverlight, do Windows Phone e da UWP com datas conferidas
+- Descrever o propósito e o fim do Silverlight, do Windows Phone e da UWP (*Universal Windows Platform*)
 - Analisar os motivos desses becos sem saída, separando fato documentado de interpretação
 - Extrair lições de estratégia de plataforma para quem constrói ou escolhe tecnologia
 
 **Tópicos**
 
-- Silverlight: promessa, adoção e descontinuação (datas a verificar)
-- Windows Phone e a plataforma móvel da Microsoft
-- UWP e a visão de aplicativo universal
-- Lições para quem depende de uma plataforma
+- Por que um capítulo sobre o que não vingou
+- Silverlight: a promessa
+- Silverlight: a virada de 2010 e o fim
+- Windows Phone: o telefone com .NET
+- UWP: a visão do aplicativo universal
+- Um exemplo curto: os nomes que sobreviveram
+- Lições
 
 ### Capítulo 10: A virada: .NET Foundation, código aberto, Roslyn e o .NET Core (~32 páginas)
 
@@ -194,17 +236,22 @@ Arquivo: `codigos-fontes/capitulos/10-virada-aberta.qmd`. Escrita de 2027-03-22 
 
 **Objetivos de aprendizagem**
 
-- Reconstituir a cronologia da abertura do .NET e do surgimento do .NET Core (a verificar)
+- Reconstituir a cronologia da abertura do .NET e do surgimento do .NET Core
 - Explicar o papel da .NET Foundation e do licenciamento aberto
-- Situar o Roslyn como marco da abertura (sem detalhar o compilador, que é tema de *A História do C#*)
+- Situar o Roslyn como marco da abertura (sem detalhar o compilador, que é tema do volume [a verificar], *A História do C#*)
 
 **Tópicos**
 
-- O anúncio de abertura do .NET e o repositório no GitHub (data a verificar)
+- Onde os fios se encontram
+- Antes da virada: código disponível não é código aberto
+- Cronologia da abertura
+- O anúncio de novembro de 2014
+- O que é o .NET Core
 - A .NET Foundation e a governança
-- Roslyn como marco: compilador aberto e plataforma de compiladores
-- Do .NET Core ao projeto multiplataforma
-- Reação da comunidade
+- Licença e patentes
+- O Roslyn como marco
+- A reação da comunidade
+- O que fica deste capítulo
 
 ## Parte IV: .NET moderno (~120 páginas)
 
@@ -214,16 +261,22 @@ Arquivo: `codigos-fontes/capitulos/11-dotnet-core.qmd`. Escrita de 2027-04-01 a 
 
 **Objetivos de aprendizagem**
 
-- Descrever as versões do .NET Core 1.0 a 3.1 com datas e marcos conferidos
-- Explicar por que o ASP.NET foi reescrito e o que mudou na arquitetura (a verificar)
+- Descrever as versões do .NET Core 1.0 a 3.1 com datas e marcos
+- Explicar por que o ASP.NET foi reescrito e o que mudou na arquitetura
 - Comparar o .NET Core com o .NET Framework quanto a escopo e compatibilidade
 
 **Tópicos**
 
-- Quadro de versões do .NET Core (datas a verificar)
-- Reescrita do ASP.NET e o ASP.NET Core
-- Ferramentas: project.json e a volta ao MSBuild (a verificar)
-- Portabilidade do código existente
+- De uma promessa a um produto
+- O calendário de suporte
+- 2016: a reescrita e os nomes
+- Por que o ASP.NET foi reescrito
+- Do `project.json` de volta ao MSBuild
+- 2.0 a 2.2: compatibilidade e maturidade
+- 3.0: o desktop e o fim do ASP.NET Core no .NET Framework
+- O .NET Core diante do .NET Framework
+- Portar código existente
+- O que fica deste capítulo
 
 ### Capítulo 12: O .NET Standard e a unificação com o .NET 5 (~22 páginas)
 
@@ -231,33 +284,41 @@ Arquivo: `codigos-fontes/capitulos/12-dotnet-standard-e-dotnet-5.qmd`. Escrita d
 
 **Objetivos de aprendizagem**
 
-- Explicar o problema que o .NET Standard resolveu e por que foi depois abandonado como estratégia (a verificar)
+- Explicar o problema que o .NET Standard resolveu e por que deixou de ser a estratégia da plataforma
 - Descrever a decisão de unificação e o marco do .NET 5
-- Orientar a escolha de alvo de compilação em bibliotecas no cenário atual
+- Orientar a escolha de alvo de compilação em bibliotecas no cenário de dezembro de 2026
 
 **Tópicos**
 
-- Fragmentação entre .NET Framework, Mono e .NET Core
-- O .NET Standard e suas versões (a verificar)
-- A unificação e o .NET 5 (datas a verificar)
-- Consequências para bibliotecas e aplicações
+- Um problema de quem escreve bibliotecas
+- O problema: três bibliotecas de classes base
+- O que é o .NET Standard
+- 2018 e 2019: a divisão que o .NET Standard não curou
+- Como o .NET 5 uniria os runtimes
+- O fim do .NET Standard como estratégia
+- O lançamento do .NET 5
+- Escolher o alvo em dezembro de 2026
+- O que fica deste capítulo
 
-### Capítulo 13: Do .NET 6 ao .NET 10: ciclo anual, LTS e desempenho (~24 páginas)
+### Capítulo 13: Do .NET 6 ao .NET 11: ciclo anual, LTS e desempenho (~24 páginas)
 
 Arquivo: `codigos-fontes/capitulos/13-dotnet-6-ao-10.qmd`. Escrita de 2027-05-01 a 2027-05-09.
 
 **Objetivos de aprendizagem**
 
-- Montar o quadro de versões do .NET 6 ao .NET 10 com datas e suporte conferidos
-- Explicar o ciclo anual de lançamentos e a diferença entre versões LTS e as demais (a verificar)
+- Montar o quadro de versões do .NET 6 ao .NET 11 com datas e suporte
+- Explicar o ciclo anual de lançamentos e a diferença entre as versões de suporte de longo prazo (LTS) e as demais
 - Resumir os principais ganhos de desempenho por versão com base nas postagens oficiais
 
 **Tópicos**
 
-- Calendário de lançamentos anual (a verificar)
-- LTS e suporte padrão: o que muda para quem usa
+- Uma plataforma, uma data por ano
+- O quadro de versões
+- O ciclo anual
 - Marcos de cada versão
-- O papel das postagens anuais sobre desempenho
+- O papel das postagens de desempenho
+- O que essas versões mudaram para quem usa
+- O que fica deste capítulo
 
 ### Capítulo 14: Runtime e ferramentas modernas: GC, tiered JIT, AOT, SDK, NuGet e dotnet CLI (~26 páginas)
 
@@ -265,17 +326,19 @@ Arquivo: `codigos-fontes/capitulos/14-runtime-e-ferramentas-modernas.qmd`. Escri
 
 **Objetivos de aprendizagem**
 
-- Explicar o funcionamento geral do GC, da compilação em camadas e do AOT, sem entrar em detalhe não verificado
-- Descrever o papel do SDK, do NuGet e da dotnet CLI no fluxo de trabalho atual
-- Executar um exemplo simples de publicação com AOT e comparar com a publicação comum (a verificar a versão)
+- Explicar o funcionamento geral do coletor de lixo (gerações, modos de estação de trabalho e de servidor), da compilação em camadas e do Native AOT (*ahead-of-time*, antecipada), com base na documentação oficial
+- Descrever o papel do SDK (*software development kit*, kit de desenvolvimento de software), do NuGet e da `dotnet` CLI (*command-line interface*, interface de linha de comando) no fluxo de trabalho do .NET em dezembro de 2026 e como eles se formaram
+- Publicar um programa pequeno de forma comum e com Native AOT e comparar o resultado
 
 **Tópicos**
 
-- Coletor de lixo: gerações e modos (a verificar)
-- Compilação em camadas (tiered JIT)
-- AOT nativo e suas restrições
-- SDK, NuGet e dotnet CLI
-- Exemplo testado com a versão do SDK indicada
+- Por dentro e por fora
+- O coletor de lixo e suas gerações
+- Estação de trabalho, servidor e segundo plano
+- Compilação em camadas
+- Native AOT
+- O SDK, a `dotnet` CLI e o NuGet
+- O que fica deste capítulo
 
 ### Capítulo 15: Ecossistema: Entity Framework, Blazor, MAUI, Aspire, nuvem e contêineres (~24 páginas)
 
@@ -284,15 +347,18 @@ Arquivo: `codigos-fontes/capitulos/15-ecossistema.qmd`. Escrita de 2027-05-21 a 
 **Objetivos de aprendizagem**
 
 - Situar cada componente do ecossistema moderno no problema que resolve
-- Descrever a trajetória do Entity Framework, do Blazor e do MAUI com datas conferidas
-- Relacionar o .NET com nuvem e contêineres sem recorrer a afirmações não verificadas
+- Descrever a trajetória do Entity Framework, do Blazor e do MAUI (*Multi-platform App UI*) com datas
+- Relacionar o .NET com nuvem e contêineres
 
 **Tópicos**
 
+- Uma plataforma e o que se constrói nela
 - Entity Framework e Entity Framework Core
-- Blazor e as variantes de hospedagem (a verificar)
-- MAUI e a sucessão do Xamarin.Forms (a verificar)
-- Aspire, nuvem e contêineres
+- Blazor e as formas de hospedagem
+- .NET MAUI e a sucessão do Xamarin.Forms
+- Aspire: orquestração de aplicações distribuídas
+- Nuvem e contêineres
+- O que fica deste capítulo
 
 ## Parte V: Pessoas, impacto e futuro (~70 páginas)
 
@@ -308,10 +374,13 @@ Arquivo: `codigos-fontes/capitulos/16-pessoas-e-cultura.qmd`. Escrita de 2027-06
 
 **Tópicos**
 
-- Pessoas-chave e seus papéis (a verificar cada um)
-- Comunidade, eventos e contribuições externas
-- Transição cultural para o código aberto
+- Como este capítulo trata pessoas
+- Quem aparece nas fontes, e com qual papel
+- Comunidade e eventos
+- A transição cultural
 - Governança e contribuição
+- Sustentabilidade: quando a comunidade é mantida por poucos
+- O que fica deste capítulo
 
 ### Capítulo 17: O .NET em perspectiva: comparação com JVM, Node, Go e Rust (~24 páginas)
 
@@ -319,16 +388,20 @@ Arquivo: `codigos-fontes/capitulos/17-perspectiva.qmd`. Escrita de 2027-06-11 a 
 
 **Objetivos de aprendizagem**
 
-- Comparar o .NET com a JVM, o Node, o Go e o Rust por critérios explícitos e justos
+- Comparar o .NET com a JVM (*Java Virtual Machine*, máquina virtual Java), o Node, o Go e o Rust por critérios explícitos e justos
 - Distinguir diferenças de design de diferenças de ecossistema e de mercado
 - Usar dados de pesquisas de mercado citados com fonte e data, quando houver
 
 **Tópicos**
 
-- Critérios de comparação (modelo de execução, ecossistema, ferramentas)
-- JVM e .NET: trajetórias paralelas
-- Node, Go e Rust: modelos diferentes
-- Pesquisas de mercado e suas limitações (a verificar)
+- Por que comparar, e como não errar
+- Critério 1: como o código chega à máquina
+- Critério 2: memória e concorrência
+- Critério 3: ciclo de versões e compatibilidade
+- Critério 4: governança
+- Critério 5: o mercado, em números e com limites
+- O que é diferença de design e o que é diferença de ecossistema
+- O que fica deste capítulo
 
 ### Capítulo 18: O presente e o futuro: conclusão e questões em aberto (~22 páginas)
 
@@ -336,22 +409,25 @@ Arquivo: `codigos-fontes/capitulos/18-presente-e-futuro.qmd`. Escrita de 2027-06
 
 **Objetivos de aprendizagem**
 
-- Resumir o estado atual da plataforma com base em fontes oficiais
+- Resumir o estado da plataforma em dezembro de 2026 com base em fontes oficiais
 - Apresentar as questões em aberto de forma honesta, separando fato de previsão
 - Fechar o volume [a verificar] da saga e apontar leituras e fontes para continuar
 
 **Tópicos**
 
-- Estado atual da plataforma e do roteiro oficial
-- Questões em aberto e riscos
-- Lições de uma história de mais de duas décadas (a verificar o intervalo)
+- Uma regra para falar do futuro
+- O estado em dezembro de 2026: o que as fontes dizem
+- O roteiro oficial
+- Inteligência artificial e o .NET
+- Questões em aberto
+- Lições de uma história de mais de duas décadas
 - Para continuar: leituras e fontes
 
 ## Apêndices (~25 páginas)
 
 Arquivos em `codigos-fontes/apendices/`. Escrita planejada de 2027-06-26 a 2027-06-30 (tarefa #29, milestone v0.6.0).
 
-- Apêndice A. Linha do tempo: os marcos da plataforma, com datas conferidas em fonte (a verificar)
-- Apêndice B. Recursos e marcos por versão do runtime e do SDK, em tabelas simples, com data e fonte (a verificar)
+- Apêndice A. Linha do tempo: os marcos da plataforma, com datas conferidas em fonte
+- Apêndice B. Recursos e marcos por versão do runtime e do SDK, em tabelas simples, com data e fonte
 - Apêndice C. Glossário: os termos do livro e a grafia adotada, a partir de `documentacoes/glossario.md`
-- Apêndice D. Fontes: as fontes lidas e conferidas, a partir de `documentacoes/fontes-a-pesquisar.md` e do `referencias.bib`
+- Apêndice D. Fontes: as fontes consultadas e conferidas, a partir de `documentacoes/fontes-a-pesquisar.md` e do `referencias.bib`
