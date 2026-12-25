@@ -20,7 +20,7 @@ A coluna CLR (*Common Language Runtime*, ambiente comum de execução de linguag
 | 3.0 | 21/11/2006 | 2.0 | WPF, WCF, WF e CardSpace |
 | 3.5 | 19/11/2007 | 2.0 | LINQ, árvores de expressão, AJAX no ASP.NET |
 | 4.0 | 12/04/2010 | 4 | CLR 4 e fim do empilhamento de versões |
-| 4.5 | 09/10/2012 | 4 | GC de servidor e JIT em segundo plano, E/S assíncrona, MEF |
+| 4.5 | 09/10/2012 | 4 | Coleta em segundo plano no GC de servidor, JIT em segundo plano, E/S assíncrona, MEF |
 | 4.6 | 29/07/2015 | 4 | RyuJIT de 64 bits, SIMD |
 | 4.8 | 18/04/2019 | 4 | Estabilidade, acessibilidade |
 | 4.8.1 | 09/08/2022 | 4 | Suporte nativo a Arm64 |
@@ -77,7 +77,7 @@ Detalhe nos capítulos [-@sec-dotnet-standard-e-dotnet-5] e [-@sec-dotnet-6-ao-1
 | --- | --- | --- | --- |
 | .NET 5 (*Current*) | 10/11/2020 | 10/05/2022 | Primeira etapa da unificação (repositório único, com parte do Mono); C# 9 |
 | .NET 6 (LTS) | 08/11/2021 | 12/11/2024 | Plataforma unificada; C# 10; Hot Reload; APIs mínimas |
-| .NET 7 (STS) | 08/11/2022 | 14/05/2024 | C# 11; .NET MAUI passa a integrar a versão |
+| .NET 7 (STS) | 08/11/2022 | 14/05/2024 | C# 11; .NET MAUI como parte do .NET 7 |
 | .NET 8 (LTS) | 14/11/2023 | 10/11/2026 | PGO dinâmico por padrão; Native AOT ampliado; Aspire; Blazor de pilha completa |
 | .NET 9 (STS) | 12/11/2024 | 10/11/2026 | GC de servidor adaptativo; exceções mais rápidas |
 | .NET 10 (LTS) | 11/11/2025 | 14/11/2028 | C# 14; JIT com melhor *inlining* e devirtualização |
@@ -91,7 +91,7 @@ Fontes:
 - .NET 5 a 8: [@dotnet-5-0-2020; @dotnet-6-2021; @dotnet-7-2022; @dotnet-8-2023];
 - .NET 9 a 11: [@dotnet-9-2024; @dotnet-10-2025; @dotnet-11-2026].
 
-A duração do suporte das versões STS mudou de 18 para 24 meses em 2025 (capítulo [-@sec-dotnet-6-ao-10]) [@dotnet-sts-24-meses-2025]. O .NET 5 saiu como versão *Current*, o nome que a categoria tinha na política da época (capítulo [-@sec-dotnet-standard-e-dotnet-5]). O .NET MAUI (*Multi-platform App UI*) foi lançado em 23/05/2022, antes do .NET 7, e o Native AOT (*ahead-of-time*, antecipada) aparece no .NET 7 (capítulos [-@sec-ecossistema] e [-@sec-runtime-e-ferramentas-modernas]). Para a situação após dezembro de 2026, consulte a política de suporte oficial, e não esta tabela.
+A duração do suporte das versões STS mudou de 18 para 24 meses em 2025 (capítulo [-@sec-dotnet-6-ao-10]) [@dotnet-sts-24-meses-2025]. O .NET 5 saiu como versão *Current*, o nome que a categoria tinha na política da época (capítulo [-@sec-dotnet-standard-e-dotnet-5]). O .NET MAUI (*Multi-platform App UI*) foi lançado em 23/05/2022, antes do .NET 7 (capítulo [-@sec-ecossistema]), e o Native AOT (*ahead-of-time*, antecipada) aparece no .NET 7 (capítulo [-@sec-runtime-e-ferramentas-modernas]). Para a situação após dezembro de 2026, consulte a política de suporte oficial, e não esta tabela.
 
 ### Marcos do runtime e do SDK por assunto
 

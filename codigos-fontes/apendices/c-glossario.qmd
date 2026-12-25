@@ -129,6 +129,9 @@ Reunir os termos do livro, com a grafia adotada. Os termos estão em ordem alfab
 **Middleware**
 :   Cada componente do *pipeline* de requisições do ASP.NET Core, que recebe a requisição, chama o próximo e retoma depois. Grafia: *middleware* em itálico na primeira ocorrência; no plural, "middlewares".
 
+**Modelo de aplicação**
+:   A estrutura sobre a qual se constrói um tipo de aplicação, como o Windows Forms, o ASP.NET, o WPF e o WCF; a documentação do .NET, em dezembro de 2026, fala em pilhas de aplicação (*app stacks*), nome que o livro só usa ao citá-la (capítulos [-@sec-introducao] e [-@sec-bcl-e-camadas-de-aplicacao]). Grafia: modelo de aplicação.
+
 **Moniker**
 :   *Target framework moniker* (TFM): o nome curto do framework de destino de um projeto (por exemplo `net48`, `sl5`, `net10.0`). Grafia: moniker, em itálico na primeira ocorrência, ou TFM.
 
@@ -207,8 +210,14 @@ Reunir os termos do livro, com a grafia adotada. Os termos estão em ordem alfab
 **Silverlight**
 :   A tecnologia de aplicações ricas para navegadores da Microsoft, com o CLR em um *plug-in*; versões 1.0 (2007) a 5, com suporte encerrado em 12 de outubro de 2021. Grafia: Silverlight.
 
+**Solicitação de mudança**
+:   A tradução fixada de *pull request*: a proposta de alteração enviada a um repositório, revisada antes de ser mesclada (capítulos [-@sec-virada-aberta] e [-@sec-pessoas-e-cultura]). Grafia: solicitação de mudança, com *pull request* em itálico na primeira ocorrência do capítulo; a sigla PR, só depois da expansão.
+
 **STS**
 :   *Standard-term support* (suporte de prazo padrão): categoria das versões de numeração ímpar do .NET, com dois anos de suporte na política de dezembro de 2026; antes chamada de *Current*. Grafia: STS.
+
+**Tipo de valor**
+:   *Value type*: o tipo em que a variável recebe uma cópia nova do valor a cada atribuição, como os números, as enumerações e as estruturas; o par é o tipo de referência, em que a variável aponta para o objeto original (capítulo [-@sec-clr-cil-jit]). Grafia: tipo de valor.
 
 **TPL**
 :   *Task Parallel Library* (biblioteca de tarefas): o conjunto de tipos e APIs dos espaços de nomes `System.Threading` e `System.Threading.Tasks` para programação paralela e assíncrona, que a documentação apresenta como o novo modelo a partir do .NET Framework 4. Grafia: TPL, com a expansão em itálico na primeira ocorrência.
@@ -245,5 +254,5 @@ Reunir os termos do livro, com a grafia adotada. Os termos estão em ordem alfab
 
 ## Resumo
 
-- São 79 termos, na grafia que o livro adotou.
+- São 82 termos, na grafia que o livro adotou.
 - O livro usa cada termo com a grafia indicada no verbete.

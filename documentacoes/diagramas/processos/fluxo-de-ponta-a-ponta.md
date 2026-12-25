@@ -4,7 +4,7 @@
 - **Tipo:** processo
 - **Assunto:** fluxo de trabalho
 - **Descreve:** `.github/workflows/`, `codigos-fontes/`, `documentacoes/publicacao-kdp.md`
-- **Última conferência:** 2026-12-24
+- **Última conferência:** 2026-12-25
 
 Este é o diagrama geral. Cada parte tem o seu desenho de detalhe:
 

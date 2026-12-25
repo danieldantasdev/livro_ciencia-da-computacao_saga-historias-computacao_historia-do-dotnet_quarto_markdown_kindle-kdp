@@ -21,7 +21,7 @@ A @tbl-versoes-dotnet reúne as datas de lançamento e de fim de suporte e os ma
 | Versão | Lançamento | Fim do suporte | Marcos de destaque |
 | --- | --- | --- | --- |
 | .NET 6 (LTS) | 08/11/2021 | 12/11/2024 | Plataforma unificada; C# 10; PGO dinâmico (opcional); Hot Reload; APIs mínimas |
-| .NET 7 (STS) | 08/11/2022 | 14/05/2024 | C# 11; .NET MAUI passa a integrar a versão; desempenho em ARM64 |
+| .NET 7 (STS) | 08/11/2022 | 14/05/2024 | C# 11; .NET MAUI como parte do .NET 7; desempenho em ARM64 |
 | .NET 8 (LTS) | 14/11/2023 | 10/11/2026 | PGO dinâmico por padrão; Native AOT ampliado; Aspire; Blazor de pilha completa; C# 12 |
 | .NET 9 (STS) | 12/11/2024 | 10/11/2026 | GC de servidor adaptativo; exceções mais rápidas; Aspire 9 |
 | .NET 10 (LTS) | 11/11/2025 | 14/11/2028 | C# 14; JIT com melhor *inlining* e devirtualização; AVX10.2 |
@@ -56,7 +56,7 @@ O exemplo do capítulo calcula essas janelas a partir das datas do quadro.
 
 ### Marcos de cada versão
 
-**.NET 6 (novembro de 2021).** Foi apresentado como a versão LTS que unificava a plataforma entre navegador, nuvem, desktop, IoT e dispositivos móveis, com as mesmas bibliotecas e o compartilhamento de código [@dotnet-6-2021]. Trouxe o C# 10, o F# 6 e o primeiro suporte nativo ao Apple Silicon (Arm64) [@dotnet-6-2021]. Entre as novidades do dia a dia, o Hot Reload, que aplica mudanças de código sem reconstruir nem reiniciar o aplicativo, as APIs mínimas do ASP.NET Core e um gerador de código-fonte para o serializador JSON (*JavaScript Object Notation*, notação de objetos do JavaScript) [@dotnet-6-2021]. 
+**.NET 6 (novembro de 2021).** Foi apresentado como a versão LTS que unificava a plataforma entre navegador, nuvem, desktop, IoT e dispositivos móveis, com as mesmas bibliotecas e o compartilhamento de código [@dotnet-6-2021]. Trouxe o C# 10, o F# 6 e o primeiro suporte nativo ao Apple Silicon (Arm64) [@dotnet-6-2021]. Entre as novidades do dia a dia estão o Hot Reload (que aplica mudanças de código sem reconstruir nem reiniciar o aplicativo), as APIs mínimas do ASP.NET Core e um gerador de código-fonte para o serializador JSON (*JavaScript Object Notation*, notação de objetos do JavaScript) [@dotnet-6-2021]. 
 
 **.NET 7 (novembro de 2022).** Versão de suporte de prazo padrão, com o C# 11, o F# 7 e o .NET MAUI (*Multi-platform App UI*), que o anúncio diz estar agora parte do .NET 7 [@dotnet-7-2022]. A equipe ressalta o suporte a mais arquiteturas (como a IBM Power, ppc64le), a migração por ferramenta (o *Upgrade Assistant*) e o trabalho de desempenho em ARM64, com o objetivo declarado de igualar o desempenho do ARM64 ao do x64 [@dotnet-7-2022]. O anúncio informa 28 mil contribuições de mais de 8.900 contribuidores durante a versão e um ecossistema de mais de 330 mil pacotes [@dotnet-7-2022].
 
@@ -82,7 +82,7 @@ Desde 2017, uma pessoa escreve, quase todo verão, uma análise da versão que s
 
 : Postagens anuais de desempenho {#tbl-desempenho}
 
-Os números são da própria Microsoft. O livro os usa para mostrar **o que a equipe escolheu destacar**, e não como medição independente. O livro consultou o início das postagens de desempenho dos .NET 7, 9 e 10 e não traz medições independentes dos números por versão. A tabela para no .NET 10, porque o livro não consultou postagem de desempenho do .NET 11.
+Os números são da própria Microsoft. O livro os usa para mostrar **o que a equipe escolheu destacar**, e não como medição independente. O livro consultou o início das postagens de desempenho dos .NET 7, 9 e 10 e não traz medições independentes dos números por versão. A tabela vai até o .NET 10, porque o livro não consultou postagem de desempenho do .NET 11.
 
 ### O que essas versões mudaram para quem usa
 
@@ -122,7 +122,7 @@ Um serviço interno é atualizado todos os meses e a equipe não se incomoda de 
 - O .NET lança uma versão por novembro desde o .NET 5 (10/11/2020), como prometido em 2019; o capítulo vai do .NET 6 (08/11/2021) ao .NET 11, que saiu em 10/11/2026.
 - As versões pares são LTS (mínimo de três anos de suporte); as ímpares são STS, com 18 meses até o .NET 8 e 24 meses desde o .NET 9, por decisão anunciada em 16/09/2025.
 - O .NET 8 (LTS) e o .NET 9 (STS) terminaram o suporte no mesmo dia, 10/11/2026; o .NET 10 (LTS) e o .NET 11 (STS) têm suporte até 14/11/2028.
-- Marcos: plataforma unificada e Hot Reload (6); MAUI integrado à versão (7); PGO dinâmico por padrão, Native AOT ampliado e Aspire (8); GC de servidor adaptativo (9); JIT e AVX10.2 (10).
+- Marcos: plataforma unificada e Hot Reload (6); MAUI como parte do .NET (7); PGO dinâmico por padrão, Native AOT ampliado e Aspire (8); GC de servidor adaptativo (9); JIT e AVX10.2 (10).
 - As postagens anuais de desempenho de Stephen Toub documentam as melhorias por versão; os números são da própria Microsoft.
 - Quem atualiza com regularidade pode usar a versão mais alta; quem precisa de estabilidade deve preferir uma LTS; o SDK de versão mais alta serve a todas.
 
