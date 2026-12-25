@@ -10,7 +10,7 @@ Lista de fontes a conferir. Nenhuma entrada vai para o `codigos-fontes/referenci
 | Repositório dotnet/runtime | Decisões de runtime e histórico | a pesquisar |
 | Repositório dotnet/designs | Propostas de design da plataforma | a pesquisar |
 | ECMA-334 e ECMA-335 | Padrões de C# e da infraestrutura de linguagem comum (apenas consulta e citação) | a pesquisar |
-| Entrevistas e palestras públicas: Anders Hejlsberg, Scott Hanselman, Miguel de Icaza, Scott Guthrie | Contexto histórico e pessoas | a pesquisar |
+| Entrevistas e palestras públicas: Anders Hejlsberg, Scott Hanselman, Miguel de Icaza, Scott Guthrie | Contexto histórico e pessoas | em uso as de Hejlsberg (2003) e de Guthrie (2025); as demais, a pesquisar |
 | Documentação do Mono | História e arquitetura do Mono | a pesquisar |
 | Documentação oficial do Unity sobre scripting | Capítulo 8 | a pesquisar |
 | Política de ciclo de vida de produtos da Microsoft | Datas de fim de suporte | a pesquisar |
@@ -26,12 +26,12 @@ Lista de fontes a conferir. Nenhuma entrada vai para o `codigos-fontes/referenci
 
 - Documentação histórica da Microsoft sobre COM
 - Cobertura jornalística da época e documentos públicos do processo (a localizar)
-- Entrevistas públicas com pessoas envolvidas (a localizar)
+- Depoimentos de participantes do projeto, em uso: blogs de Patrick Dussud (2006) e de "jasonz" (2007) e entrevista de Scott Guthrie (2025)
 
 ### Capítulo 3: Do projeto interno à Microsoft .NET: nascimento, nomes de código e lançamento de 2002
 
 - Blog do .NET e arquivos históricos da Microsoft
-- Palestras e entrevistas públicas de pessoas envolvidas (a localizar)
+- Depoimentos de participantes do projeto, em uso: blogs de Patrick Dussud (2006) e de "jasonz" (2007) e entrevista de Scott Guthrie (2025)
 - Notas de versão do .NET Framework 1.0
 
 ### Capítulo 4: CLR, CIL e JIT: a arquitetura da plataforma
@@ -75,7 +75,7 @@ Lista de fontes a conferir. Nenhuma entrada vai para o `codigos-fontes/referenci
 
 - Blog do .NET
 - Repositórios dotnet/runtime e dotnet/designs
-- Palestras e entrevistas públicas (Scott Guthrie, Scott Hanselman, a localizar)
+- Palestras e entrevistas públicas (Scott Hanselman, a localizar)
 
 ### Capítulo 11: .NET Core 1.0 a 3.1 e a reescrita do ASP.NET
 
@@ -109,7 +109,7 @@ Lista de fontes a conferir. Nenhuma entrada vai para o `codigos-fontes/referenci
 
 ### Capítulo 16: Pessoas e cultura: da Microsoft fechada à comunidade
 
-- Entrevistas e palestras públicas (Anders Hejlsberg, Scott Hanselman, Miguel de Icaza, Scott Guthrie, a localizar)
+- Entrevistas públicas de Anders Hejlsberg (2003) e de Scott Guthrie (2025), em uso; de Scott Hanselman e Miguel de Icaza, a localizar
 - Blog do .NET
 - Repositórios e discussões públicas
 
