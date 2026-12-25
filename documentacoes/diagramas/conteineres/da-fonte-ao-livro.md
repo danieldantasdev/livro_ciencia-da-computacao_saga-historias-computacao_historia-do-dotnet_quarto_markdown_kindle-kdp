@@ -21,7 +21,7 @@ C4Container
         Container(exemplos, "Exemplos de código", "codigo/", "18 pastas de projetos .NET; o texto as cita, e o EPUB não as inclui")
         Container(texto, "Texto", "capitulos/ e apendices/, em .qmd", "18 capítulos, 4 apêndices e as páginas de abertura")
         Container(figuras, "Figuras", "figuras/", "SVG, que é a fonte, e PNG, que o texto usa")
-        Container(refs, "Referências", "referencias.bib", "336 entradas, citadas no texto com [@chave]")
+        Container(refs, "Referências", "referencias.bib", "337 entradas, citadas no texto com [@chave]")
         Container(quarto, "Quarto", "_quarto.yml", "Ordem dos capítulos e os formatos EPUB e PDF")
         Container(capa, "Capa", "capa/", "O capa.jpg sai do modelo em SVG e do código do volume (volume-a-verificar/codigo.svg); as prévias das capas alternativas ficam em alternativas/; o capa.jpg entra no PDF e no EPUB com capa (só para leitura), nunca no EPUB da KDP")
         Container(livro, "Livro gerado", "_book/", "O EPUB, já ajustado, e o PDF, que o Quarto gera direto; o EPUB com capa, só para leitura, sai à parte em com-capa/ e, na release, com -com-capa no nome")

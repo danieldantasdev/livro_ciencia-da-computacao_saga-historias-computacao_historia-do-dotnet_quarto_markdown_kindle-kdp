@@ -100,7 +100,7 @@ Reunir os termos do livro, com a grafia adotada. Os termos estão em ordem alfab
 :   *Heap*: a região de memória em que o *runtime* aloca os objetos. No .NET, o *heap* gerenciado é a região contígua de espaço de endereços que o *runtime* reserva e o coletor de lixo administra (o GC de servidor tem um *heap* por processador lógico); o *heap* de objetos grandes (*large object heap*, LOH) guarda objetos de 85.000 bytes ou mais e faz parte dele. Grafia: *heap*, em itálico no texto corrido; a sigla do *heap* de objetos grandes é LOH.
 
 **Hipótese de mundo fechado**
-:   *Closed world assumption*: a condição da compilação antecipada de que todo o código chamável em execução seja conhecido na compilação; limita reflexão e código dinâmico no GraalVM Native Image e no Native AOT. Grafia: hipótese de mundo fechado, com o original em itálico na primeira ocorrência.
+:   *Closed world assumption*: a condição da compilação antecipada de que todo o código chamável em execução seja conhecido na compilação; é o termo da documentação do GraalVM Native Image, e o livro o aplica, como leitura, ao Native AOT. Grafia: hipótese de mundo fechado, com o original em itálico na primeira ocorrência.
 
 **Hot Reload**
 :   O recurso que aplica mudanças de código a um programa em execução, sem reiniciá-lo; no `dotnet watch`, foi retirado e restaurado em outubro de 2021. Grafia: Hot Reload, com iniciais maiúsculas; o comando é `dotnet watch`.
@@ -211,7 +211,7 @@ Reunir os termos do livro, com a grafia adotada. Os termos estão em ordem alfab
 :   A tecnologia de aplicações ricas para navegadores da Microsoft, com o CLR em um *plug-in*; versões 1.0 (2007) a 5, com suporte encerrado em 12 de outubro de 2021. Grafia: Silverlight.
 
 **Solicitação de mudança**
-:   A tradução fixada de *pull request*: a proposta de alteração enviada a um repositório, revisada antes de ser mesclada (capítulos [-@sec-virada-aberta] e [-@sec-pessoas-e-cultura]). Grafia: solicitação de mudança, com *pull request* em itálico na primeira ocorrência do capítulo; a sigla PR, só depois da expansão.
+:   A tradução de *pull request* adotada no livro: a proposta de alteração enviada a um repositório, revisada antes de ser mesclada (capítulos [-@sec-virada-aberta], [-@sec-dotnet-6-ao-10], [-@sec-pessoas-e-cultura] e [-@sec-perspectiva]). Grafia: solicitação de mudança, com *pull request* em itálico na primeira ocorrência do capítulo; a sigla PR, só depois da expansão.
 
 **STS**
 :   *Standard-term support* (suporte de prazo padrão): categoria das versões de numeração ímpar do .NET, com dois anos de suporte na política de dezembro de 2026; antes chamada de *Current*. Grafia: STS.

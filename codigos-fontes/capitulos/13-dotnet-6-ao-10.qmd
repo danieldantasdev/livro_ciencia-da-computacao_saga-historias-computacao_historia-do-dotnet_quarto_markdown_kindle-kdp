@@ -75,7 +75,7 @@ Desde 2017, uma pessoa escreve, quase todo verão, uma análise da versão que s
 | Versão | Postagem de desempenho | Resumo do que a equipe afirma |
 | --- | --- | --- |
 | .NET 6 | 17/08/2021 | PGO dinâmico: 26% a mais de requisições por segundo (510 mil para 640 mil) no teste JSON "MVC" do TechEmpower, opcional [@dotnet-6-2021; @dotnet-6-desempenho-2021] |
-| .NET 7 | 31/08/2022 | Cerca de mil solicitações de mudança com efeito no desempenho, no runtime e nas bibliotecas; "o .NET mais rápido de sempre" [@dotnet-7-desempenho-2022] |
+| .NET 7 | 31/08/2022 | Cerca de mil solicitações de mudança (*pull requests*) com efeito no desempenho, no runtime e nas bibliotecas; "o .NET mais rápido de sempre" [@dotnet-7-desempenho-2022] |
 | .NET 8 | 13/09/2023 | PGO dinâmico por padrão (até 20%); JSON +18% e Fortunes +24% nos testes do TechEmpower [@dotnet-8-2023; @dotnet-8-desempenho-2023] |
 | .NET 9 | 12/09/2024 | GC de servidor adaptativo; exceções 50% mais rápidas [@dotnet-9-2024; @dotnet-9-desempenho-2024] |
 | .NET 10 | 10/09/2025 | JIT, vetorização e Native AOT; menor pausa do GC em Arm64 (8% a 20%) [@dotnet-10-2025; @dotnet-10-desempenho-2025] |
@@ -122,7 +122,7 @@ Um serviço interno é atualizado todos os meses e a equipe não se incomoda de 
 - O .NET lança uma versão por novembro desde o .NET 5 (10/11/2020), como prometido em 2019; o capítulo vai do .NET 6 (08/11/2021) ao .NET 11, que saiu em 10/11/2026.
 - As versões pares são LTS (mínimo de três anos de suporte); as ímpares são STS, com 18 meses até o .NET 8 e 24 meses desde o .NET 9, por decisão anunciada em 16/09/2025.
 - O .NET 8 (LTS) e o .NET 9 (STS) terminaram o suporte no mesmo dia, 10/11/2026; o .NET 10 (LTS) e o .NET 11 (STS) têm suporte até 14/11/2028.
-- Marcos: plataforma unificada e Hot Reload (6); MAUI como parte do .NET (7); PGO dinâmico por padrão, Native AOT ampliado e Aspire (8); GC de servidor adaptativo (9); JIT e AVX10.2 (10).
+- Marcos: plataforma unificada e Hot Reload (6); MAUI incorporado ao .NET (7); PGO dinâmico por padrão, Native AOT ampliado e Aspire (8); GC de servidor adaptativo (9); JIT e AVX10.2 (10).
 - As postagens anuais de desempenho de Stephen Toub documentam as melhorias por versão; os números são da própria Microsoft.
 - Quem atualiza com regularidade pode usar a versão mais alta; quem precisa de estabilidade deve preferir uma LTS; o SDK de versão mais alta serve a todas.
 
