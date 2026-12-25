@@ -26,12 +26,12 @@ Lista de fontes a conferir. Nenhuma entrada vai para o `codigos-fontes/referenci
 
 - Documentação histórica da Microsoft sobre COM
 - Cobertura jornalística da época e documentos públicos do processo (a localizar)
-- Entrevistas públicas com pessoas envolvidas (a localizar)
+- Depoimentos de participantes do projeto, em uso: blogs de Patrick Dussud (2006) e de "jasonz" (2007) e entrevista de Scott Guthrie (2025)
 
 ### Capítulo 3: Do projeto interno à Microsoft .NET: nascimento, nomes de código e lançamento de 2002
 
 - Blog do .NET e arquivos históricos da Microsoft
-- Palestras e entrevistas públicas de pessoas envolvidas (a localizar)
+- Depoimentos de participantes do projeto, em uso: blogs de Patrick Dussud (2006) e de "jasonz" (2007) e entrevista de Scott Guthrie (2025)
 - Notas de versão do .NET Framework 1.0
 
 ### Capítulo 4: CLR, CIL e JIT: a arquitetura da plataforma
