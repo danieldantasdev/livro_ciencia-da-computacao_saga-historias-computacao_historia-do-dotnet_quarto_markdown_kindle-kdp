@@ -12,7 +12,7 @@ Ao terminar este capítulo, você será capaz de:
 
 ### Por que começar pelo coração da plataforma
 
-A Parte I mostrou o que a palavra ".NET" quis dizer e de que mundo a plataforma saiu. A Parte II abre com o capítulo mais técnico do livro, porque quase tudo o que vem depois (as versões, as bibliotecas, a abertura do código, o .NET moderno) pressupõe que se entenda o que acontece entre escrever um programa e vê-lo rodar. O comunicado da PDC (*Professional Developers Conference*, conferência para desenvolvedores profissionais) de 2000, que o capítulo [-@sec-nascimento-do-dotnet] citou, chamava o .NET Framework de "o coração" da plataforma, um ambiente de desenvolvimento e execução multilíngue [@ms-pdc-2000]. É esse coração que este capítulo abre.
+A Parte I mostrou o que a palavra ".NET" quis dizer e de que mundo a plataforma saiu. A Parte II abre com o capítulo mais técnico do livro, porque quase tudo o que vem depois (as versões, as bibliotecas, a abertura do código, o .NET moderno) pressupõe que se entenda o que acontece entre escrever um programa e vê-lo rodar. O comunicado da PDC (*Professional Developers Conference*, conferência de desenvolvedores profissionais) de 2000, que o capítulo [-@sec-nascimento-do-dotnet] citou, chamava o .NET Framework de "o coração" da plataforma, um ambiente de desenvolvimento e execução multilíngue [@ms-pdc-2000]. É esse coração que este capítulo abre.
 
 Uma observação de método. A descrição abaixo vem da documentação da Microsoft consultada em dezembro de 2026, que fala do .NET dessa data. Ela é boa fonte para a *ideia* da arquitetura, que foi mantida desde 2002, e má fonte para detalhes de implementação de cada época, que mudaram. Onde um detalhe é específico do .NET Framework ou do .NET moderno, o texto avisa.
 
@@ -65,7 +65,7 @@ Perceba o que isso mostra. O mesmo arquivo que traz esses quatro bytes traz tamb
 
 Antes de rodar, a CIL precisa virar código nativo da arquitetura da máquina. A documentação indica duas maneiras no .NET Framework: o compilador JIT e a ferramenta Ngen.exe (*Native Image Generator*) [@msl-execucao-gerenciada].
 
-O **JIT** (*just-in-time*, na hora certa) converte a CIL em código nativo sob demanda, quando o conteúdo do assembly é carregado e executado [@msl-execucao-gerenciada]. O CLR fornece um compilador JIT para cada arquitetura de processador suportada, de modo que o mesmo conjunto de assemblies pode ser compilado e executado em máquinas diferentes; se o código chama APIs nativas específicas de uma plataforma, porém, ele só roda nesse sistema operacional [@msl-execucao-gerenciada].
+O **JIT** (*just-in-time*, sob demanda) converte a CIL em código nativo quando o conteúdo do assembly é carregado e executado [@msl-execucao-gerenciada]. O CLR fornece um compilador JIT para cada arquitetura de processador suportada, de modo que o mesmo conjunto de assemblies pode ser compilado e executado em máquinas diferentes; se o código chama APIs nativas específicas de uma plataforma, porém, ele só roda nesse sistema operacional [@msl-execucao-gerenciada].
 
 O mecanismo é por método, não por arquivo. A documentação explica que o JIT leva em conta que parte do código pode nunca ser chamada, então converte a CIL apenas quando necessário e guarda o resultado em memória [@msl-execucao-gerenciada]. Ao carregar um tipo, o carregador anexa um *stub* a cada método; na primeira chamada, o *stub* passa o controle ao JIT, que gera o código nativo e faz o *stub* apontar direto para ele, de modo que as chamadas seguintes vão direto ao código nativo [@msl-execucao-gerenciada]. Daí vem o custo conhecido da primeira chamada (a partida a frio) e a compensação de não pagar por código que nunca roda.
 
@@ -188,7 +188,7 @@ Por que a primeira chamada de um método costuma ser mais lenta que as seguintes
 - O CTS define os tipos comuns (valor e referência, em cinco categorias); o CLS define o subconjunto público que qualquer linguagem consegue consumir.
 - O GC libera memória automaticamente, com *heap* gerenciado, raízes, grafo de alcançabilidade e três gerações.
 - O DLR acrescenta ao CLR serviços para linguagens dinâmicas (árvores de expressão, *cache* de sítios de chamada e interoperabilidade de objetos dinâmicos); a documentação não diz em que versão do .NET Framework ele entrou.
-- Os detalhes do .NET Framework (Ngen, verificação, GC) diferem do .NET moderno e voltam nos capítulos [-@sec-versoes-1-a-4-8] e [-@sec-runtime-e-ferramentas-modernas].
+- Os detalhes do .NET Framework (Ngen, verificação, GC) diferem do .NET moderno; o GC e a compilação voltam nos capítulos [-@sec-versoes-1-a-4-8] e [-@sec-runtime-e-ferramentas-modernas].
 
 ## Exercícios
 

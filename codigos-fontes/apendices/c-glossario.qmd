@@ -67,7 +67,7 @@ Reunir os termos do livro, com a grafia adotada. Os termos estão em ordem alfab
 :   *Common Type System* (sistema de tipos comum): as regras de tipos compartilhadas pelas linguagens do .NET. Grafia: CTS.
 
 **Current**
-:   O nome que a política de ciclo de vida da época dava às versões do .NET Core de vida curta; neste livro equivale ao suporte de prazo padrão (STS) (capítulos [-@sec-dotnet-core] e [-@sec-dotnet-6-ao-10]). Grafia: *Current*, em itálico, ao citar a política da época.
+:   O nome que a política de ciclo de vida da época dava às versões do .NET Core de vida curta e ao .NET 5; neste livro equivale ao suporte de prazo padrão (STS) (capítulos [-@sec-dotnet-core], [-@sec-dotnet-standard-e-dotnet-5] e [-@sec-dotnet-6-ao-10]). Grafia: *Current*, em itálico, ao citar a política da época.
 
 **DLL**
 :   *Dynamic link library* (biblioteca de vínculo dinâmico): arquivo de código compartilhado entre programas no Windows. Grafia: DLL. Um assembly do .NET pode ter a extensão `.dll`, mas não é uma DLL do Win32 (o capítulo [-@sec-mundo-pre-dotnet] explica a diferença).

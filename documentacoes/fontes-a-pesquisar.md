@@ -89,7 +89,7 @@ Lista de fontes a conferir. Nenhuma entrada vai para o `codigos-fontes/referenci
 - Repositório dotnet/designs
 - Microsoft Learn
 
-### Capítulo 13: Do .NET 6 ao .NET 10: ciclo anual, LTS e desempenho
+### Capítulo 13: Do .NET 6 ao .NET 11: ciclo anual, LTS e desempenho
 
 - Blog do .NET (postagens de lançamento e de desempenho)
 - Documentação de política de suporte

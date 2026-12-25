@@ -49,6 +49,9 @@ Cada versão corresponde a uma milestone `vX.Y.Z · Tema` e a uma release no Git
 
 ### Corrigido
 
+- Texto: a leitura do livro inteiro, capítulo contra capítulo, corrige contradições entre capítulos: o Visual Studio 2026 no .NET Conf de 2026 (capítulos 16 e 18, com a retirada do produto em 09/11/2027, no horário do Pacífico), a data do Entity Framework e do .NET Framework 3.5 SP1 (capítulos 5, 6 e 15 e apêndices A e B), o .NET MAUI e o Native AOT nas tabelas de versões (capítulo 13 e apêndice B), a coleta de lixo em segundo plano (capítulos 6 e 14 e apêndice B), a licença do .NET Core (capítulos 10 e 11), o .NET Standard, o Compact Framework e a hipótese de mundo fechado (capítulo 18), a custódia do Mono (capítulos 7 e 8) e o .NET 5 como versão *Current* (capítulos 1 e 13 e apêndice B); acerta remissões que o capítulo citado não cumpria (capítulos 3, 4, 5 e 6) e troca explicações repetidas por remissão (capítulos 11, 14 e 18) (tarefa #331).
+- Texto: *pull request* passa a ser sempre "solicitação de mudança", também na figura do capítulo 10; "recarga a quente" dá lugar a Hot Reload; e ficam com uma só forma a compilação JIT ("sob demanda"), a PDC, os tipos de valor, o acordo de licença de contribuição, as formas de hospedagem do Blazor e a redução do código (tarefa #331).
+- Documentação: o `documentacoes/sumario.md` passa a trazer o título, os objetivos e os tópicos que cada capítulo entrega, sem as marcas "(a verificar)" (tarefa #331).
 - PDF: os links (sumário, referências, citações e endereços) saem no roxo da saga, o mesmo dos títulos, e não mais em preto (tarefa #317).
 - PDF: os marcadores dos dois exemplos que citam figura deixam de sair sem o número; a figura passa a ser citada na pergunta do exemplo (tarefa #316).
 - Texto: todo número de capítulo e letra de apêndice, também nas tabelas, passa a ser referência automática e clicável, e o apêndice B diz o capítulo numa frase abaixo do título (tarefa #308).

@@ -6,7 +6,7 @@ Agradeço a quem criou o C#. A Anders Hejlsberg, que já havia escrito o Turbo P
 
 Agradeço à Microsoft, por criar o C# e o .NET, por abrir o código-fonte do compilador (uma virada contada no capítulo [-@sec-virada-aberta]) e da plataforma e por manter à vista de todos a documentação e a história das decisões sobre a linguagem (o capítulo 10 de *A História do C#*, volume [a verificar], mostra como). Muito do que se conta aqui pôde ser conferido nesse material.
 
-Agradeço também à comunidade do C# e do .NET, que aproveitou essa abertura para construir junto: envia *pull requests* (pedidos de integração) com correções e melhorias, discute propostas, aponta problemas, ensina e compartilha o que aprende. A história contada neste livro também é feita por essas pessoas, como mostra o capítulo [-@sec-pessoas-e-cultura].
+Agradeço também à comunidade do C# e do .NET, que aproveitou essa abertura para construir junto: envia solicitações de mudança (*pull requests*) com correções e melhorias, discute propostas, aponta problemas, ensina e compartilha o que aprende. A história contada neste livro também é feita por essas pessoas, como mostra o capítulo [-@sec-pessoas-e-cultura].
 
 Agradeço aos meus professores, que me ensinaram a perguntar antes de responder e a ir atrás das fontes. Há muito do que aprendi com eles nestas páginas.
 

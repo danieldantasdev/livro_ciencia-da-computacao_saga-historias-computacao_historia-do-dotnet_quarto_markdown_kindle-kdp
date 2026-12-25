@@ -66,7 +66,7 @@ O .NET Standard, porém, **não foi descontinuado**: a documentação diz que el
 
 ### O lançamento do .NET 5
 
-O .NET 5.0 saiu em 10/11/2020, com o C# 9, o F# 5, o ASP.NET Core e o *Entity Framework Core* (EF Core), no dia da .NET Conf 2020 [@dotnet-5-0-2020]. O anúncio lembra a promessa de 2019 ("novembro de 2020") e diz que o prazo foi cumprido, apesar do ano [@dotnet-5-0-2020]. O .NET 5 foi apresentado como a primeira versão da jornada de unificação: os esforços visavam um grupo maior de desenvolvedores migrando do .NET Framework, e o trabalho inicial para os desenvolvedores da Xamarin usarem a plataforma unificada ficou para o .NET 6 [@dotnet-5-0-2020].
+O .NET 5.0 saiu em 10/11/2020, com o C# 9, o F# 5, o ASP.NET Core e o *Entity Framework Core* (EF Core), no dia do .NET Conf 2020 [@dotnet-5-0-2020]. O anúncio lembra a promessa de 2019 ("novembro de 2020") e diz que o prazo foi cumprido, apesar do ano [@dotnet-5-0-2020]. O .NET 5 foi apresentado como a primeira versão da jornada de unificação: os esforços visavam um grupo maior de desenvolvedores migrando do .NET Framework, e o trabalho inicial para os desenvolvedores da Xamarin usarem a plataforma unificada ficou para o .NET 6 [@dotnet-5-0-2020].
 
 A unificação foi então entregue em **duas versões**: a Microsoft disse que ajustou o plano diante da pandemia e das necessidades de clientes que aceleravam a adoção da nuvem [@dotnet-5-0-2020].
 

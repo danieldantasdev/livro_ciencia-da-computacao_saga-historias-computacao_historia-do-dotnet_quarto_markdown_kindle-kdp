@@ -26,7 +26,7 @@ A @fig-versoes-do-net-framework-e-clr junta o que as duas páginas oficiais perm
 
 ![Versões do .NET Framework, com a data de início do suporte e o CLR de cada uma. Fonte: elaborada a partir de [@ms-ciclo-dotnet-framework] (datas), [@msl-versoes-dependencias] (CLR) e [@ms-lancamento-vsnet-2002] (data da versão 1.0).](../figuras/versoes-do-net-framework-e-clr.png){#fig-versoes-do-net-framework-e-clr width=70% fig-alt="Linha do tempo vertical com três colunas: início do suporte, versão e CLR, com uma barra à direita que agrupa as versões de mesmo CLR. Versão, data e CLR: 1.0, 13/02/2002, CLR 1.0; 1.1, sem data conferida, CLR 1.1; 2.0, 17/02/2006, 3.0, 21/11/2006, e 3.5 SP1, 19/11/2007, todas no CLR 2.0; 4.0, 12/04/2010; 4.5, 09/10/2012; 4.5.1, 15/01/2014; 4.5.2, 05/05/2014; 4.6, 29/07/2015; 4.6.1, 30/11/2015; 4.6.2, 02/08/2016; 4.7, 11/04/2017; 4.7.1, 17/10/2017; 4.7.2, 30/04/2018; 4.8, 18/04/2019; e 4.8.1, 09/08/2022, todas no CLR 4."}
 
-Três observações sobre a figura. A primeira: a política de ciclo de vida lista a versão "3.5 Service Pack 1" com início em 19/11/2007, e não a 3.5 original [@ms-ciclo-dotnet-framework]; o livro reproduz a fonte e marca a lacuna. A segunda: a versão 1.1 fica sem data porque nenhuma das fontes conferidas a traz. A terceira: as versões 2.0, 3.0 e 3.5 compartilham o CLR 2.0, e todas a partir da 4.0 compartilham o CLR 4, o que a barra à direita mostra. A política de ciclo de vida registra o início do ciclo de cada versão, que pode diferir do lançamento; por isso o livro não afirma o dia de lançamento do 3.5 original nem o da 1.1.
+Três observações sobre a figura. A primeira: a política de ciclo de vida lista a versão "3.5 Service Pack 1" com início em 19/11/2007, e não a 3.5 original [@ms-ciclo-dotnet-framework]; o livro reproduz a fonte e marca a lacuna. A leitura do livro é que a data é a do início do ciclo, e não a do pacote de atualização: a página das versões do Entity Framework põe o 3.5 SP1 em agosto de 2008 [@msl-ef-versoes-passadas]. A segunda: a versão 1.1 fica sem data porque nenhuma das fontes conferidas a traz. A terceira: as versões 2.0, 3.0 e 3.5 compartilham o CLR 2.0, e todas a partir da 4.0 compartilham o CLR 4, o que a barra à direita mostra. A política de ciclo de vida registra o início do ciclo de cada versão, que pode diferir do lançamento; por isso o livro não afirma o dia de lançamento do 3.5 original nem o da 1.1.
 
 A página de versões também diz com que Visual Studio cada versão chegou, como mostra a @tbl-visual-studio. Para as versões 3.0, 4.5.2, 4.6.2, 4.7, 4.7.1, 4.8 e 4.8.1 a página não traz indicação. Algumas versões só chegaram ao Visual Studio por meio de cargas de trabalho (*workloads*), o que a página registra como nota de rodapé [@msl-versoes-dependencias].
 
@@ -61,7 +61,7 @@ A página de versões lista os recursos principais das primeiras versões, e é 
 
 **Versão 4.5.** A documentação de novidades destaca: arrays maiores que 2 GB em plataformas de 64 bits, por configuração; coleta de lixo em segundo plano (*background*) para servidores, habilitada automaticamente no GC (*garbage collector*, coletor de lixo) de servidor; compilação JIT (*just-in-time*, sob demanda) em segundo plano, opcional em processadores de vários núcleos, para melhorar o desempenho; operações assíncronas de arquivo, com o modelo baseado em tarefas das linguagens C# e Visual Basic; o *Managed Extensibility Framework* (MEF) ampliado; novidades de computação paralela, de ASP.NET (vinculação de modelo no Web Forms, WebSockets) e de rede; e as bibliotecas de classes portáteis (*Portable Class Libraries*) [@msl-novidades-framework]. Aqui se vê, no mesmo conjunto, o que o capítulo [-@sec-clr-cil-jit] apresentou como GC e JIT ganhando variantes.
 
-**Versão 4.6.** A documentação a apresenta no pacote ".NET 2015", que também introduz o .NET Core e o ASP.NET Core, e descreve um novo compilador JIT de 64 bits, de codinome RyuJIT, com melhorias significativas de desempenho e aceleração de *hardware* para tipos SIMD (*single instruction, multiple data*, instrução única, dados múltiplos) [@msl-novidades-framework]. É a primeira vez, neste livro, em que o .NET Framework e o .NET Core aparecem na mesma frase; o capítulo [-@sec-dotnet-core] conta o resto.
+**Versão 4.6.** A documentação a apresenta no pacote ".NET 2015", que também introduz o .NET Core e o ASP.NET Core, e descreve um novo compilador JIT de 64 bits, de codinome RyuJIT, com melhorias significativas de desempenho e aceleração de *hardware* para tipos SIMD (*single instruction, multiple data*, instrução única, dados múltiplos) [@msl-novidades-framework]. O capítulo [-@sec-dotnet-core] conta a história do .NET Core.
 
 **Versões 4.7 a 4.8.** As páginas de novidades dão ênfase a acessibilidade, a melhorias de criptografia (no 4.8, menor impacto do modo FIPS (*Federal Information Processing Standards*, padrões federais de processamento de informação dos Estados Unidos)) e de WPF (suporte a DPI (*dots per inch*, pontos por polegada) alto, no 4.8), entre outras [@msl-novidades-framework]. A 4.8.1 acrescenta suporte nativo a Arm64 e melhorias de acessibilidade em dicas de ferramenta [@msl-novidades-framework]. O tom dessas versões, descrito pela própria documentação, é o de uma plataforma estável: a 4.8 e a 4.8.1 constroem sobre as versões anteriores da série 4.x, adicionando correções e alguns recursos novos, mantendo-se um produto muito estável [@msl-novidades-framework].
 
@@ -74,7 +74,7 @@ A @tbl-recursos resume esse percurso.
 | 3.0 | WPF, WCF, WF e CardSpace (mesmo CLR 2.0) |
 | 3.5 | LINQ, árvores de expressão, AJAX no ASP.NET |
 | 4.0 | CLR 4 e fim do empilhamento de versões |
-| 4.5 | GC e JIT em segundo plano, E/S assíncrona, MEF |
+| 4.5 | GC de servidor e JIT em segundo plano, E/S assíncrona, MEF |
 | 4.6 | RyuJIT de 64 bits, SIMD |
 | 4.8 / 4.8.1 | Estabilidade, acessibilidade, Arm64 (4.8.1) |
 
@@ -141,7 +141,7 @@ E o desenvolvimento? A documentação de dezembro de 2026 diz que não é precis
 
 ### O que fica das versões
 
-Se há uma lição de design neste capítulo, é a de que o .NET Framework trocou de estratégia ao longo do tempo. Nas primeiras versões, cada lançamento era uma instalação separada que convivia com as outras (1.0 e 1.1); depois, camadas empilhadas sobre o mesmo CLR (2.0 a 3.5); depois, uma série de atualizações no lugar sobre o CLR 4 (4.x), que privilegia a compatibilidade com o que já existe. A estratégia final é boa para quem já tem aplicações; é cara para quem quer mudar o runtime, porque o runtime é o do sistema. Os capítulos [-@sec-virada-aberta] e [-@sec-dotnet-core] contam como essa limitação motivou o .NET Core.
+A leitura do livro, a partir das versões descritas acima, é que o .NET Framework trocou de estratégia ao longo do tempo. Nas primeiras versões, cada lançamento era uma instalação separada que convivia com as outras (1.0 e 1.1); depois, camadas empilhadas sobre o mesmo CLR (2.0 a 3.5); depois, uma série de atualizações no lugar sobre o CLR 4 (4.x), que privilegia a compatibilidade com o que já existe. A estratégia final é boa para quem já tem aplicações; é cara para quem quer mudar o runtime, porque o runtime é o do sistema. Os capítulos [-@sec-virada-aberta] e [-@sec-dotnet-core] contam as razões que a equipe deu para criar o .NET Core, uma pilha não atrelada ao Windows.
 
 ## Exemplos
 
@@ -169,7 +169,7 @@ Uma equipe tem uma aplicação feita para o .NET Framework 4.5.1 e quer rodá-la
 
 - Cada versão do .NET Framework traz o CLR e as bibliotecas; o CLR tem numeração própria: o 2.0, o 3.0 e o 3.5 usam o CLR 2.0, e da 4.0 à 4.8.1 o CLR é o 4.
 - A linha do tempo de versões vai da 1.0 (lançamento em 13/02/2002) à 4.8.1 (início do suporte em 09/08/2022), com as datas da política de ciclo de vida; a 1.1 e a 3.5 original ficam sem data conferida.
-- Recursos marcantes: genéricos (2.0), WPF, WCF e WF (3.0), LINQ (3.5), GC e JIT em segundo plano (4.5) e RyuJIT (4.6).
+- Recursos marcantes: genéricos (2.0), WPF, WCF e WF (3.0), LINQ (3.5), GC de servidor e JIT em segundo plano (4.5) e RyuJIT (4.6).
 - No CLR, os genéricos geram uma versão especializada por tipo de valor e uma versão compartilhada para os tipos de referência; a TPL é o novo modelo assíncrono e paralelo a partir do .NET Framework 4.
 - A convivência de versões mudou: lado a lado (1.x), camadas sobre o CLR 2.0 (2.0 a 3.5) e atualizações no lugar sobre o CLR 4 (4.x).
 - O GAC compartilha assemblies de nome forte entre aplicações, mas a recomendação oficial é preferir dependências privadas.

@@ -24,7 +24,7 @@ Reunir as famílias de fontes em que o livro se apoia, só com o que foi consult
 | Ecma International e promessas de patentes | Os padrões e o que eles cobrem | ECMA-334 e ECMA-335; Promessa da Comunidade |
 | Projeto Mono e documentação da Unity | A história e a arquitetura fora do Windows | Capítulo [-@sec-mono-xamarin-unity] |
 | Repositórios do GitHub (`dotnet/core`, `dotnet/runtime`, `dotnet/sdk`) | Índice de versões, guias de contribuição, propostas e solicitações de mudança (*issues* e *pull requests*) | Capítulos [-@sec-virada-aberta], [-@sec-dotnet-6-ao-10], [-@sec-pessoas-e-cultura] e [-@sec-presente-e-futuro], entre outros |
-| Registro de pacotes (NuGet) | Contagens de pacotes e de *downloads*, com a data de leitura | Capítulos [-@sec-dotnet-standard-e-dotnet-5] e [-@sec-presente-e-futuro] |
+| Registro de pacotes (NuGet) | Datas de publicação de pacotes e contagens de pacotes e de *downloads*, com a data de leitura | Capítulos [-@sec-mono-xamarin-unity], [-@sec-dotnet-standard-e-dotnet-5], [-@sec-perspectiva] e [-@sec-presente-e-futuro] |
 | .NET Foundation | Governança, estatutos e comunidade | Capítulos [-@sec-virada-aberta], [-@sec-pessoas-e-cultura] e [-@sec-presente-e-futuro] |
 | Imprensa especializada e blogs pessoais | Relatos e contexto, sempre identificados como tais | Silverlight, Xamarin, a abertura de 2014 |
 | Documentação das outras plataformas | A comparação com JVM, Node, Go e Rust | Capítulo [-@sec-perspectiva] |

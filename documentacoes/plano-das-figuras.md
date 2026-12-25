@@ -74,7 +74,7 @@ São 28 figuras em 16 dos 18 capítulos: 8 linhas do tempo, 8 gráficos de barra
 | Arquivo | Tipo | O que mostra e onde entra | Fontes |
 | --- | --- | --- | --- |
 | `cronologia-da-abertura` | Linha do tempo | Seis marcos da abertura do .NET, de 2014 a 2016. Seção "Cronologia da abertura" | `[@soma-dotnet-foundation-2014]`, `[@dotnet-core-open-source-2014]`, `[@icaza-open-source-2014]`, `[@dotnet-introducing-core-2014]`, `[@csharp-github-2015]`, `[@dotnet-build-2016]`, `[@mono-licenca-mit-2016]`, `[@dotnet-core-1-0-2016]` |
-| `contribuicoes-da-comunidade-ao-net-core` | Gráfico de barras | Parcela das solicitações de contribuição vinda da comunidade, um ano antes do .NET Core 1.0 e no lançamento. Seção "A reação da comunidade" | `[@dotnet-core-1-0-2016]` |
+| `contribuicoes-da-comunidade-ao-net-core` | Gráfico de barras | Parcela das solicitações de mudança vinda da comunidade, um ano antes do .NET Core 1.0 e no lançamento. Seção "A reação da comunidade" | `[@dotnet-core-1-0-2016]` |
 
 ## Capítulo 11. .NET Core 1.0 a 3.1 e a reescrita do ASP.NET
 
@@ -107,7 +107,7 @@ Sem figura; o motivo não foi registrado.
 
 | Arquivo | Tipo | O que mostra e onde entra | Fontes |
 | --- | --- | --- | --- |
-| `formas-de-hospedagem-do-blazor` | Diagrama de comparação | Formas de hospedagem e modos de renderização do Blazor. Seção "Blazor e as variantes de hospedagem" | `[@blazor-wasm-3-2-2020]`, `[@msl-blazor-hospedagem]`, `[@msl-blazor-renderizacao]`, `[@dotnet-8-2023]` |
+| `formas-de-hospedagem-do-blazor` | Diagrama de comparação | Formas de hospedagem e modos de renderização do Blazor. Seção "Blazor e as formas de hospedagem" | `[@blazor-wasm-3-2-2020]`, `[@msl-blazor-hospedagem]`, `[@msl-blazor-renderizacao]`, `[@dotnet-8-2023]` |
 
 ## Capítulo 16. Pessoas e cultura: da Microsoft fechada à comunidade
 
