@@ -10,7 +10,7 @@ Lista de fontes a conferir. Nenhuma entrada vai para o `codigos-fontes/referenci
 | Repositório dotnet/runtime | Decisões de runtime e histórico | a pesquisar |
 | Repositório dotnet/designs | Propostas de design da plataforma | a pesquisar |
 | ECMA-334 e ECMA-335 | Padrões de C# e da infraestrutura de linguagem comum (apenas consulta e citação) | a pesquisar |
-| Entrevistas e palestras públicas: Anders Hejlsberg, Scott Hanselman, Miguel de Icaza, Scott Guthrie | Contexto histórico e pessoas | a pesquisar |
+| Entrevistas e palestras públicas: Anders Hejlsberg, Scott Hanselman, Miguel de Icaza, Scott Guthrie | Contexto histórico e pessoas | em uso as de Hejlsberg (2003) e de Guthrie (2025); as demais, a pesquisar |
 | Documentação do Mono | História e arquitetura do Mono | a pesquisar |
 | Documentação oficial do Unity sobre scripting | Capítulo 8 | a pesquisar |
 | Política de ciclo de vida de produtos da Microsoft | Datas de fim de suporte | a pesquisar |
