@@ -24,6 +24,7 @@ Cada versão corresponde a uma milestone `vX.Y.Z · Tema` e a uma release no Git
 
 ### Alterado
 
+- As conferências de termos, de apêndices e de referências e o `gerar-figura.sh` passam a vir do repositório central, sem cópia no livro; a de termos passa a achar o termo escrito entre aspas no glossário, que ganhou a condição de quatro deles (tarefa #330).
 - `PADROES.md`: duas regras tiradas da leitura do livro inteiro: ao mudar o que um capítulo ou verbete afirma, reler as remissões e os lugares que repetem a afirmação; e a célula de tabela ou o item de resumo que encurta uma frase não pode dizer mais que o corpo (tarefa #334).
 - Capítulos 2, 3 e 16: o começo do projeto do .NET passa a ser contado com três relatos de participantes, sempre como memória: a transcrição da entrevista de Scott Guthrie de 2025 (antes só a descrição do episódio era citada) e dois textos de blog de 2006 e 2007. O capítulo 3 ganha as datas que eles dão, do fim de 1996 a 1998, os motivos e o codinome COR; o capítulo 16, a versão de Guthrie para a abertura de 2014. O apêndice D acompanha (tarefa #333).
 - Saga: o livro passa para a saga "Histórias das Plataformas e Frameworks", com o número do volume marcado como "[a verificar]" no texto e na capa; o livro do C# passa a ser citado pelo volume ("[a verificar]") e pelo título (tarefa #325, ADR004).
