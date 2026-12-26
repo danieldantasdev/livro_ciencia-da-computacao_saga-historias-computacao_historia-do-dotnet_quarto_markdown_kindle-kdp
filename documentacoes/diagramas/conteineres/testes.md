@@ -3,7 +3,7 @@
 - **Pergunta que responde:** onde vive cada tipo de teste do livro, e o que vem do repositório central?
 - **Tipo:** contêineres
 - **Assunto:** testes
-- **Descreve:** `.github/workflows/livro.yml`, `testes/`, `codigos-fontes/codigo/`, `codigos-fontes/scripts/`, `testes/unitarios/referencia-inteira/`, `codigos-fontes/templates/ajustar-epub.sh`, `codigos-fontes/capa/gerar-capa.sh`
+- **Descreve:** `.github/workflows/livro.yml`, `testes/`, `codigos-fontes/codigo/`, `codigos-fontes/scripts/`, `codigos-fontes/templates/referencia-inteira.lua`, `codigos-fontes/templates/ajustar-epub.sh`, `codigos-fontes/capa/gerar-capa.sh`
 - **Última conferência:** 2026-12-25
 
 ```mermaid
@@ -22,7 +22,7 @@ flowchart TD
         semteste["testes/exemplos-sem-teste.txt<br/>o exemplo do capítulo 18, com o motivo"]
         unitarios["testes/unitarios/<br/>um testar.sh por script"]
         listas["codigos-fontes/scripts/<br/>listas lidas pelas conferências"]
-        outros["Outros scripts<br/>ajuste do EPUB, capa e desenho dos diagramas"]
+        outros["Outros scripts<br/>ajuste do EPUB, filtro, capa e desenho dos diagramas"]
         texto["Texto, referencias.bib<br/>e documentos"]
     end
 
@@ -33,7 +33,7 @@ flowchart TD
     regras -->|a regra 4 lê| semteste
     modelo -->|job unitários| unitarios
     unitarios -->|testam| outros
-    ci -->|job termos| unitarios
+    ci -->|job termos: só o teste do filtro| unitarios
     modelo -->|job conferências| conferencias
     conferencias -->|leem| texto
     conferencias -->|leem| listas

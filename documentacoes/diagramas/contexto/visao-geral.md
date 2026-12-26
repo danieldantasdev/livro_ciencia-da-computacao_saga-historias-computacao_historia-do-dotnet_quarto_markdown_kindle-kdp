@@ -4,7 +4,7 @@
 - **Tipo:** contexto
 - **Assunto:** visão geral
 - **Descreve:** `README.md`, `CLAUDE.md`, `.github/workflows/`, `codigos-fontes/_quarto.yml`, `documentacoes/publicacao-kdp.md`
-- **Última conferência:** 2026-12-24
+- **Última conferência:** 2026-12-25
 
 ```mermaid
 ---
