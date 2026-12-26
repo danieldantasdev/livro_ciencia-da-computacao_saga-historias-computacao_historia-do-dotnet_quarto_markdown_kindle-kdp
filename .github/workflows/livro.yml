@@ -25,7 +25,7 @@ jobs:
       citacao-nao-resolvida-reprova: true
       epubcheck-reprova: true
 
-  # Unitários (testes/unitarios/, os testar.sh dos scripts de conferência e do ajustar-epub), integração
+  # Unitários (testes/unitarios/, os testar.sh dos scripts que o livro guarda), integração
   # (testes/integracoes/, com os SDKs do .NET 8 e 10: o exemplo multialvo do capítulo 12 roda nos dois) e
   # arquitetura (regras do repositório central, com a regra 9: a cópia do gerar-capa.sh igual à do central)
   # e a renderização dos diagramas Mermaid de documentacoes/diagramas/ com o mmdc (job diagramas).
@@ -34,33 +34,18 @@ jobs:
     with:
       pasta: codigos-fontes
       regra-capa: true
-      # As três conferências que o livro não copia rodam do repositório central, no job conferencias do modelo.
-      conferencias: "termos apendices referencias"
+      # As conferências de texto rodam do repositório central, no job conferencias do modelo.
+      conferencias: todas
       diagramas: true
       dotnet-versoes: |
         8.0.x
         10.0.x
 
-  # O job testes roda o teste de cada script; este job roda nos capítulos e no .bib as conferências que o
-  # livro ainda guarda em codigos-fontes/scripts/.
+  # O job testes não tem o Pandoc; este job instala o Quarto e roda o teste do filtro da referência clicável.
   termos:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
-      - name: Conferir as aspas em prosa
-        run: sh codigos-fontes/scripts/conferir-aspas.sh
-      - name: Conferir tempo relativo, "só usa recursos" e código de erro em exercício
-        run: sh codigos-fontes/scripts/conferir-versoes.sh
-      - name: Conferir que o apêndice C traz os termos do glossário
-        run: sh codigos-fontes/scripts/conferir-glossario.sh
-      - name: Conferir as URLs, os autores e as datas de acesso do referencias.bib
-        run: sh codigos-fontes/scripts/conferir-fontes.sh
-      - name: Conferir as chaves de citação
-        run: sh codigos-fontes/scripts/conferir-citacoes.sh
-      - name: Conferir a expansão das siglas
-        run: sh codigos-fontes/scripts/conferir-siglas.sh
-      - name: Conferir a tabela de status do README
-        run: sh codigos-fontes/scripts/conferir-status.sh
       - uses: quarto-dev/quarto-actions/setup@v2
       - name: Testar o filtro da referência clicável (precisa do Pandoc)
         run: EXIGE_PANDOC=1 sh testes/unitarios/referencia-inteira/testar.sh
