@@ -4,7 +4,7 @@
 - **Tipo:** sequência
 - **Assunto:** testes
 - **Descreve:** `.github/workflows/livro.yml`, `testes/integracoes/`, `codigos-fontes/codigo/`
-- **Última conferência:** 2026-12-22
+- **Última conferência:** 2026-12-25
 
 ```mermaid
 sequenceDiagram
@@ -35,4 +35,4 @@ sequenceDiagram
     runner-->>pr: Checagem testes / integracao
 ```
 
-**Legenda:** cada seta cheia é uma chamada, e a tracejada é uma resposta. Os jobs de testes unitários e de arquitetura do mesmo modelo rodam em paralelo com este, e não aparecem aqui (em `conteineres/testes.md`). O executor também roda os `testar*.sh` de `testes/integracoes/`, que este livro não tem. O exemplo do capítulo 18, que lê a internet, não passa por este laço: está em `testes/exemplos-sem-teste.txt`. Do capítulo 14 só o programa é testado, e não a publicação com Native AOT.
+**Legenda:** cada seta cheia é uma chamada, e a tracejada é uma resposta. Os jobs de testes unitários, de arquitetura, de conferências e de diagramas do mesmo modelo rodam em paralelo com este, e não aparecem aqui (em `conteineres/testes.md`). O executor também roda os `testar*.sh` de `testes/integracoes/`, que este livro não tem. O exemplo do capítulo 18, que lê a internet, não passa por este laço: está em `testes/exemplos-sem-teste.txt`. Do capítulo 14 só o programa é testado, e não a publicação com Native AOT.

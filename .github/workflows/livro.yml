@@ -34,19 +34,19 @@ jobs:
     with:
       pasta: codigos-fontes
       regra-capa: true
+      # As três conferências que o livro não copia rodam do repositório central, no job conferencias do modelo.
+      conferencias: "termos apendices referencias"
       diagramas: true
       dotnet-versoes: |
         8.0.x
         10.0.x
 
-  # O job testes roda o teste de cada script; este job roda os próprios scripts nos capítulos e no
-  # .bib, que o modelo central não conhece, e por isso ele fica ao lado do modelo.
+  # O job testes roda o teste de cada script; este job roda nos capítulos e no .bib as conferências que o
+  # livro ainda guarda em codigos-fontes/scripts/.
   termos:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
-      - name: Conferir os termos que o glossário manda evitar
-        run: sh codigos-fontes/scripts/conferir-termos.sh
       - name: Conferir as aspas em prosa
         run: sh codigos-fontes/scripts/conferir-aspas.sh
       - name: Conferir tempo relativo, "só usa recursos" e código de erro em exercício
@@ -59,10 +59,6 @@ jobs:
         run: sh codigos-fontes/scripts/conferir-citacoes.sh
       - name: Conferir a expansão das siglas
         run: sh codigos-fontes/scripts/conferir-siglas.sh
-      - name: Conferir os números e as chaves dos apêndices A e D
-        run: sh codigos-fontes/scripts/conferir-apendices.sh
-      - name: Conferir que capítulo e apêndice vão por referência cruzada
-        run: sh codigos-fontes/scripts/conferir-referencias.sh
       - name: Conferir a tabela de status do README
         run: sh codigos-fontes/scripts/conferir-status.sh
       - uses: quarto-dev/quarto-actions/setup@v2

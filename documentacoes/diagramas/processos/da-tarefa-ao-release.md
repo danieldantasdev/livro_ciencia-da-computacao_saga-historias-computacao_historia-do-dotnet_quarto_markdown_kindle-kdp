@@ -4,7 +4,7 @@
 - **Tipo:** processo
 - **Assunto:** fluxo de trabalho
 - **Descreve:** `.github/workflows/livro.yml`, `.github/workflows/changelog.yml`, `.github/workflows/publicar.yml`
-- **Última conferência:** 2026-12-22
+- **Última conferência:** 2026-12-25
 
 Os passos da ideia até o commit são os do [diagrama do repositório central](https://github.com/danieldantasdev/claude-code-vertical_marketplace-skills-agents-hooks_personal-toolkit_github-actions_posix-sh-2024/blob/main/documentacoes/diagramas/processos/da-tarefa-ao-release.md), e não se repetem aqui. Este desenho começa na branch com a mudança pronta e mostra o que é próprio do livro.
 
